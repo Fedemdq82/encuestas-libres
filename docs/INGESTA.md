@@ -45,7 +45,7 @@ Resultado verificado el 8 de diciembre de 2026 desde los servidores de GitHub:
 |---|---|
 | Boletín Oficial | Funciona: listado, paginación y texto de cada aviso |
 | InfoLEG y SAIJ | Funcionan; los datasets llegaban hasta el 30 de noviembre (una semana de demora) |
-| Senado | Formulario corregido con los nombres reales de los campos; pendiente de confirmar en la próxima prueba |
+| Senado | Funciona: búsqueda por fecha de Mesa de Entradas, con el token del formulario |
 | Datos abiertos de Diputados | **Bloqueado fuera de Argentina**: el portal responde "Este sitio solo admite conexiones desde la República Argentina" |
 
 ### Diputados y otras fuentes que solo aceptan conexiones desde Argentina
