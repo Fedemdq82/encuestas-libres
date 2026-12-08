@@ -42,8 +42,10 @@ class Infoleg(Conector):
                                       formatos=("ZIP", "CSV"), contiene="normativa-nacional")
         archivo = ckan.descargar_a_disco(s, recurso["url"])
         d, h = desde.isoformat(), hasta.isoformat()
+        mas_reciente = ""
         for f in ckan.filas_csv(archivo):
             fecha = fecha_iso(f.get("fecha_boletin")) or fecha_iso(f.get("fecha_sancion"))
+            mas_reciente = max(mas_reciente, fecha or "")
             if not f.get("id_norma") or not fecha or not (d <= fecha <= h):
                 continue
             tipo, numero = f.get("tipo_norma"), f.get("numero_norma")
@@ -67,6 +69,7 @@ class Infoleg(Conector):
                     "modifica_a": f.get("modifica_a") or None,
                 },
             ))
+        print(f"  [{self.nombre}] fecha más reciente en el dataset: {mas_reciente or 'ninguna'}")
 
 
 class SaijProvincial(Conector):
@@ -81,9 +84,12 @@ class SaijProvincial(Conector):
                                       formatos=("CSV", "ZIP"), contiene="normativa-provincial")
         archivo = ckan.descargar_a_disco(s, recurso["url"])
         d, h = desde.isoformat(), hasta.isoformat()
+        mas_reciente, columnas = "", None
         for f in ckan.filas_csv(archivo):
+            columnas = columnas or list(f)
             provincia = f.get("provincia_nombre") or f.get("provincia")
             fecha = fecha_iso(f.get("fecha_publicacion")) or fecha_iso(f.get("fecha"))
+            mas_reciente = max(mas_reciente, fecha or "")
             if not provincia or not fecha or not (d <= fecha <= h):
                 continue
             tipo, numero = f.get("tipo_norma"), f.get("numero_norma")
@@ -103,3 +109,5 @@ class SaijProvincial(Conector):
                 url_texto=f.get("texto_actualizado") or None,
                 extra={"estado_vigencia": f.get("estado_vigencia") or None},
             ))
+        print(f"  [{self.nombre}] fecha más reciente en el dataset: {mas_reciente or 'ninguna'}; "
+              f"columnas: {columnas}")

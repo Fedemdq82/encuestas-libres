@@ -46,6 +46,10 @@ def probar(s, nombre: str, url: str) -> None:
     avisos = len(re.findall(r"/detalleAviso/primera/", r.text))
     print(f"  {nombre:12} {r.status_code} {tipo[:30]} {len(r.content)} bytes "
           f"título={titulo!r} enlaces_a_avisos={avisos}")
+    if nombre == "Senado form" and r.status_code == 200:
+        for f in BeautifulSoup(r.text, "lxml").select("form"):
+            campos = [c.get("name") for c in f.select("input[name], select[name]")]
+            print(f"      form action={f.get('action')!r} method={f.get('method')!r} campos={campos[:40]}")
     if r.status_code != 200 or (nombre == "BO listado" and avisos == 0):
         cuerpo = re.sub(r"\s+", " ", BeautifulSoup(r.text, "lxml").get_text(" ")).strip()
         print(f"      comienzo de la respuesta: {cuerpo[:400]}")
