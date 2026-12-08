@@ -35,14 +35,35 @@ pudo obtener el texto o es demasiado largo).
 | SAIJ normativa provincial (datos.jus.gob.ar) | Leyes y decretos de las 24 jurisdicciones | CSV del dataset abierto | Semanal (lunes) |
 | Boletines provinciales, municipales y comunales | Normas locales | Molde sin código en `config/fuentes.yaml` | Diaria |
 
-Los formatos de cada sitio se relevaron a partir de su documentación y de
-scrapers públicos que los usan en 2026. El entorno donde se escribió este código
-no tiene acceso a los sitios `.gob.ar`, así que la primera verificación real es
-la prueba de humo del PR (`.github/workflows/pruebas.yml`, trabajo `humo`).
+La prueba de humo (`.github/workflows/pruebas.yml`, trabajo `humo`) consulta
+los sitios reales en cada PR sin guardar nada. `python -m ingesta diagnostico`
+muestra qué responde cada sitio.
 
-Si un día hábil el Boletín Oficial trae menos de 10 publicaciones o alguna
-fuente da error, la Action falla y GitHub manda un correo. Lo descargado igual
-se guarda.
+Resultado verificado el 8 de diciembre de 2026 desde los servidores de GitHub:
+
+| Fuente | Resultado |
+|---|---|
+| Boletín Oficial | Funciona: listado, paginación y texto de cada aviso |
+| InfoLEG y SAIJ | Funcionan; los datasets llegaban hasta el 30 de noviembre (una semana de demora) |
+| Senado | Formulario corregido con los nombres reales de los campos; pendiente de confirmar en la próxima prueba |
+| Datos abiertos de Diputados | **Bloqueado fuera de Argentina**: el portal responde "Este sitio solo admite conexiones desde la República Argentina" |
+
+### Diputados y otras fuentes que solo aceptan conexiones desde Argentina
+
+Los servidores de GitHub están fuera del país, así que esas fuentes se
+informan como "omitidas" (sin hacer fallar la corrida). Para cubrirlas, la
+ingesta tiene que correr desde una máquina en Argentina. La forma más simple
+es un runner propio de GitHub Actions:
+
+1. En una computadora o servidor en Argentina que quede prendido a las 8:00:
+   Settings → Actions → Runners → New self-hosted runner, y seguir los pasos.
+2. Crear la variable del repositorio `RUNNER_INGESTA` con el valor
+   `self-hosted` (Settings → Secrets and variables → Actions → Variables).
+
+La corrida diaria pasa a ejecutarse ahí, con el mismo código.
+
+Si una fuente diaria lleva más de 5 días sin traer nada, o da error, la Action
+falla y GitHub manda un correo. Lo descargado igual se guarda.
 
 ## Jurisdicción, categoría e importancia
 

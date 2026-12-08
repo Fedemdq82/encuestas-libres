@@ -21,7 +21,12 @@ concurrency:
 
 jobs:
   ingesta:
-    runs-on: ubuntu-latest
+    # Algunos sitios (el portal de datos de Diputados) solo aceptan conexiones
+    # desde Argentina. Para cubrirlos, registrar un runner propio en una
+    # máquina en el país y crear la variable del repositorio
+    # RUNNER_INGESTA=self-hosted (Settings → Secrets and variables → Actions →
+    # Variables). Sin la variable corre en los servidores de GitHub.
+    runs-on: ${{ vars.RUNNER_INGESTA || 'ubuntu-latest' }}
     timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4

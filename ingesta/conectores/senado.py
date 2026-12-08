@@ -4,7 +4,8 @@ El Senado no tiene un portal CKAN. Su buscador "Ingresados por Mesa de
 Entradas" (POST /parlamentario/parlamentaria/fechaMesa) devuelve una tabla
 HTML con columnas Exp, Tipo, Origen, Exp. HCD, Fec. Ing. Mesa Entrada y
 Extracto, paginada con ?page=N dentro de la misma sesión. El formulario usa
-campos bp[fechaDesdeMesa][day|month|year] y bp[fechaHastaMesa][...].
+campos busqueda_proyectos[fechaDesdeMesa][day|month|year],
+busqueda_proyectos[fechaHastaMesa][...] y un token busqueda_proyectos[_token].
 """
 from __future__ import annotations
 
@@ -30,10 +31,35 @@ TIPOS = {
 }
 
 
-def campos_formulario(html: str) -> dict:
-    """Campos ocultos del formulario (tokens), si los hay."""
+def armar_formulario(html: str, desde: date, hasta: date) -> dict:
+    """Campos del formulario de fechaMesa, con su token y las fechas pedidas.
+
+    Los nombres reales son busqueda_proyectos[fechaDesdeMesa][day] y similares,
+    más busqueda_proyectos[_token]. Se leen del HTML en cada corrida para no
+    depender del prefijo, y para los <select> se usa el valor de la opción que
+    corresponde al número (puede venir como "1" o "01").
+    """
     soup = BeautifulSoup(html, "lxml")
-    return {i["name"]: i.get("value", "") for i in soup.select("input[type=hidden][name]")}
+    form = soup.find("form", action=lambda a: a and a.rstrip("/").endswith("fechaMesa"))
+    if form is None:
+        raise ValueError("No se encontró el formulario fechaMesa en la página del Senado")
+    datos = {i["name"]: i.get("value", "") for i in form.select("input[name]")}
+    fechas = {"fechaDesdeMesa": desde, "fechaHastaMesa": hasta}
+    for campo in form.select("select[name], input[name]"):
+        nombre = campo["name"]
+        for clave, fecha in fechas.items():
+            for parte, valor in (("day", fecha.day), ("month", fecha.month), ("year", fecha.year)):
+                if f"[{clave}][{parte}]" in nombre:
+                    datos[nombre] = _opcion(campo, valor)
+    return datos
+
+
+def _opcion(campo, valor: int) -> str:
+    for op in campo.select("option"):
+        v = op.get("value", op.get_text(strip=True))
+        if v.isdigit() and int(v) == valor:
+            return v
+    return str(valor)
 
 
 def parsear_tabla(html: str) -> list[dict]:
@@ -98,12 +124,8 @@ class Senado(Conector):
 
     def descargar(self, desde: date, hasta: date) -> Iterator[Descarga]:
         s = http.sesion()
-        datos = campos_formulario(http.get(s, FORM).text)
-        for prefijo, d in (("fechaDesdeMesa", desde), ("fechaHastaMesa", hasta)):
-            datos[f"bp[{prefijo}][day]"] = str(d.day)
-            datos[f"bp[{prefijo}][month]"] = str(d.month)
-            datos[f"bp[{prefijo}][year]"] = str(d.year)
-        r = http.post(s, BUSQUEDA, data=datos)
+        datos = armar_formulario(http.get(s, FORM).text, desde, hasta)
+        r = http.post(s, BUSQUEDA, data=datos, headers={"Referer": FORM})
         pagina, vistos = 1, set()
         while True:
             nuevas = 0
