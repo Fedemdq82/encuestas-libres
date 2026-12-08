@@ -16,7 +16,7 @@ import sys
 import traceback
 from datetime import date, timedelta
 
-from . import almacen, auditar, clasificar, config, fichas, lotes
+from . import almacen, auditar, clasificar, config, fichas, http, lotes
 from .conectores import todos
 
 SOLAPAMIENTO = {"hcdn": 15, "senado": 7, "infoleg": 21, "saij_provincial": 30}
@@ -80,6 +80,10 @@ def descargar(args) -> dict:
                     "hasta": hasta.isoformat(), "corrida": almacen.ahora(),
                     "ultimo_con_datos": hoy.isoformat() if res["vistos"] else previo.get("ultimo_con_datos"),
                 })
+        except http.SoloDesdeArgentina as e:
+            # Conocido y no se arregla con código: se informa sin hacer fallar la corrida.
+            res["omitida"] = f"{e}. Correr la ingesta desde una máquina en Argentina."
+            print(f"  OMITIDA: {res['omitida']}")
         except Exception as e:  # noqa: BLE001 - una fuente caída no frena a las demás
             res["error"] = f"{type(e).__name__}: {e}"
             traceback.print_exc()
@@ -156,6 +160,9 @@ def main(argv=None) -> int:
         procesar(args)
     problemas = {k: v.get("error") or v.get("alerta") for k, v in reporte["fuentes"].items()
                  if v.get("error") or v.get("alerta")}
+    omitidas = {k: v["omitida"] for k, v in reporte["fuentes"].items() if v.get("omitida")}
+    for k, v in omitidas.items():
+        print(f"\nAVISO {k}: {v}")
     if problemas:
         print("\nFuentes con problemas:")
         for k, v in problemas.items():
