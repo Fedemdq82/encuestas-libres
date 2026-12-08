@@ -27,8 +27,9 @@ class Conector:
     descripcion: str = ""
     # "diaria" corre todos los días; "semanal" solo los lunes (datasets pesados).
     frecuencia: str = "diaria"
-    # Si un día hábil la fuente trae menos que esto, la corrida avisa:
-    # suele significar que el sitio cambió de formato y el scraper se rompió.
+    # Si es mayor que cero, la fuente publica todos los días hábiles y la
+    # corrida avisa cuando pasan más de 5 días sin traer nada: suele
+    # significar que el sitio bloquea el acceso o cambió de formato.
     minimo_esperado_dia_habil: int = 0
 
     def descargar(self, desde: date, hasta: date) -> Iterator[Descarga]:

@@ -33,6 +33,23 @@ def ventana(conector, hoy: date) -> tuple[date, date]:
     return desde, hoy
 
 
+DIAS_SIN_DATOS_TOLERADOS = 5  # cubre fines de semana largos y feriados puente
+
+
+def sin_novedades(c, res: dict, hoy: date, desde: date) -> str | None:
+    """Alerta si una fuente que publica todos los días hábiles lleva más de
+    5 días sin traer nada: suele ser un bloqueo o un cambio de formato. Con
+    feriados un día puede venir vacío sin que sea un problema."""
+    if not c.minimo_esperado_dia_habil or res["vistos"]:
+        return None
+    ultimo = almacen.leer_estado(c.nombre).get("ultimo_con_datos")
+    referencia = date.fromisoformat(ultimo) if ultimo else desde
+    if (hoy - referencia).days > DIAS_SIN_DATOS_TOLERADOS:
+        return (f"sin publicaciones desde {referencia}: revisar si el sitio bloquea "
+                "el acceso o cambió de formato (python -m ingesta diagnostico)")
+    return None
+
+
 def descargar(args) -> dict:
     hoy = date.fromisoformat(args.hasta) if args.hasta else date.today()
     reporte = {"fecha": hoy.isoformat(), "inicio": almacen.ahora(), "fuentes": {}}
@@ -58,14 +75,17 @@ def descargar(args) -> dict:
                 if almacen.guardar_item(d.item, d.original, d.extension):
                     res["nuevos"] += 1
             if not args.prueba:
-                almacen.guardar_estado(c.nombre, {"hasta": hasta.isoformat(), "corrida": almacen.ahora()})
+                previo = almacen.leer_estado(c.nombre)
+                almacen.guardar_estado(c.nombre, {
+                    "hasta": hasta.isoformat(), "corrida": almacen.ahora(),
+                    "ultimo_con_datos": hoy.isoformat() if res["vistos"] else previo.get("ultimo_con_datos"),
+                })
         except Exception as e:  # noqa: BLE001 - una fuente caída no frena a las demás
             res["error"] = f"{type(e).__name__}: {e}"
             traceback.print_exc()
-        dia_habil = hoy.weekday() < 5
-        if dia_habil and res["vistos"] < c.minimo_esperado_dia_habil and "error" not in res:
-            res["alerta"] = (f"trajo {res['vistos']} publicaciones, se esperaban al menos "
-                             f"{c.minimo_esperado_dia_habil}: revisar si el sitio cambió de formato")
+        alerta = sin_novedades(c, res, hoy, desde)
+        if alerta and "error" not in res:
+            res["alerta"] = alerta
         print(f"  -> {res}")
         reporte["fuentes"][c.nombre] = res
     reporte["fin"] = almacen.ahora()
@@ -119,8 +139,12 @@ def main(argv=None) -> int:
     sp = sub.add_parser("procesar")
     sp.add_argument("--esperar", type=float, default=45)
     sub.add_parser("estado")
+    sub.add_parser("diagnostico", help="qué responde cada sitio oficial")
     args = p.parse_args(argv)
 
+    if args.cmd == "diagnostico":
+        from . import diagnostico
+        return diagnostico.main()
     if args.cmd == "estado":
         estado(args)
         return 0
