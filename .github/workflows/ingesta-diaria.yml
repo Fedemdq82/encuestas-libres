@@ -15,6 +15,12 @@ on:
 permissions:
   contents: write
 
+# Los pasos están escritos en bash. En un runner Windows se usa el bash que
+# trae Git for Windows, así no dependen de PowerShell.
+defaults:
+  run:
+    shell: bash
+
 concurrency:
   group: ingesta
   cancel-in-progress: false

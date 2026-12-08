@@ -62,6 +62,16 @@ es un runner propio de GitHub Actions:
 
 La corrida diaria pasa a ejecutarse ahí, con el mismo código.
 
+En Windows hacen falta Git for Windows (trae el bash que usan los pasos) y que
+PowerShell permita correr los scripts locales que instala `setup-python`. Desde
+una PowerShell abierta como administrador:
+
+```powershell
+Set-ExecutionPolicy -Scope LocalMachine RemoteSigned
+```
+
+Después reiniciar el servicio del runner.
+
 Si una fuente diaria lleva más de 5 días sin traer nada, o da error, la Action
 falla y GitHub manda un correo. Lo descargado igual se guarda.
 
