@@ -27,6 +27,7 @@ def objetivos(hoy: date) -> list[tuple[str, str]]:
     return [
         ("BO listado", f"https://www.boletinoficial.gob.ar/seccion/primera/{d:%Y%m%d}"),
         ("HCDN CKAN", "https://datos.hcdn.gob.ar/api/3/action/package_show?id=proyectos-parlamentarios"),
+        ("HCDN web", "https://www.hcdn.gob.ar/proyectos/index.html"),
         ("Senado form", "https://www.senado.gob.ar/parlamentario/parlamentaria/"),
         ("jus CKAN", "https://datos.jus.gob.ar/api/3/action/package_show?id=base-saij-de-normativa-provincial"),
     ]

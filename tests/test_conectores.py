@@ -52,3 +52,27 @@ def test_senado_tabla():
     assert item.extra["autor"] == "GARCÍA"
     assert item.url.startswith("https://www.senado.gob.ar/parlamentario/comisiones/verExp/")
     assert item.jurisdiccion.clave() == "nacional"
+
+
+def test_senado_formulario():
+    from datetime import date
+    datos = senado.armar_formulario((FIXTURES / "senado_form.html").read_text(),
+                                    date(2026, 12, 1), date(2026, 12, 8))
+    assert datos["busqueda_proyectos[_token]"] == "tok123"
+    assert datos["busqueda_proyectos[fechaDesdeMesa][day]"] == "1"
+    assert datos["busqueda_proyectos[fechaHastaMesa][day]"] == "08"
+    assert datos["busqueda_proyectos[fechaHastaMesa][year]"] == "2026"
+    assert "busqueda_proyectos[ley]" not in datos
+
+
+def test_bloqueo_geografico_se_reconoce():
+    import pytest
+    import requests
+
+    from ingesta import http
+    r = requests.Response()
+    r.status_code = 403
+    r._content = "Acceso no disponible desde tu ubicación. Este sitio solo admite conexiones desde la República Argentina.".encode()
+    r.url = "https://datos.hcdn.gob.ar/x"
+    with pytest.raises(http.SoloDesdeArgentina):
+        http._verificar(r)

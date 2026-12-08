@@ -41,15 +41,24 @@ def _esperar_turno(url: str) -> None:
     _ultimo_pedido[host] = time.monotonic()
 
 
-def get(s: requests.Session, url: str, **kw) -> requests.Response:
-    _esperar_turno(url)
-    r = s.get(url, timeout=kw.pop("timeout", TIMEOUT), **kw)
+class SoloDesdeArgentina(Exception):
+    """El sitio rechaza conexiones desde fuera del país (por ejemplo, desde los
+    servidores de GitHub). No es un error del conector: hay que correrlo desde
+    una máquina en Argentina (ver docs/INGESTA.md)."""
+
+
+def _verificar(r: requests.Response) -> requests.Response:
+    if r.status_code == 403 and "solo admite conexiones desde la rep" in r.text.lower():
+        raise SoloDesdeArgentina(f"{r.url} solo acepta conexiones desde Argentina")
     r.raise_for_status()
     return r
+
+
+def get(s: requests.Session, url: str, **kw) -> requests.Response:
+    _esperar_turno(url)
+    return _verificar(s.get(url, timeout=kw.pop("timeout", TIMEOUT), **kw))
 
 
 def post(s: requests.Session, url: str, **kw) -> requests.Response:
     _esperar_turno(url)
-    r = s.post(url, timeout=kw.pop("timeout", TIMEOUT), **kw)
-    r.raise_for_status()
-    return r
+    return _verificar(s.post(url, timeout=kw.pop("timeout", TIMEOUT), **kw))
