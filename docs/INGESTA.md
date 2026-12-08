@@ -117,7 +117,8 @@ espejo y la evaluación de los usuarios después de votar.
 
 ## Costos
 
-Todo va por la Message Batches API, que cobra la mitad. Estimación con 150
+Con la suscripción de Claude no hay costo por token (ver Puesta en marcha).
+Con clave de API, todo va por la Message Batches API, que cobra la mitad. Estimación con 150
 publicaciones por día y 3 fichas por día hábil:
 
 | Tarea | Modelo | US$ por mes |
@@ -132,12 +133,49 @@ publicarlo. GitHub Actions es gratis en repositorios públicos.
 
 ## Puesta en marcha
 
-1. Crear una clave de API en la consola de Anthropic (console.anthropic.com).
-2. En GitHub: Settings → Secrets and variables → Actions → New repository
-   secret, con nombre `ANTHROPIC_API_KEY`.
-3. Correr la primera vez a mano: Actions → Ingesta diaria → Run workflow.
+La IA puede correr de dos formas. Se usa la que tenga su secreto cargado.
 
-Sin el secreto la ingesta igual descarga y guarda todo; solo se saltea la IA.
+### Con la suscripción de Claude (Pro o Max), sin pagar por token
+
+Usa Claude Code en modo headless con un token de larga duración de la
+suscripción. Anthropic documenta este uso para automatizaciones en GitHub
+Actions, incluidas las programadas: los pedidos consumen el cupo de la
+suscripción en lugar de facturarse por API.
+
+1. En la computadora del runner, instalar Claude Code con el instalador oficial
+   (instrucciones en code.claude.com/docs/en/setup)
+   y verificar que `claude --version` funcione.
+2. En esa misma computadora correr `claude setup-token`, aprobar en el
+   navegador y copiar el token que imprime (dura un año).
+3. En GitHub: Settings → Secrets and variables → Actions → New repository
+   secret, nombre `CLAUDE_CODE_OAUTH_TOKEN`, pegar el token.
+4. Si el servicio del runner no encuentra `claude`, crear la variable
+   `CLAUDE_BIN` con la ruta completa del ejecutable.
+
+Tener en cuenta:
+
+- Los límites de uso (ventana de 5 horas y semanal) son los de tu cuenta y se
+  comparten con tu uso personal de Claude. Si se alcanzan, la etapa se corta y
+  lo pendiente se reintenta al día siguiente.
+- No hay descuento por lote: cada pedido es un llamado a `claude -p`. Con 150
+  publicaciones por día y 3 fichas, son unos 160 llamados diarios, casi todos
+  con el modelo chico.
+- Claude Code no tiene la función de citas de la API. La ficha pide la cita
+  literal después de cada frase y el código verifica cada una contra el
+  documento; las que no coinciden quedan listadas en la ficha y bajan el
+  porcentaje de frases con cita.
+- El token es personal. Cuando el proyecto tenga una asociación civil y la
+  plataforma sea un servicio público, conviene pasar a una clave de API de la
+  organización.
+
+### Con una clave de API
+
+1. Crear una clave en la consola de Anthropic (platform.claude.com).
+2. Cargarla como secreto `ANTHROPIC_API_KEY`. Si existe, tiene prioridad sobre
+   el token de la suscripción.
+
+En los dos casos, correr la primera vez a mano: Actions → Ingesta diaria → Run
+workflow.
 
 ## Sumar una provincia, un municipio o una comuna
 

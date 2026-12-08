@@ -80,10 +80,15 @@ def enviar() -> str | None:
     nuevos = marcar_duplicados()
     print(f"  {len(nuevos)} publicaciones para clasificar")
     _, version = config.prompt("clasificar")
-    lote = lotes.enviar("clasificar", [(r["id"], solicitud(r), {"prompt": version}) for r in nuevos])
-    for r in nuevos:
+    solicitudes = [(r["id"], solicitud(r), {"prompt": version}) for r in nuevos]
+    for r in nuevos:  # antes de enviar: con Claude Code la respuesta llega enseguida
         almacen.actualizar(r, estado="clasificando")
-    return lote
+    try:
+        return lotes.enviar("clasificar", solicitudes)
+    except Exception:
+        for r in nuevos:
+            revertir(r["id"])
+        raise
 
 
 def revertir(item_id: str) -> None:

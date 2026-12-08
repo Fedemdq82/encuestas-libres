@@ -36,10 +36,10 @@ def palabras_valorativas(texto: str) -> list[str]:
     return sorted({p for p in palabras if p in lista})
 
 
-def cita_verificada(cita: str, documento: str) -> bool:
+def cita_verificada(cita: str, documento: str, minimo: int = 15) -> bool:
     """La cita aparece literal en el documento (ignorando espacios y tildes)."""
     c = normalizar(cita)
-    return len(c) >= 15 and c in normalizar(documento)
+    return len(c) >= minimo and c in normalizar(documento)
 
 
 def frases(texto: str) -> list[str]:
