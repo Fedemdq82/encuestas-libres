@@ -1,0 +1,39 @@
+name: Pruebas
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  unitarias:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+      - run: pytest -q
+
+  # Prueba de humo contra los sitios oficiales reales: trae unas pocas
+  # publicaciones de cada fuente sin guardar nada. Si falla, el código puede
+  # estar bien y el sitio caído o con otro formato: mirar el log.
+  humo:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m ingesta diagnostico
+      # Una semana hacia atrás, para que haya días hábiles con edición aunque
+      # haya feriados.
+      - run: python -m ingesta descargar --prueba --forzar-semanales --limite 3 --desde "$(date -u -d '7 days ago' +%F)"

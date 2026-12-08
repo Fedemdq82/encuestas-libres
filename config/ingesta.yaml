@@ -1,0 +1,26 @@
+# Parámetros de la corrida diaria. Cambiarlos no requiere tocar código.
+
+# Días hacia atrás que se revisan en la primera corrida de cada fuente
+# (después, cada fuente sigue desde donde quedó).
+dias_iniciales: 3
+
+modelos:
+  clasificar: claude-haiku-5-5   # barato, para todo lo que entra
+  redactar: claude-opus-5-5      # máxima calidad, solo para los candidatos
+  auditar: claude-sonnet-5-5     # segunda mirada sobre cada ficha
+
+esfuerzo:
+  clasificar: low
+  redactar: high
+  auditar: medium
+
+# Tope de fichas nuevas por día: controla el costo. Se eligen por importancia.
+fichas_por_dia: 3
+# Importancia mínima (1 a 5) para que algo pase a borrador de ficha.
+importancia_minima_ficha: 4
+# Consultas públicas: umbral más bajo porque tienen plazo para opinar.
+importancia_minima_consulta: 3
+# Tamaño máximo del texto oficial que se manda al modelo, en caracteres.
+# Si un texto lo supera, la ficha no se genera y queda marcada para revisión
+# manual (nunca se recorta en silencio).
+max_caracteres_texto: 600000
