@@ -1,0 +1,6 @@
+anthropic>=2.18,<3
+beautifulsoup4>=4.12
+lxml>=5
+pypdf>=5
+pyyaml>=6
+requests>=2.32

@@ -1,0 +1,21 @@
+# Fuentes que se suman sin escribir código: boletines provinciales,
+# municipales o comunales que publican un listado de enlaces.
+# Ver ingesta/conectores/pagina_listado.py para el detalle de cada campo.
+#
+# Las fuentes nacionales (Boletín Oficial, Diputados, Senado, InfoLEG) y la
+# base SAIJ de normativa de las 24 provincias tienen conector propio y no
+# hace falta listarlas acá.
+
+listados:
+  # Ejemplo, desactivado hasta elegir la jurisdicción piloto. Antes de
+  # activarlo hay que mirar el sitio y ajustar selector_enlaces y patron_href.
+  - nombre: ejemplo_municipio
+    descripcion: Boletín Oficial municipal (ejemplo)
+    nivel: municipal
+    provincia: Buenos Aires
+    municipio: General Pueyrredón
+    url: https://www.mardelplata.gob.ar/
+    selector_enlaces: "a[href]"
+    patron_href: "boletin"
+    tipo: norma_vigente
+    activo: false

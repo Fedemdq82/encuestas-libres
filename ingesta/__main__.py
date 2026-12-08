@@ -1,0 +1,144 @@
+"""Línea de comandos de la ingesta.
+
+    python -m ingesta descargar            # baja lo nuevo de todas las fuentes
+    python -m ingesta descargar --prueba   # prueba de humo: no guarda nada
+    python -m ingesta procesar --esperar 45   # clasifica, redacta y audita con IA
+    python -m ingesta diaria               # las dos cosas, como corre en GitHub Actions
+    python -m ingesta estado               # cuántos items hay en cada estado
+"""
+from __future__ import annotations
+
+import argparse
+import collections
+import itertools
+import os
+import sys
+import traceback
+from datetime import date, timedelta
+
+from . import almacen, auditar, clasificar, config, fichas, lotes
+from .conectores import todos
+
+SOLAPAMIENTO = {"hcdn": 15, "senado": 7, "infoleg": 21, "saij_provincial": 30}
+
+
+def ventana(conector, hoy: date) -> tuple[date, date]:
+    """Desde dónde revisar: la última fecha cubierta menos un margen, porque
+    algunas fuentes cargan con demora. Lo ya guardado no se repite."""
+    estado = almacen.leer_estado(conector.nombre)
+    if "hasta" in estado:
+        desde = date.fromisoformat(estado["hasta"]) - timedelta(days=SOLAPAMIENTO.get(conector.nombre, 1))
+    else:
+        desde = hoy - timedelta(days=config.ingesta()["dias_iniciales"])
+    return desde, hoy
+
+
+def descargar(args) -> dict:
+    hoy = date.fromisoformat(args.hasta) if args.hasta else date.today()
+    reporte = {"fecha": hoy.isoformat(), "inicio": almacen.ahora(), "fuentes": {}}
+    for c in todos():
+        if args.fuente and c.nombre not in args.fuente:
+            continue
+        if c.frecuencia == "semanal" and hoy.weekday() != 0 and not args.forzar_semanales:
+            continue
+        desde, hasta = ventana(c, hoy)
+        if args.desde:
+            desde = date.fromisoformat(args.desde)
+        print(f"[{c.nombre}] {desde} a {hasta}")
+        res = {"desde": desde.isoformat(), "hasta": hasta.isoformat(), "nuevos": 0, "vistos": 0}
+        try:
+            descargas = c.descargar(desde, hasta)
+            if args.prueba:
+                descargas = itertools.islice(descargas, args.limite)
+            for d in descargas:
+                res["vistos"] += 1
+                if args.prueba:
+                    print(f"  {d.item.fecha} {d.item.jurisdiccion.clave()} | {d.item.titulo[:90]}")
+                    continue
+                if almacen.guardar_item(d.item, d.original, d.extension):
+                    res["nuevos"] += 1
+            if not args.prueba:
+                almacen.guardar_estado(c.nombre, {"hasta": hasta.isoformat(), "corrida": almacen.ahora()})
+        except Exception as e:  # noqa: BLE001 - una fuente caída no frena a las demás
+            res["error"] = f"{type(e).__name__}: {e}"
+            traceback.print_exc()
+        dia_habil = hoy.weekday() < 5
+        if dia_habil and res["vistos"] < c.minimo_esperado_dia_habil and "error" not in res:
+            res["alerta"] = (f"trajo {res['vistos']} publicaciones, se esperaban al menos "
+                             f"{c.minimo_esperado_dia_habil}: revisar si el sitio cambió de formato")
+        print(f"  -> {res}")
+        reporte["fuentes"][c.nombre] = res
+    reporte["fin"] = almacen.ahora()
+    if not args.prueba:
+        almacen.escribir(almacen.RAIZ / "corridas" / f"{hoy.isoformat()}.json", reporte)
+    return reporte
+
+
+MANEJADORES = {
+    "clasificar": (clasificar.manejar, clasificar.revertir),
+    "redactar": (fichas.manejar, fichas.revertir),
+    "auditar": (auditar.manejar, auditar.revertir),
+}
+
+
+def procesar(args) -> None:
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        print("Sin ANTHROPIC_API_KEY: se omite el procesamiento con IA.")
+        return
+    esperar = args.esperar
+    print("Recogiendo lotes pendientes de corridas anteriores")
+    lotes.recoger(MANEJADORES)
+    for paso, enviar in (("Clasificar", clasificar.enviar), ("Redactar fichas", fichas.enviar),
+                         ("Auditar fichas", auditar.enviar)):
+        print(paso)
+        if enviar():
+            pendientes = lotes.recoger(MANEJADORES, esperar_minutos=esperar)
+            if pendientes:
+                print(f"  {pendientes} lote(s) siguen en curso; se recogen en la próxima corrida")
+                return
+
+
+def estado(_args) -> None:
+    cuenta = collections.Counter((r["fuente"], r.get("estado")) for r in almacen.items())
+    for (fuente, est), n in sorted(cuenta.items()):
+        print(f"{fuente:20} {est:22} {n}")
+
+
+def main(argv=None) -> int:
+    p = argparse.ArgumentParser(prog="python -m ingesta")
+    sub = p.add_subparsers(dest="cmd", required=True)
+    for nombre in ("descargar", "diaria"):
+        sp = sub.add_parser(nombre)
+        sp.add_argument("--fuente", action="append", help="limitar a una fuente (repetible)")
+        sp.add_argument("--desde", help="AAAA-MM-DD, pisa el cursor guardado")
+        sp.add_argument("--hasta", help="AAAA-MM-DD, por defecto hoy")
+        sp.add_argument("--forzar-semanales", action="store_true", help="correr InfoLEG y SAIJ aunque no sea lunes")
+        sp.add_argument("--prueba", action="store_true", help="no guarda nada, muestra lo que encuentra")
+        sp.add_argument("--limite", type=int, default=5, help="con --prueba, máximo por fuente")
+        sp.add_argument("--esperar", type=float, default=45, help="minutos de espera por lote de IA")
+    sp = sub.add_parser("procesar")
+    sp.add_argument("--esperar", type=float, default=45)
+    sub.add_parser("estado")
+    args = p.parse_args(argv)
+
+    if args.cmd == "estado":
+        estado(args)
+        return 0
+    if args.cmd == "procesar":
+        procesar(args)
+        return 0
+    reporte = descargar(args)
+    if args.cmd == "diaria" and not args.prueba:
+        procesar(args)
+    problemas = {k: v.get("error") or v.get("alerta") for k, v in reporte["fuentes"].items()
+                 if v.get("error") or v.get("alerta")}
+    if problemas:
+        print("\nFuentes con problemas:")
+        for k, v in problemas.items():
+            print(f"  {k}: {v}")
+        return 1  # hace fallar la Action para que llegue el aviso por correo
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

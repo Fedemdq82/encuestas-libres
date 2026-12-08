@@ -1,0 +1,132 @@
+# Ingesta de fuentes oficiales (paso 2)
+
+La ingesta trae todos los días hábiles lo nuevo de las fuentes oficiales, guarda
+cada documento con su hash, lo clasifica con IA y, para lo más importante, arma
+un borrador de ficha en lenguaje simple con cita textual al documento oficial.
+Nada se publica solo: todo termina en revisión humana.
+
+Corre en GitHub Actions, sin servidor propio, a las 8:00 de Argentina de lunes
+a viernes. Cada corrida queda registrada en la pestaña Actions del repositorio y
+los datos se guardan en [`datos/`](../datos/README.md).
+
+## Flujo
+
+```
+fuentes oficiales ──► descargar ──► clasificar ──► redactar ficha ──► auditar ──► revisión humana
+                     (hash SHA-256)  (Haiku 5.5)    (Opus 5.5, con     (Sonnet 5.5     (paso 3)
+                                                     citas)             + métricas)
+```
+
+Estados de cada publicación: `descargado` → `clasificando` → `clasificado` →
+`redactando` → `ficha_borrador` → `auditando` → `en_revision_humana`. Además:
+`duplicado` (la misma norma llegó por otra fuente) y `revision_manual` (no se
+pudo obtener el texto o es demasiado largo).
+
+`python -m ingesta estado` muestra cuántas hay en cada uno.
+
+## Fuentes
+
+| Fuente | Qué trae | Cómo se accede | Frecuencia |
+|---|---|---|---|
+| Boletín Oficial, 1ª sección | Leyes, DNU, decretos, resoluciones, disposiciones. También detecta las consultas públicas (elaboración participativa de normas) que se convocan por resolución | Scraping del HTML del sitio, con paginación | Diaria |
+| Datos abiertos de Diputados (`proyectos-parlamentarios`) | Proyectos de ley, resolución y declaración de ambas cámaras de origen | CSV del portal CKAN, URL resuelta con la API en cada corrida | Diaria |
+| Senado, Mesa de Entradas | Proyectos ingresados al Senado, con extracto y autor | Formulario de búsqueda por fecha del sitio | Diaria |
+| InfoLEG (datos.jus.gob.ar) | Normas nacionales con texto actualizado y modificatorias | ZIP del dataset abierto | Semanal (lunes) |
+| SAIJ normativa provincial (datos.jus.gob.ar) | Leyes y decretos de las 24 jurisdicciones | CSV del dataset abierto | Semanal (lunes) |
+| Boletines provinciales, municipales y comunales | Normas locales | Molde sin código en `config/fuentes.yaml` | Diaria |
+
+Los formatos de cada sitio se relevaron a partir de su documentación y de
+scrapers públicos que los usan en 2026. El entorno donde se escribió este código
+no tiene acceso a los sitios `.gob.ar`, así que la primera verificación real es
+la prueba de humo del PR (`.github/workflows/pruebas.yml`, trabajo `humo`).
+
+Si un día hábil el Boletín Oficial trae menos de 10 publicaciones o alguna
+fuente da error, la Action falla y GitHub manda un correo. Lo descargado igual
+se guarda.
+
+## Jurisdicción, categoría e importancia
+
+Cada publicación lleva:
+
+- **Jurisdicción**: `nacional`, `provincial/<provincia>` o
+  `municipal/<provincia>/<municipio>`. La app usa este dato para habilitar el voto
+  solo a quien tenga domicilio en esa jurisdicción según su DNI. Leer las fichas
+  puede cualquiera.
+- **Categoría temática**, de una lista pública y no ideológica
+  ([`config/categorias.yaml`](../config/categorias.yaml)). Designaciones y
+  licitaciones van a `administrativo_rutinario`; declaraciones de interés y
+  homenajes, a `ceremonial`. Ninguna de esas dos llega a ser asunto.
+- **Importancia de 1 a 5**, por alcance y efecto, con una regla publicada en
+  [`prompts/clasificar.md`](../prompts/clasificar.md).
+
+Por día se redactan como máximo `fichas_por_dia` fichas (3 por defecto), las de
+mayor importancia. Así se controla el costo.
+
+## Reglas de imparcialidad que aplica el código
+
+- Las instrucciones a la IA están en [`prompts/`](../prompts/) y cada salida guarda
+  el hash de la versión que la produjo.
+- La ficha se redacta con la función de citas de la API: cada frase vuelve con
+  el fragmento literal del documento. El borrador `.md` muestra esas citas como
+  notas al pie.
+- Las preguntas de comprensión traen su cita textual y el código verifica que
+  aparezca tal cual en el documento. Las que no, se descartan.
+- Un segundo modelo audita cada borrador buscando afirmaciones sin respaldo,
+  lenguaje valorativo, desequilibrios y omisiones.
+- Métricas sin IA en cada ficha: porcentaje de frases con cita, palabras
+  valorativas de una lista pública y cantidad de preguntas verificadas. Con
+  menos de 90 % de frases citadas, cualquier palabra valorativa o menos de 6
+  preguntas verificadas, la ficha sale con alerta.
+- La sección "Puntos para la revisión experta" son preguntas abiertas para los
+  revisores de posturas opuestas. Los argumentos a favor y en contra los aportan
+  expertos identificados en la revisión humana, no la IA.
+
+Pendiente para pasos siguientes: auditor de un segundo proveedor, prueba de
+espejo y la evaluación de los usuarios después de votar.
+
+## Costos
+
+Todo va por la Message Batches API, que cobra la mitad. Estimación con 150
+publicaciones por día y 3 fichas por día hábil:
+
+| Tarea | Modelo | US$ por mes |
+|---|---|---|
+| Clasificar ~4.500 publicaciones | Claude Haiku 5.5 | ~1 |
+| Redactar ~66 fichas y bancos de preguntas | Claude Opus 5.5 | ~16 |
+| Auditar ~66 fichas | Claude Sonnet 5.5 | ~3 |
+| **Total** | | **~20** |
+
+El gasto real queda registrado por lote en `datos/costos/AAAA-MM.json`, para
+publicarlo. GitHub Actions es gratis en repositorios públicos.
+
+## Puesta en marcha
+
+1. Crear una clave de API en la consola de Anthropic (console.anthropic.com).
+2. En GitHub: Settings → Secrets and variables → Actions → New repository
+   secret, con nombre `ANTHROPIC_API_KEY`.
+3. Correr la primera vez a mano: Actions → Ingesta diaria → Run workflow.
+
+Sin el secreto la ingesta igual descarga y guarda todo; solo se saltea la IA.
+
+## Sumar una provincia, un municipio o una comuna
+
+- Si el boletín publica un listado de enlaces: agregar una entrada en
+  [`config/fuentes.yaml`](../config/fuentes.yaml) con la URL, el selector CSS de
+  los enlaces y la jurisdicción, y probar con
+  `python -m ingesta descargar --prueba --fuente <nombre>`.
+- Si el sitio es más complejo: escribir un conector en `ingesta/conectores/`
+  siguiendo `boletin_oficial.py` y registrarlo en `conectores/__init__.py`.
+
+## Limitaciones conocidas
+
+- Los datos y los originales se guardan en el repositorio (comprimidos). Con el
+  Boletín Oficial solo, eso son unos cientos de MB por año. Cuando pase de 1 GB
+  conviene mover los originales a almacenamiento de objetos y los items a
+  PostgreSQL, como prevé el diseño.
+- El listado del Senado y la paginación del Boletín Oficial dependen del HTML
+  de esos sitios. Si cambian, la Action avisa con un error o una alerta.
+- Los proyectos de Diputados vienen con título pero sin texto. El texto se busca
+  en la página del proyecto al momento de redactar la ficha; si no aparece, el
+  item pasa a `revision_manual`.
+- InfoLEG y SAIJ se actualizan con semanas de demora: sirven para completar, no
+  para la novedad del día.
