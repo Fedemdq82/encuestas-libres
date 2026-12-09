@@ -5,6 +5,7 @@
     python -m ingesta procesar --esperar 45   # clasifica, redacta y audita con IA
     python -m ingesta diaria               # las dos cosas, como corre en GitHub Actions
     python -m ingesta estado               # cuántos items hay en cada estado
+    python -m ingesta relevar URL          # enlaces de un sitio, para armar un conector
 """
 from __future__ import annotations
 
@@ -148,11 +149,19 @@ def main(argv=None) -> int:
     sp.add_argument("--esperar", type=float, default=45)
     sub.add_parser("estado")
     sub.add_parser("diagnostico", help="qué responde cada sitio oficial")
+    sp = sub.add_parser("relevar", help="enlaces y rutas de API de un sitio, para armar un conector")
+    sp.add_argument("urls", nargs="+")
     args = p.parse_args(argv)
 
     if args.cmd == "diagnostico":
         from . import diagnostico
         return diagnostico.main()
+    if args.cmd == "relevar":
+        from . import relevar
+        s = http.sesion()
+        for u in args.urls:
+            relevar.relevar(u, s)
+        return 0
     if args.cmd == "estado":
         estado(args)
         return 0

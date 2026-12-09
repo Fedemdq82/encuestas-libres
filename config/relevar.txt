@@ -1,0 +1,11 @@
+# Sitios a relevar con `python -m ingesta relevar` desde GitHub Actions
+# (workflow "Relevar sitios"). Una URL por línea.
+https://boletin.tucuman.gob.ar/
+https://www.tucuman.gob.ar/
+https://legislaturadetucuman.gob.ar/
+https://app2.legislaturadetucuman.gob.ar/
+https://www.smt.gob.ar/
+https://www.smt.gob.ar/boletin-oficial
+https://www.concejosmt.gob.ar/
+https://hcdsmt.gob.ar/
+https://www.cdsmt.gob.ar/

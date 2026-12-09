@@ -35,6 +35,13 @@ jobs:
     runs-on: ${{ vars.RUNNER_INGESTA || 'ubuntu-latest' }}
     timeout-minutes: 240
     steps:
+      # En Windows, "bash" puede resolver al bash de WSL (C:\Windows\system32),
+      # que no sirve si no hay una distribución instalada. Se antepone el de
+      # Git for Windows al PATH para el resto de los pasos.
+      - name: Usar Git Bash en Windows
+        if: runner.os == 'Windows'
+        shell: cmd
+        run: echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
