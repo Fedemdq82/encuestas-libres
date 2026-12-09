@@ -1,1 +1,2 @@
 # Cambiar este archivo relanza el histórico desde una rama claude/**.
+# Relanzado con historial de trámites completo.
