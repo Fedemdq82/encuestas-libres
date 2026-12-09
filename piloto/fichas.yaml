@@ -1,0 +1,426 @@
+# Fichas del piloto de San Miguel de Tucumán (etapa E2 de docs/ROADMAP.md).
+#
+# Cada ficha explica una norma real publicada en el Boletín Oficial de Tucumán.
+# Reglas (las mismas de prompts/redactar_ficha.md):
+#   - Toda afirmación lleva una `cita` copiada tal cual del documento oficial.
+#     `python -m piloto` verifica que cada cita exista en el texto descargado;
+#     si una no aparece, la ficha no se publica.
+#   - Lenguaje neutral, sin adjetivos valorativos ni efectos supuestos.
+#   - Si el documento no informa algo, se dice "El documento no informa ...".
+#
+# `revisada: false` significa borrador de la IA sin revisión humana. La app lo
+# muestra así hasta que FED la revise y la pase a `true`.
+#
+# Preguntas del cuestionario: miden si la persona sabe qué dice la norma, no
+# qué opina. Tres por ficha: fácil, media y difícil. `correcta` es el índice
+# (desde 0) de la opción correcta.
+
+fichas:
+
+  - id: lengua-de-senas
+    item: boletin_tucuman--636458
+    titulo: Tucumán adhiere a la ley nacional de Lengua de Señas Argentina
+    tema: Inclusión y discapacidad
+    revisada: false
+    pregunta: ¿Estás de acuerdo con esta ley?
+    resumen:
+      texto: La Provincia se suma a la ley nacional que reconoce la Lengua de Señas Argentina. Lo hace agregando un artículo nuevo al principio de una ley provincial que ya existía, la Ley 6941.
+      cita: 'Adhiérese la Provincia a las disposiciones de la Ley Nacional de Lengua de Señas Argentina N° 27.710.'
+    puntos:
+      - texto: Se agrega un nuevo artículo 1° a la Ley provincial 6941.
+        cita: 'Incorporar como nuevo Artículo 1º, el siguiente texto'
+      - texto: Los artículos que ya tenía la Ley 6941 corren un número (el 1 pasa a ser el 2, y así hasta el 8).
+        cita: 'Los Artículos 1 ° al 7º, pasan a ser Art. 2° al 8°.'
+      - texto: Se corrige una referencia interna para que siga apuntando al artículo correcto.
+        cita: 'Reemplazar en el Art. 6° nuevo, la expresión "artículo 3°" por la expresión "artículo 5°".'
+    a_quien:
+      texto: El documento no nombra grupos alcanzados. Remite a la ley nacional 27.710, cuyo contenido no está en este documento.
+    costo:
+      texto: El documento no informa costo ni partida presupuestaria.
+    fechas:
+      texto: La sancionó la Legislatura el 12 de noviembre de 2026 y la promulgó el Gobernador el 3 de diciembre de 2026.
+      cita: 'San Miguel de Tucumán, 3 de Diciembre de 2026.'
+    revision_experta:
+      - ¿Qué obligaciones concretas trae para la Provincia la adhesión a la Ley nacional 27.710?
+      - ¿Qué regulaba la Ley provincial 6941 antes de este cambio?
+      - ¿Hace falta presupuesto propio para cumplir la ley nacional en Tucumán?
+    preguntas:
+      - texto: ¿A qué ley nacional adhiere la Provincia?
+        nivel: Fácil
+        opciones:
+          - A la Ley Nacional de Lengua de Señas Argentina
+          - A la Ley Nacional de Discapacidad
+          - A la Ley Nacional de Educación
+        correcta: 0
+        cita: 'Ley Nacional de Lengua de Señas Argentina N° 27.710'
+      - texto: ¿Cómo lo hace?
+        nivel: Media
+        opciones:
+          - Con una ley provincial nueva e independiente
+          - Agregando un artículo al principio de la Ley provincial 6941
+          - Con un decreto del Gobernador
+        correcta: 1
+        cita: 'Incorporar como nuevo Artículo 1º, el siguiente texto'
+      - texto: ¿Qué pasa con los artículos que ya tenía la Ley 6941?
+        nivel: Difícil
+        opciones:
+          - Se derogan
+          - Quedan iguales y el nuevo va al final
+          - Corren un número hacia adelante
+        correcta: 2
+        cita: 'Los Artículos 1 ° al 7º, pasan a ser Art. 2° al 8°.'
+
+  - id: enfermedades-poco-frecuentes
+    item: boletin_tucuman--636422
+    titulo: Ley de Enfermedades Poco Frecuentes (EPOF)
+    tema: Salud
+    revisada: false
+    pregunta: ¿Estás de acuerdo con esta ley?
+    resumen:
+      texto: La ley busca cuidar y proteger los derechos de las personas con enfermedades poco frecuentes y de sus familias. Crea un registro provincial, consultorios en los hospitales públicos y un consejo consultivo.
+      cita: 'La presente Ley tiene por objeto promover acciones de cuidado integral y la protección de los derechos de las personas con Enfermedades Poco Frecuentes (EPOF), a fin de mejorar su calidad de vida y la de sus familias.'
+    puntos:
+      - texto: Define como enfermedad poco frecuente a la que tiene una persona o menos cada 2.000 habitantes.
+        cita: 'aquellas enfermedades cuya prevalencia en la población es igual o inferior a una en dos mil (1 en 2000)'
+      - texto: Los médicos tienen que notificar estos casos al sistema de salud (Sistema de Enfermedades de Notificación Obligatoria).
+        cita: 'Incorpórase a las Enfermedades Poco Frecuentes (EPOF) dentro del Sistema de Enfermedades de Notificación Obligatoria (ENO)'
+      - texto: Crea un registro provincial de personas con estas enfermedades, con protección de sus datos personales.
+        cita: 'Créase el Registro Provincial Centralizado de Personas con Enfermedades Poco Frecuentes (EPOF)'
+      - texto: Crea consultorios EPOF en todos los hospitales públicos de la Provincia.
+        cita: 'Créase en todos los Hospitales Públicos de la Provincia, los respectivos Consultorios EPOF'
+      - texto: Cada paciente podrá tener un carnet con código QR que indique su enfermedad y cómo tratarla, con prioridad en la guardia si lo necesita.
+        cita: 'cada paciente tenga un carnet con Código QR que indicará que enfermedad tiene'
+      - texto: Crea un consejo consultivo y honorario (sus miembros no cobran) con profesionales, asociaciones de pacientes, universidades y la Defensoría del Pueblo.
+        cita: 'Créase el Consejo Provincial de Enfermedades Poco Frecuentes (EPOF), de carácter consultivo y honorario'
+      - texto: Habrá una línea de atención gratuita y un sitio web oficial con información.
+        cita: 'instrumentará un sistema provincial de atención gratuita'
+    a_quien:
+      texto: A las personas con enfermedades poco frecuentes y sus familias, y al Ministerio de Salud Pública, que queda a cargo de aplicarla.
+      cita: 'Será Autoridad de Aplicación de la presente Ley el Ministerio de Salud Pública.'
+    costo:
+      texto: El documento no informa el costo de los consultorios, el registro ni la línea de atención, ni de qué partida sale la plata.
+    fechas:
+      texto: La sancionó la Legislatura el 12 de noviembre de 2026 y la promulgó el Gobernador el 3 de diciembre de 2026.
+      cita: 'REGISTRADA BAJO EL N° 10.029.'
+    revision_experta:
+      - ¿Cuánto cuesta poner un consultorio EPOF en cada hospital público y quién lo paga?
+      - ¿Cómo se protege la información del registro y del carnet con código QR?
+      - ¿Hay profesionales suficientes en la Provincia para atender estos consultorios?
+    preguntas:
+      - texto: ¿Dónde se crean los consultorios EPOF?
+        nivel: Fácil
+        opciones:
+          - Solo en el Hospital de Niños
+          - En todos los hospitales públicos de la Provincia
+          - En las clínicas privadas que se adhieran
+        correcta: 1
+        cita: 'Créase en todos los Hospitales Públicos de la Provincia, los respectivos Consultorios EPOF'
+      - texto: Según la ley, ¿cuándo una enfermedad es "poco frecuente"?
+        nivel: Media
+        opciones:
+          - Cuando la tiene una persona o menos cada 2.000
+          - Cuando la tiene una persona o menos cada 100.000
+          - Cuando no tiene tratamiento conocido
+        correcta: 0
+        cita: 'igual o inferior a una en dos mil (1 en 2000)'
+      - texto: ¿Qué tendrá cada paciente según el artículo 8?
+        nivel: Difícil
+        opciones:
+          - Un subsidio mensual
+          - Una pensión no contributiva
+          - Un carnet con código QR
+        correcta: 2
+        cita: 'carnet con Código QR'
+
+  - id: ley-joaquin
+    item: boletin_tucuman--636459
+    titulo: '"Ley Joaquín": seguridad de arcos, aros y postes deportivos'
+    tema: Deporte y seguridad
+    revisada: false
+    pregunta: ¿Estás de acuerdo con esta ley?
+    resumen:
+      texto: Obliga a clubes, escuelas y otras organizaciones a instalar, anclar y mantener de forma segura los arcos, aros y postes deportivos. El objetivo que declara es prevenir accidentes.
+      cita: 'establecer la obligatoriedad de implementar medidas de seguridad relativas a la instalación, sujeción, anclaje y mantenimiento de los elementos destinados a la práctica deportiva'
+    puntos:
+      - texto: Alcanza a arcos de fútbol, hockey, handball y rugby, aros y tableros de básquet, postes de vóley y elementos parecidos.
+        cita: 'arcos de fútbol, hockey, handball y rugby, aros y tableros de básquet, postes de red de vóley'
+      - texto: Las medidas concretas las define después la Autoridad de Aplicación, al reglamentar la ley.
+        cita: 'serán determinadas por la Autoridad de Aplicación al momento de la reglamentación de la presente ley'
+      - texto: La Secretaría de Estado de Deportes controla, inspecciona y sanciona. Puede delegar el control en municipios y comunas.
+        cita: 'La Secretaría de Estado de Deportes será la Autoridad de Aplicación y contralor de la presente Ley'
+      - texto: Los clubes tendrán que mostrar en un lugar visible el certificado de que cumplen.
+        cita: 'deberá ser exhibida por los clubes en lugar visible de sus instalaciones'
+      - texto: Tienen un año para adecuarse, contado desde que se reglamente la ley.
+        cita: 'dentro del plazo máximo de un (1) año, contado a partir de la reglamentación de la presente Ley'
+      - texto: El Poder Ejecutivo tiene 90 días desde la publicación para reglamentarla.
+        cita: 'en un plazo no mayor a noventa (90) días de su publicación'
+    a_quien:
+      texto: A clubes, escuelas públicas y privadas y toda organización civil con actividades deportivas en la Provincia que tenga estos elementos.
+      cita: 'Quedan alcanzados por la presente ley los clubes, instituciones de educación de gestión pública y privada y toda otra organización civil que lleven adelante actividades deportivas'
+    costo:
+      texto: El documento no informa el costo. Autoriza al Poder Ejecutivo a ajustar las partidas del presupuesto que hagan falta.
+      cita: 'Facúltase al Poder Ejecutivo a adecuar las partidas presupuestarias que sean necesarias para la implementación de la presente Ley.'
+    fechas:
+      texto: La sancionó la Legislatura el 12 de noviembre de 2026 y la promulgó el Gobernador el 3 de diciembre de 2026.
+      cita: 'REGISTRADA BAJO EL N° 10.030.'
+    revision_experta:
+      - ¿Cuánto les cuesta a un club de barrio o a una escuela adecuar sus arcos y aros?
+      - ¿Qué sanciones son razonables y quién las aplica en el interior de la Provincia?
+      - ¿Qué normas técnicas existen hoy sobre anclaje de elementos deportivos?
+    preguntas:
+      - texto: ¿Qué obliga a hacer esta ley?
+        nivel: Fácil
+        opciones:
+          - Instalar y mantener de forma segura arcos, aros y postes deportivos
+          - Tener un médico en cada partido
+          - Contratar un seguro para cada jugador
+        correcta: 0
+        cita: 'medidas de seguridad relativas a la instalación, sujeción, anclaje y mantenimiento'
+      - texto: ¿Quién controla que se cumpla?
+        nivel: Media
+        opciones:
+          - La Policía de Tucumán
+          - El Ministerio de Educación
+          - La Secretaría de Estado de Deportes
+        correcta: 2
+        cita: 'La Secretaría de Estado de Deportes será la Autoridad de Aplicación'
+      - texto: ¿Cuánto tiempo tienen los clubes y escuelas para adecuarse?
+        nivel: Difícil
+        opciones:
+          - 90 días desde que se publicó la ley
+          - Un año desde que se reglamente la ley
+          - Hasta el 31 de diciembre de 2026
+        correcta: 1
+        cita: 'dentro del plazo máximo de un (1) año, contado a partir de la reglamentación'
+
+  - id: rana-marsupial
+    item: boletin_tucuman--636423
+    titulo: La Rana Marsupial de la Banderita, Monumento Natural Provincial
+    tema: Ambiente
+    revisada: false
+    pregunta: ¿Estás de acuerdo con esta ley?
+    resumen:
+      texto: Declara Monumento Natural Provincial a la Rana Marsupial de la Banderita, un anfibio de las Yungas tucumanas. Prohíbe cazarla, tenerla o venderla, y crea un día provincial dedicado a ella.
+      cita: 'Declárase Monumento Natural Provincial a la Rana Marsupial de la Banderita'
+    puntos:
+      - texto: Queda prohibido cazarla, capturarla, tenerla, transportarla, venderla o destruir los lugares donde se reproduce.
+        cita: 'quedando prohibidas su caza, captura, persecución, tenencia, tránsito, comercialización, destrucción de sus ambientes de cría'
+      - texto: Se permiten intervenciones científicas, sanitarias o de conservación si las autoriza la Autoridad de Aplicación.
+        cita: 'Quedan exceptuadas aquellas intervenciones que, con fines científicos, sanitarios o de conservación, sean expresamente autorizadas por la Autoridad de Aplicación'
+      - texto: El 7 de diciembre de cada año será el Día Provincial de la Rana Marsupial de la Banderita.
+        cita: 'Institúyese el día 7 de Diciembre de cada año como el "Día Provincial de la Rana Marsupial de la Banderita"'
+      - texto: Declara de interés público la investigación y las acciones para conservarla y reintroducirla.
+        cita: 'Declárase de Interés Público Provincial la investigación científica, las acciones de conservación, recuperación y reintroducción'
+      - texto: Podrá haber acuerdos con la Universidad Nacional de Tucumán, el CONICET y la Reserva de Horco Molle, entre otros.
+        cita: 'podrá establecer mecanismos de cooperación con la Universidad Nacional de Tucumán, CONICET, Reserva Experimental de Horco Molle'
+    a_quien:
+      texto: A cualquier persona que pudiera afectar a la especie o su hábitat. El Poder Ejecutivo decidirá qué organismo queda a cargo.
+      cita: 'El Poder Ejecutivo Provincial determinará la Autoridad de Aplicación de la presente Ley.'
+    costo:
+      texto: El documento no informa costo ni partida presupuestaria. No establece sanciones para quien incumpla la prohibición.
+    fechas:
+      texto: La sancionó la Legislatura el 12 de noviembre de 2026 y la promulgó el Gobernador el 3 de diciembre de 2026.
+      cita: 'REGISTRADA BAJO EL Nº 10.031.'
+    revision_experta:
+      - ¿En qué situación está hoy la población de esta especie?
+      - ¿Qué cambia en la práctica con la figura de Monumento Natural frente a la protección que ya tenía?
+      - ¿Qué sanciones se aplican si alguien incumple la prohibición, si la ley no las fija?
+    preguntas:
+      - texto: ¿Qué declara esta ley?
+        nivel: Fácil
+        opciones:
+          - Una nueva reserva natural en las Yungas
+          - A la Rana Marsupial de la Banderita como Monumento Natural Provincial
+          - La prohibición de la pesca en Tucumán
+        correcta: 1
+        cita: 'Declárase Monumento Natural Provincial a la Rana Marsupial de la Banderita'
+      - texto: ¿Qué día será el Día Provincial de la Rana Marsupial?
+        nivel: Media
+        opciones:
+          - El 5 de junio
+          - El 9 de julio
+          - El 7 de diciembre
+        correcta: 2
+        cita: 'Institúyese el día 7 de Diciembre de cada año'
+      - texto: ¿Se puede capturar un ejemplar para investigar?
+        nivel: Difícil
+        opciones:
+          - Sí, si lo autoriza la Autoridad de Aplicación
+          - No, nunca
+          - Sí, sin pedir permiso, si es para la universidad
+        correcta: 0
+        cita: 'con fines científicos, sanitarios o de conservación, sean expresamente autorizadas por la Autoridad de Aplicación'
+
+  - id: plan-de-pagos-impuestos
+    item: boletin_tucuman--636425
+    titulo: Se prorroga hasta el 30 de diciembre el plan para regularizar deudas de impuestos provinciales
+    tema: Impuestos
+    revisada: false
+    pregunta: ¿Estás de acuerdo con este decreto?
+    resumen:
+      texto: El Gobernador extiende hasta el 30 de diciembre de 2026 el régimen que permite pagar con descuentos deudas de impuestos provinciales. El régimen existe desde 2021 y se fue prorrogando.
+      cita: 'Prorrógase hasta el día 30 de Diciembre de 2026 inclusive, la vigencia del Régimen de Regularización de Deudas Fiscales'
+    puntos:
+      - texto: Entran las deudas vencidas hasta el 30 de septiembre de 2026.
+        cita: 'serán las vencidas y exigibles al 30 de Septiembre de 2026, inclusive'
+      - texto: 'Descuento en los intereses para quienes se adhieran en diciembre: 50 % si pagan al contado, 20 % en cuotas y 30 % en cuotas que terminen hasta julio de 2027.'
+        cita: 'será del 50% (cincuenta por ciento) por pago al contado, 20% (veinte por ciento) mediante pagos parciales y 30% (treinta por ciento) mediante pagos parciales cuyos vencimientos operen hasta el mes de Julio de 2027, inclusive'
+      - texto: Se perdona el 100 % de los intereses generados antes del 31 de diciembre de 2021, salvo excepciones como las deudas en juicio.
+        cita: 'establécese una reducción del 100% (cien por ciento) de los intereses devengados con anterioridad al 31 de Diciembre de 2021'
+      - texto: Las multas no pagadas bajan; por ejemplo, las del artículo 83 del Código Tributario quedan en el 35 % de su importe.
+        cita: 'Artículo 83: al 35% (treinta y cinco por ciento) del importe de la multa aplicada'
+    a_quien:
+      texto: A quienes deben impuestos provinciales vencidos hasta el 30 de septiembre de 2026. Quedan afuera, entre otras, las retenciones que se cobraron y no se depositaron.
+      cita: 'Quedan excluidas las deudas originadas en retenciones, percepciones o recaudaciones practicadas y no ingresadas'
+    costo:
+      texto: El documento no informa cuánto deja de cobrar la Provincia por los descuentos.
+    fundamentos:
+      texto: Según sus considerandos, se prorroga porque siguen las causas que motivaron las prórrogas anteriores.
+      cita: 'persistiendo las causales que motivaron la extensión de su vigencia'
+    fechas:
+      texto: Decreto del 27 de noviembre de 2026, publicado el 4 de diciembre de 2026.
+      cita: 'DECRETO N° 2.974/3 (MEyP), del 27/11/2026.'
+    revision_experta:
+      - ¿Cuánto recauda la Provincia con este régimen y cuánto resigna en intereses y multas?
+      - ¿Las prórrogas sucesivas desde 2021 cambian la conducta de quienes pagan a tiempo?
+      - ¿Qué alternativas hay para quienes no pueden pagar sus impuestos provinciales?
+    preguntas:
+      - texto: ¿Hasta cuándo se puede entrar al plan?
+        nivel: Fácil
+        opciones:
+          - Hasta el 30 de diciembre de 2026
+          - Hasta el 31 de marzo de 2027
+          - Hasta el 30 de septiembre de 2026
+        correcta: 0
+        cita: 'Prorrógase hasta el día 30 de Diciembre de 2026 inclusive'
+      - texto: ¿Qué descuento en intereses tiene quien paga al contado en diciembre?
+        nivel: Media
+        opciones:
+          - 20 %
+          - 50 %
+          - 100 %
+        correcta: 1
+        cita: 'será del 50% (cincuenta por ciento) por pago al contado'
+      - texto: ¿Desde cuándo existe este régimen?
+        nivel: Difícil
+        opciones:
+          - Lo crea este decreto
+          - Desde 2025
+          - Desde 2021, con prórrogas
+        correcta: 2
+        cita: 'se estableció un Régimen de Regularización de Deudas Fiscales, con vigencia hasta el 30 de Septiembre de 2021'
+
+  - id: planes-de-pago-colectivos
+    item: boletin_tucuman--636461
+    titulo: Plan de pagos con más cuotas para las empresas de colectivos
+    tema: Transporte
+    revisada: false
+    pregunta: ¿Estás de acuerdo con este decreto?
+    resumen:
+      texto: Las empresas de colectivos urbanos e interurbanos pueden usar el plan de pagos de impuestos provinciales con el máximo de cuotas, aunque tengan deudas en juicio o planes anteriores caídos.
+      cita: 'la actividad de transporte automotor urbano e interurbano de pasajeros desarrollada en la Provincia de Tucumán gozará de hasta el máximo de cuotas'
+    puntos:
+      - texto: Para estas empresas entran las deudas vencidas hasta el 30 de noviembre de 2026.
+        cita: 'serán las vencidas y exigibles al 30 de Noviembre de 2026, inclusive'
+      - texto: No se les aplica la restricción de cuotas que rige para el resto.
+        cita: 'sin que sea de aplicación la restricción prevista en dicho artículo'
+      - texto: Pueden incluir deudas que están en juicio y planes de pago anteriores que se cayeron.
+        cita: 'incluyéndose las deudas que se encontraren judicializadas, como también los planes de facilidades de pago caducos y/o no formalizados'
+    a_quien:
+      texto: A las empresas de transporte automotor urbano e interurbano de pasajeros de la Provincia.
+      cita: 'transporte automotor urbano e interurbano de pasajeros desarrollada en la Provincia de Tucumán'
+    costo:
+      texto: El documento no informa el monto de las deudas de estas empresas ni cuánto resigna la Provincia.
+    fundamentos:
+      texto: Según sus considerandos, se adecua porque se prorrogó el plan general y siguen las causas de un decreto de 2025 para el sector.
+      cita: 'persistiendo las causales que motivaron el dictado del Decreto N° 1013/3 (MEyP)-2025'
+    fechas:
+      texto: Rige desde su publicación en el Boletín Oficial, el 4 de diciembre de 2026.
+      cita: 'El presente Decreto entrará en vigencia a partir del día de su publicación en el Boletín Oficial.'
+    revision_experta:
+      - ¿Cuánto deben en impuestos provinciales las empresas de colectivos?
+      - ¿Por qué este sector tiene condiciones distintas al resto de los contribuyentes?
+      - ¿Cómo se relaciona con los subsidios que reciben las mismas empresas?
+    preguntas:
+      - texto: ¿A quiénes beneficia este decreto?
+        nivel: Fácil
+        opciones:
+          - A todos los comercios de Tucumán
+          - A las empresas de colectivos
+          - A los taxistas
+        correcta: 1
+        cita: 'transporte automotor urbano e interurbano de pasajeros'
+      - texto: ¿Hasta qué fecha de vencimiento entran las deudas de estas empresas?
+        nivel: Media
+        opciones:
+          - 30 de septiembre de 2026
+          - 31 de diciembre de 2021
+          - 30 de noviembre de 2026
+        correcta: 2
+        cita: 'vencidas y exigibles al 30 de Noviembre de 2026'
+      - texto: ¿Pueden incluir deudas que ya están en juicio?
+        nivel: Difícil
+        opciones:
+          - Sí
+          - No
+          - Solo si son menores a $10 millones
+        correcta: 0
+        cita: 'incluyéndose las deudas que se encontraren judicializadas'
+
+  - id: subsidio-transporte
+    item: boletin_tucuman--636408
+    titulo: Se pasan $8.300 millones del presupuesto al subsidio de colectivos
+    tema: Transporte y presupuesto
+    revisada: false
+    pregunta: ¿Estás de acuerdo con este decreto?
+    resumen:
+      texto: El Gobernador mueve $8.300 millones dentro del Presupuesto 2026. Los saca de una partida de transferencias a instituciones sin fines de lucro y los pone en el subsidio al transporte, para empresas privadas.
+      cita: 'la suma de PESOS OCHO MIL TRESCIENTOS MILLONES ($ 8.300.000.000.-), del Presupuesto General 2026'
+    puntos:
+      - texto: 'De dónde sale la plata: partida 517, "Transferencias a otras instituciones culturales y sociales sin fines de lucro", dentro de Obligaciones a cargo del Tesoro.'
+        cita: 'Partida Subparcial 517 - Transferencias a otras inst. culturales y sociales sin fines de lucro'
+      - texto: 'Adónde va: "Subsidio al Transporte", partida 519, "Transferencias a empresas privadas", de la Secretaría de Estado de Transporte y Seguridad Vial.'
+        cita: 'Actividad/Obra 02 - Subsidio al Transporte'
+      - texto: Este monto queda exceptuado de las reglas generales de administración del presupuesto 2026.
+        cita: 'exceptúase la suma de PESOS OCHO MIL TRESCIENTOS MILLONES ($ 8.300.000.000.-) del alcance de lo dispuesto tanto en el Artículo 1° como en el Artículo 21° del Decreto N° 1/3(SH)-2026'
+    a_quien:
+      texto: A las empresas de transporte público de pasajeros que reciben el subsidio, y a quienes usan el servicio.
+      cita: 'subsidios con los que el Estado Provincial asiste al sector del transporte público automotor de pasajeros a fin de garantizar la continuidad del servicio'
+    costo:
+      texto: $8.300 millones del Presupuesto 2026. No es gasto nuevo, es un cambio de partida. El documento no informa qué se deja de financiar en la partida de origen.
+      cita: 'PESOS OCHO MIL TRESCIENTOS MILLONES ($ 8.300.000.000.-)'
+    fundamentos:
+      texto: Según el documento, lo pidió la Secretaría de Estado de Transporte y Seguridad Vial para garantizar la continuidad del servicio.
+      cita: 'la Secretaría de Estado de Transporte y Seguridad Vial solicita incremento de crédito presupuestario'
+    fechas:
+      texto: Decreto del 18 de noviembre de 2026, publicado el 4 de diciembre de 2026.
+      cita: 'DECRETO N° 2.898/3 (SH), del 18/11/2026.'
+    revision_experta:
+      - ¿Qué programas o instituciones iba a financiar la partida 517 y qué pasa con ellos?
+      - ¿Cuánto recibe en total el transporte en subsidios provinciales en 2026?
+      - ¿Con qué criterio se reparte el subsidio entre las empresas?
+    preguntas:
+      - texto: ¿Cuánta plata se mueve?
+        nivel: Fácil
+        opciones:
+          - $830 millones
+          - $8.300 millones
+          - $83.000 millones
+        correcta: 1
+        cita: 'PESOS OCHO MIL TRESCIENTOS MILLONES ($ 8.300.000.000.-)'
+      - texto: ¿Adónde va la plata?
+        nivel: Media
+        opciones:
+          - Al subsidio al transporte
+          - A obras viales
+          - A hospitales
+        correcta: 0
+        cita: 'Actividad/Obra 02 - Subsidio al Transporte'
+      - texto: ¿De qué partida sale?
+        nivel: Difícil
+        opciones:
+          - De sueldos de la administración pública
+          - De la deuda provincial
+          - De transferencias a instituciones culturales y sociales sin fines de lucro
+        correcta: 2
+        cita: 'Transferencias a otras inst. culturales y sociales sin fines de lucro'

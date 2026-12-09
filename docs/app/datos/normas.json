@@ -1,0 +1,675 @@
+{
+ "version": 1,
+ "lugar": "San Miguel de Tucumán",
+ "normas": [
+  {
+   "id": "lengua-de-senas",
+   "titulo": "Tucumán adhiere a la ley nacional de Lengua de Señas Argentina",
+   "tema": "Inclusión y discapacidad",
+   "revisada": false,
+   "pregunta": "¿Estás de acuerdo con esta ley?",
+   "resumen": {
+    "texto": "La Provincia se suma a la ley nacional que reconoce la Lengua de Señas Argentina. Lo hace agregando un artículo nuevo al principio de una ley provincial que ya existía, la Ley 6941.",
+    "cita": "Adhiérese la Provincia a las disposiciones de la Ley Nacional de Lengua de Señas Argentina N° 27.710."
+   },
+   "puntos": [
+    {
+     "texto": "Se agrega un nuevo artículo 1° a la Ley provincial 6941.",
+     "cita": "Incorporar como nuevo Artículo 1º, el siguiente texto"
+    },
+    {
+     "texto": "Los artículos que ya tenía la Ley 6941 corren un número (el 1 pasa a ser el 2, y así hasta el 8).",
+     "cita": "Los Artículos 1 ° al 7º, pasan a ser Art. 2° al 8°."
+    },
+    {
+     "texto": "Se corrige una referencia interna para que siga apuntando al artículo correcto.",
+     "cita": "Reemplazar en el Art. 6° nuevo, la expresión \"artículo 3°\" por la expresión \"artículo 5°\"."
+    }
+   ],
+   "a_quien": {
+    "texto": "El documento no nombra grupos alcanzados. Remite a la ley nacional 27.710, cuyo contenido no está en este documento."
+   },
+   "costo": {
+    "texto": "El documento no informa costo ni partida presupuestaria."
+   },
+   "fechas": {
+    "texto": "La sancionó la Legislatura el 12 de noviembre de 2026 y la promulgó el Gobernador el 3 de diciembre de 2026.",
+    "cita": "San Miguel de Tucumán, 3 de Diciembre de 2026."
+   },
+   "revision_experta": [
+    "¿Qué obligaciones concretas trae para la Provincia la adhesión a la Ley nacional 27.710?",
+    "¿Qué regulaba la Ley provincial 6941 antes de este cambio?",
+    "¿Hace falta presupuesto propio para cumplir la ley nacional en Tucumán?"
+   ],
+   "preguntas": [
+    {
+     "texto": "¿A qué ley nacional adhiere la Provincia?",
+     "nivel": "Fácil",
+     "opciones": [
+      "A la Ley Nacional de Lengua de Señas Argentina",
+      "A la Ley Nacional de Discapacidad",
+      "A la Ley Nacional de Educación"
+     ],
+     "correcta": 0,
+     "cita": "Ley Nacional de Lengua de Señas Argentina N° 27.710"
+    },
+    {
+     "texto": "¿Cómo lo hace?",
+     "nivel": "Media",
+     "opciones": [
+      "Con una ley provincial nueva e independiente",
+      "Agregando un artículo al principio de la Ley provincial 6941",
+      "Con un decreto del Gobernador"
+     ],
+     "correcta": 1,
+     "cita": "Incorporar como nuevo Artículo 1º, el siguiente texto"
+    },
+    {
+     "texto": "¿Qué pasa con los artículos que ya tenía la Ley 6941?",
+     "nivel": "Difícil",
+     "opciones": [
+      "Se derogan",
+      "Quedan iguales y el nuevo va al final",
+      "Corren un número hacia adelante"
+     ],
+     "correcta": 2,
+     "cita": "Los Artículos 1 ° al 7º, pasan a ser Art. 2° al 8°."
+    }
+   ],
+   "fuente": {
+    "item": "boletin_tucuman--636458",
+    "titulo_oficial": "LEY N° 10028 del 03/12/2026",
+    "tipo": "Ley",
+    "organismo": null,
+    "jurisdiccion": "Provincia de Tucumán",
+    "publicado": "2026-12-04",
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026",
+    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636458/2",
+    "sha256": "61ede0396417cc3a3ea1097b4445746da17a6b7ad16fd782f5dc424a3ee5da23",
+    "texto": "LEY N° 10028 del 03/12/2026\nBoletin n°: 31.337 - Aviso n°: 276.338 - Fecha Boletín: 04/12/2026\nLey Nº 10.028\n\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de \n\nLEY:\n\nArtículo 1º.-  Modifíquese la Ley N° 6941 (texto consolidado por Ley N° 9924) de la manera que a continuación se indica: \n\n1.- Incorporar como nuevo Artículo 1º, el siguiente texto: \n\n\"Artículo 1°.- Adhiérese la Provincia a las disposiciones de la Ley Nacional de Lengua de Señas Argentina N° 27.710.\" \n\n2.- Los Artículos 1 ° al 7º, pasan a ser Art. 2° al 8°. \n\n3.- Reemplazar en el Art. 6° nuevo, la expresión \"artículo 3°\" por la expresión \"artículo 5°\".  \n\nArt. 2°.- Comuníquese. \n\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los doce días del mes de noviembre del año dos mil veintiséis. \nC.P.N. Miguel Ángel Acevedo, Presidente H. Legislatura de Tucumán.\nClaudio Antonio Pérez, Secretario H. Legislatura de Tucumán.\n\nREGISTRADA BAJO EL N° 10.028.- \nSan Miguel de Tucumán, 3 de Diciembre de 2026.- \nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Artículo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.\nC.P.N. Osvaldo Francisco Jaldo, Gobernador de Tucumán.\nTec. Federico Augusto Masso, Ministro de Desarrollo Social."
+   }
+  },
+  {
+   "id": "enfermedades-poco-frecuentes",
+   "titulo": "Ley de Enfermedades Poco Frecuentes (EPOF)",
+   "tema": "Salud",
+   "revisada": false,
+   "pregunta": "¿Estás de acuerdo con esta ley?",
+   "resumen": {
+    "texto": "La ley busca cuidar y proteger los derechos de las personas con enfermedades poco frecuentes y de sus familias. Crea un registro provincial, consultorios en los hospitales públicos y un consejo consultivo.",
+    "cita": "La presente Ley tiene por objeto promover acciones de cuidado integral y la protección de los derechos de las personas con Enfermedades Poco Frecuentes (EPOF), a fin de mejorar su calidad de vida y la de sus familias."
+   },
+   "puntos": [
+    {
+     "texto": "Define como enfermedad poco frecuente a la que tiene una persona o menos cada 2.000 habitantes.",
+     "cita": "aquellas enfermedades cuya prevalencia en la población es igual o inferior a una en dos mil (1 en 2000)"
+    },
+    {
+     "texto": "Los médicos tienen que notificar estos casos al sistema de salud (Sistema de Enfermedades de Notificación Obligatoria).",
+     "cita": "Incorpórase a las Enfermedades Poco Frecuentes (EPOF) dentro del Sistema de Enfermedades de Notificación Obligatoria (ENO)"
+    },
+    {
+     "texto": "Crea un registro provincial de personas con estas enfermedades, con protección de sus datos personales.",
+     "cita": "Créase el Registro Provincial Centralizado de Personas con Enfermedades Poco Frecuentes (EPOF)"
+    },
+    {
+     "texto": "Crea consultorios EPOF en todos los hospitales públicos de la Provincia.",
+     "cita": "Créase en todos los Hospitales Públicos de la Provincia, los respectivos Consultorios EPOF"
+    },
+    {
+     "texto": "Cada paciente podrá tener un carnet con código QR que indique su enfermedad y cómo tratarla, con prioridad en la guardia si lo necesita.",
+     "cita": "cada paciente tenga un carnet con Código QR que indicará que enfermedad tiene"
+    },
+    {
+     "texto": "Crea un consejo consultivo y honorario (sus miembros no cobran) con profesionales, asociaciones de pacientes, universidades y la Defensoría del Pueblo.",
+     "cita": "Créase el Consejo Provincial de Enfermedades Poco Frecuentes (EPOF), de carácter consultivo y honorario"
+    },
+    {
+     "texto": "Habrá una línea de atención gratuita y un sitio web oficial con información.",
+     "cita": "instrumentará un sistema provincial de atención gratuita"
+    }
+   ],
+   "a_quien": {
+    "texto": "A las personas con enfermedades poco frecuentes y sus familias, y al Ministerio de Salud Pública, que queda a cargo de aplicarla.",
+    "cita": "Será Autoridad de Aplicación de la presente Ley el Ministerio de Salud Pública."
+   },
+   "costo": {
+    "texto": "El documento no informa el costo de los consultorios, el registro ni la línea de atención, ni de qué partida sale la plata."
+   },
+   "fechas": {
+    "texto": "La sancionó la Legislatura el 12 de noviembre de 2026 y la promulgó el Gobernador el 3 de diciembre de 2026.",
+    "cita": "REGISTRADA BAJO EL N° 10.029."
+   },
+   "revision_experta": [
+    "¿Cuánto cuesta poner un consultorio EPOF en cada hospital público y quién lo paga?",
+    "¿Cómo se protege la información del registro y del carnet con código QR?",
+    "¿Hay profesionales suficientes en la Provincia para atender estos consultorios?"
+   ],
+   "preguntas": [
+    {
+     "texto": "¿Dónde se crean los consultorios EPOF?",
+     "nivel": "Fácil",
+     "opciones": [
+      "Solo en el Hospital de Niños",
+      "En todos los hospitales públicos de la Provincia",
+      "En las clínicas privadas que se adhieran"
+     ],
+     "correcta": 1,
+     "cita": "Créase en todos los Hospitales Públicos de la Provincia, los respectivos Consultorios EPOF"
+    },
+    {
+     "texto": "Según la ley, ¿cuándo una enfermedad es \"poco frecuente\"?",
+     "nivel": "Media",
+     "opciones": [
+      "Cuando la tiene una persona o menos cada 2.000",
+      "Cuando la tiene una persona o menos cada 100.000",
+      "Cuando no tiene tratamiento conocido"
+     ],
+     "correcta": 0,
+     "cita": "igual o inferior a una en dos mil (1 en 2000)"
+    },
+    {
+     "texto": "¿Qué tendrá cada paciente según el artículo 8?",
+     "nivel": "Difícil",
+     "opciones": [
+      "Un subsidio mensual",
+      "Una pensión no contributiva",
+      "Un carnet con código QR"
+     ],
+     "correcta": 2,
+     "cita": "carnet con Código QR"
+    }
+   ],
+   "fuente": {
+    "item": "boletin_tucuman--636422",
+    "titulo_oficial": "LEY N° 10029 del 03/12/2026",
+    "tipo": "Ley",
+    "organismo": null,
+    "jurisdiccion": "Provincia de Tucumán",
+    "publicado": "2026-12-04",
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026",
+    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636422/2",
+    "sha256": "4b5e617e550f577f320c0898f75ba96b28850bb6b294de2f5dc3d1b7a1d89fc7",
+    "texto": "LEY N° 10029 del 03/12/2026\nBoletin n°: 31.337 - Aviso n°: 276.339 - Fecha Boletín: 04/12/2026\nLey Nº 10.029 \n\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de \n\nLEY:\n\nArtículo 1º.- La presente Ley tiene por objeto promover acciones de cuidado integral y la protección de los derechos de las personas con Enfermedades Poco Frecuentes (EPOF), a fin de mejorar su calidad de vida y la de sus familias. \n\nArt. 2°.- A los efectos de la presente Ley, se considera Enfermedades Poco Frecuentes (EPOF) a aquellas enfermedades cuya prevalencia en la población es igual o inferior a una en dos mil (1 en 2000), conforme al contexto epidemiológico nacional y a los criterios establecidos por la Autoridad Sanitaria Nacional competente. \n\nArt. 3°.- Incorpórase a las Enfermedades Poco Frecuentes (EPOF) dentro del Sistema de Enfermedades de Notificación Obligatoria (ENO) en el ámbito de la Provincia de Tucumán, utilizando como referencia la nomenclatura actualizada publicada por Orphanet y/o la que adopte la Autoridad Sanitaria Nacional. \n\nArt. 4°.- Créase el Registro Provincial Centralizado de Personas con Enfermedades Poco Frecuentes (EPOF) en el ámbito de la Provincia, garantizando la protección de los datos personales y la confidencialidad de la información, de conformidad con la normativa vigente en materia de protección de datos personales. \n\nArt. 5°.- Son objetivos de la presente Ley: \n\n1) Realizar tareas de atención, orientación, asesoramiento y derivación a personas y familias alcanzadas por la problemática de las EPOF, en el ámbito de los efectores del Sistema Público Provincial de Salud; \n2) Desarrollar acciones de cuidado integral en defensa de los derechos de las personas con EPOF; \n3) Favorecer la inclusión social y la igualdad de oportunidades de las personas con EPOF; \n4) Promover acciones de difusión, concientización y sensibilización acerca de la situación de las personas con EPOF; \n5) Fomentar la capacitación continua de equipos interdisciplinarios de salud en relación con las EPOF; o promover la rotación y formación de estudiantes de grado y/o residentes de carreras de las ciencias de la salud en las especialidades vinculadas a las EPOF; \n6) Elaborar, actualizar y difundir un listado provincial de EPOF y de los tratamientos disponibles, de acuerdo con la prevalencia en la Provincia de Tucumán y la evidencia científica disponible; \n7) Articular con el programa provincial de pesquisa neonatal la actualización periódica de las patologías incluidas, conforme a las evidencias científicas disponibles y a la información recabada por la presente Ley; \n8) Garantizar la participación de asociaciones de personas con EPOF y de sus familias en el diseño de estrategias y acciones referidas a la problemática; \n9) Contribuir a la realización de estudios epidemiológicos que aporten datos acerca de la prevalencia de las EPOF en el ámbito provincial; \n10) Asesorar a los organismos responsables de la certificación de la discapacidad en la Provincia de Tucumán en materia de EPOF; \n11) Asesorar a las personas con EPOF y a sus familias en relación con la certificación de la discapacidad y el acceso a derechos y prestaciones; \n12) Promover la guarda y el uso ético de materiales biológicos destinados a la investigación científica, conforme a la normativa vigente; \n13) Promover el desarrollo de investigaciones, ensayos clínicos y la participación en estudios clínicos nacionales e internacionales, en las distintas fases de desarrollo, garantizando los derechos de los pacientes; \n14) Fortalecer el intercambio y la articulación con organizaciones de la sociedad civil en tareas de información, difusión, asesoramiento y capacitación; \n15) Garantizar el acceso oportuno a diagnósticos de precisión, incluidos estudios genéticos, moleculares u otros que resulten pertinentes; \n16) Promover acciones de información y educación a las familias en relación con la planificación familiar, el asesoramiento genético y, cuando corresponda, el diagnóstico preimplantacional y las técnicas de reproducción médicamente asistida, conforme a la legislación vigente; \n17) Realizar estudios estadísticos y promover el análisis y cruce de datos de origen institucional - tales como certificados de defunción, certificados de discapacidad y otros registros sanitarios- para la elaboración de informes epidemiológicos sobre la situación de las EPOF en la Provincia; \n18) Publicar anualmente un informe provincial con la información relevada en el marco de la presente Ley. \n\nArt. 6°.- Créase en todos los Hospitales Públicos de la Provincia, los respectivos Consultorios EPOF, con profesionales capacitados, garantizando así arribar de forma más ágil a diagnóstico tempranos de precisión y tratamientos oportunos. \n\nArt. 7°.- Créase la Escuela de Pacientes EPOF, con el objetivo de diseñar un espacio de encuentro entre pacientes, familiares y profesionales de la salud, donde se compartan valores, responsabilidades, conocimientos y decisiones sobre el manejo de enfermedades; facilitando el intercambio de experiencias y conocimientos, promoviendo la autogestión de su salud. \n \nArt. 8°.- La Autoridad de Aplicación establecerá una base de datos precisa para que cada paciente tenga un carnet con Código QR que indicará que enfermedad tiene, como debe tratarse, para su correcta asistencia y prioridad en guardias médicas, en caso de requerirlo. \n\nArt. 9°.- Facúltese a la Autoridad de Aplicación a suscribir convenios de cooperación y colaboración con el Estado Nacional, otras provincias, municipios, universidades, instituciones científicas y académicas, efectores de salud, y organizaciones de la sociedad civil, con el objeto de fortalecer el estudio, la planificación y la implementación de políticas públicas en materia de EPOF. \n\nArt. 10.- Créase el Consejo Provincial de Enfermedades Poco Frecuentes (EPOF), de carácter consultivo y honorario, coordinado por la Autoridad de Aplicación, el cual estará integrado por representantes de: \n\n1) Profesionales y trabajadores del Sistema Público Provincial de Salud; \n2) Asociaciones de pacientes con EPOF y de sus familiares debidamente acreditados; \n3) Instituciones de formación y universidades con sede en la Provincia; \n4) Instituciones académicas y científicas; \n5) Asociaciones y Colegios Profesionales vinculados a la salud; \n6) La Defensoría del Pueblo de la Provincia de Tucumán. \n\nArt. 11.- La Autoridad de Aplicación instrumentará un sistema provincial de atención gratuita - telefónico y/o digital - aplicación - programa informático educativo e informativo- y un sitio web oficial especializado para brindar información, orientación y asesoramiento sobre las Enfermedades Poco Frecuentes (EPOF) en el ámbito de la Provincia de Tucumán. \n\nArt. 12.- Será Autoridad de Aplicación de la presente Ley el Ministerio de Salud Pública. \n\nArt. 13.- Comuníquese. \n\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los doce días del mes de noviembre del año dos mil veintiséis. \nC.P.N. Miguel Ángel Acevedo, Presidente H. Legislatura de Tucumán.\nClaudio Antonio Pérez, Secretario H. Legislatura de Tucumán.\n\nREGISTRADA BAJO EL N° 10.029.- \nSan Miguel de Tucumán, 3 de Diciembre de 2026.- \nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Artículo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.\nC.P.N. Osvaldo Francisco Jaldo, Gobernador de Tucumán.\nDr. Luis A. Medina Ruiz, Ministro de Salud Pública."
+   }
+  },
+  {
+   "id": "ley-joaquin",
+   "titulo": "\"Ley Joaquín\": seguridad de arcos, aros y postes deportivos",
+   "tema": "Deporte y seguridad",
+   "revisada": false,
+   "pregunta": "¿Estás de acuerdo con esta ley?",
+   "resumen": {
+    "texto": "Obliga a clubes, escuelas y otras organizaciones a instalar, anclar y mantener de forma segura los arcos, aros y postes deportivos. El objetivo que declara es prevenir accidentes.",
+    "cita": "establecer la obligatoriedad de implementar medidas de seguridad relativas a la instalación, sujeción, anclaje y mantenimiento de los elementos destinados a la práctica deportiva"
+   },
+   "puntos": [
+    {
+     "texto": "Alcanza a arcos de fútbol, hockey, handball y rugby, aros y tableros de básquet, postes de vóley y elementos parecidos.",
+     "cita": "arcos de fútbol, hockey, handball y rugby, aros y tableros de básquet, postes de red de vóley"
+    },
+    {
+     "texto": "Las medidas concretas las define después la Autoridad de Aplicación, al reglamentar la ley.",
+     "cita": "serán determinadas por la Autoridad de Aplicación al momento de la reglamentación de la presente ley"
+    },
+    {
+     "texto": "La Secretaría de Estado de Deportes controla, inspecciona y sanciona. Puede delegar el control en municipios y comunas.",
+     "cita": "La Secretaría de Estado de Deportes será la Autoridad de Aplicación y contralor de la presente Ley"
+    },
+    {
+     "texto": "Los clubes tendrán que mostrar en un lugar visible el certificado de que cumplen.",
+     "cita": "deberá ser exhibida por los clubes en lugar visible de sus instalaciones"
+    },
+    {
+     "texto": "Tienen un año para adecuarse, contado desde que se reglamente la ley.",
+     "cita": "dentro del plazo máximo de un (1) año, contado a partir de la reglamentación de la presente Ley"
+    },
+    {
+     "texto": "El Poder Ejecutivo tiene 90 días desde la publicación para reglamentarla.",
+     "cita": "en un plazo no mayor a noventa (90) días de su publicación"
+    }
+   ],
+   "a_quien": {
+    "texto": "A clubes, escuelas públicas y privadas y toda organización civil con actividades deportivas en la Provincia que tenga estos elementos.",
+    "cita": "Quedan alcanzados por la presente ley los clubes, instituciones de educación de gestión pública y privada y toda otra organización civil que lleven adelante actividades deportivas"
+   },
+   "costo": {
+    "texto": "El documento no informa el costo. Autoriza al Poder Ejecutivo a ajustar las partidas del presupuesto que hagan falta.",
+    "cita": "Facúltase al Poder Ejecutivo a adecuar las partidas presupuestarias que sean necesarias para la implementación de la presente Ley."
+   },
+   "fechas": {
+    "texto": "La sancionó la Legislatura el 12 de noviembre de 2026 y la promulgó el Gobernador el 3 de diciembre de 2026.",
+    "cita": "REGISTRADA BAJO EL N° 10.030."
+   },
+   "revision_experta": [
+    "¿Cuánto les cuesta a un club de barrio o a una escuela adecuar sus arcos y aros?",
+    "¿Qué sanciones son razonables y quién las aplica en el interior de la Provincia?",
+    "¿Qué normas técnicas existen hoy sobre anclaje de elementos deportivos?"
+   ],
+   "preguntas": [
+    {
+     "texto": "¿Qué obliga a hacer esta ley?",
+     "nivel": "Fácil",
+     "opciones": [
+      "Instalar y mantener de forma segura arcos, aros y postes deportivos",
+      "Tener un médico en cada partido",
+      "Contratar un seguro para cada jugador"
+     ],
+     "correcta": 0,
+     "cita": "medidas de seguridad relativas a la instalación, sujeción, anclaje y mantenimiento"
+    },
+    {
+     "texto": "¿Quién controla que se cumpla?",
+     "nivel": "Media",
+     "opciones": [
+      "La Policía de Tucumán",
+      "El Ministerio de Educación",
+      "La Secretaría de Estado de Deportes"
+     ],
+     "correcta": 2,
+     "cita": "La Secretaría de Estado de Deportes será la Autoridad de Aplicación"
+    },
+    {
+     "texto": "¿Cuánto tiempo tienen los clubes y escuelas para adecuarse?",
+     "nivel": "Difícil",
+     "opciones": [
+      "90 días desde que se publicó la ley",
+      "Un año desde que se reglamente la ley",
+      "Hasta el 31 de diciembre de 2026"
+     ],
+     "correcta": 1,
+     "cita": "dentro del plazo máximo de un (1) año, contado a partir de la reglamentación"
+    }
+   ],
+   "fuente": {
+    "item": "boletin_tucuman--636459",
+    "titulo_oficial": "LEY N° 10030 del 03/12/2026",
+    "tipo": "Ley",
+    "organismo": null,
+    "jurisdiccion": "Provincia de Tucumán",
+    "publicado": "2026-12-04",
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026",
+    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636459/2",
+    "sha256": "a82e31f0e65cbe24505f6f4c2d605fe4471a6c7969b64671284aa047837e252b",
+    "texto": "LEY N° 10030 del 03/12/2026\nBoletin n°: 31.337 - Aviso n°: 276.340 - Fecha Boletín: 04/12/2026\nLey Nº 10.030 \n\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de \n\nLEY:\n\n\"LEY JOAQUIN\" \n\nArtículo 1º.- Objeto. La presente Ley tiene por objeto establecer la obligatoriedad de implementar medidas de seguridad relativas a la instalación, sujeción, anclaje y mantenimiento de los elementos destinados a la práctica deportiva existentes, tales como arcos de fútbol, hockey, handball y rugby, aros y tableros de básquet, postes de red de vóley y cualquier otro elemento de similares características, con el fin de prevenir accidentes y resguardar la vida y la integridad física de niñas, niños, adolescentes y de todas las personas que concurran a dichas instituciones. \n\nArt. 2°.- Sujetos obligados. Quedan alcanzados por la presente ley los clubes, instituciones de educación de gestión pública y privada y toda otra organización civil que lleven adelante actividades deportivas con asiento en la Provincia, cualquiera sea su forma jurídica, que cuenten en sus instalaciones con los elementos mencionados en el Artículo 1º. \n\nArt. 3°.- Medidas de seguridad. Las medidas de seguridad que deberán implementar los sujetos obligados serán determinadas por la Autoridad de Aplicación al momento de la reglamentación de la presente ley, conforme a criterios técnicos y a las normas y recomendaciones vigentes en la materia, atendiendo al tipo, peso, dimensiones, material, sistema de instalación -fijo o removible- y condiciones de uso y guardado de cada elemento. \n\nArt. 4°.- Autoridad de Aplicación. La Secretaría de Estado de Deportes será la Autoridad de Aplicación y contralor de la presente Ley, pudiendo celebrar convenios con los Municipios y Comunas Rurales de la Provincia a los fines de delegar facultades de contralor, quienes tendrán a su cargo: \n\n1) Verificar y controlar periódicamente, mediante inspecciones, el cumplimiento de las medidas de seguridad establecidas en la presente Ley y su reglamentación; \n2) Establecer un mecanismo de habilitación, certificación o constancia de cumplimiento; \n3) Aplicar las sanciones que correspondan ante el incumplimiento; \n4) Promover campañas de concientización y prevención sobre los riesgos asociados a la falta de aplicación de las medidas de seguridad; y, \n5) Coordinar acciones con asociaciones y federaciones deportivas, organismos educativos y entidades intermedias, a fin de garantizar una aplicación uniforme y efectiva de la presente Ley. \n\nArt. 5°.- Certificación y exhibición. Verificado el cumplimiento de las medidas de seguridad, la Autoridad de Aplicación extenderá la correspondiente certificación de aptitud técnica, la que deberá ser exhibida por los clubes en lugar visible de sus instalaciones. \n\nArt. 6°.- Adecuación de las instalaciones. Los sujetos obligados deberán adecuar sus instalaciones dentro del plazo máximo de un (1) año, contado a partir de la reglamentación de la presente Ley. \n\nArt. 7°.- Sanciones. La Autoridad de Aplicación determinará el apercibimiento y las sanciones aplicables a los sujetos obligados que incumplan lo dispuesto en la presente Ley y su reglamentación. \n\nArt. 8º.- Presupuesto. Facúltase al Poder Ejecutivo a adecuar las partidas presupuestarias que sean necesarias para la implementación de la presente Ley. \n\nArt. 9°.- Reglamentación. El Poder Ejecutivo reglamentará la presente Ley en un plazo no mayor a noventa (90) días de su publicación. \n\nArt. 10.- Comuníquese. \n\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los doce días del mes de noviembre del año dos mil veintiséis. \nC.P.N. Miguel Ángel Acevedo, Presidente H. Legislatura de Tucumán.\nClaudio Antonio Pérez, Secretario H. Legislatura de Tucumán.\n\nREGISTRADA BAJO EL N° 10.030.- \nSan Miguel de Tucumán, 3 de Diciembre de 2026.- \nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Artículo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.\nC.P.N. Osvaldo Francisco Jaldo, Gobernador de Tucumán.\nDarío Monteros, Ministro de Interior."
+   }
+  },
+  {
+   "id": "rana-marsupial",
+   "titulo": "La Rana Marsupial de la Banderita, Monumento Natural Provincial",
+   "tema": "Ambiente",
+   "revisada": false,
+   "pregunta": "¿Estás de acuerdo con esta ley?",
+   "resumen": {
+    "texto": "Declara Monumento Natural Provincial a la Rana Marsupial de la Banderita, un anfibio de las Yungas tucumanas. Prohíbe cazarla, tenerla o venderla, y crea un día provincial dedicado a ella.",
+    "cita": "Declárase Monumento Natural Provincial a la Rana Marsupial de la Banderita"
+   },
+   "puntos": [
+    {
+     "texto": "Queda prohibido cazarla, capturarla, tenerla, transportarla, venderla o destruir los lugares donde se reproduce.",
+     "cita": "quedando prohibidas su caza, captura, persecución, tenencia, tránsito, comercialización, destrucción de sus ambientes de cría"
+    },
+    {
+     "texto": "Se permiten intervenciones científicas, sanitarias o de conservación si las autoriza la Autoridad de Aplicación.",
+     "cita": "Quedan exceptuadas aquellas intervenciones que, con fines científicos, sanitarios o de conservación, sean expresamente autorizadas por la Autoridad de Aplicación"
+    },
+    {
+     "texto": "El 7 de diciembre de cada año será el Día Provincial de la Rana Marsupial de la Banderita.",
+     "cita": "Institúyese el día 7 de Diciembre de cada año como el \"Día Provincial de la Rana Marsupial de la Banderita\""
+    },
+    {
+     "texto": "Declara de interés público la investigación y las acciones para conservarla y reintroducirla.",
+     "cita": "Declárase de Interés Público Provincial la investigación científica, las acciones de conservación, recuperación y reintroducción"
+    },
+    {
+     "texto": "Podrá haber acuerdos con la Universidad Nacional de Tucumán, el CONICET y la Reserva de Horco Molle, entre otros.",
+     "cita": "podrá establecer mecanismos de cooperación con la Universidad Nacional de Tucumán, CONICET, Reserva Experimental de Horco Molle"
+    }
+   ],
+   "a_quien": {
+    "texto": "A cualquier persona que pudiera afectar a la especie o su hábitat. El Poder Ejecutivo decidirá qué organismo queda a cargo.",
+    "cita": "El Poder Ejecutivo Provincial determinará la Autoridad de Aplicación de la presente Ley."
+   },
+   "costo": {
+    "texto": "El documento no informa costo ni partida presupuestaria. No establece sanciones para quien incumpla la prohibición."
+   },
+   "fechas": {
+    "texto": "La sancionó la Legislatura el 12 de noviembre de 2026 y la promulgó el Gobernador el 3 de diciembre de 2026.",
+    "cita": "REGISTRADA BAJO EL Nº 10.031."
+   },
+   "revision_experta": [
+    "¿En qué situación está hoy la población de esta especie?",
+    "¿Qué cambia en la práctica con la figura de Monumento Natural frente a la protección que ya tenía?",
+    "¿Qué sanciones se aplican si alguien incumple la prohibición, si la ley no las fija?"
+   ],
+   "preguntas": [
+    {
+     "texto": "¿Qué declara esta ley?",
+     "nivel": "Fácil",
+     "opciones": [
+      "Una nueva reserva natural en las Yungas",
+      "A la Rana Marsupial de la Banderita como Monumento Natural Provincial",
+      "La prohibición de la pesca en Tucumán"
+     ],
+     "correcta": 1,
+     "cita": "Declárase Monumento Natural Provincial a la Rana Marsupial de la Banderita"
+    },
+    {
+     "texto": "¿Qué día será el Día Provincial de la Rana Marsupial?",
+     "nivel": "Media",
+     "opciones": [
+      "El 5 de junio",
+      "El 9 de julio",
+      "El 7 de diciembre"
+     ],
+     "correcta": 2,
+     "cita": "Institúyese el día 7 de Diciembre de cada año"
+    },
+    {
+     "texto": "¿Se puede capturar un ejemplar para investigar?",
+     "nivel": "Difícil",
+     "opciones": [
+      "Sí, si lo autoriza la Autoridad de Aplicación",
+      "No, nunca",
+      "Sí, sin pedir permiso, si es para la universidad"
+     ],
+     "correcta": 0,
+     "cita": "con fines científicos, sanitarios o de conservación, sean expresamente autorizadas por la Autoridad de Aplicación"
+    }
+   ],
+   "fuente": {
+    "item": "boletin_tucuman--636423",
+    "titulo_oficial": "LEY N° 10031 del 03/12/2026",
+    "tipo": "Ley",
+    "organismo": null,
+    "jurisdiccion": "Provincia de Tucumán",
+    "publicado": "2026-12-04",
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026",
+    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636423/2",
+    "sha256": "d9bc08e8d3c1236d71735a6c3aee029d71e8e1badef40680af8c9fae087c8cd8",
+    "texto": "LEY N° 10031 del 03/12/2026\nBoletin n°: 31.337 - Aviso n°: 276.341 - Fecha Boletín: 04/12/2026\nLey Nº 10.031\n\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de\n\nLEY:\n\nArtículo 1º.- Declárase Monumento Natural Provincial a la Rana Marsupial de la Banderita (Gastrothecagracilis).\n\nArt. 2°.- Institúyese el día 7 de Diciembre de cada año como el \"Día Provincial de la Rana Marsupial de la Banderita\", fecha destinada a la realización de actividades de divulgación, educación ambiental y sensibilización social sobre la importancia de la conservación de la especie y la protección de su hábitat en el territorio provincial.\n\nArt. 3°.- Declárase de Interés Público Provincial la investigación científica, las acciones de conservación, recuperación y reintroducción de la Rana Marsupial de la Banderita (Gastrothecagracilis) en el territorio de la Provincia de Tucumán, así como las acciones educativas y de sensibilización social destinadas a promover el conocimiento, la protección de la especie y la conservación de los ambientes naturales de las Yungas Tucumanas que constituyen su hábitat. Asimismo, se reconoce la importancia de los programas destinados al conocimiento de su ciclo biológico, reproducción, desarrollo de renacuajos, monitoreo poblacional, prevención y control de enfermedades y recuperación de sus poblaciones silvestres. \n\nArt. 4°.- La especie declarada Monumento Natural gozará del máximo grado de protección legal, quedando prohibidas su caza, captura, persecución, tenencia, tránsito, comercialización, destrucción de sus ambientes de cría y cualquier otra acción u omisión que pudiera afectar su supervivencia, preservación, conservación o reproducción. Quedan exceptuadas aquellas intervenciones que, con fines científicos, sanitarios o de conservación, sean expresamente autorizadas por la Autoridad de Aplicación y se realicen conforme protocolos técnicos y de bioseguridad.\n\nArt. 5°.- El Poder Ejecutivo Provincial determinará la Autoridad de Aplicación de la presente Ley.\n\nArt. 6°.- Facúltase a la Autoridad de Aplicación a desarrollar, implementar y promover programas integrales de:\n\n1. Conservación y recuperación de las poblaciones silvestres de la Rana Marsupial de la Banderita.\n\n2. Investigación científica y generación de conocimiento sobre su biología, ecología, reproducción, desarrollo y dinámica poblacional.\n\n3. Monitoreo de las poblaciones y de los ambientes donde se encuentra la especie.\n\n4. Educación ambiental y sensibilización social sobre la importancia ecológica de los anfibios y la conservación de la biodiversidad tucumana, promoviendo el conocimiento y la valoración de la especie.\n\n5. Toda otra acción conducente a la preservación, conservación, reproducción y recuperación de la especie y de los ambientes naturales que resulten necesarios para garantizar su supervivencia.\n\nArt. 7°.- La Autoridad de Aplicación coordinará sus acciones con instituciones académicas y científicas, universidades, organismos de investigación, organizaciones no gubernamentales, entidades privadas y demás instituciones interesadas en la conservación y restauración ecológica de la Rana Marsupial de la Banderita y de los ambientes naturales que constituyen su hábitat. En particular, podrá establecer mecanismos de cooperación con la Universidad Nacional de Tucumán, CONICET, Reserva Experimental de Horco Molle, organismos nacionales y provinciales competentes, y las instituciones responsables de la administración de las áreas naturales protegidas donde se encuentre la especie.\n\nArt. 8°.- Comuníquese.\n\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los doce días del mes de noviembre del año dos mil veintiséis. C.P.N. Miguel Angel Acevedo, Presidente H. Legislatura de Tucumán. Claudio Antonio Pérez, Secretario H. Legislatura de Tucumán. \n\nREGISTRADA BAJO EL Nº 10.031.-\nSan Miguel de Tucumán, 3 de Diciembre de 2026.-\n\nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Articulo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.-\nC.P.N. Osvaldo Francisco Jaldo,  Gobernador de Tucumán\nC.P. Daniel Victor Abad, Ministro de Economía y Producción"
+   }
+  },
+  {
+   "id": "plan-de-pagos-impuestos",
+   "titulo": "Se prorroga hasta el 30 de diciembre el plan para regularizar deudas de impuestos provinciales",
+   "tema": "Impuestos",
+   "revisada": false,
+   "pregunta": "¿Estás de acuerdo con este decreto?",
+   "resumen": {
+    "texto": "El Gobernador extiende hasta el 30 de diciembre de 2026 el régimen que permite pagar con descuentos deudas de impuestos provinciales. El régimen existe desde 2021 y se fue prorrogando.",
+    "cita": "Prorrógase hasta el día 30 de Diciembre de 2026 inclusive, la vigencia del Régimen de Regularización de Deudas Fiscales"
+   },
+   "puntos": [
+    {
+     "texto": "Entran las deudas vencidas hasta el 30 de septiembre de 2026.",
+     "cita": "serán las vencidas y exigibles al 30 de Septiembre de 2026, inclusive"
+    },
+    {
+     "texto": "Descuento en los intereses para quienes se adhieran en diciembre: 50 % si pagan al contado, 20 % en cuotas y 30 % en cuotas que terminen hasta julio de 2027.",
+     "cita": "será del 50% (cincuenta por ciento) por pago al contado, 20% (veinte por ciento) mediante pagos parciales y 30% (treinta por ciento) mediante pagos parciales cuyos vencimientos operen hasta el mes de Julio de 2027, inclusive"
+    },
+    {
+     "texto": "Se perdona el 100 % de los intereses generados antes del 31 de diciembre de 2021, salvo excepciones como las deudas en juicio.",
+     "cita": "establécese una reducción del 100% (cien por ciento) de los intereses devengados con anterioridad al 31 de Diciembre de 2021"
+    },
+    {
+     "texto": "Las multas no pagadas bajan; por ejemplo, las del artículo 83 del Código Tributario quedan en el 35 % de su importe.",
+     "cita": "Artículo 83: al 35% (treinta y cinco por ciento) del importe de la multa aplicada"
+    }
+   ],
+   "a_quien": {
+    "texto": "A quienes deben impuestos provinciales vencidos hasta el 30 de septiembre de 2026. Quedan afuera, entre otras, las retenciones que se cobraron y no se depositaron.",
+    "cita": "Quedan excluidas las deudas originadas en retenciones, percepciones o recaudaciones practicadas y no ingresadas"
+   },
+   "costo": {
+    "texto": "El documento no informa cuánto deja de cobrar la Provincia por los descuentos."
+   },
+   "fundamentos": {
+    "texto": "Según sus considerandos, se prorroga porque siguen las causas que motivaron las prórrogas anteriores.",
+    "cita": "persistiendo las causales que motivaron la extensión de su vigencia"
+   },
+   "fechas": {
+    "texto": "Decreto del 27 de noviembre de 2026, publicado el 4 de diciembre de 2026.",
+    "cita": "DECRETO N° 2.974/3 (MEyP), del 27/11/2026."
+   },
+   "revision_experta": [
+    "¿Cuánto recauda la Provincia con este régimen y cuánto resigna en intereses y multas?",
+    "¿Las prórrogas sucesivas desde 2021 cambian la conducta de quienes pagan a tiempo?",
+    "¿Qué alternativas hay para quienes no pueden pagar sus impuestos provinciales?"
+   ],
+   "preguntas": [
+    {
+     "texto": "¿Hasta cuándo se puede entrar al plan?",
+     "nivel": "Fácil",
+     "opciones": [
+      "Hasta el 30 de diciembre de 2026",
+      "Hasta el 31 de marzo de 2027",
+      "Hasta el 30 de septiembre de 2026"
+     ],
+     "correcta": 0,
+     "cita": "Prorrógase hasta el día 30 de Diciembre de 2026 inclusive"
+    },
+    {
+     "texto": "¿Qué descuento en intereses tiene quien paga al contado en diciembre?",
+     "nivel": "Media",
+     "opciones": [
+      "20 %",
+      "50 %",
+      "100 %"
+     ],
+     "correcta": 1,
+     "cita": "será del 50% (cincuenta por ciento) por pago al contado"
+    },
+    {
+     "texto": "¿Desde cuándo existe este régimen?",
+     "nivel": "Difícil",
+     "opciones": [
+      "Lo crea este decreto",
+      "Desde 2025",
+      "Desde 2021, con prórrogas"
+     ],
+     "correcta": 2,
+     "cita": "se estableció un Régimen de Regularización de Deudas Fiscales, con vigencia hasta el 30 de Septiembre de 2021"
+    }
+   ],
+   "fuente": {
+    "item": "boletin_tucuman--636425",
+    "titulo_oficial": "DECRETO N° 2974/3 (MEyP) del 27/11/2026",
+    "tipo": "Decreto",
+    "organismo": "MEyP",
+    "jurisdiccion": "Provincia de Tucumán",
+    "publicado": "2026-12-04",
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026",
+    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636425/2",
+    "sha256": "b95466247ff1902e86543cc404279425622721b7159ede1f264ce68b3e203a80",
+    "texto": "DECRETO N° 2974/3 (MEyP) del 27/11/2026\nBoletin n°: 31.337 - Aviso n°: 276.345 - Fecha Boletín: 04/12/2026\nDECRETO N° 2.974/3 (MEyP), del 27/11/2026.  \nVISTO el Decreto N° 1243/3 (ME)-2021, y \nCONSIDERANDO: \nQue mediante el Decreto citado en el Visto, se estableció un Régimen de Regularización de Deudas Fiscales, con vigencia hasta el 30 de Septiembre de 2021, inclusive; \nQue posteriormente, mediante sucesivas prórrogas, el referido régimen se extendió hasta el 30 de Noviembre de 2026, inclusive; \nQue persistiendo las causales que motivaron la extensión de su vigencia, es que deviene necesario prorrogar nuevamente el mencionado régimen hasta el 30 de Diciembre de 2026 inclusive, efectuando conjuntamente las adecuaciones normativas pertinentes, en razón del tiempo transcurrido desde la entrada en vigencia del Decreto N° 1243/3 (ME)-2021; \nPor ello, y de conformidad con las facultades establecidas por los artículos 44 y 91 del Código Tributario Provincial, \n\nEL GOBERNADOR DE LA PROVINCIA \nDECRETA: \n\nARTICULO 1°.- Prorrógase hasta el día 30 de Diciembre de 2026 inclusive, la vigencia del Régimen de Regularización de Deudas Fiscales establecido por el Decreto N° 1243/3 (ME)-2021, con las siguientes particularidades: \n\n1) En el Artículo 1°: \na) Deudas comprendidas: \nLas deudas a las cuales se refiere el primer párrafo, serán las vencidas y exigibles al 30 de Septiembre de 2026, inclusive. \n\nb) Sustituir el segundo párrafo, por el siguiente: \n\"La regularización de los tributos podrá formalizarse a través de la regularización de sus respectivos anticipos o cuotas, según la obligación de que se trate. Caso contrario, de no ejercerse la opción, los intereses correspondientes a los anticipos de los citados tributos se liquidarán conjuntamente con la deuda principal.\". \n\nc) Sustituir el inciso d), por el siguiente: \n\"d) Originadas en retenciones, percepciones o recaudaciones no efectuadas, en las condiciones que se establecen en el presente régimen. Quedan excluidas las deudas originadas en retenciones, percepciones o recaudaciones practicadas y no ingresadas y sus respectivos intereses, como así también las multas que pudieran derivar de dichas deudas cuando el importe de estas últimas superen la suma de pesos diez millones ($10.000.000) por cada mes calendario.\" \n\nd) Sustituir el inciso g), por el siguiente: \n\"g) Por anticipos y cuotas del periodo fiscal 2026 vencidas al 30 de Septiembre de 2026.\".\n\ne) La fecha a la cual se refiere el sexto párrafo, será el 31 de Diciembre de 2021. \n\n2) En el Artículo 2°, sustituir el inciso c), por el siguiente: \n\"c) Cuando se trate de intereses pendientes de ingreso devengados por la cancelación total o parcial de la deuda principal: el pago de los mismos al contado.\". \n3) En el Artículo 3°: La fecha a la cual se refiere el primer párrafo, será el 1° de Octubre de 2026. \n4) En el Artículo 4°: La fecha de vencimiento será el 30 de Diciembre de 2026, inclusive. \n5) En el Artículo 5°: \na) La reducción de los intereses que correspondan liquidarse de conformidad a lo dispuesto por los artículos 51 y 90 del Código Tributario Provincial, para los acogimientos del mes de Diciembre de 2026, será del 50% (cincuenta por ciento) por pago al contado, 20% (veinte por ciento) mediante pagos parciales y 30% (treinta por ciento) mediante pagos parciales cuyos vencimientos operen hasta el mes de Julio de 2027, inclusive. \nb) Sustituir el tercer párrafo, por los siguientes: \n\"En los casos en que las deudas por tributos se hubieren cancelado con anterioridad a la fecha de entrada en vigencia del presente régimen, los intereses pendientes de ingreso que se adeuden y regularicen en los términos dispuestos por el inciso c) del Artículo 2°, gozarán de la reducción prevista en el presente artículo para el pago de contado. \nDe optarse por abonar al contado los intereses a los cuales se refiere el segundo párrafo del artículo 1°, los mismos quedarán reducidos en un 50% (cincuenta por ciento). \nCuando los intereses a los cuales se refiere el párrafo anterior se abonen mediante su regularización en pagos parciales, los mismos devengarán los intereses previstos por el Artículo 51 del Código Tributario Provincial, desde el 1° de Octubre de 2026 hasta la fecha de cada pago parcial, hasta su total cancelación, con las reducciones previstas para los acogimientos durante el mes de Diciembre.\". \n\n6) En el artículo 6°: \na) Sustituir el primer párrafo, por el siguiente: \n\"Al solo efecto de lo dispuesto por el presente régimen y para todos los tributos comprendidos en el mismo, establécese una reducción del 100% (cien por ciento) de los intereses devengados con anterioridad al 31 de Diciembre de 2021 por cada deuda (período, posición, anticipo o cuota) vencida y exigible cuyo vencimiento original operó con anterioridad a la mencionada fecha, salvo para las deudas referidas en el primer y segundo párrafo del apartado C del Artículo 9 de este Decreto y para aquellas que se encuentren en proceso de trámite judicial de cobro, cualquiera sea su etapa procesal.\" \nb) La fecha a la cual se refiere el segundo párrafo, será el 31 de Diciembre de 2020. \n\n7) En el Artículo 7°: \na) Sustituir el inciso a) del primer párrafo, por el siguiente: \n\"a) Las multas aplicadas no abonadas que se encuentren firmes o no, correspondientes a los tipos infraccionales de los Artículos 83, 86 y 87 del Código Tributario Provincial, quedarán reducidas de la siguiente manera: \n1) Artículo 83: al 35% (treinta y cinco por ciento) del importe de la multa aplicada. \n2) Artículo 86: al 50% (cincuenta por ciento) del mínimo legal previsto en el primer o segundo párrafo, según corresponda. \n3) Artículo 87: al 40% (cuarenta por ciento) de su mínimo legal. Para el caso de la multa dispuesta por el artículo 87 del Código Tributario Provincial, por la comisión de la infracción tipificada en su inciso 2, la reducción operará siempre que el capital y sus respectivos intereses se encuentren previamente cancelados.\". \n\nb) En el inciso b) del primer párrafo, las reducciones previstas a dos tercios (2/3) y a un tercio (1/3) serán: al 35% (treinta y cinco por ciento) y al 25% (veinticinco por ciento), respectivamente. \nc) Sustituir el inciso c) del primer párrafo, por el siguiente: \n\"c) En los casos en que el sujeto hubiera incurrido en algunas de las conductas tipificadas en los artículos 83, 86 y 87 del Código Tributario Provincial, y solicitara el acogimiento al presente régimen en las formas, condiciones y con los requisitos establecidos en el mismo, las sanciones de multas respectivas tendrán los siguientes beneficios, siempre que no se le hubiera notificado la instrucción sumarial correspondiente al momento de dicha solicitud y que se encuentre cumplida la obligación formal y/o material omitida, susceptible de cumplimiento: \na. Artículo 83: remisión total. \nb. Artículo 86: remisión total, excepto para los sujetos cuya conducta se encuentre tipificada en el segundo párrafo, en cuyo caso los mismos podrán beneficiarse con la reducción al 20% (veinte por ciento) del mínimo legal allí previsto. \nc. Artículo 87: reducción al 10% (diez por ciento) de su mínimo legal, excepto para los agentes de retención y/o percepción y/o recaudación cuya conducta se encuentre tipificada por el inciso 2. del citado artículo, en cuyo caso podrán beneficiarse con la reducción al 20% (veinte por ciento) del mínimo legal previsto por el citado tipo infraccional, siempre que el capital y sus respectivos intereses se encuentren previamente cancelados.\". \n\nd) Sustituir el inciso d) del primer párrafo, por el siguiente: \n\"d) Quedan remitidas totalmente las sanciones de multas no abonadas de los Artículos 83 y 86 del Código Tributario Provincial, se encuentren firmes o no, aplicadas al Estado Nacional y Provincial, las Municipalidades y las Comunas Rurales de la Provincia, sus dependencias, reparticiones autárquicas y descentralizadas, la Caja Popular de Ahorros de la Provincia de Tucumán, la Sociedad Aguas del Tucumán -S.A.P.E.M.- y el Consorcio Público Metropolitano para la Gestión Integral de Residuos Sólidos Urbanos cuando las correspondientes infracciones tengan su origen en no haber actuado como agentes de retención del Impuesto sobre los Ingresos Brutos. Para el caso de la multa prevista en el artículo 87 del Código Tributario Provincial, por las conductas tipificadas en sus incisos 1 y 2, la misma quedará reducida al 10% (diez por ciento) de su mínimo legal. \nEl beneficio establecido opera siempre que se encuentren cumplidas las obligaciones materiales y/o formales omitidas, o regularizadas las mismas mediante el acogimiento al presente régimen, en la medida que resulte procedente.\". \n\ne) Sustituir el inciso e) del primer párrafo, por el siguiente: \n\"e) Para el supuesto que la infracción cometida por los contribuyentes y responsables alcanzados por la norma, se encuentre reprimida con la sanción de multa prevista en el Artículo 285 del Código Tributario Provincial, la misma quedará reducida al 40% (cuarenta por ciento) del tributo que corresponda abonar en cada caso. Tratándose de los recargos previstos en el Artículo 286 del citado Código, los instrumentos presentados serán habilitados con el recargo establecido en el inciso 1. del citado artículo, independientemente de la cantidad de días de vencido el plazo para abonar el impuesto. \nEl beneficio establecido opera siempre que las obligaciones tributarias omitidas que dieron origen a la infracción se encuentren canceladas o se regularicen mediante el acogimiento al presente régimen.\". \nf) Sustituir el segundo párrafo, por el siguiente: \n\"Las reducciones dispuestas en los puntos precedentes, operan siempre que los sujetos comprendidos procedan a la cancelación de las multas y/o recargos en las formas, condiciones y con los requisitos establecidos en el presente régimen, implicando su acogimiento el desistimiento y renuncia a toda acción o derecho.\". \ng) El mes al cual se refieren el quinto párrafo y el inciso 1) del séptimo párrafo, será Julio de 2027. \nh) Incorporar a continuación del octavo párrafo, los siguientes: \n\"La sanción de clausura por las infracciones a las cuales se refiere el Artículo 79 del Código Tributario Provincial, quedará remitida siempre que los infractores ingresen al contado un importe equivalente a pesos cincuenta mil ($50.000) por cada día de clausura aplicada. En el caso que dicha sanción no se hallare aplicada, para su remisión los infractores deberán abonar el equivalente al mínimo del tipo infraccionario de dos días. En ambos casos se deberá dar cumplimiento hasta la fecha indicada en el Artículo 4° del presente régimen con la respectiva obligación formal transgredida y con el pago o regularización de las obligaciones tributarias emergentes. \nSe considerará también cumplida la obligación formal de inscripción cuando la Dirección General de Rentas haya procedido a la inscripción de oficio que habilita el Artículo 106 del Código Tributario Provincial. \nLa sanción de clausura establecida por el Artículo 80 del Código Tributario Provincial, quedará remitida siempre que los infractores no se encuadren o no optaren por lo establecido en el quinto párrafo del citado artículo 80 e ingresen al contado por cada trabajador en relación de dependencia no registrado y declarado con las formalidades exigidas por las leyes respectivas el importe de pesos veinte mil ($ 20.000) hasta el número tres (3) y de pesos cuarenta mil ($ 40.000) a partir del trabajador número cuatro (4) inclusive, en ambos casos, por el número de meses que no se mantuvo la relación laboral del plazo mínimo establecido por el quinto párrafo del citado artículo del Código.\". \n8) En el Artículo 9°: \na) En el inciso 2) del apartado A.: \n1) Para los casos de multas que se puedan regularizar mediante pagos parciales, los mismos no podrán exceder de doce (12), salvo para la prevista en el Artículo 285 del Código Tributario Provincial, en cuyo caso, la facilidad de pago no podrá exceder de dieciocho (18). \n2) Sustituir el último párrafo, por los siguientes: \n\"La cantidad de pagos parciales establecidos en el primer párrafo y en el apartado B) del presente artículo quedarán reducidos a la mitad en los siguientes casos: \n- Cuando el solicitante registre, a la fecha de interposición de la respectiva solicitud, deuda de un plan de facilidades de pago caduco o no formalizado respecto al tributo y al carácter de contribuyente o responsable por el cual solicita acogimiento al presente régimen. \n- Cuando el solicitante registre, a la fecha de interposición de la respectiva solicitud, deuda en proceso de trámite judicial de cobro, cualquiera sea su etapa procesal, respecto al tributo y al carácter de contribuyente o responsable por el cual solicita acogimiento al presente régimen. \nEn caso de que se registren dos o más planes de facilidades de pago caducos y/o no formalizados en relación al tributo y al carácter de contribuyente o responsable por el cual solicita acogimiento, el pago de la deuda solo se admitirá al contado. \nSe entenderá que un plan de pago se encuentra no formalizado cuando no se haya ingresado el primer pago parcial en los términos del presente Decreto. \nA los fines de la limitación vinculada a los planes de facilidades de pago prevista en los párrafos anteriores, no se computarán los planes solicitados de contado por los tributos comprendidos en el inciso b) del Artículo 2 del presente Decreto.\". \nb) Las fechas a las cuales se refiere el último párrafo del punto 5) del apartado A., serán 1° de Octubre de 2026 y Julio de 2027, respectivamente. \nc) La fecha a la cual se refiere el punto 1. del apartado C.1, será el 30 de Septiembre de 2026, inclusive. \n9) En el Artículo 21: La fecha a la cual se refiere el primer párrafo, será el 30 de Septiembre de 2026, inclusive. \n10) Sustituir el Artículo 22, por el siguiente: \n\"ARTICULO 22.- Los honorarios profesionales de los representantes y patrocinantes de la Autoridad de Aplicación, devengados en juicios de ejecución fiscal en los cuales no se haya dictado sentencia, cuyas deudas se incluyan en el presente régimen de regularización, serán reducidos en un 50% (cincuenta por ciento). Quedan exceptuados de la reducción general prevista en el presente párrafo los honorarios correspondientes a juicios donde se reclamen las multas establecidas en el artículo 83 del Código Tributario Provincial. \nPara el caso de regularizarse las sanciones de multas previstas en el referido artículo 83 del Código Tributario Provincial, los citados honorarios profesionales se reducirán hasta el importe resultante de la multa por aplicación de los beneficios establecidos en el presente régimen. \nEn ambos casos, los honorarios profesionales de los representantes y patrocinantes de la Autoridad de Aplicación, podrán ser abonados en hasta doce (12) cuotas.\".- \n\nARTICULO 2º.- El presente Decreto será refrendado por el Señor Ministro de Economía y Producción.- \nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-"
+   }
+  },
+  {
+   "id": "planes-de-pago-colectivos",
+   "titulo": "Plan de pagos con más cuotas para las empresas de colectivos",
+   "tema": "Transporte",
+   "revisada": false,
+   "pregunta": "¿Estás de acuerdo con este decreto?",
+   "resumen": {
+    "texto": "Las empresas de colectivos urbanos e interurbanos pueden usar el plan de pagos de impuestos provinciales con el máximo de cuotas, aunque tengan deudas en juicio o planes anteriores caídos.",
+    "cita": "la actividad de transporte automotor urbano e interurbano de pasajeros desarrollada en la Provincia de Tucumán gozará de hasta el máximo de cuotas"
+   },
+   "puntos": [
+    {
+     "texto": "Para estas empresas entran las deudas vencidas hasta el 30 de noviembre de 2026.",
+     "cita": "serán las vencidas y exigibles al 30 de Noviembre de 2026, inclusive"
+    },
+    {
+     "texto": "No se les aplica la restricción de cuotas que rige para el resto.",
+     "cita": "sin que sea de aplicación la restricción prevista en dicho artículo"
+    },
+    {
+     "texto": "Pueden incluir deudas que están en juicio y planes de pago anteriores que se cayeron.",
+     "cita": "incluyéndose las deudas que se encontraren judicializadas, como también los planes de facilidades de pago caducos y/o no formalizados"
+    }
+   ],
+   "a_quien": {
+    "texto": "A las empresas de transporte automotor urbano e interurbano de pasajeros de la Provincia.",
+    "cita": "transporte automotor urbano e interurbano de pasajeros desarrollada en la Provincia de Tucumán"
+   },
+   "costo": {
+    "texto": "El documento no informa el monto de las deudas de estas empresas ni cuánto resigna la Provincia."
+   },
+   "fundamentos": {
+    "texto": "Según sus considerandos, se adecua porque se prorrogó el plan general y siguen las causas de un decreto de 2025 para el sector.",
+    "cita": "persistiendo las causales que motivaron el dictado del Decreto N° 1013/3 (MEyP)-2025"
+   },
+   "fechas": {
+    "texto": "Rige desde su publicación en el Boletín Oficial, el 4 de diciembre de 2026.",
+    "cita": "El presente Decreto entrará en vigencia a partir del día de su publicación en el Boletín Oficial."
+   },
+   "revision_experta": [
+    "¿Cuánto deben en impuestos provinciales las empresas de colectivos?",
+    "¿Por qué este sector tiene condiciones distintas al resto de los contribuyentes?",
+    "¿Cómo se relaciona con los subsidios que reciben las mismas empresas?"
+   ],
+   "preguntas": [
+    {
+     "texto": "¿A quiénes beneficia este decreto?",
+     "nivel": "Fácil",
+     "opciones": [
+      "A todos los comercios de Tucumán",
+      "A las empresas de colectivos",
+      "A los taxistas"
+     ],
+     "correcta": 1,
+     "cita": "transporte automotor urbano e interurbano de pasajeros"
+    },
+    {
+     "texto": "¿Hasta qué fecha de vencimiento entran las deudas de estas empresas?",
+     "nivel": "Media",
+     "opciones": [
+      "30 de septiembre de 2026",
+      "31 de diciembre de 2021",
+      "30 de noviembre de 2026"
+     ],
+     "correcta": 2,
+     "cita": "vencidas y exigibles al 30 de Noviembre de 2026"
+    },
+    {
+     "texto": "¿Pueden incluir deudas que ya están en juicio?",
+     "nivel": "Difícil",
+     "opciones": [
+      "Sí",
+      false,
+      "Solo si son menores a $10 millones"
+     ],
+     "correcta": 0,
+     "cita": "incluyéndose las deudas que se encontraren judicializadas"
+    }
+   ],
+   "fuente": {
+    "item": "boletin_tucuman--636461",
+    "titulo_oficial": "DECRETO N° 2975/3 (MEyP) del 27/11/2026",
+    "tipo": "Decreto",
+    "organismo": "MEyP",
+    "jurisdiccion": "Provincia de Tucumán",
+    "publicado": "2026-12-04",
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026",
+    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636461/2",
+    "sha256": "5d9bb0896d6604708374d018d67d9544d8b202ea54749f712ea7ee4e88fe23fb",
+    "texto": "DECRETO N° 2975/3 (MEyP) del 27/11/2026\nBoletin n°: 31.337 - Aviso n°: 276.344 - Fecha Boletín: 04/12/2026\nDECRETO N° 2.975/3 (MEyP), del 27/11/2026.\nVISTO el Decreto N° 2.974/3 (MEyP)-2026, y\nCONSIDERANDO:\nQue mediante el Decreto citado en el Visto, se prorrogó hasta el 30 de Diciembre de 2026, el Régimen de Regularización de Deudas Fiscales establecido por el Decreto N° 1243/3 (ME)-2021;\nQue por su parte, el Decreto N° 1013/3 (MEyP)-2025 estableció que, para la actividad de transporte automotor urbano e interurbano de pasajeros desarrollada en la Provincia de Tucumán, resulta de aplicación el mentado Régimen de Regularización, con determinadas particularidades;\nQue en virtud de la prórroga dispuesta, y persistiendo las causales que motivaron el dictado del Decreto N° 1013/3 (MEyP)-2025, corresponde adecuar lo establecido en los incisos a) y b) de su artículo 1°;\nPor ello, y de conformidad con la facultad establecida por el artículo 44 del Código Tributario Provincial,\n\nEL GOBERNADOR DE LA PROVINCIA \nDECRETA:\n\nARTICULO 1°.- Sustituir los incisos a) y b) del artículo 1° del Decreto N° 1013/3 (MEyP)-2025, por los siguientes:\n\"a) Las deudas a las cuales se refiere el primer párrafo de su artículo 1° serán las vencidas y exigibles al 30 de Noviembre de 2026, inclusive.\nb) La fecha a la cual se refiere el primer párrafo de su articulo 3º será el 1° de Diciembre de 2026.\".\nARTICULO 2º.- Déjase establecido que la actividad de transporte automotor urbano e interurbano de pasajeros desarrollada en la Provincia de Tucumán gozará de hasta el máximo de cuotas indicadas en el Art. 9° Apartado A Inc. 2 a) del Decreto N° 1243/3 (ME)-2021 para los pagos parciales, sin que sea de aplicación la restricción prevista en dicho artículo, incluyéndose las deudas que se encontraren judicializadas, como también los planes de facilidades de pago caducos y/o no formalizados.\nARTICULO 3°.- El presente Decreto entrará en vigencia a partir del día de su publicación en el Boletín Oficial.\nARTICULO 4°.- El presente Decreto será refrendado por el Señor Ministro de Economía y Producción. \nARTICULO 5°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-"
+   }
+  },
+  {
+   "id": "subsidio-transporte",
+   "titulo": "Se pasan $8.300 millones del presupuesto al subsidio de colectivos",
+   "tema": "Transporte y presupuesto",
+   "revisada": false,
+   "pregunta": "¿Estás de acuerdo con este decreto?",
+   "resumen": {
+    "texto": "El Gobernador mueve $8.300 millones dentro del Presupuesto 2026. Los saca de una partida de transferencias a instituciones sin fines de lucro y los pone en el subsidio al transporte, para empresas privadas.",
+    "cita": "la suma de PESOS OCHO MIL TRESCIENTOS MILLONES ($ 8.300.000.000.-), del Presupuesto General 2026"
+   },
+   "puntos": [
+    {
+     "texto": "De dónde sale la plata: partida 517, \"Transferencias a otras instituciones culturales y sociales sin fines de lucro\", dentro de Obligaciones a cargo del Tesoro.",
+     "cita": "Partida Subparcial 517 - Transferencias a otras inst. culturales y sociales sin fines de lucro"
+    },
+    {
+     "texto": "Adónde va: \"Subsidio al Transporte\", partida 519, \"Transferencias a empresas privadas\", de la Secretaría de Estado de Transporte y Seguridad Vial.",
+     "cita": "Actividad/Obra 02 - Subsidio al Transporte"
+    },
+    {
+     "texto": "Este monto queda exceptuado de las reglas generales de administración del presupuesto 2026.",
+     "cita": "exceptúase la suma de PESOS OCHO MIL TRESCIENTOS MILLONES ($ 8.300.000.000.-) del alcance de lo dispuesto tanto en el Artículo 1° como en el Artículo 21° del Decreto N° 1/3(SH)-2026"
+    }
+   ],
+   "a_quien": {
+    "texto": "A las empresas de transporte público de pasajeros que reciben el subsidio, y a quienes usan el servicio.",
+    "cita": "subsidios con los que el Estado Provincial asiste al sector del transporte público automotor de pasajeros a fin de garantizar la continuidad del servicio"
+   },
+   "costo": {
+    "texto": "$8.300 millones del Presupuesto 2026. No es gasto nuevo, es un cambio de partida. El documento no informa qué se deja de financiar en la partida de origen.",
+    "cita": "PESOS OCHO MIL TRESCIENTOS MILLONES ($ 8.300.000.000.-)"
+   },
+   "fundamentos": {
+    "texto": "Según el documento, lo pidió la Secretaría de Estado de Transporte y Seguridad Vial para garantizar la continuidad del servicio.",
+    "cita": "la Secretaría de Estado de Transporte y Seguridad Vial solicita incremento de crédito presupuestario"
+   },
+   "fechas": {
+    "texto": "Decreto del 18 de noviembre de 2026, publicado el 4 de diciembre de 2026.",
+    "cita": "DECRETO N° 2.898/3 (SH), del 18/11/2026."
+   },
+   "revision_experta": [
+    "¿Qué programas o instituciones iba a financiar la partida 517 y qué pasa con ellos?",
+    "¿Cuánto recibe en total el transporte en subsidios provinciales en 2026?",
+    "¿Con qué criterio se reparte el subsidio entre las empresas?"
+   ],
+   "preguntas": [
+    {
+     "texto": "¿Cuánta plata se mueve?",
+     "nivel": "Fácil",
+     "opciones": [
+      "$830 millones",
+      "$8.300 millones",
+      "$83.000 millones"
+     ],
+     "correcta": 1,
+     "cita": "PESOS OCHO MIL TRESCIENTOS MILLONES ($ 8.300.000.000.-)"
+    },
+    {
+     "texto": "¿Adónde va la plata?",
+     "nivel": "Media",
+     "opciones": [
+      "Al subsidio al transporte",
+      "A obras viales",
+      "A hospitales"
+     ],
+     "correcta": 0,
+     "cita": "Actividad/Obra 02 - Subsidio al Transporte"
+    },
+    {
+     "texto": "¿De qué partida sale?",
+     "nivel": "Difícil",
+     "opciones": [
+      "De sueldos de la administración pública",
+      "De la deuda provincial",
+      "De transferencias a instituciones culturales y sociales sin fines de lucro"
+     ],
+     "correcta": 2,
+     "cita": "Transferencias a otras inst. culturales y sociales sin fines de lucro"
+    }
+   ],
+   "fuente": {
+    "item": "boletin_tucuman--636408",
+    "titulo_oficial": "DECRETO N° 2898/3 (SH) del 18/11/2026",
+    "tipo": "Decreto",
+    "organismo": "SH",
+    "jurisdiccion": "Provincia de Tucumán",
+    "publicado": "2026-12-04",
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026",
+    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636408/2",
+    "sha256": "7b2a19519777956e2af6c4e03d646e0680c965a32c4207b98d35c177b0b32543",
+    "texto": "DECRETO N° 2898/3 (SH) del 18/11/2026\nBoletin n°: 31.337 - Aviso n°: 276.318 - Fecha Boletín: 04/12/2026\nDECRETO N° 2.898/3 (SH), del 18/11/2026.- \nEXPEDIENTE N° 184/861-S-2026.- \nVISTO las presentes actuaciones mediante las cuales la Secretaría de Estado de Transporte y Seguridad Vial solicita incremento de crédito presupuestario de la Partida Principal 500 - Transferencias -, para ser aplicado a los subsidios con los que el Estado Provincial asiste al sector del transporte público automotor de pasajeros a fin de garantizar la continuidad del servicio, y \nCONSIDERANDO: \nQue teniendo en cuenta las disposiciones del Artículo 10 del Decreto N° 2751/3(S.H.)-2026, corresponde dictar la pertinente medida administrativa tendiente a realizar una adecuación presupuestaria para dotar de crédito a la Partida Subparcial 519. \nQue, asimismo, se debe exceptuar la presente medida de la disposiciones establecidas en el Artículo 1° del Decreto N° 1/3 (S.H.)-2026, por el que se establecen normas y excepciones relativas a la administración de los créditos presupuestarios, así como de las previsiones contenidas en el Artículo 21° del citado instrumento legal y sus normas complementarias y concordantes, en lo atinente al procedimiento aplicable a la administración de las cuotas financieras de gastos de los Servicios Administrativos Financieros (SAF). \nPor ello, atento a lo informado por la Dirección General de Presupuesto a foja 2, Contaduría General de la Provincia a foja 3, la Dirección d Asuntos Jurídicos de la Secretaría de Estado de Hacienda a foja 4, y al Dictamen Fiscal N° 2061 del 16 de noviembre de 2026, adjunto a fs. 617, de estos actuados, \n\nEL GOBERNADOR DE LA PROVINCIA DECRETA \n\nARTICULO 1°.- EXTRAÉSE de la Jurisdicción 50 - SAF OBLIGACIONES A CARGO DEL TESORO, Programa 93 - Erogaciones Varias, Finalidad/Función 199 -  Subprograma 00, Proyecto 00, Actividad/Obra 03 - Créditos Adicionales Financiamiento 10 - Recursos Tesoro General de la Provincia, Partida Subparcial 517 - Transferencias a otras inst. culturales y sociales sin fines de lucro, la suma de PESOS OCHO MIL TRESCIENTOS MILLONES ($ 8.300.000.000.-), del Presupuesto General 2026. \nARTICULO 2°.- INCREMÉNTASE en la Jurisdicción 17 - SAF MOITP - D. ADM. Y DES. S. E. DE TRANSPORTE Y SEG. VIAL, Programa 11 - U.O. N° 255 - Secretaría de Estado de Transporte y Seguridad Vial, Finalidad/Función 439, Subprograma 00 - Proyecto 00, Actividad/Obra 02 - Subsidio al Transporte, Financiamiento 10 - Recursos Tesoro General de la Provincia, la Partida Subparcial 519 - Transferencias a empresas privadas, por la suma de PESOS OCHO MIL TRESCIENTOS MILLONES ($ 8.300.000.000.-), Presupuesto General 2026. \nAsimismo, exceptúase la suma de PESOS OCHO MIL TRESCIENTOS MILLONES ($ 8.300.000.000.-) del alcance de lo dispuesto tanto en el Artículo 1° como en el Artículo 21° del Decreto N° 1/3(SH)-2026, incluida sus normas complementarias y concordantes. \nARTICULO 3°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción y firmado por el señor Secretario de Estado de Hacienda. \nARTICULO 4°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-"
+   }
+  }
+ ]
+}
