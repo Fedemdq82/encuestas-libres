@@ -56,10 +56,33 @@ def probar(s, nombre: str, url: str) -> None:
         print(f"      comienzo de la respuesta: {cuerpo[:400]}")
 
 
+def avisos_generales_tucuman(s) -> None:
+    """Qué trae hoy la sección de avisos generales del Boletín de Tucumán y
+    cuáles reconoce el conector como municipales o comunales."""
+    from .conectores import boletin_tucuman as bt
+    url = f"{bt.BASE}/api/frontend/GetAvisosFromTodayBoletin/{bt.CLASE_GENERALES}"
+    print(url)
+    try:
+        datos = s.get(url, timeout=40).json()
+    except Exception as e:  # noqa: BLE001
+        print(f"  Tucumán avisos generales EXCEPCIÓN {type(e).__name__}: {e}")
+        return
+    print(f"  edición: {(datos.get('boletinDelDia') or {}).get('titulo')}")
+    for grupo in datos.get("tiposAviso") or []:
+        lista = grupo.get("avisos") or []
+        print(f"  rubro {grupo.get('tipoAviso')!r}: {len(lista)} avisos")
+        for a in lista[:8]:
+            sumario = re.sub(r"\s+", " ", a.get("sumario") or "")[:90]
+            local = bt.emisor_local(a.get("titulo", ""), a.get("sumario", ""))
+            marca = f" -> {local['nivel']}/{local['municipio']}" if local else ""
+            print(f"      {(a.get('titulo') or '')[:70]!r} | {sumario!r}{marca}")
+
+
 def main() -> int:
     s = http.sesion()
     s.mount("https://", http.HTTPAdapter())  # sin reintentos: queremos ver la primera respuesta
     for nombre, url in objetivos(date.today()):
         print(url)
         probar(s, nombre, url)
+    avisos_generales_tucuman(s)
     return 0
