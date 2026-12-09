@@ -14,7 +14,8 @@ from datetime import date
 
 # Niveles de gobierno. El voto de un asunto provincial o municipal queda
 # habilitado solo para quien tenga domicilio en esa jurisdicción según el DNI.
-NIVELES = ("nacional", "provincial", "municipal")
+# "comunal" son las comunas rurales (en Tucumán, el gobierno local más chico).
+NIVELES = ("nacional", "provincial", "municipal", "comunal")
 
 # Tipos de asunto del documento de diseño (paso 1).
 TIPOS = (
