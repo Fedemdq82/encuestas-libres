@@ -8,7 +8,7 @@ Hoja de ruta (etapas, hitos y responsables): [docs/ROADMAP.md](docs/ROADMAP.md).
 ## Estado
 
 - **Paso 2, ingesta de fuentes oficiales:** en este repositorio. Descarga a diario normas y proyectos, los clasifica y genera borradores de ficha con cita textual al documento oficial. Ver [docs/INGESTA.md](docs/INGESTA.md).
-- Paso 3, prototipo web: pendiente.
+- **Paso 3, app del piloto de San Miguel de Tucumán:** fichas de normas reales con citas del Boletín Oficial, cuestionario, encuesta no validada y resultados. Ver [docs/PILOTO.md](docs/PILOTO.md).
 - Paso 4, identidad real y transparencia: pendiente.
 
 ## Probarlo en tu computadora
