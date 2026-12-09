@@ -1,10 +1,9 @@
 # Sitios a relevar con `python -m ingesta relevar` desde GitHub Actions
 # (workflow "Relevar sitios"). Una URL por línea; las líneas que empiezan con
 # "--contexto" buscan ese texto en los scripts de las páginas.
-# (corrida 4)
---contexto Rge={auth
-https://www.legislaturadetucuman.gob.ar/consultaexpedientes/
-https://legislaturadetucuman.gob.ar/carganoticiasback/module_noticias/sesiones?limit=1&page=1&order=desc
-https://hcdtucuman.com.ar/wp-json/wp/v2/media?mime_type=application/pdf&per_page=8&_fields=id,date,title,source_url,post,media_type
-https://hcdtucuman.com.ar/wp-json/wp/v2/categories?per_page=50&_fields=id,name,slug,count
+--contexto oletin
 https://www.smt.gob.ar/
+https://ciudaddigital.smt.gob.ar/
+https://legislaturadetucuman.gob.ar/expedientedigital-back/expedientes/expediente-legislativo?page=1&limit=2
+https://legislaturadetucuman.gob.ar/pdfs/sesiones/nominas/N%C3%B3mina%2025-11-26%20%20(1)-1795718802489.pdf
+https://legislaturadetucuman.gob.ar/carganoticiasback/pdfs/sesiones/nominas/N%C3%B3mina%2025-11-26%20%20(1)-1795718802489.pdf
