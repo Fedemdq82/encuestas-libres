@@ -1,0 +1,26 @@
+{
+  "fecha": "2026-12-08",
+  "inicio": "2026-12-09T00:25:37+00:00",
+  "fuentes": {
+    "boletin_oficial": {
+      "desde": "2026-12-05",
+      "hasta": "2026-12-08",
+      "nuevos": 0,
+      "vistos": 0
+    },
+    "hcdn": {
+      "desde": "2026-12-05",
+      "hasta": "2026-12-08",
+      "nuevos": 0,
+      "vistos": 0,
+      "omitida": "https://datos.hcdn.gob.ar/api/3/action/package_show?id=proyectos-parlamentarios solo acepta conexiones desde Argentina. Correr la ingesta desde una máquina en Argentina."
+    },
+    "senado": {
+      "desde": "2026-12-05",
+      "hasta": "2026-12-08",
+      "nuevos": 0,
+      "vistos": 0
+    }
+  },
+  "fin": "2026-12-09T00:25:57+00:00"
+}
