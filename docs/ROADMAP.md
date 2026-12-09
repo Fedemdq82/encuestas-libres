@@ -31,21 +31,19 @@ hito. Las fechas son estimadas: hoy somos dos personas y no hay plazo fijo.
 |---|---|---|---|---|---|
 | E0 | Arranque y orden del equipo | FED | 9 dic | 15 dic | — |
 | E1 | Catálogo de requisitos legales | FED (IA arma la base) | 12 dic | 23 dic | E0 |
-| E2 | Piloto chico en San Miguel de Tucumán | IA (FED elige normas) | 16 dic | fines de enero | E1 |
-| E3 | Validación del boceto con 10 a 20 personas | COMP + FED | enero | febrero | E2 (puede solaparse) |
+| E2 | Piloto en San Miguel de Tucumán = primera versión de la app real (fichas y encuestas simples) | IA (FED elige normas) | 16 dic | febrero | E1 |
+| E3 | Validación de la app del piloto con 10 a 20 personas | COMP + FED | enero | febrero | E2 (se solapa) |
 | E4 | Asociación civil | FED | diciembre | 2 a 6 meses | Corre en paralelo, no frena nada |
-| E5a | App real: fichas y encuestas simples | IA | febrero | marzo | E2 y E3 |
-| E5b | App real: voto validado con DNI | IA + FED | cuando cierre E4 | — | E4, PR 17, inscripción ante la AAIP |
+| E5 | Voto validado con DNI sobre la misma app | IA + FED | cuando cierre E4 | — | E4, PR 17, inscripción ante la AAIP |
 
 ```
           dic        ene        feb        mar        abr ...
 E0  ███
 E1    ██████
-E2       ████████████
-E3              ██████████
+E2       ████████████████████
+E3              ██████████████
 E4  ████████████████████████████████████  (paralelo, 2 a 6 meses)
-E5a                       ██████████
-E5b                                  ░░░░░░ (arranca al cerrar E4)
+E5                                   ░░░░░░ (arranca al cerrar E4)
 ```
 
 ## Hitos
@@ -54,11 +52,11 @@ E5b                                  ░░░░░░ (arranca al cerrar E4)
 |---|---|---|
 | H1 | Compañero con acceso al repo y PR 17 revisado | 15 dic |
 | H2 | Catálogo de requisitos legales aprobado por FED | 23 dic |
-| H3 | Circuito completo del piloto con normas reales de Tucumán | fines de enero |
+| H3 | App del piloto andando con las primeras normas reales de Tucumán | fines de enero |
 | H4 | Informe de la validación con 10 a 20 personas | febrero |
-| H5 | Asociación civil inscripta | entre febrero y junio |
-| H6 | App publicada con fichas y encuestas simples | marzo |
-| H7 | Primer voto validado con DNI | después de H5 |
+| H5 | App del piloto publicada para todo el público de Tucumán | fines de febrero |
+| H6 | Asociación civil inscripta | entre febrero y junio |
+| H7 | Primer voto validado con DNI | después de H6 |
 
 ---
 
@@ -69,7 +67,7 @@ E5b                                  ░░░░░░ (arranca al cerrar E4)
 - [x] Mergear PR 19 (debate, "cómo pagarlo" y pantalla 9 de presupuestos). **IA/FED**
 - [ ] Sumar al compañero como colaborador del repo: en GitHub, *Settings → Collaborators → Add people*, con su usuario. **FED**
 - [ ] Revisar y mergear PR 17 (bases de identidad, registro de votos y datos personales). **FED**
-- [ ] Mergear este PR con la hoja de ruta. **FED**
+- [x] Mergear la hoja de ruta (PR 21). **FED**
 - [ ] Pasarle al compañero el enlace del boceto y esta hoja de ruta. **FED**
 
 **Terminado cuando:** el compañero puede abrir el repo y el boceto, y PR 17 está decidido.
@@ -89,43 +87,61 @@ votación) no se pueden armar bien.
 
 **Terminado cuando:** FED aprueba el catálogo y queda en el repo.
 
-## E2. Piloto chico: San Miguel de Tucumán
+## E2. Piloto en San Miguel de Tucumán: primera versión de la app real
 
-**Objetivo:** recorrer el circuito completo con pocas normas reales, de punta
-a punta, antes de crecer.
+**Objetivo:** el piloto no es una prueba sobre el boceto, es la app real en su
+versión más simple. Pocas normas reales de Tucumán, recorridas de punta a
+punta, en una app web que la gente usa desde el celular y que guarda las
+respuestas. Lo que se construye acá es la base que después recibe el voto con
+DNI (E5); no se tira nada.
 
 Circuito: fuente oficial → descarga → clasificación → ficha con citas →
-auditoría → revisión humana → publicación en el boceto → encuesta de
+auditoría → revisión humana → publicación en la app → cuestionario de
 conocimiento → opinión → resultados.
+
+Qué entra y qué no:
+
+- **Entra:** fichas revisadas, cuestionario de conocimiento, encuesta de
+  opinión, resultados agregados, página de transparencia (fuentes, código,
+  costos).
+- **No entra todavía:** validación de identidad. Las encuestas se muestran
+  claramente como "no validadas" y cada respuesta lleva solo un control
+  básico contra duplicados, sin guardar datos personales.
+
+Tareas:
 
 - [ ] Elegir de 5 a 10 normas reales: algunas del Boletín Oficial de Tucumán, de la Legislatura y del Concejo Deliberante, y 1 o 2 nacionales. **FED**
 - [ ] Generar las fichas con la ingesta actual y corregir lo que falle. **IA**
 - [ ] Revisión humana de cada ficha: que las citas existan y que no haya lenguaje valorativo. **FED**
-- [ ] Cargar las fichas aprobadas en el boceto, con su cuestionario. **IA**
-- [ ] Probar el circuito entero en el celular. **COMP**
+- [ ] Pasar el boceto a una app web real, que se vea bien en el celular y guarde las respuestas. **IA**
+- [ ] Cargar las fichas aprobadas con su cuestionario y su encuesta. **IA**
+- [ ] Página de transparencia: fuentes, código abierto y costos. **IA**
+- [ ] Probar el circuito entero en celulares de distintas gamas. **COMP**
 - [ ] Anotar tiempos y costo por ficha (tiempo de revisión, costo de IA). **IA**
+- [ ] Abrir la app primero al grupo de validación (E3) y después a todo Tucumán. **FED**
 
-**Terminado cuando:** las normas elegidas pasan por todo el circuito sin pasos a mano que no estén documentados.
+**Terminado cuando:** la app está publicada, las normas elegidas pasan por todo el circuito sin pasos a mano que no estén documentados y las respuestas quedan guardadas.
 
-## E3. Validación del boceto con 10 a 20 personas
+## E3. Validación de la app del piloto con 10 a 20 personas
 
-**Objetivo:** confirmar que un vecino común entiende las fichas, se anima a
-responder el cuestionario y confía en el resultado.
+**Objetivo:** antes de abrirla a todo Tucumán, confirmar que un vecino común
+entiende las fichas, se anima a responder el cuestionario y confía en el
+resultado. Se hace con la app del piloto, no con el boceto.
 
 - [ ] Armar una guía corta de prueba: 3 tareas para hacer y 5 preguntas al final. **IA**
 - [ ] Conseguir de 10 a 20 personas variadas (edad, nivel de estudio, postura política). **FED + COMP**
 - [ ] Hacer las pruebas, mirando sin ayudar y anotando dónde se traban. **COMP**
 - [ ] Juntar los resultados en un informe corto con los cambios a hacer. **IA**
-- [ ] Decidir qué cambios entran en la app real. **FED**
+- [ ] Decidir qué cambios entran antes de abrir la app a todo el público. **FED**
 
-**Terminado cuando:** hay informe y lista de cambios aprobada.
+**Terminado cuando:** hay informe, los cambios aprobados están en la app y se puede abrir al público.
 
 ## E4. Asociación civil (en paralelo)
 
 **Objetivo:** tener una persona jurídica que pueda contratar la validación de
 identidad, inscribir las bases de datos ante la AAIP y pagar los costos de IA.
 Trámite ante la Dirección de Personas Jurídicas de Tucumán, de 2 a 6 meses.
-No frena las etapas E1, E2, E3 ni E5a.
+No frena las etapas E1, E2 ni E3.
 
 - [ ] Definir el objeto social, neutral y apartidario (informar sobre la actividad pública y facilitar la participación ciudadana). **FED + IA**
 - [ ] Conseguir los miembros de la comisión directiva y el órgano de fiscalización que exige la ley. **FED**
@@ -135,23 +151,10 @@ No frena las etapas E1, E2, E3 ni E5a.
 
 **Terminado cuando:** la asociación está inscripta y tiene CUIT.
 
-## E5. App real
+## E5. Voto validado con DNI
 
-### E5a. Fichas y encuestas simples
-
-Sin identidad validada. Sirve para crecer, medir interés y pulir las fichas.
-
-- [ ] Pasar el boceto a una app web real, que se vea bien en el celular. **IA**
-- [ ] Publicar las fichas revisadas del piloto. **IA**
-- [ ] Encuesta simple por asunto, con cuestionario de conocimiento, marcada claramente como "no validada". **IA**
-- [ ] Página de transparencia: fuentes, código abierto y costos. **IA**
-- [ ] Prueba final en celulares de distintas gamas. **COMP**
-
-**Terminado cuando:** la app está publicada y las encuestas funcionan.
-
-### E5b. Voto validado con DNI
-
-Arranca recién con la asociación inscripta y con PR 17 aprobado.
+Se suma sobre la misma app del piloto. Arranca recién con la asociación
+inscripta y con PR 17 aprobado.
 
 - [ ] Elegir y contratar el proveedor de validación (DNI + prueba de vida contra RENAPER). **FED**
 - [ ] Inscribir la base ante la AAIP. **FED**
@@ -167,7 +170,7 @@ Arranca recién con la asociación inscripta y con PR 17 aprobado.
 
 ### Federico
 - [ ] Sumar al compañero como colaborador del repo.
-- [ ] Revisar y mergear PR 17 y este PR.
+- [ ] Revisar y mergear PR 17.
 - [ ] Sábado 12: sesión del catálogo de requisitos legales.
 - [ ] Completar el catálogo con la Constitución de Tucumán, la Carta Orgánica de San Miguel de Tucumán y los reglamentos de la Legislatura y el Concejo.
 - [ ] Elegir las 5 a 10 normas del piloto.
@@ -183,7 +186,8 @@ Arranca recién con la asociación inscripta y con PR 17 aprobado.
 - [ ] Armar la planilla base del catálogo legal antes del sábado 12.
 - [ ] Pasar el catálogo aprobado al repo.
 - [ ] Generar las fichas del piloto apenas estén elegidas las normas.
-- [ ] Corregir el boceto con lo que encuentre el compañero.
+- [ ] Corregir el boceto con lo que encuentre el compañero; esos cambios pasan directo a la app del piloto.
+- [ ] Proponer cómo se arma la app del piloto (tecnología, hosting gratuito, cómo guarda respuestas sin datos personales).
 - [ ] Borrador de objeto social y guía de prueba para la validación.
 
 ## Cómo se actualiza este plan
