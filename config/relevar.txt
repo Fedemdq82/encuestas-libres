@@ -1,6 +1,7 @@
 # Sitios a relevar con `python -m ingesta relevar` desde GitHub Actions
 # (workflow "Relevar sitios"). Una URL por línea; las líneas que empiezan con
 # "--contexto" buscan ese texto en los scripts de las páginas.
+# (corrida 4)
 --contexto Rge={auth
 https://www.legislaturadetucuman.gob.ar/consultaexpedientes/
 https://legislaturadetucuman.gob.ar/carganoticiasback/module_noticias/sesiones?limit=1&page=1&order=desc

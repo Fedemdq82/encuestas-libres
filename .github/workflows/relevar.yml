@@ -29,6 +29,7 @@ jobs:
           AIA=$(echo | openssl s_client -connect www.smt.gob.ar:443 -servername www.smt.gob.ar 2>/dev/null \
             | openssl x509 -noout -ext authorityInfoAccess | grep -o 'CA Issuers - URI:[^ ]*' | sed 's/CA Issuers - URI://')
           echo "AIA: $AIA"
+          mkdir -p config/certificados
           curl -sS "$AIA" -o /tmp/inter.crt
           openssl x509 -inform DER -in /tmp/inter.crt -out config/certificados/sectigo-dv-r36.pem
           openssl x509 -in config/certificados/sectigo-dv-r36.pem -noout -subject -issuer -enddate -fingerprint -sha256
