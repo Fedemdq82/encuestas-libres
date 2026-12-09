@@ -28,6 +28,21 @@ a{color:#1F4E8C}a:hover{color:#163A69}
 <button onClick="{{o.pick}}" aria-pressed="{{o.pressed}}" style="{{o.style}}">{{o.label}}</button>
 </sc-for>
 </div>
+<sc-if value="{{apoya}}" hint-placeholder-val="{{ false }}">
+<section role="group" aria-label="Financiamiento" style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 19px; line-height: 1.3">¿De dónde sacarías la plata?</h2>
+<p style="margin: 0; font-size: 14px; color: #3A4048; line-height: 1.45">Son $18.000 millones por año. Tu respuesta acompaña tu voto y se muestra en los resultados.</p>
+<sc-for list="{{fins}}" as="x" hint-placeholder-count="4">
+<button onClick="{{x.pick}}" aria-pressed="{{x.on}}" style="{{x.style}}">{{x.label}}</button>
+</sc-for>
+<sc-if value="{{recorte}}" hint-placeholder-val="{{ false }}">
+<div style="font-size: 15px; font-weight: 700">¿Qué partida recortarías?</div>
+<sc-for list="{{partidas}}" as="p" hint-placeholder-count="4"><button onClick="{{p.pick}}" aria-pressed="{{p.on}}" style="{{p.style}}">{{p.t}}</button></sc-for>
+<div style="font-size: 13px; color: #555B63">Partidas del Presupuesto 2026 de Tucumán con su monto asignado [datos de ejemplo].</div>
+</sc-if>
+<div style="font-size: 14px; color: #3A4048; line-height: 1.45">{{finNota}}</div>
+</section>
+</sc-if>
 <button onClick="{{votar}}" aria-disabled="{{noSel}}" aria-label="{{votarLabel}}" style="{{btnStyle}}">Votar</button>
 <div style="font-size: 14px; color: #555B63; line-height: 1.5">Tu voto es secreto: nadie puede saber qué votaste, ni nosotros. Validamos tu identidad para darte un token, que es lo único que acompaña tu voto. Las opciones aparecen en orden al azar.</div>
 </sc-if>
@@ -38,6 +53,7 @@ a{color:#1F4E8C}a:hover{color:#163A69}
 <h1 style="margin: 0; font-size: 26px; text-align: center">Tu voto quedó registrado</h1>
 <div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px; font-size: 16px">
 <div style="display: flex; justify-content: space-between"><span style="color: #555B63">Votaste</span><strong>{{elegido}}</strong></div>
+<sc-if value="{{apoya}}" hint-placeholder-val="{{ false }}"><div style="display: flex; justify-content: space-between; gap: 12px"><span style="color: #555B63">Financiamiento</span><strong style="text-align: right">{{finElegido}}</strong></div></sc-if>
 <div style="display: flex; justify-content: space-between"><span style="color: #555B63">Tu índice</span><strong>72 · banda alta</strong></div>
 <div style="display: flex; justify-content: space-between"><span style="color: #555B63">Tu token anónimo</span><strong>EL-7Q4M-9K2X</strong></div>
 </div>
@@ -49,23 +65,31 @@ a{color:#1F4E8C}a:hover{color:#163A69}
 </main>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1100}}'>
 class Component extends DCLogic {
-  constructor(p){ super(p); this.state = { sel: null, sent: false }; }
+  constructor(p){ super(p); this.state = { sel: null, sent: false, fin: null, partida: 'adm' }; }
   renderVals() {
     const L = ['Sí, que la aprueben', 'Apoyo, pero exijo que aclare de dónde sale la plata', 'No, que la rechacen', 'No tengo una posición'];
-    const { sel, sent } = this.state;
-    const opts = L.map((label, k) => ({
-      label, pressed: sel === k,
-      pick: () => this.setState({ sel: k }),
-      style: 'min-height: 64px; padding: 14px 18px; border-radius: 14px; font: inherit; font-size: 18px; text-align: left; cursor: pointer; ' + (sel === k ? 'background: #E3EDF8; border: 3px solid #1F4E8C; font-weight: 700; color: #1B1F24' : 'background: #FFFFFF; border: 2px solid #C9C6BC; color: #1B1F24')
-    }));
+    const FIN = ['Recortar otra partida', 'Subir un impuesto o una tasa', 'Tomar deuda', 'No sé'];
+    const P = [{ v: 'adm', t: 'Administración general · $95.000 M' }, { v: 'vial', t: 'Obras viales · $61.000 M' }, { v: 'cult', t: 'Cultura y turismo · $22.000 M' }, { v: 'otra', t: 'Otra partida (buscar)' }];
+    const { sel, sent, fin, partida } = this.state;
+    const apoya = sel === 0 || sel === 1;
+    const listo = sel !== null && (!apoya || fin !== null);
+    const sty = (on) => 'min-height: 56px; padding: 12px 16px; border-radius: 12px; font: inherit; font-size: 17px; text-align: left; cursor: pointer; ' + (on ? 'background: #E3EDF8; border: 3px solid #1F4E8C; font-weight: 700; color: #1B1F24' : 'background: #FFFFFF; border: 2px solid #C9C6BC; color: #1B1F24');
+    const opts = L.map((label, k) => ({ label, pressed: sel === k, pick: () => this.setState({ sel: k }), style: sty(sel === k).replace('font-size: 17px', 'font-size: 18px') }));
+    const fins = FIN.map((label, k) => ({ label, on: fin === k, pick: () => this.setState({ fin: k }), style: sty(fin === k) }));
+    const pTxt = (P.find(x => x.v === partida) || P[0]).t.split(' · ')[0];
     return {
-      open: !sent, sent, opts, noSel: sel === null,
-      votarLabel: sel === null ? 'Votar. Primero elegí una opción' : 'Votar: ' + L[sel],
+      open: !sent, sent, opts, apoya, fins,
+      partidas: P.map(x => ({ t: x.t, on: partida === x.v, pick: () => this.setState({ partida: x.v }), style: sty(partida === x.v).replace('min-height: 56px', 'min-height: 48px').replace('font-size: 17px', 'font-size: 15px') })),
+      recorte: fin === 0,
+      finNota: fin === 3 ? 'Tu apoyo se cuenta en los resultados como "apoyo sin financiamiento indicado". No se suma a la petición formal.' : (fin === null ? 'Elegí una opción para poder votar.' : 'Tu apoyo se cuenta con esta forma de pagarlo y se suma a la petición formal.'),
+      finElegido: fin === null ? '' : (fin === 0 ? 'Recortar: ' + pTxt : FIN[fin]),
+      noSel: !listo,
+      votarLabel: !listo ? 'Votar. Primero completá tu elección' : 'Votar: ' + L[sel],
       elegido: sel === null ? '' : L[sel],
-      votar: () => { if (sel !== null) this.setState({ sent: true }); },
-      btnStyle: 'min-height: 60px; border-radius: 14px; border: 0; font: inherit; font-size: 20px; font-weight: 700; cursor: pointer; ' + (sel === null ? 'background: #D6D3CA; color: #555B63' : 'background: #1F4E8C; color: #FFFFFF')
+      votar: () => { if (listo) this.setState({ sent: true }); },
+      btnStyle: 'min-height: 60px; border-radius: 14px; border: 0; font: inherit; font-size: 20px; font-weight: 700; cursor: pointer; ' + (!listo ? 'background: #D6D3CA; color: #555B63' : 'background: #1F4E8C; color: #FFFFFF')
     };
   }
 }
