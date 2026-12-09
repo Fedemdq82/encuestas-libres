@@ -134,8 +134,11 @@ reglamento, que se dan sin debate en el recinto y corresponden casi siempre
 a declaraciones y resoluciones. Van al separador ceremonial o de baja
 importancia.
 
-Las votaciones nominales de Diputados se están descargando aparte. Con ellas
-se arma la etapa posterior a la votación: quién votó qué.
+Para la etapa posterior a la votación (quién votó qué), el dataset abierto de
+votaciones nominales de Diputados llega solo hasta el período 137 (2019). Las
+votaciones recientes se publican en el sitio de votaciones de la Cámara y
+en las actas del Senado. Leerlas necesita un conector propio, que queda como
+próximo paso junto con las plataformas electorales de cada partido.
 
 ## Qué cambia en el código
 
