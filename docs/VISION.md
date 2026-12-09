@@ -1,45 +1,118 @@
-# Visión, misión y principios
+# Misión, visión y principios
+
+Este documento reúne lo que define al proyecto. Las decisiones técnicas
+(ingesta, clasificación, prototipo) se toman a partir de acá. Si una decisión
+choca con un principio, gana el principio o se discute y se cambia este
+documento.
 
 ## Misión
 
-Que cualquier ciudadano argentino pueda informarse con fuentes oficiales sobre lo que se decide en su nombre, demostrar cuánto sabe del tema y hacer llegar su opinión a la política a tiempo, con identidad validada y un voto que se puede auditar.
+Acercar al pueblo toda la discusión política, para democratizar las
+decisiones. Cada norma y cada proyecto, de cualquier nivel de gobierno
+(nacional, provincial, municipal o comunal), se presenta de forma clara,
+imparcial y verificable contra la fuente oficial. Cada ciudadano puede
+informarse, demostrar cuánto sabe del tema, opinar y hacer llegar esa opinión
+a quienes deciden.
 
 ## Visión
 
-Democratizar las decisiones políticas: que la opinión pública informada sea un contrapeso visible a lo que discute la política, en cualquier tema y en los tres niveles de gobierno (nacional, provincial y municipal).
-
-## Qué se puede votar
-
-Cualquier decisión política que se pueda formular como una pregunta concreta, con o sin texto legal detrás:
-
-- Normas vigentes: leyes, decretos, DNU, resoluciones, ordenanzas.
-- Proyectos en trámite en el Congreso, legislaturas o concejos.
-- Consultas públicas oficiales.
-- Temas de agenda sin proyecto todavía.
-- Propuestas ciudadanas que juntan un mínimo de apoyos validados.
-
-Cada asunto tiene una jurisdicción. Votan los asuntos provinciales y municipales quienes tienen domicilio ahí según su DNI; las fichas las puede leer cualquiera.
+Un país donde la opinión pública informada llega a tiempo a cada etapa del
+proceso legislativo y funciona como contrapeso de lo que discute la política,
+y donde cualquier persona puede ver cómo votó cada representante y compararlo
+con lo que prometió.
 
 ## Principios
 
-1. **Fuentes oficiales primero.** Todo lo que muestra la app se apoya en documentos oficiales (Boletín Oficial, InfoLEG, Congreso, boletines provinciales y municipales) y en expertos identificados de posturas distintas. Cada afirmación lleva su cita al texto original.
+### 1. Imparcialidad verificable
 
-2. **Una persona, un voto.** La identidad se valida con DNI y biometría con prueba de vida. Cada persona recibe un token por asunto y su voto no se puede vincular con su identidad.
+Ningún modelo ni redactor es neutral por sí mismo: la imparcialidad se
+construye con reglas que cualquiera puede revisar.
 
-3. **Votar informado, sin excluir.** Antes de votar, cada persona completa una encuesta breve que mide comprensión del tema, calibración y sesgo (si conoce los argumentos de ambos lados). El resultado es un índice de instrucción de 0 a 100 que acompaña al voto. El voto sigue valiendo uno: los resultados se muestran segmentados por nivel de instrucción, no ponderados.
+- La IA resume y no opina. Cada afirmación de una ficha lleva una cita
+  textual del documento oficial, y el código verifica que la cita exista.
+- Se evita el lenguaje valorativo y se presentan los argumentos de todas las
+  partes con la misma extensión. Una auditoría automática y una revisión
+  humana desde posturas opuestas controlan cada ficha antes de publicarla.
+- Los prompts que recibe la IA son públicos y versionados. La IA redacta
+  borradores; nunca decide qué se publica.
+- Las encuestas, las preguntas de voto y sus opciones siguen exactamente el
+  mismo criterio: redacción neutral, opciones equilibradas, orden aleatorio y
+  publicación del banco de preguntas al cerrar cada asunto.
+- La plataforma no declara por su cuenta que un voto contradice una promesa
+  electoral. Muestra lado a lado el voto y el texto citado de la plataforma
+  del partido, y son las personas quienes opinan si hay contradicción.
 
-4. **Imparcialidad verificable.** Ningún modelo ni redactor es neutral por sí mismo, así que la imparcialidad se construye con reglas que cualquiera puede revisar. La IA procesa las fuentes a diario y redacta borradores, pero nunca decide qué se publica. Los prompts son públicos y versionados, los argumentos de cada lado son simétricos, un segundo modelo audita y dos revisores de posturas opuestas aprueban. Las encuestas y las preguntas de voto siguen exactamente el mismo criterio.
+### 2. Fuentes oficiales y verificables
 
-5. **A tiempo.** La opinión pública sirve si llega antes del debate. Cada proyecto se consulta en tres momentos:
-   - **Al ingresar**, cuando el proyecto toma estado parlamentario.
-   - **Con dictamen u orden del día**, antes de que se debata en el recinto.
-   - **Después de la votación**, para comparar lo que decidieron los representantes con lo que opinó la gente.
+- Todo sale de fuentes públicas oficiales: boletines oficiales, cámaras
+  legislativas, concejos deliberantes y portales de datos abiertos, más
+  expertos identificados de posturas distintas para los argumentos.
+- Se guarda el documento original con su huella (hash), para que cualquiera
+  pueda comprobar que no fue alterado.
+- No se fuerzan bloqueos de los sitios ni se suplanta la identidad del
+  navegador. Si un sitio solo acepta conexiones desde Argentina, la descarga
+  corre desde una máquina en Argentina.
 
-6. **Transparencia sobre los representantes.** La app muestra quién votó qué en cada votación nominal. Junto a cada voto pone el texto citado de la plataforma electoral del legislador, lado a lado, y la gente opina si hay contradicción. La app no declara la contradicción por su cuenta: muestra los documentos y registra la opinión.
+### 3. Toda la discusión política, ordenada por categoría e importancia
 
-7. **Auditable de punta a punta.** El código es abierto, el registro de votos es público y recontable, y se sella a diario en Bitcoin. El banco de preguntas de cada asunto se publica al cerrarlo.
+- Se cubren todos los niveles: nacional, provincial, municipal y comunal.
+- Se puede votar cualquier decisión que se formule como pregunta concreta:
+  normas vigentes, proyectos en trámite, consultas públicas oficiales, temas
+  de agenda sin proyecto todavía y propuestas ciudadanas con apoyos validados.
+- Cada publicación se clasifica por categoría temática y por importancia, para
+  que lo relevante no quede perdido entre miles de normas de rutina. Las
+  categorías ("separadores") se definen mirando primero la historia real de
+  los últimos años (ver `historico/`).
 
-8. **Independencia.** El proyecto se financia con aportes transparentes a una asociación civil, sin dinero de partidos, candidatos ni gobiernos en ejercicio, y con un tope por financiador.
+### 4. Una persona, un voto, en lo que le corresponde
+
+- La identidad se valida con DNI y biometría con prueba de vida. No se
+  guardan la selfie ni la foto del DNI después de validar.
+- El domicilio del DNI define en qué asuntos se puede votar: quien vive en
+  Buenos Aires vota sobre lo nacional y lo bonaerense, pero no sobre la
+  legislación de Mendoza. Cualquiera puede leer todo; la restricción es solo
+  para votar.
+- Cada persona recibe un token por asunto, y el voto no se puede vincular con
+  su identidad. El registro de votos es público, recontable y se sella a
+  diario.
+
+### 5. Votar informado, sin excluir
+
+- Antes de votar, cada persona completa una encuesta breve que mide si
+  entiende lo que vota, si sabe lo que sabe y si conoce los argumentos de
+  ambos lados (sesgo).
+- El resultado es un índice de instrucción de 0 a 100 que acompaña a cada
+  voto, calculado con una fórmula pública y versionada.
+- El voto sigue valiendo uno. Los resultados se muestran segmentados por
+  nivel de instrucción, no ponderados, para que se vea la diferencia entre la
+  opinión general y la opinión informada sin dejar a nadie afuera.
+
+### 6. La opinión tiene que llegar a tiempo
+
+El momento en que se consulta importa tanto como la pregunta. Cada asunto se
+consulta en tres etapas:
+
+1. **Ingreso.** El proyecto toma estado parlamentario o la norma se publica.
+2. **Antes del debate.** El proyecto tiene dictamen de comisión o entra en el
+   orden del día de una sesión. Es la etapa en la que la opinión pública
+   todavía puede influir, y la más importante.
+3. **Después de la votación.** Se publica cómo votó cada representante y se
+   abre la consulta sobre ese voto, con la plataforma electoral al lado.
+
+El histórico de Diputados muestra por qué: desde 2021 solo una fracción muy
+chica de los proyectos de ley llega a sancionarse, y entre la presentación y
+la sanción pasan en mediana unos 300 días. Consultar solo al ingreso no
+alcanza.
+
+### 7. Sostenibilidad, independencia y transparencia de costos
+
+- Procesar la información a diario con IA tiene un costo. Mientras el
+  proyecto es un piloto, se usa la suscripción de Claude del fundador. Cuando
+  exista una asociación civil, el costo lo asume la organización con una clave
+  propia, y se publica cuánto cuesta.
+- No se acepta financiamiento de partidos, candidatos ni gobiernos en
+  ejercicio, y ningún financiador supera un tope del presupuesto anual.
+- El código es abierto y los datos descargados quedan en el repositorio.
 
 ## Alcance
 
@@ -47,19 +120,28 @@ Cada asunto tiene una jurisdicción. Votan los asuntos provinciales y municipale
 
 - Ingesta diaria de fuentes oficiales y fichas en lenguaje simple con citas.
 - Encuesta previa e índice de instrucción por asunto.
-- Voto único, privado y auditable, por jurisdicción.
-- Resultados segmentados por nivel de instrucción y comparados con el voto de los representantes.
-- Consulta en las tres etapas de cada proyecto y seguimiento de cómo votó cada legislador.
+- Voto único, privado y auditable, según la jurisdicción del domicilio.
+- Consulta en las tres etapas de cada proyecto.
+- Resultados segmentados por nivel de instrucción y comparados con el voto
+  nominal de cada representante.
 
 **No hace:**
 
 - No reemplaza elecciones ni tiene valor vinculante.
-- No presenta sus resultados como una encuesta representativa de toda la población.
+- No presenta sus resultados como una encuesta representativa de toda la
+  población.
 - No pregunta afiliación ni voto partidario.
-- No guarda selfies ni fotos del DNI después de validar.
-- No decide por la gente si un legislador traicionó su plataforma: muestra los textos y cuenta opiniones.
+- No decide por la gente si un representante contradijo su plataforma:
+  muestra los textos y cuenta opiniones.
+
+## Piloto
+
+La primera jurisdicción local es San Miguel de Tucumán: Boletín Oficial de la
+Provincia, Legislatura de Tucumán y Concejo Deliberante de la capital, además
+de las fuentes nacionales.
 
 ## Más detalle
 
-- Diseño completo (identidad, índice, voto, costos y riesgos): [Encuestas Libres: concepto y arquitectura](https://claude.ai/artifact/9J9zMqgEx2htN6HFo4c42t).
+- Diseño completo (identidad, índice, voto, costos y riesgos):
+  [Encuestas Libres: concepto y arquitectura](https://claude.ai/artifact/9J9zMqgEx2htN6HFo4c42t).
 - Ingesta de fuentes oficiales: [INGESTA.md](INGESTA.md).
