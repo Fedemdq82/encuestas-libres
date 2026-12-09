@@ -30,7 +30,7 @@ def rutas_en_script(texto: str) -> list[str]:
     return vistas
 
 
-def relevar(url: str, s=None) -> None:
+def relevar(url: str, s=None, contextos: tuple[str, ...] = ()) -> None:
     s = s or http.sesion()
     print(f"\n===== {url}")
     try:
@@ -58,16 +58,23 @@ def relevar(url: str, s=None) -> None:
     for t in soup.select("table")[:3]:
         print("  tabla:", [th.get_text(' ', strip=True)[:30] for th in t.select("th")][:12])
     host = urlparse(r.url).netloc
-    rutas = rutas_en_script(" ".join(sc.get_text() for sc in soup.select("script:not([src])")))
+    codigo = " ".join(sc.get_text() for sc in soup.select("script:not([src])"))
     for sc in soup.select("script[src]"):
         src = urljoin(r.url, sc["src"])
         if urlparse(src).netloc != host:
             continue
         try:
             http._esperar_turno(src)
-            rutas += [x for x in rutas_en_script(s.get(src, timeout=http.TIMEOUT).text) if x not in rutas]
+            codigo += "\n" + s.get(src, timeout=http.TIMEOUT).text
         except Exception as e:  # noqa: BLE001
             print(f"  script {src}: {e}")
+    rutas = rutas_en_script(codigo)
+    for texto in contextos:
+        apariciones = [m.start() for m in re.finditer(re.escape(texto), codigo)][:40]
+        if apariciones:
+            print(f"  contexto de {texto!r}:")
+        for i in apariciones:
+            print("    …" + codigo[max(0, i - 120):i + 200].replace("\n", " ") + "…")
     if rutas:
         print("  rutas en scripts:")
         for x in rutas[:80]:

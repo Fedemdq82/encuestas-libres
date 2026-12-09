@@ -1,0 +1,12 @@
+{"boletinDelDia":{"titulo":"Número 31.337 del viernes, 4 de diciembre de 2026","numero":null,"downLoadUrl":"/Downloads/Boletines/Signed/198691","fecha":"2026-12-04T08:30:47"},
+ "tiposAviso":[
+  {"tipoAviso":"LEYES","codigo":1,"avisos":[
+    {"detalleBoletinId":636422,"titulo":"LEY N° 10029 del 03/12/2026","sumario":"LEY N° 10.029\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de LEY:\r\nArtículo 1°.- Créase el Cuerpo Provincial de Guardaparques.","numeroAviso":276300,"numeroBoletin":31337,"url":"/Aviso/Detalle/636422/2","fecha":"2026-12-04T08:30:47"}]},
+  {"tipoAviso":"DECRETOS","codigo":2,"avisos":[
+    {"detalleBoletinId":636408,"titulo":"DECRETO N° 2898/3 (SH) del 18/11/2026","sumario":"DECRETO Nº 2.898/3 (SH), del 18/11/2026.","numeroAviso":276301,"numeroBoletin":31337,"url":"/Aviso/Detalle/636408/2","fecha":"2026-12-04T08:30:47"}]},
+  {"tipoAviso":"RESOLUCIONES","codigo":7,"avisos":[
+    {"detalleBoletinId":636394,"titulo":"RESOLUCIONES N° 525 (SI.PRO.SA.) del 20/11/2026","sumario":"SIPROSA. RESOLUCION Nº 525/SGA, del 20/11/2026.","numeroAviso":276302,"numeroBoletin":31337,"url":"/Aviso/Detalle/636394/2","fecha":"2026-12-04T08:30:47"},
+    {"detalleBoletinId":636406,"titulo":"ACORDADA Nº 1189 CSJ","sumario":"ACORDADA N° 1189.","numeroAviso":276303,"numeroBoletin":31337,"url":"/Aviso/Detalle/636406/2","fecha":"2026-12-04T08:30:47"}]},
+  {"tipoAviso":"VARIOS","codigo":19,"avisos":[
+    {"detalleBoletinId":636452,"titulo":"ESTADOS CONTABLES OCTUBRE 2026","sumario":".","numeroAviso":276329,"numeroBoletin":31337,"url":"/Aviso/Detalle/636452/2","fecha":"2026-12-04T08:30:47"}]}
+ ]}

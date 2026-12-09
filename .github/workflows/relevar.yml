@@ -21,4 +21,6 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python -m ingesta relevar $(grep -v '^#' config/relevar.txt)
+      - run: python -m ingesta relevar $(grep -v "^#" config/relevar.txt)
+      - name: Certificado de smt.gob.ar
+        run: echo | openssl s_client -connect www.smt.gob.ar:443 -servername www.smt.gob.ar -showcerts 2>&1 | grep -E "s:|i:|verify|Verify" || true

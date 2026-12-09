@@ -151,6 +151,8 @@ def main(argv=None) -> int:
     sub.add_parser("diagnostico", help="qué responde cada sitio oficial")
     sp = sub.add_parser("relevar", help="enlaces y rutas de API de un sitio, para armar un conector")
     sp.add_argument("urls", nargs="+")
+    sp.add_argument("--contexto", action="append", default=[],
+                    help="texto a buscar en los scripts de la página (repetible)")
     args = p.parse_args(argv)
 
     if args.cmd == "diagnostico":
@@ -160,7 +162,7 @@ def main(argv=None) -> int:
         from . import relevar
         s = http.sesion()
         for u in args.urls:
-            relevar.relevar(u, s)
+            relevar.relevar(u, s, tuple(args.contexto))
         return 0
     if args.cmd == "estado":
         estado(args)

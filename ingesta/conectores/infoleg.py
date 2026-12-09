@@ -107,7 +107,13 @@ class SaijProvincial(Conector):
                 norma=norma,
                 sumario_oficial=f.get("titulo_sumario") or f.get("titulo_resumido") or None,
                 url_texto=f.get("texto_actualizado") or None,
-                extra={"estado_vigencia": f.get("estado_vigencia") or None},
+                extra={
+                    "estado_vigencia": f.get("estado_vigencia") or None,
+                    # Prefijada con la provincia: los números se repiten entre
+                    # jurisdicciones. Cruza con los boletines provinciales.
+                    "clave_norma": (f"{slug(provincia)}/{clave}"
+                                    if (clave := clave_norma(tipo, numero, fecha)) else None),
+                },
             ))
         print(f"  [{self.nombre}] fecha más reciente en el dataset: {mas_reciente or 'ninguna'}; "
               f"columnas: {columnas}")

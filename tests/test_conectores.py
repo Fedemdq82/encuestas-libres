@@ -76,3 +76,20 @@ def test_bloqueo_geografico_se_reconoce():
     r.url = "https://datos.hcdn.gob.ar/x"
     with pytest.raises(http.SoloDesdeArgentina):
         http._verificar(r)
+
+
+def test_boletin_tucuman_avisos_y_normas():
+    import json
+    from ingesta.conectores import boletin_tucuman as bt
+    datos = json.loads((FIXTURES / "tucuman_boletin.json").read_text(encoding="utf-8"))
+    lista = list(bt.avisos(datos))
+    assert len(lista) == 5 and lista[0][0] == "LEYES"
+    ley = bt.norma_de_titulo(lista[0][1]["titulo"], "2026-12-04")
+    assert ley == {"norma": "Ley 10029", "organismo": None, "clave_norma": "tucuman/ley-10029-2026"}
+    dec = bt.norma_de_titulo("DECRETO N° 2898/3 (SH) del 18/11/2026", "2026-12-04")
+    assert dec["norma"] == "Decreto 2898/3" and dec["organismo"] == "SH"
+    assert dec["clave_norma"] == "tucuman/decreto-2898-2026"
+    res = bt.norma_de_titulo("RESOLUCIONES N° 525 (SI.PRO.SA.) del 20/11/2026", "2026-12-04")
+    assert res["norma"] == "Resolución 525" and res["organismo"] == "SI.PRO.SA."
+    assert bt.norma_de_titulo("ACORDADA Nº 1189 CSJ", "2026-12-04")["clave_norma"] == "tucuman/acordada-1189-2026"
+    assert bt.norma_de_titulo("ESTADOS CONTABLES OCTUBRE 2026", "2026-12-04") == {}

@@ -8,6 +8,7 @@ import yaml
 
 from .base import Conector, Descarga
 from .boletin_oficial import BoletinOficial
+from .boletin_tucuman import BoletinTucuman
 from .hcdn import Hcdn
 from .infoleg import Infoleg, SaijProvincial
 from .pagina_listado import PaginaListado
@@ -15,7 +16,8 @@ from .senado import Senado
 
 CONFIG = Path(__file__).resolve().parents[2] / "config" / "fuentes.yaml"
 
-CONECTORES: list[type[Conector]] = [BoletinOficial, Hcdn, Senado, Infoleg, SaijProvincial]
+CONECTORES: list[type[Conector]] = [BoletinOficial, Hcdn, Senado, Infoleg, SaijProvincial,
+                                    BoletinTucuman]
 
 
 def todos() -> list[Conector]:

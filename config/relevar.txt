@@ -1,16 +1,14 @@
 # Sitios a relevar con `python -m ingesta relevar` desde GitHub Actions
-# (workflow "Relevar sitios"). Una URL por línea.
-https://boletin.tucuman.gob.ar/api/frontend/GetAvisosFromTodayBoletin/1
-https://boletin.tucuman.gob.ar/api/frontend/GetAvisosFromTodayBoletin/2
-https://boletin.tucuman.gob.ar/Aviso/Detalle/636422/2
-https://boletin.tucuman.gob.ar/Boletines/SearchBoletin
-https://boletin.tucuman.gob.ar/Aviso/Search
+# (workflow "Relevar sitios"). Una URL por línea; las líneas que empiezan con
+# "--contexto" buscan ese texto en los scripts de las páginas.
+--contexto expedientedigital-back
+--contexto gestionlegislativaback
+--contexto leyesback
 https://www.legislaturadetucuman.gob.ar/consultaexpedientes/
-https://www.legislaturadetucuman.gob.ar/leyesydecretos/
-https://app2.legislaturadetucuman.gob.ar/sesiones
-http://www.smt.gob.ar/
-https://guiadetramites.smt.gob.ar/
-https://www.concejodeliberantesmt.gob.ar/
-https://concejo.smt.gob.ar/
-https://hcd.smt.gob.ar/
-https://www.cdsmt.gov.ar/
+https://legislaturadetucuman.gob.ar/lyd/
+https://legislaturadetucuman.gob.ar/carganoticiasback/module_noticias/sesiones?limit=3&page=1&order=desc
+https://hcdtucuman.com.ar/
+https://hcdtucuman.com.ar/sesiones/
+https://hcdtucuman.com.ar/wp-json/wp/v2/types
+https://www.dimsmt.gob.ar/
+https://www.legislaturasconectadas.gob.ar/Legislatura/247/Honorable-Concejo-Deliberante-de-San-Miguel-de-Tucuman
