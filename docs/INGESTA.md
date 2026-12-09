@@ -34,7 +34,7 @@ pudo obtener el texto o es demasiado largo).
 | InfoLEG (datos.jus.gob.ar) | Normas nacionales con texto actualizado y modificatorias | ZIP del dataset abierto | Semanal (lunes) |
 | SAIJ normativa provincial (datos.jus.gob.ar) | Leyes y decretos de las 24 jurisdicciones | CSV del dataset abierto | Semanal (lunes) |
 | Boletines provinciales, municipales y comunales | Normas locales | Molde sin código en `config/fuentes.yaml` | Diaria |
-| Boletín Oficial de Tucumán (piloto) | Leyes, decretos, acordadas y resoluciones provinciales, con texto | Servicio JSON de la portada (`/api/frontend/GetAvisosFromTodayBoletin/2`) y página de cada aviso | Diaria |
+| Boletín Oficial de Tucumán (piloto) | Leyes, decretos, acordadas y resoluciones provinciales, con texto. De los avisos generales, solo los que emite una municipalidad, un concejo deliberante o una comuna rural (decretos, ordenanzas, resoluciones, licitaciones), con jurisdicción municipal o comunal | Servicio JSON de la portada (`/api/frontend/GetAvisosFromTodayBoletin/2` y `/1`) y página de cada aviso | Diaria |
 | Legislatura de Tucumán (piloto) | Nóminas de asuntos entrados (proyectos nuevos), órdenes del día y asuntos sancionados de cada sesión | Servicio JSON de sesiones y PDFs | Diaria |
 | Concejo Deliberante de San Miguel de Tucumán (piloto) | Órdenes del día y temarios de sesión | API pública de WordPress (`/wp-json/wp/v2/media`, PDFs) | Diaria |
 
@@ -58,6 +58,7 @@ Resultado verificado el 9 de diciembre de 2026 desde el runner en Argentina:
 | Datos abiertos de Diputados | Funciona desde Argentina **sin VPN** (con VPN el portal también rechaza) |
 | Boletín Oficial de Tucumán | Funciona: 49 normas de la edición del 4 de diciembre |
 | Legislatura de Tucumán y Concejo de San Miguel de Tucumán | Responden; no hubo sesiones en la ventana probada. Los PDFs se verificaron a mano con `python -m ingesta relevar` |
+| Avisos municipales y comunales del Boletín de Tucumán (ej. Las Talitas) | **Sin verificar contra el sitio real**: el formato de la sección de avisos generales se supuso igual al de normas. Confirmar en la primera corrida diaria que aparezcan items con jurisdicción `municipal/tucuman/...` |
 | Boletín Oficial municipal de San Miguel de Tucumán | **No cubierto**: se consulta en www.smt.gob.ar con usuario y clave, no hay acceso público para automatizar |
 
 ### Diputados y otras fuentes que solo aceptan conexiones desde Argentina

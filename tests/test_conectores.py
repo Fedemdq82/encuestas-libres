@@ -110,3 +110,62 @@ def test_legislatura_tucuman_documentos():
     assert lt.sesiones(datos)[0]["idsesion"] == 2252
     assert lt.texto_html("<p><strong>ASUNTOS SANCIONADOS</strong></p><p>1.- Dict&aacute;menes</p>") \
         == "ASUNTOS SANCIONADOS\n1.- Dictámenes"
+
+
+def test_boletin_tucuman_avisos_municipales_y_comunales():
+    from ingesta.conectores import boletin_tucuman as bt
+    t = bt.emisor_local("MUNICIPALIDAD DE LAS TALITAS. Decreto N° 508")
+    assert t == {"nivel": "municipal", "municipio": "Las Talitas", "organismo": "Municipalidad de Las Talitas"}
+    assert bt.emisor_local("Municipalidad De Las Talitas")["municipio"] == "Las Talitas"
+    assert bt.emisor_local("MUNICIPALIDAD DE TAFI VIEJO - LICITACION PUBLICA N° 3")["municipio"] == "Tafí Viejo"
+    assert bt.emisor_local("H. CONCEJO DELIBERANTE DE YERBA BUENA, ORDENANZA 2010")["organismo"] == \
+        "Concejo Deliberante de Yerba Buena"
+    c = bt.emisor_local("COMUNA RURAL DE RANCHILLOS Y SAN MIGUEL. Resolución 4")
+    assert c["nivel"] == "comunal" and c["municipio"] == "Comuna Rural Ranchillos y San Miguel"
+    # Lo que no emite un gobierno local se descarta.
+    assert bt.emisor_local("EDICTO. JUZGADO CIVIL. Autos: Pérez c/ Municipalidad de Las Talitas s/ daños") is None
+    assert bt.emisor_local("MUNICIPALIDAD DE GENERAL PUEYRREDON") is None
+    # Número de la norma con clave propia del municipio.
+    n = bt.norma_local(t, "2026-12-04", "MUNICIPALIDAD DE LAS TALITAS", "DECRETO N° 508 del 01/10/2026. Promúlgase la Ordenanza 292")
+    assert n["norma"] == "Decreto 508"
+    assert n["clave_norma"] == "tucuman/las-talitas/decreto-508-2026"
+
+
+def test_boletin_tucuman_lee_las_dos_secciones(monkeypatch, tmp_path):
+    """Sección de normas: todo. Avisos generales: solo lo municipal o comunal."""
+    from ingesta.conectores import boletin_tucuman as bt
+
+    def aviso(i, titulo, sumario=""):
+        return {"detalleBoletinId": i, "titulo": titulo, "sumario": sumario, "url": f"/Aviso/Detalle/{i}/1",
+                "fecha": "2026-12-04T08:30:47", "numeroAviso": i, "numeroBoletin": 31337}
+
+    respuestas = {
+        2: {"boletinDelDia": {"titulo": "N"}, "tiposAviso": [{"tipoAviso": "LEYES", "avisos": [
+            aviso(1, "LEY N° 10040 del 03/12/2026", "Dónase a la Municipalidad de Las Talitas el inmueble")]}]},
+        1: {"boletinDelDia": {"titulo": "N"}, "tiposAviso": [{"tipoAviso": "GENERALES", "avisos": [
+            aviso(2, "MUNICIPALIDAD DE LAS TALITAS", "DECRETO N° 600 del 01/12/2026. Promúlgase la Ordenanza N° 1500"),
+            aviso(3, "EDICTO", "Juzgado Civil N° 2 cita a herederos"),
+            aviso(4, "COMUNA RURAL DE EL MOLLAR", "Resolución N° 15"),
+        ]}]},
+    }
+
+    class Resp:
+        def __init__(self, url):
+            self.url = url
+            self.text, self.content = "<html><body><main>x</main></body></html>", b"x"
+
+        def json(self):
+            return respuestas[int(self.url.rsplit("/", 1)[1])]
+
+    monkeypatch.setattr(bt.http, "sesion", lambda: None)
+    monkeypatch.setattr(bt.http, "get", lambda s, url: Resp(url))
+    con = bt.BoletinTucuman()
+    monkeypatch.setattr(con, "ya_guardado", lambda i: False)
+    from datetime import date
+    items = {d.item.id_externo: d.item for d in con.descargar(date(2026, 12, 4), date(2026, 12, 4))}
+    assert set(items) == {"1", "2", "4"}
+    assert items["1"].jurisdiccion.clave() == "provincial/tucuman"
+    assert items["2"].jurisdiccion.clave() == "municipal/tucuman/las-talitas"
+    assert items["2"].norma == "Decreto 600"
+    assert items["2"].extra["seccion"] == "avisos_generales"
+    assert items["4"].jurisdiccion.clave() == "comunal/tucuman/comuna-rural-el-mollar"

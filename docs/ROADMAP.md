@@ -79,7 +79,7 @@ sigue, quién la vota, qué mayoría necesita y dónde se publica. Sin esto las
 fichas y las etapas de consulta (ingreso, antes del debate, después de la
 votación) no se pueden armar bien.
 
-- [ ] IA arma una planilla base: tipo de norma × jurisdicción (Nación, Provincia de Tucumán, San Miguel de Tucumán), con trámite, órgano, mayoría, plazo y fuente oficial. **IA**
+- [ ] IA arma una planilla base: tipo de norma × jurisdicción (Nación, Provincia de Tucumán, San Miguel de Tucumán), con trámite, órgano, mayoría, plazo, fuente oficial y tipo de control de cada requisito (automático, asistido o humano; ver VISION.md, principio 1). **IA**
 - [ ] Sesión de trabajo del sábado 12: revisar la planilla fila por fila. **FED + IA**
 - [ ] Completar lo que falte con la Constitución provincial, la Carta Orgánica municipal y los reglamentos internos de la Legislatura y el Concejo. **FED**
 - [ ] Marcar qué tipos de norma admiten consulta "antes del debate" en cada cámara. **FED**
