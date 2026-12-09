@@ -65,10 +65,10 @@
     "bytes": 1791440
   },
   "tucuman_expedientes": {
-    "filas": 100,
+    "filas": 49390,
     "sin_fecha": 0,
     "desde": "2026-11-13",
-    "hasta": "2026-11-13",
+    "hasta": "2026-12-04",
     "columnas": [
       "id",
       "createdat",
@@ -110,7 +110,7 @@
       "tramites",
       "archivos"
     ],
-    "bytes": 30484
+    "bytes": 20606434
   },
   "hcdn--comisiones": {
     "filas": 2,
@@ -144,7 +144,21 @@
     "bytes": 356
   },
   "hcdn--dictamenes": {
-    "error": "AttributeError: 'list' object has no attribute 'strip'"
+    "filas": 4902,
+    "sin_fecha": 957,
+    "desde": "2021-02-10",
+    "hasta": "2026-10-02",
+    "columnas": [
+      "expediente",
+      "giro",
+      "orden",
+      "tipo",
+      "observaciones",
+      "numero",
+      "fecha",
+      "expedientes"
+    ],
+    "bytes": 60166
   },
   "hcdn--giro-a-comisiones": {
     "filas": 426529,
@@ -196,7 +210,17 @@
     "bytes": 176212
   },
   "hcdn--movimientos-de-proyectos": {
-    "error": "AttributeError: 'list' object has no attribute 'strip'"
+    "filas": 128084,
+    "sin_fecha": 125966,
+    "desde": "2021-02-11",
+    "hasta": "2026-09-09",
+    "columnas": [
+      "proyecto_id",
+      "fecha",
+      "movimiento",
+      "orden"
+    ],
+    "bytes": 784086
   },
   "hcdn--sesiones": {
     "filas": 409,
@@ -224,5 +248,50 @@
     "hasta": "",
     "columnas": [],
     "bytes": 56
+  },
+  "hcdn--expedientes": {
+    "filas": 120,
+    "sin_fecha": 120,
+    "desde": "",
+    "hasta": "",
+    "columnas": [
+      "acta_id",
+      "numero",
+      "origen",
+      "anio",
+      "expediente",
+      "titulo",
+      "od"
+    ],
+    "bytes": 7041
+  },
+  "hcdn--resultado-de-proyectos": {
+    "filas": 8842,
+    "sin_fecha": 8842,
+    "desde": "",
+    "hasta": "",
+    "columnas": [
+      "proyecto_id",
+      "movimiento_fecha",
+      "movimiento",
+      "resultado"
+    ],
+    "bytes": 36425
+  },
+  "hcdn--resultado-proyectos": {
+    "filas": 103063,
+    "sin_fecha": 102756,
+    "desde": "2021-02-11",
+    "hasta": "2026-08-26",
+    "columnas": [
+      "expediente_id",
+      "cabecera",
+      "dictamen_tipo",
+      "od_numero",
+      "od_publicacion",
+      "fecha",
+      "resultado"
+    ],
+    "bytes": 430450
   }
 }
