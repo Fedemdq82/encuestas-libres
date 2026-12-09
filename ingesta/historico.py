@@ -113,6 +113,7 @@ def recursos_votaciones(s, desde_periodo: int = 139) -> dict[str, callable]:
     tareas = {}
     for r in ckan.recursos(s, HCDN, "votaciones_nominales"):
         nombre = r.get("name") or ""
+        print(f"    recurso: {nombre} [{r.get('format')}] {r.get('last_modified') or r.get('created')}")
         m = re.search(r"(\d{3})", nombre)
         if (r.get("format") or "").upper() not in ("CSV", "ZIP") or (m and int(m.group(1)) < desde_periodo):
             continue

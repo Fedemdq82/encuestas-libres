@@ -55,5 +55,7 @@ jobs:
           git add historico/
           if git diff --cached --quiet; then echo "Sin cambios"; else
             git commit -m "Histórico para análisis $(date -u +%Y-%m-%d)"
+            # La rama puede haber avanzado mientras corría la descarga.
+            git pull --no-rebase --no-edit origin "$GITHUB_REF_NAME"
             git push
           fi
