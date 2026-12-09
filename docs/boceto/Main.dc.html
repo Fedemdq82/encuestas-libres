@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Inicio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1F4E8C}a:hover{color:#163A69}
+</style>
+</helmet>
+<div style="width: 100%; max-width: 480px; margin: 0 auto; min-height: 100vh; box-sizing: border-box; background: #F6F5F1; color: #1B1F24; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; display: flex; flex-direction: column">
+<header style="padding: 20px 20px 16px; background: #FFFFFF; border-bottom: 1px solid #E2E0D8; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<div style="font-size: 20px; font-weight: 700">Encuestas Libres</div>
+<div style="font-size: 13px; color: #555B63">Hola, Rosa</div>
+</div>
+<div style="display: flex; align-items: center; gap: 8px; font-size: 15px; color: #3A4048">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
+Tu zona: San Miguel de Tucumán
+</div>
+<div style="display: flex; gap: 8px">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="4">
+<button onClick="{{t.pick}}" style="{{t.style}}">{{t.label}}</button>
+</sc-for>
+</div>
+</header>
+<main style="padding: 20px; display: flex; flex-direction: column; gap: 16px">
+<div>
+<h1 style="margin: 0; font-size: 26px; line-height: 1.2">Se decide pronto</h1>
+<p style="margin: 6px 0 0; font-size: 16px; color: #555B63; line-height: 1.4">Lo que se vota en tu zona. Tu opinión todavía puede llegar a tiempo.</p>
+</div>
+<sc-for list="{{cards}}" as="c" hint-placeholder-count="3">
+<a href="Ficha.dc.html" style="text-decoration: none; color: #1B1F24; background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px">
+<span style="font-size: 13px; font-weight: 700; color: #3A4048; background: #ECEAE3; border-radius: 999px; padding: 4px 10px">{{c.nivel}}</span>
+<span style="font-size: 14px; font-weight: 700; color: #8A3B12">{{c.cuando}}</span>
+</div>
+<div style="font-size: 19px; font-weight: 700; line-height: 1.3">{{c.titulo}}</div>
+<div style="font-size: 15px; color: #3A4048; line-height: 1.4">{{c.resumen}}</div>
+<div style="display: flex; justify-content: space-between; align-items: center; margin-top: 4px">
+<span style="font-size: 13px; color: #555B63">{{c.tema}}</span>
+<span style="font-size: 16px; font-weight: 700; color: #1F4E8C">Ver y opinar →</span>
+</div>
+</a>
+</sc-for>
+<div style="font-size: 14px; color: #555B63; line-height: 1.4; text-align: center; padding: 8px 12px">Podés leer todo lo que se discute en el país. Votás solo en lo que corresponde a tu domicilio.</div>
+<a href="Resultados.dc.html" style="align-self: center; font-size: 15px">Ver resultados de asuntos cerrados</a>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1160}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { f: 'Todo' }; }
+  renderVals() {
+    const all = [
+      { nivel: 'Provincia de Tucumán', cuando: 'Se vota en 9 días', titulo: 'Boleto estudiantil gratuito en colectivos', resumen: 'Estudiantes de escuelas públicas viajarían sin pagar en las líneas provinciales.', tema: 'Educación, cultura y deporte' },
+      { nivel: 'San Miguel de Tucumán', cuando: 'Se vota en 3 días', titulo: 'Nuevo horario de carga y descarga en el centro', resumen: 'Los camiones solo podrían descargar de 22 a 7 h dentro de las cuatro avenidas.', tema: 'Infraestructura y transporte' },
+      { nivel: 'Nación', cuando: 'Se vota en 24 días', titulo: 'Cambios en los contratos de alquiler', resumen: 'Plazo mínimo, actualización del precio y depósito de garantía.', tema: 'Derechos, familia y consumidores' }
+    ];
+    const map = { 'Nación': 'Nación', 'Tucumán': 'Provincia de Tucumán', 'Capital': 'San Miguel de Tucumán' };
+    const f = this.state.f;
+    const tabs = ['Todo', 'Nación', 'Tucumán', 'Capital'].map(l => ({
+      label: l,
+      pick: () => this.setState({ f: l }),
+      style: 'min-height: 44px; padding: 0 14px; border-radius: 999px; font: inherit; font-size: 15px; cursor: pointer; ' + (f === l ? 'background: #1B1F24; color: #FFFFFF; border: 1px solid #1B1F24; font-weight: 700' : 'background: #FFFFFF; color: #1B1F24; border: 1px solid #C9C6BC')
+    }));
+    return { tabs, cards: f === 'Todo' ? all : all.filter(c => c.nivel === map[f]) };
+  }
+}
+</script>
+</body>
+</html>

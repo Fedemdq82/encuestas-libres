@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Encuestas Libres: boceto de pantallas</title>
+<style>body{margin:0;background:#F6F5F1}</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+// Visor mínimo para los archivos .dc.html del boceto (datos de ejemplo, sin backend).
+class DCLogic {
+  constructor(props) { this.props = props || {}; this.state = {}; }
+  setState(p) { Object.assign(this.state, typeof p === 'function' ? p(this.state) : p); render(); }
+  forceUpdate() { render(); }
+}
+const app = document.getElementById('app');
+let comp = null, tpl = null, injected = new Set();
+const HOLE = /\{\{\s*([^}]+?)\s*\}\}/g;
+function look(path, scope) {
+  if (path === 'true') return true; if (path === 'false') return false;
+  if (/^-?\d+(\.\d+)?$/.test(path)) return Number(path);
+  return path.split('.').reduce((o, k) => (o == null ? undefined : o[k]), scope);
+}
+function whole(v) { const m = /^\s*\{\{\s*([^}]+?)\s*\}\}\s*$/.exec(v); return m ? m[1] : null; }
+function interp(v, scope) { return v.replace(HOLE, (_, p) => { const x = look(p, scope); return x == null ? '' : String(x); }); }
+function build(node, scope, parent) {
+  if (node.nodeType === 3) { parent.appendChild(document.createTextNode(interp(node.nodeValue, scope))); return; }
+  if (node.nodeType !== 1) return;
+  const tag = node.localName;
+  if (tag === 'helmet' || tag === 'script') return;
+  if (tag === 'sc-for') {
+    const list = look(whole(node.getAttribute('list')), scope) || [];
+    const as = node.getAttribute('as') || 'item';
+    list.forEach((it, i) => node.childNodes.forEach(c => build(c, Object.assign({}, scope, { [as]: it, $index: i }), parent)));
+    return;
+  }
+  if (tag === 'sc-if') { if (look(whole(node.getAttribute('value')), scope)) node.childNodes.forEach(c => build(c, scope, parent)); return; }
+  const el = document.createElementNS(node.namespaceURI, tag);
+  for (const a of node.attributes) {
+    if (a.name.startsWith('hint-')) continue;
+    const w = whole(a.value);
+    if (a.name.startsWith('on') && w) { const fn = look(w, scope); if (fn) el.addEventListener(a.name.slice(2), fn); continue; }
+    let v = w ? look(w, scope) : interp(a.value, scope);
+    if (v == null) continue;
+    if (a.name === 'href' && /\.dc\.html$/.test(v)) v = '#' + v.replace(/\.dc\.html$/, '').replace(/^.*\//, '');
+    el.setAttribute(a.name, String(v));
+  }
+  node.childNodes.forEach(c => build(c, scope, el));
+  parent.appendChild(el);
+}
+function render() {
+  if (!comp) return;
+  const frag = document.createDocumentFragment();
+  const vals = comp.renderVals ? comp.renderVals() : {};
+  tpl.childNodes.forEach(c => build(c, vals, frag));
+  app.replaceChildren(frag);
+}
+async function load() {
+  const name = (location.hash.slice(1) || 'Main').replace(/[^A-Za-z0-9_-]/g, '');
+  const res = await fetch(name + '.dc.html');
+  if (!res.ok) { app.textContent = 'Pantalla no encontrada.'; return; }
+  const doc = new DOMParser().parseFromString(await res.text(), 'text/html');
+  document.title = (doc.title || name) + ' · Encuestas Libres';
+  doc.querySelectorAll('helmet link, helmet style').forEach(n => {
+    const key = n.outerHTML; if (injected.has(key)) return; injected.add(key);
+    document.head.appendChild(n.cloneNode(true));
+  });
+  tpl = doc.querySelector('x-dc');
+  const code = doc.querySelector('script[data-dc-script]').textContent;
+  const Comp = new Function('DCLogic', code + '\nreturn Component;')(DCLogic);
+  comp = new Comp({});
+  render();
+  window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', load);
+load();
+</script>
+</body>
+</html>
