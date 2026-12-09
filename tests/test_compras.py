@@ -100,3 +100,23 @@ def test_pareto_deja_afuera_lo_chico():
     cs = [{"total_adjudicado": v} for v in (700, 200, 60, 40)]
     comparar.pareto(cs)
     assert [c["en_pareto"] for c in cs] == [True, True, False, False]
+
+
+def test_actuales_pareto_y_dolares():
+    from compras import actuales
+    d = actuales.armar()
+    montos = [a["monto"] for a in d["adjudicaciones"]]
+    assert montos == sorted(montos, reverse=True)
+    assert all(a["moneda"] == "ARS" for a in d["adjudicaciones"])
+    assert all(a["moneda"] == "USD" for a in d["en_dolares"])
+    assert d["adjudicaciones"][0]["en_pareto"]
+    # el monto de cada adjudicación tiene que estar en su cita
+    for a in d["adjudicaciones"]:
+        entero = f"{int(a['monto']):,}".replace(",", ".")
+        assert entero in a["cita"], a["id"]
+
+
+def test_actuales_json_al_dia():
+    import json
+    from compras import actuales
+    assert json.loads(actuales.SALIDA.read_text(encoding="utf-8")) == json.loads(json.dumps(actuales.armar(), ensure_ascii=False))

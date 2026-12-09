@@ -15,6 +15,39 @@ Sirve hacia adelante (compras nuevas) y hacia atrás: mirar las compras de una
 gestión ya terminada es una "autopsia" de costos sin sesgo, siempre que se
 cumplan las reglas de la sección "Comparar gestiones" de abajo.
 
+## Compras actuales (lo primero que se ve)
+
+Qué se está contratando ahora, a quién y por cuánto. La fuente es el
+**Boletín Oficial**: los decretos de adjudicación traen organismo,
+procedimiento, objeto, adjudicatario y monto, y a veces cantidades o precios
+por unidad. El portal o el pliego se usan después, solo para las compras
+grandes.
+
+Tucumán, búsqueda del 9/12/2026 (avisos oficiales del 1/1 al 9/12/2026, textos
+"Adjudicación de la Licitación", "adjudícase" y "adjudicase"):
+
+- 20 decretos de adjudicación: 18 en pesos ($ 1.488 millones) y 2 en dólares.
+  Las 7 más grandes suman el 80 %: alquiler para la Secretaría de Trabajo
+  ($ 481 M, 4 años), iluminación de la fachada de Casa de Gobierno ($ 201 M),
+  custodia de archivos de Economía ($ 169 M), mobiliario escolar ($ 162 M),
+  limpieza de Comunicación Pública ($ 100 M), sitio web oficial ($ 66 M) y
+  8.000 resmas A4 de Rentas ($ 47,7 M, $ 5.967 por resma).
+- Cada monto tiene su cita textual y se comprobó que esté tal cual en el
+  aviso. Los datos están en `datos/compras/tucuman/boletin_adjudicaciones.yaml`
+  y la app los lee de `docs/app/datos/compras_actuales.json`
+  (`python -m compras`).
+- **No encontrado**: ninguna de las 23 compras que suman el 80 % del
+  presupuesto oficial publicado en el portal 2026 tiene decreto de
+  adjudicación en el Boletín. Por ejemplo, las dos licitaciones de leche en
+  polvo de Desarrollo Social suman $ 3.272 millones de presupuesto, más del
+  doble de todo lo adjudicado que sí está publicado. Lo más probable es que se
+  adjudiquen por resolución ministerial, que no siempre se publica. Para esas
+  queda el pedido de acceso a la información pública.
+
+El Boletín publica en todas las jurisdicciones, pero no publica todo: depende
+de qué norma adjudica (decreto, resolución, disposición) y de cada provincia o
+municipio.
+
 ## Cómo se ordena para no abrumar
 
 La desagregación posible es casi infinita (cada renglón de cada compra de cada
