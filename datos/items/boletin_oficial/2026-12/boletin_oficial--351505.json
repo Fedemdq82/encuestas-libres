@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351505",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1102/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-09",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351505/20261209",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1102/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1102-APN-ENACOM#JGM FECHA 4/12/2026\nEX-2026-55668678- APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- OTORGAR a la firma ORCHEST TECHNOLOGIES ARGENTINA S.A. Licencia para la prestación de Servicios TICs, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacionales, con o sin infraestructura propia.2.- INSCRIBIR a la firma ORCHEST TECHNOLOGIES ARGENTINA S.A. en el Registro de Servicios TIC el Servicio de Valor Agregado - Acceso a Internet, Servicio de Reventa de Servicios de Telecomunicaciones y el Servicio de Transmisión de Datos. 3.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL, de garantizar la disponibilidad de frecuencias del espectro radioeléctrico, para la prestación del servicio registrado, debiendo la autorización, y/o el permiso de uso de frecuencias del espectro radioeléctrico, tramitarse ante este ENACOM. 4. - Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y cumplido, archívese. - Firmado: Andres Michelazzo, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 09/12/2026 N° 91873/26 v. 09/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1102-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351505",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T22:32:55+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351505.html.gz",
+    "sha256": "bc45338772f2ade1a3dcf84e0c62e11abbce0e6041fc2e481a6d0c226a76178d",
+    "bytes": 53446
+  },
+  "texto_sha256": "2aa1218bda4c5268f4d090036bee97cbce972478c11c2ca789514ff1c640e47b",
+  "estado": "descargado"
+}

@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351495",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución General 5932/2026 - AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+  "fecha": "2026-12-09",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351495/20261209",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución General 5932/2026",
+  "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+  "sumario_oficial": "RESOG-2026-5932-E-ARCA-ARCA - Procedimiento. IVA. Recupero del impuesto facturado atribuible a las operaciones de exportación. Resolución General N° 2...",
+  "texto": "Ciudad de Buenos Aires, 04/12/2026\nVISTO el Expediente Electrónico N° EX-2026-03700253- -ARCA-DVDYTR#SDGFIS y\nCONSIDERANDO:\nQue el artículo 43 de la Ley de Impuesto al Valor Agregado establece un régimen de recupero del impuesto facturado atribuible a las operaciones de exportación.\nQue mediante la Resolución General N° 2.000 y sus modificatorias y el Anexo I de la Resolución General N° 5.173, sus modificatorias y complementarias, se establecieron las condiciones, los requisitos y demás formalidades que deben observar los exportadores para solicitar la acreditación, devolución o transferencia de los importes correspondientes al impuesto al valor agregado atribuible a sus operaciones de exportación.\nQue, por su parte, la Resolución General N° 3.962 y su modificatoria, incorporó la denominada “Solicitud de Disposición de Créditos Aduaneros” al módulo “Cuenta Corriente Aduanera” creado por la Resolución General N° 3.360 y su modificatoria, a fin de permitir a los exportadores utilizar los créditos en concepto de beneficios a la exportación y/o los importes abonados en demasía por derechos de exportación de destinaciones anuladas o embarcadas con diferencias.\nQue, a fin de optimizar la administración de los créditos fiscales de los exportadores, facilitar el cumplimiento de sus obligaciones aduaneras y mejorar la disponibilidad financiera de los recursos involucrados en las operaciones de comercio exterior, resulta conveniente incorporar la posibilidad de afectar los importes correspondientes a devoluciones del impuesto al valor agregado por operaciones de exportación autorizadas por este organismo en el marco de las resoluciones generales mencionadas en el segundo párrafo del considerando, a la cancelación de obligaciones impositivas futuras vinculadas con operaciones de importación definitiva para consumo, mediante la herramienta que prevé la Resolución General N° 3.962 y su modificatoria.\nQue han tomado la intervención que les compete las Subdirecciones Generales de Asuntos Jurídicos, Fiscalización, Administración y Sistemas y Telecomunicaciones.\nQue la presente se dicta en ejercicio de las facultades conferidas por el artículo 7° del Decreto N° 618 del 10 de julio de 1997, sus modificatorios y complementarios, por el Decreto N° 953 del 24 de octubre de 2024 y por el artículo 8° del Decreto N° 13 del 6 de enero de 2025 y su modificatorio.\nPor ello,\nEL DIRECTOR EJECUTIVO DE LA AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO\nRESUELVE:\nARTÍCULO 1°.- Los exportadores podrán optar por solicitar la afectación de los importes correspondientes a solicitudes de devolución del impuesto al valor agregado atribuible a operaciones de exportación, cuya procedencia hubiera sido autorizada conforme el régimen establecido por la Resolución General N° 2.000 y sus modificatorias, o el Anexo I de la Resolución General N° 5.173, sus modificatorias y complementarias, a la “Cuenta Única de Recaudación Aduanera a Afectar” del Sistema Informático MALVINA (SIM) para su utilización a la cancelación del impuesto al valor agregado y de las percepciones del impuesto al valor agregado y del impuesto a las ganancias, originadas en las operaciones de importación definitiva para consumo.\nARTÍCULO 2°.- A los efectos indicados en el artículo 1°, resultarán de aplicación las condiciones, los porcentajes de afectación y el procedimiento que establece la Resolución General N° 3.962 y su modificatoria.\nARTÍCULO 3°.- La presente resolución general entrará en vigencia el día 11 de enero de 2027.\nARTÍCULO 4°.- Comuníquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL para su publicación en el Boletín Oficial y archívese.\nAndres Edgardo Vazquez\ne. 09/12/2026 N° 92181/26 v. 09/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-general-5932-2026",
+    "rubro": "RESOLUCIONES GENERALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351495",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T22:32:45+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351495.html.gz",
+    "sha256": "6e6ae26a17d25a4bd4d57839b381deadb5f5f4db700838606681b6057230622c",
+    "bytes": 57089
+  },
+  "texto_sha256": "b31755bc9014dcc1e9c1e2c81714308b303b822ea491a1e4e7c596de6117c396",
+  "estado": "descargado"
+}

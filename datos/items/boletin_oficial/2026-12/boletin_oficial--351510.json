@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351510",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1108/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-09",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351510/20261209",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1108/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1108-APN-ENACOM#JGM FECHA 4/12/2026\nEX-2026-47514045-APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- OTORGAR al CLUB SOCIAL DEPORTIVO MUTUAL CAFFERATENSE, ASOCIACION MUTUAL, Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacionales, con o sin infraestructura propia. 2.- INSCRIBIR al CLUB SOCIAL DEPORTIVO MUTUAL CAFFERATENSE, ASOCIACION MUTUAL en el Registro de Servicios TIC, los Servicios de Valor Agregado – Acceso a Internet y Radiodifusión por Suscripción.3 .- La presente licencia no presupone la obligación del ESTADO NACIONAL, de garantizar la disponibilidad de frecuencias del espectro radioeléctrico, para la prestación del servicio registrado, debiendo la autorización, y/o el permiso de uso de frecuencias del espectro radioeléctrico, tramitarse ante este ENACOM. 4. - Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y cumplido. - Firmado: Andres Michelazzo, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 09/12/2026 N° 91875/26 v. 09/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1108-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351510",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T22:33:00+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351510.html.gz",
+    "sha256": "5335858b0e609f5d00d404c873cf2f1245a2bf713ddd74ce37d76698e1d01c54",
+    "bytes": 53449
+  },
+  "texto_sha256": "ee313402e442a7a5ca9c7e32f8bca7dcd0e854adb477296727c49d78f438102c",
+  "estado": "descargado"
+}

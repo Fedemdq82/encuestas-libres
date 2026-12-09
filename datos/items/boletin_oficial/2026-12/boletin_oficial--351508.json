@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351508",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1106/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-09",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351508/20261209",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1106/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1106-APN-ENACOM#JGM FECHA 04/12/2026\nEX-2026-82449463- -APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Inscribir a la firma P&C ON LINE S.R.L. en el Registro de Servicios TIC, el servicio de Radiodifusión por Suscripción. 2.- Establecer que el presente registro no presupone la obligación del ESTADO NACIONAL de garantizar la disponibilidad de frecuencias del espectro radioeléctrico para la prestación del servicio registrado, debiendo la autorización y/o el permiso de uso de frecuencias del espectro radioeléctrico tramitarse ante este ENACOM. 3. - Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL. - Firmado: Andrés MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 09/12/2026 N° 91937/26 v. 09/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1106-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351508",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T22:32:58+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351508.html.gz",
+    "sha256": "740be09c2a4c7e394643e4540d49452c99b36bb508584c66e0e0cfb68aa7dcc8",
+    "bytes": 53087
+  },
+  "texto_sha256": "3453b7e54f0727745fa42c5ead0e2b019a289d1dab0118ab058ea4059248d662",
+  "estado": "descargado"
+}

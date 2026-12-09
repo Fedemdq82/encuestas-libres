@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351500",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1096/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-09",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351500/20261209",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1096/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1096-APN-ENACOM#JGM FECHA 4/12/2026\nEX-2026-71847616- -APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- CANCELAR el Registro para la prestación del Servicio de Valor Agregado oportunamente otorgado a la firma SOLOIP S.R.L. mediante Resolución SC N°121, de fecha 28 de mayo de 2009. 2.- Establecer que la medida adoptada en el Artículo 1° tendrá vigencia a partir del 24 de julio de 2026. 3. - Instruir a las dependencias competentes de este ENACOM a asentar la cancelación dispuesta en el Artículo 1° del presente acto en los registros pertinentes. 4. - Notifíquese, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y cumplido, archívese.- Firmado: Andres Michelazzo, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 09/12/2026 N° 91957/26 v. 09/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1096-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351500",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T22:32:50+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351500.html.gz",
+    "sha256": "f3c20c54a7c7eed03f2b4acf8cb1353a465f2d187847e9ca58f77dc45dc8ef3d",
+    "bytes": 53070
+  },
+  "texto_sha256": "773aef329616b57a816b4e4af1df716e356efa7f6e67aae223b46e6f220eea1c",
+  "estado": "descargado"
+}

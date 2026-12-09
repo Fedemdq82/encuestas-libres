@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646423",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2935/3 (SH) del 18/11/2026",
+  "fecha": "2026-12-09",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646423/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2935/3",
+  "organismo": "SH",
+  "sumario_oficial": "DECRETO N° 2.935/3 (SH), del 18/11/2026. \r\nEXPEDIENTE N° 2159/460-V-2026 \r\nVISTO el presente expediente mediante el cual el Ente Autárquico Tucumán Turismo solicita un Aporte Financiero No Reintegrable, y CONSIDERANDO: \r\nQue el pedido es a efectos de contar con fondos suficientes para afrontar los gastos de funcionamiento de setiembre de 2026 y para solventar el Aporte Reintegro Convenio Pago Único de EDET de vencimiento setiembre/2026. \r\nQue en consecuencia corresponde proceder de conformidad a lo tramitado, dictando la medida administrativa tendiente a autorizar a la Dirección de Administración del Ministerio de Economía y Producción a emitir la respectiva orden de pago, teniendo en cuenta los informes emitidos por Contaduría General de la Provincia a fs. 3, Dirección General de Presupuesto a fs. 4 y la Tesorería General de la Provincia a fs. 5. \r\nPor ello, atento al pronunciamiento legal de la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a fs. 7 y el Dictame",
+  "texto": "DECRETO N° 2935/3 (SH) del 18/11/2026\nBoletin n°: 31.338 - Aviso n°: 276.354 - Fecha Boletín: 09/12/2026\nDECRETO N° 2.935/3 (SH), del 18/11/2026. \r\nEXPEDIENTE N° 2159/460-V-2026 \r\nVISTO el presente expediente mediante el cual el Ente Autárquico Tucumán Turismo solicita un Aporte Financiero No Reintegrable, y CONSIDERANDO: \r\nQue el pedido es a efectos de contar con fondos suficientes para afrontar los gastos de funcionamiento de setiembre de 2026 y para solventar el Aporte Reintegro Convenio Pago Único de EDET de vencimiento setiembre/2026. \r\nQue en consecuencia corresponde proceder de conformidad a lo tramitado, dictando la medida administrativa tendiente a autorizar a la Dirección de Administración del Ministerio de Economía y Producción a emitir la respectiva orden de pago, teniendo en cuenta los informes emitidos por Contaduría General de la Provincia a fs. 3, Dirección General de Presupuesto a fs. 4 y la Tesorería General de la Provincia a fs. 5. \r\nPor ello, atento al pronunciamiento legal de la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a fs. 7 y el Dictamen Fiscal N° 1687 del 29 de setiembre de 2026, obrante a fs. 9 de estos actuados. \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Otórgase, de acuerdo a las disponibilidades del Tesoro Provincial, al ENTE AUTÁRQUICO TUCUMÁN TURISMO un Aporte Financiero No Reintegrable por la suma total de PESOS VEINTIDOS MILLONES SETECIENTOS CINCUENTA Y TRES MIL DOSCIENTOS SETENTA CON SESENTA CENTAVOS ($22.753.270,60), los que serán distribuidos de la siguiente manera: \r\n- Gastos de funcionamiento de SETIEMBRE de 2026 $10.000.000,00 \r\n- Aporte Reintegro Convenio Pago Único de EDET de vto. SETIEMBRE 12026. $12.753.270,60 \r\nARTICULO 2°.- Autorízase a la DIRECCIÓN DE ADMINISTRACIÓN DEL MINISTERIO DE ECONOMÍA Y PRODUCCIÓN a emitir la respectiva orden de pago a favor del ENTE AUTÁRQUICO TUCUMÁN TURISMO, por la suma y el concepto citados en el artículo precedente, con imputación a la Jurisdicción 50: SAF OBLIGACIONES A CARGO DEL TESORO, Programa 97: Transferencias a Organismos Descentralizados y Autárquicos que Consolidan, Finalidad/Función 199, Subprograma 00, Proyecto 00, Actividad 10: Transferencias Figurativas al E.AT.T., Partida Subparcial 912: Contribuciones a Instituciones Descentralizadas y Autárquicas que Consolidan, Financiamiento 10: Recursos Tesoro General de la Provincia del Presupuesto General 2026. \r\nARTICULO 3°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción, y firmado por el señor Secretario de Estado de Hacienda. \r\nARTICULO 4°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646423/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2935-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31338,
+    "numero_aviso": 276354,
+    "edicion": "Número 31.338 del miércoles, 9 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646423",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T22:34:00+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646423.html.gz",
+    "sha256": "d6c62321392333ed830060857051d9ea338df9cae14870fcc849519b330875f5",
+    "bytes": 7301
+  },
+  "texto_sha256": "28c2ff30b8cb485fc22125806663194f097f47806e1dca76b2804c98ed409ba6",
+  "estado": "descargado"
+}

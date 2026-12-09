@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351538",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-09",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351538/20261209",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "EDICTO DE NOTIFICACIÓN (art.42 del DEC.1759/72)\nNotifíquese a “Norberto Miguel YONAR”, que en el expediente EX-2024-67631770-APN-SDYME#ENACOM se ha dictado la resolución DI-2026-2023-APN-DNSYAUYP#ENACOM, de fecha 19/10/2026, y que en su parte resolutiva dice: “ARTÍCULO 1º.- Aplicar al señor Norberto Miguel YONAR, titular de la licencia del servicio de comunicación audiovisual de radiodifusión sonora por modulación de frecuencia que opera bajo la denominación de “RADIO DE LOS ANDES”, en la frecuencia 106.5 MHz, desde la localidad de CAMPO QUIJANO, provincia de SALTA, una MULTA (Artículo 6° del Anexo I de la Resolución N° 661-AFSCA/14, modificado por la RESOL-2022-589-APN-ENACOM#JGM) cuyo monto asciende a la suma de PESOS QUINIENTOS MIL ($ 500.000), por haber generado, con fecha 24 de julio de 2024, emisiones no esenciales en el espectro de frecuencias comprendido entre 133,300 a 133,700 MHz, dentro de la banda atribuida al Servicio Móvil Aeronáutico (117,975 a 136,000 MHz) asignada a la Fuerza Aérea Argentina, en infracción al Artículo 104 inciso c) de la Ley Nº 26.522. ARTÍCULO 2°.- El sancionado deberá hacer efectivo el pago del monto de la multa aplicada en el Artículo 1°, dentro de los DIEZ (10) días hábiles a contar desde la notificación de la presente. ARTÍCULO 3°.- Notifíquese al señor Norberto Miguel YONAR (C.U.I.T. N° 20-27804979-6), comuníquese a la DIRECCIÓN NACIONAL DE CONTROL Y FISCALIZACIÓN, a la DIRECCIÓN NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS y a la DIRECCIÓN GENERAL DE ADMINISTRACIÓN, y cumplido, archívese.” Firmado: Juan Martín OZORES, Interventor del Ente Nacional de Comunicaciones.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 03/12/2026 N° 90725/26 v. 09/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES  - ANTERIOR",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351538",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T22:33:28+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351538.html.gz",
+    "sha256": "098b3f3f5d58689f04520e991cd6f84ad29e856bbaafae812de67d89dcd40974",
+    "bytes": 53425
+  },
+  "texto_sha256": "6f0f21f893851663424c04d7429a577c81162dab6ec1b76c8ed4ee2d99c48026",
+  "estado": "descargado"
+}

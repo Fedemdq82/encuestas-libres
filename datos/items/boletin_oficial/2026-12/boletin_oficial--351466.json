@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351466",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1446/2026",
+  "fecha": "2026-12-09",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351466/20261209",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1446/2026",
+  "organismo": "",
+  "sumario_oficial": "DECTO-2026-1446-APN-PTE - Promúlgase la Ley N° 27.833.",
+  "texto": "Ciudad de Buenos Aires, 08/12/2026\nEn uso de las facultades conferidas por el artículo 78 de la CONSTITUCIÓN NACIONAL, promúlgase la Ley Nº 27.833 (IF-2026-115403428-APN-DSGA#SLYT), sancionada por el H. CONGRESO DE LA NACIÓN en su sesión del día 26 de noviembre de 2026.\nDese para su publicación a la Dirección Nacional del Registro Oficial, gírese copia al H. CONGRESO DE LA NACIÓN y comuníquese al MINISTERIO DE ECONOMÍA. Cumplido, archívese.\nMILEI - Diego César Santilli - Luis Andres Caputo\ne. 09/12/2026 N° 92204/26 v. 09/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1446-2026",
+    "rubro": "LEYES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351466",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T22:32:16+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351466.html.gz",
+    "sha256": "9a7474862fcff4fad5c2f35340e956010f6e177d5c403e8e9c3295e0786ae83d",
+    "bytes": 52186
+  },
+  "texto_sha256": "b66a22d647b15b33e81f7b63e384d8928ab24a6b4f1280a58ec1f00eb5df110d",
+  "estado": "descargado"
+}

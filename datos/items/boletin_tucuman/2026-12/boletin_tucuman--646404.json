@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646404",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2883/3 (MEyP) del 18/11/2026",
+  "fecha": "2026-12-09",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646404/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2883/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 2.883/3 (MEyP), del 18/11/2026. \r\nEXPEDIENTE N° 682/370-R-2026 \r\nVISTO que mediante las presentes actuaciones la agente Rocío González, D.N.I. N° 38.510.523, personal temporario, categoría 18, dependiente de la Secretaría de Estado de Hacienda, solicita licencia sin goce de haberes a partir del 1 de diciembre de 2026, y \r\nCONSIDERANDO: \r\nQue lo peticionado por la mencionada empleada es por razones de índole particular y por el término de 3 (tres) meses. \r\nQue a Fs. 2/5 la División Administración de Personal de la mencionada Secretaría de Estado adjunta copia del Decreto N° 1708/3(ME)-2022 y la respectiva Foja de Servicios de la agente, dando cumplimiento a lo requerido por el Decreto N° 1555/1-2006. \r\nQue la Dirección General del Empleo Público emite -a foja 9- su respectivo informe y el Ministro de Economía y Producción otorga el visto bueno al presente trámite. \r\nQue teniendo en cuenta la facultad conferida en el artículo 101 inciso 12°) de la Constitución de la Provincia ",
+  "texto": "DECRETO N° 2883/3 (MEyP) del 18/11/2026\nBoletin n°: 31.338 - Aviso n°: 276.353 - Fecha Boletín: 09/12/2026\nDECRETO N° 2.883/3 (MEyP), del 18/11/2026. \r\nEXPEDIENTE N° 682/370-R-2026 \r\nVISTO que mediante las presentes actuaciones la agente Rocío González, D.N.I. N° 38.510.523, personal temporario, categoría 18, dependiente de la Secretaría de Estado de Hacienda, solicita licencia sin goce de haberes a partir del 1 de diciembre de 2026, y \r\nCONSIDERANDO: \r\nQue lo peticionado por la mencionada empleada es por razones de índole particular y por el término de 3 (tres) meses. \r\nQue a Fs. 2/5 la División Administración de Personal de la mencionada Secretaría de Estado adjunta copia del Decreto N° 1708/3(ME)-2022 y la respectiva Foja de Servicios de la agente, dando cumplimiento a lo requerido por el Decreto N° 1555/1-2006. \r\nQue la Dirección General del Empleo Público emite -a foja 9- su respectivo informe y el Ministro de Economía y Producción otorga el visto bueno al presente trámite. \r\nQue teniendo en cuenta la facultad conferida en el artículo 101 inciso 12°) de la Constitución de la Provincia de Tucumán, corresponde dictar la pertinente medida administrativa que disponga respecto a lo gestionado. \r\nPor ello, y en mérito al dictamen fiscal N° 2055 -adjunto a Fs. 13/14- emitido el 16 de noviembre de 2026, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1: Concédese licencia -sin goce de haberes- a partir del 1 de diciembre de 2026 y por el término de 3 (tres) meses a la agente Rocío GONZÁLEZ, D.N.I. N° 38.510.523, personal temporario, categoría 18, dependiente de la SECRETARÍA DE ESTADO DE HACIENDA, en virtud de las facultades conferidas por el artículo 101, inciso 12°) de la Constitución de la Provincia de Tucumán. \r\nARTICULO 2: El presente Decreto será refrendado por el señor Ministro de Economía y Producción. \r\nARTICULO 3°: Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646404/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2883-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31338,
+    "numero_aviso": 276353,
+    "edicion": "Número 31.338 del miércoles, 9 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646404",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T22:33:57+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646404.html.gz",
+    "sha256": "1259d689a81aacc4edb6dc07898a7cb11c5a2791c47e73172cafc6f3a45aabad",
+    "bytes": 6556
+  },
+  "texto_sha256": "cc8b007da967cecbfdd232ce3aa80a9ac65cbd5adc29f3a36e6ab4aefb214931",
+  "estado": "descargado"
+}

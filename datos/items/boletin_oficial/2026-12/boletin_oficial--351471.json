@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351471",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 19/2026 - CONSEJO FEDERAL PESQUERO",
+  "fecha": "2026-12-09",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351471/20261209",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 19/2026",
+  "organismo": "CONSEJO FEDERAL PESQUERO",
+  "sumario_oficial": "RESFC-2026-19-E-CFP-CFP",
+  "texto": "Ciudad de Buenos Aires, 03/12/2026\nVISTO la Ley Nº 24.922, la Resolución N° 1 del 24 de enero de 2013, y la Resolución N° 2, de fecha 7 de marzo de 2013, ambas del CONSEJO FEDERAL PESQUERO, y\nCONSIDERANDO:\nQue en aplicación de la Ley 24.922, la Resolución N° 2 citada en el Visto contiene el Régimen Específico de Cuotas Individuales Transferibles de Captura (CITC) de merluza de cola (Macruronus magellanicus), que regla la explotación y transferencias de las cuotas y sus efectos.\nQue el INSTITUTO DE INVESTIGACIÓN Y DESARROLLO PESQUERO ha dado cuenta de la declinación en la abundancia de la especie, y de su estado actual (NO-2026-100176156-APN-DNI#INIDEP).\nQue en virtud de dicho estado y de las características que ha tenido el desarrollo de esta pesquería, resulta oportuno ajustar, para el caso de esta especie, el porcentaje mínimo de explotación, a fin de conciliar la finalidad que persigue la norma de lograr la máxima explotación de la especie, de modo tal que se aproxime a la Captura Máxima Permisible que fija anualmente este Consejo, con la atención a la situación de varios tenedores de cuota de la especie.\nQue el suscripto es competente para el dictado de la presente en virtud de los artículos 9°, 27 y 28 de la Ley N° 24.922.\nPor ello,\nEL CONSEJO FEDERAL PESQUERO\nRESUELVE:\nARTÍCULO 1°.- Sustituir el artículo 9° del régimen específico de Cuotas Individuales Transferibles de Captura (CITC) para la especie merluza de cola (Macruronus magellanicus) aprobado por la Resolución N° 2, de fecha 7 de marzo de 2013, del CONSEJO FEDERAL PESQUERO, por el siguiente texto:\n“ARTÍCULO 9º.- Extinción por falta de explotación. De conformidad con lo previsto en el artículo 11 del Régimen General, la Cuota Individual Transferible de Captura (CITC) se extingue:\na) Totalmente, por no capturar la especie durante dos (2) años, consecutivos o no.\nb) Parcialmente, por capturar la especie en un porcentaje inferior al SETENTA POR CIENTO (70%) durante dos (2) años consecutivos o tres (3) alternados. En este caso la Cuota Individual Transferible de Captura (CITC) se extinguirá en el promedio del porcentaje faltante hasta el SETENTA POR CIENTO (70%).\nc) Totalmente, por haberse transferido en su totalidad a otro titular de permiso de pesca fuera de su grupo empresario durante tres (3) años, consecutivos o no.\nd) Parcialmente, por haberse transferido de manera parcial a otro titular de permiso de pesca fuera de su grupo empresario por tres (3) años, consecutivos o no. En este caso, se extinguirá en el promedio del porcentaje transferido hasta el SETENTA POR CIENTO (70%).”\nARTÍCULO 2°. Comuníquese, publíquese, dese a la Dirección Nacional del Registro Oficial, comuníquese a la Autoridad de Aplicación de la Ley 24.922, para su registro y notificación a las interesadas, y archívese.\nCarla Seain - Paola Andrea Gucioni - Arturo Idoyaga Molina - María Silvia Giangiobbe - Mauricio Remes Lenicov - Sergio Edgardo Paleo - José Gabriel Aguilar - Nadia Ricci - Juan Ignacio Penco - Juan Antonio López Cazorla\ne. 09/12/2026 N° 91692/26 v. 09/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-19-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351471",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T22:32:21+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351471.html.gz",
+    "sha256": "f8a8f801ff7e0b5307b476a9480a96e830304e60afe361256133dd13d7549e65",
+    "bytes": 55270
+  },
+  "texto_sha256": "d6c9beac0686d1f26b3fc60b5df95b9cc302a844838538bdfdcf7a53e8cc4f9e",
+  "estado": "descargado"
+}

@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646399",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 104 (DGR) del 04/12/2026",
+  "fecha": "2026-12-09",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646399/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 104",
+  "organismo": "DGR",
+  "sumario_oficial": "DIRECCION GENERAL DE RENTAS. RESOLUCIÓN GENERAL Nº 104/26, del 04/12/2026.\r\nVISTO el Decreto N° 2974/3 (MEyP)-2026, y\r\nCONSIDERANDO:\r\nQue mediante el Decreto citado en el Visto, se prorrogó, hasta el 30 de Diciembre de 2026, el Régimen de Regularización de Deudas Fiscales establecido por el Decreto N° 1243/3 (ME)-2021, disponiendo además que las deudas comprendidas serán las vencidas y exigibles al 30 de Septiembre de 2026, inclusive;\r\nQue en virtud del Considerando precedente, es que corresponde adecuar el programa aplicativo denominado “RÉGIMEN DE REGULARIZACIÓN DE DEUDAS FISCALES DCTO. N° 1243/3 (ME)-2021 V.63.0” a los fines de contemplar lo dispuesto por el citado Decreto N° 2974/3 (MEyP)-2026;\r\nQue han tomado la intervención que les compete los Departamentos Técnico Tributario, Técnico Legal, Recaudación e Informática;\r\nPor ello, en uso de las facultades conferidas por el artículo 23 del Decreto N° 1243/3 (ME)-2021,\r\n\r\nLA DIRECTORA GENERAL DE LA DIRECCIÓN GENERAL DE RENTAS\r\nRESUEL",
+  "texto": "RESOLUCIONES N° 104 (DGR) del 04/12/2026\nBoletin n°: 31.338 - Aviso n°: 276.350 - Fecha Boletín: 09/12/2026\nDIRECCION GENERAL DE RENTAS. RESOLUCIÓN GENERAL Nº 104/26, del 04/12/2026.\r\nVISTO el Decreto N° 2974/3 (MEyP)-2026, y\r\nCONSIDERANDO:\r\nQue mediante el Decreto citado en el Visto, se prorrogó, hasta el 30 de Diciembre de 2026, el Régimen de Regularización de Deudas Fiscales establecido por el Decreto N° 1243/3 (ME)-2021, disponiendo además que las deudas comprendidas serán las vencidas y exigibles al 30 de Septiembre de 2026, inclusive;\r\nQue en virtud del Considerando precedente, es que corresponde adecuar el programa aplicativo denominado “RÉGIMEN DE REGULARIZACIÓN DE DEUDAS FISCALES DCTO. N° 1243/3 (ME)-2021 V.63.0” a los fines de contemplar lo dispuesto por el citado Decreto N° 2974/3 (MEyP)-2026;\r\nQue han tomado la intervención que les compete los Departamentos Técnico Tributario, Técnico Legal, Recaudación e Informática;\r\nPor ello, en uso de las facultades conferidas por el artículo 23 del Decreto N° 1243/3 (ME)-2021,\r\n\r\nLA DIRECTORA GENERAL DE LA DIRECCIÓN GENERAL DE RENTAS\r\nRESUELVE:\r\n\r\nArtículo 1º.- Aprobar la versión 64.0 del programa aplicativo denominado “RÉGIMEN DE REGULARIZACIÓN DE DEUDAS FISCALES DCTO. N° 1243/3 (ME)-2021”, a los fines de su utilización para el acogimiento al régimen establecido por el Decreto N° 1243/3 (ME)-2021, conforme lo dispuesto por el artículo 8° de la RG (DGR) N° 59/21.-\r\nEl citado programa aplicativo podrá ser transferido desde la página web de la DIRECCIÓN GENERAL DE RENTAS (www.rentastucuman.gob.ar).-\r\nArtículo 2º.- Notifíquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646399/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-104-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31338,
+    "numero_aviso": 276350,
+    "edicion": "Número 31.338 del miércoles, 9 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646399",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T22:33:50+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646399.html.gz",
+    "sha256": "61848369b62fbfa254e42be9a453df8491ebe536894e729163453ef2a1e8113f",
+    "bytes": 6227
+  },
+  "texto_sha256": "704c44bbb935ffa305ed0e7950236dc8c59b28060a69e9402edc3fed53224ca3",
+  "estado": "descargado"
+}

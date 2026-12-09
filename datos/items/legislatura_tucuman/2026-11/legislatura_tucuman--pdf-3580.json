@@ -1,0 +1,33 @@
+{
+  "fuente": "legislatura_tucuman",
+  "id_externo": "pdf-3580",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Orden del día, Sesión especial ordinaria del 2026-11-25",
+  "fecha": "2026-11-25",
+  "url": "https://legislaturadetucuman.gob.ar/pdfs/sesiones/odeldia/Dcto.%20122-HL-2026-1795718802491.pdf",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": null,
+  "organismo": "Legislatura de Tucumán",
+  "sumario_oficial": null,
+  "texto": null,
+  "url_texto": "https://legislaturadetucuman.gob.ar/pdfs/sesiones/odeldia/Dcto.%20122-HL-2026-1795718802491.pdf",
+  "extra": {
+    "sesion_id": 2252,
+    "sesion_tipo": "ESPECIAL ORDINARIA",
+    "documento": "ordendeldia",
+    "archivo": "Dcto. 122-HL-2026-1795718802491.pdf"
+  },
+  "id": "legislatura_tucuman--pdf-3580",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T22:34:05+00:00",
+  "original": {
+    "ruta": "originales\\legislatura_tucuman\\2026-11\\legislatura_tucuman--pdf-3580.pdf.gz",
+    "sha256": "0e437b06e27197dfac151b0dd0c8831759209e43233452b76492857b9ecb7bb1",
+    "bytes": 119683
+  },
+  "estado": "descargado"
+}

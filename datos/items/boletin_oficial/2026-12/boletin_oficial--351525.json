@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351525",
+  "tipo": "norma_vigente",
+  "titulo": "Comunicación \"B\" 13269/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-09",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351525/20261209",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Comunicación \"B\" 13269/2026",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "03/12/2026\nA LAS ENTIDADES FINANCIERAS: Ref.: Circular OPASI 2 – Garantía de los depósitos – Tasas de referencia. _\nNos dirigimos a Uds. para comunicarles, en Anexo, los valores de las tasas de referencia aplicables a partir de la fecha que se indica.\nSaludamos a Uds. atentamente.\nBANCO CENTRAL DE LA REPÚBLICA ARGENTINA\nMaría Cecilia Pazos, Subgte. de Administración y Difusión de Series Estadísticas - Adriana Paz, Gerente de Estadísticas Monetarias.\nToda la información disponible puede ser consultada accediendo a: www.bcra.gob.ar / Estadísticas e indicadores / Monetarias y Financieras / Tasas de interés / Tasas y coeficientes de referencia del BCRA / Otras. Archivo de datos: https://www.bcra.gob.ar/archivos/pdfs/PublicacionesEstadisticas/tasser.xls, hoja “Garantía”. Referencias metodológicas:\nhttps://www.bcra.gob.ar/archivos/pdfs/PublicacionesEstadisticas/bolmetes.pdf.\nhttps://www.bcra.gob.ar/archivos/pdfs/PublicacionesEstadisticas/tasmet.pdf. Consultas:\nestadis.monyfin@bcra.gob.ar.\nANEXO\nNOTA: El/los Anexo/s que integra/n este(a) Comunicación “B” se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 09/12/2026 N° 91904/26 v. 09/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "comunicacion-b-13269-2026",
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351525",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T22:33:15+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351525.html.gz",
+    "sha256": "1ff7b62c04dd3abc22db6cb241690d8697d09206f39d9569faa97c6dc399065f",
+    "bytes": 55036
+  },
+  "texto_sha256": "4cb98e666fa620d9329f6f6d730fab99bc69e934030e5a6504526a688dac522b",
+  "estado": "descargado"
+}

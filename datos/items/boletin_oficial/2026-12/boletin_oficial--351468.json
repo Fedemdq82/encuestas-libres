@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351468",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1445/2026 - SECRETARÍA DE VOCERÍA PRESIDENCIAL",
+  "fecha": "2026-12-09",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351468/20261209",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1445/2026",
+  "organismo": "SECRETARÍA DE VOCERÍA PRESIDENCIAL",
+  "sumario_oficial": "DECTO-2026-1445-APN-PTE - Designación.",
+  "texto": "Ciudad de Buenos Aires, 04/12/2026\nVISTO el artículo 99, inciso 7 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Acéptase, a partir del 17 de noviembre de 2026, la renuncia presentada por la señora Alexia Carolina SAGEMULLER (D.N.I. N° 24.940.307) al cargo de Titular de la UNIDAD GABINETE DE ASESORES de la SECRETARÍA DE VOCERÍA PRESIDENCIAL de la PRESIDENCIA DE LA NACIÓN.\nARTÍCULO 2°.- Agradécense a la funcionaria renunciante los servicios prestados en el desempeño de su cargo.\nARTÍCULO 3°.- Desígnase, a partir del 1° de diciembre de 2026, en el cargo de Titular de la UNIDAD GABINETE DE ASESORES de la SECRETARÍA DE VOCERÍA PRESIDENCIAL de la PRESIDENCIA DE LA NACIÓN al señor Emiliano Eloy DÍAZ LÓPEZ (D.N.I. N° 24.610.804).\nARTÍCULO 4°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Diego César Santilli\ne. 09/12/2026 N° 92185/26 v. 09/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1445-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351468",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T22:32:18+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351468.html.gz",
+    "sha256": "f3e60d9f695f00c71bf2e33197a90e4272b66942c6f00285206e969e70f59712",
+    "bytes": 53206
+  },
+  "texto_sha256": "c5587a725c13aa276b31261f0c8cb1f038f344d9871fba334597872ca046ff5e",
+  "estado": "descargado"
+}

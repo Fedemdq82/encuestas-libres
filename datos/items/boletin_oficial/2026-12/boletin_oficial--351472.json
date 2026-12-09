@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351472",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución 20/2026 - CONSEJO FEDERAL PESQUERO",
+  "fecha": "2026-12-09",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351472/20261209",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución 20/2026",
+  "organismo": "CONSEJO FEDERAL PESQUERO",
+  "sumario_oficial": "RESFC-2026-20-E-CFP-CFP",
+  "texto": "Ciudad de Buenos Aires, 03/12/2026\nVISTO lo dispuesto por el inciso c) del artículo 9° de la Ley N° 24.922 y\nCONSIDERANDO:\nQue a los fines de la conservación, protección y administración de los recursos vivos marinos debe establecerse anualmente la Captura Máxima Permisible (CMP) para las distintas especies de conformidad con lo establecido en los artículos 9º inciso c) y 18 de la Ley Nº 24.922, a fin de evitar excesos de explotación y asegurar su conservación a largo plazo.\nQue a partir de la decisión adoptada por el CONSEJO FEDERAL PESQUERO de someter algunas especies al régimen de administración por Cuotas Individuales Transferibles de Captura (CITC), es necesario contar con los valores de CMP de estas especies, antes del inicio de cada año, a fin de que la Autoridad de Aplicación proceda a realizar los cálculos de volumen de las CITC correspondientes al próximo período anual.\nQue el INSTITUTO NACIONAL DE INVESTIGACIÓN Y DESARROLLO PESQUERO (INIDEP) ha remitido Informes Técnicos Oficiales N° 35/2026: “Evaluación de la abundancia de polaca Micromesistius australis en el Atlántico Sudoccidental. Período 1987-2025. Recomendación de la CBA para el año 2027.”, N° 36/2026: “Evaluación del estado de explotación del efectivo sur de 41° S de merluza (Merluccius hubbsi) y estimación de la Captura Biológicamente Aceptable para 2027.”, N° 38/2026: “Evaluación de abundancia de la merluza de cola Macruronus magellanicus del Atlántico Sudoccidental. Período 1985-2025. Recomendación de CBA para el año 2027.”, N° 40/2026: “Evaluación de la abundancia del efectivo norte de 41° S de la merluza (Merlucius hubbsi). Estimación de la CBA para el año 2027.”; y N° 41/2026: “Evaluación de la abundancia de merluza negra (Dissostichus eleginoides) accesible a la flota argentina que operó durante el período 1980-2025. Recomendación de CBA año 2027.”\nQue a partir de las recomendaciones vertidas en los informes mencionados deben establecerse los valores de Captura Máxima Permisible de las especies antes citadas.\nQue el CONSEJO FEDERAL PESQUERO es competente para el dictado de la presente de conformidad con el artículo 9° incisos c) y f) y artículo 18 de la Ley N° 24.922 y el artículo 9° del Decreto N° 748 de fecha 14 de julio de 1999.\nPor ello,\nEL CONSEJO FEDERAL PESQUERO\nRESUELVE:\nARTICULO 1°.- Establecer, para el año 2027, la Captura Máxima Permisible (CMP) de las especies y en las cantidades que se detallan a continuación:\na) Polaca (Micromesistius australis) VEINTICUATRO MIL (24.000) toneladas,\nb) Merluza de cola (Macruronus magellanicus) DIECISEIS MIL (16.000) toneladas,\nc) Merluza común (Merluccius hubbsi), efectivo Norte del paralelo 41º de latitud Sur, fuera de la Zona Común de Pesca Argentino Uruguaya, VEINTITRÉS MIL (23.000) toneladas;\nd) Merluza común (Merluccius hubbsi), efectivo Sur del paralelo 41º de latitud Sur, TRESCIENTAS SETENTA MIL (370.000) toneladas;\ne) Merluza negra (Dissostichus eleginoides) TRES MIL SETECIENTAS (3.700) toneladas.\nARTICULO 2º.- La presente resolución entrará en vigencia el día de la fecha, podrá ser revisada por el CONSEJO FEDERAL PESQUERO y, de ser necesario, complementada o modificada, a partir de la información y las recomendaciones del INSTITUTO NACIONAL DE INVESTIGACIÓN Y DESARROLLO PESQUERO.\nARTICULO 3º.- Comuníquese, publíquese, dese a la Dirección Nacional del Registro Oficial y archívese.\nCarla Seain - Paola Andrea Gucioni - Arturo Idoyaga Molina - María Silvia Giangiobbe - Mauricio Remes Lenicov - Sergio Edgardo Paleo - José Gabriel Aguilar - Nadia Ricci - Juan Ignacio Penco - Juan Antonio López Cazorla\ne. 09/12/2026 N° 91697/26 v. 09/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-20-2026",
+    "rubro": "RESOLUCIONES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351472",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T22:32:22+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351472.html.gz",
+    "sha256": "91bacc74df6953fc0fc009692ae4cabbdd7a457d205609666f1ce0d946011e54",
+    "bytes": 55901
+  },
+  "texto_sha256": "6f11d1bf8f04615b406723e757e085603f1d41853e7eaae7ac822a24f8ea22da",
+  "estado": "descargado"
+}

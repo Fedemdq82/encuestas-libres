@@ -1,0 +1,33 @@
+{
+  "fuente": "legislatura_tucuman",
+  "id_externo": "pdf-3579",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Nómina de asuntos entrados, Sesión especial ordinaria del 2026-11-25",
+  "fecha": "2026-11-25",
+  "url": "https://legislaturadetucuman.gob.ar/pdfs/sesiones/nominas/N%C3%83%C2%B3mina%2025-11-26%20%20(1)-1795718802489.pdf",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": null,
+  "organismo": "Legislatura de Tucumán",
+  "sumario_oficial": null,
+  "texto": null,
+  "url_texto": "https://legislaturadetucuman.gob.ar/pdfs/sesiones/nominas/N%C3%83%C2%B3mina%2025-11-26%20%20(1)-1795718802489.pdf",
+  "extra": {
+    "sesion_id": 2252,
+    "sesion_tipo": "ESPECIAL ORDINARIA",
+    "documento": "nomina",
+    "archivo": "Nómina 25-11-26  (1)-1795718802489.pdf"
+  },
+  "id": "legislatura_tucuman--pdf-3579",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T22:34:04+00:00",
+  "original": {
+    "ruta": "originales\\legislatura_tucuman\\2026-11\\legislatura_tucuman--pdf-3579.pdf.gz",
+    "sha256": "59427d771f636ebf54e0054c54cd00de07e61a3c1751a106528621bc4f440375",
+    "bytes": 247063
+  },
+  "estado": "descargado"
+}

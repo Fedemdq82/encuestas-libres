@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351539",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - GENDARMERÍA NACIONAL ARGENTINA",
+  "fecha": "2026-12-09",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351539/20261209",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "GENDARMERÍA NACIONAL ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "Gendarmería Nacional - Av. Antártida Argentina 1480, C.A.B.A., notifica al Cabo Primero Hugo Manuel GOMEZ (DNl 38.242.315), de la DI-2026-4309-APN-JEFEGNA#GNA (06/10/26), correspondiente a la consideración de la Junta Superior de Calificación para personal subalterno en su reunión del día 30 de septiembre 2026, que dice: “VISTO, (...) y CONSIDERANDO: (...) por ello, el Jefe de Gendarmería Nacional dispone: ARTÍCULO 1º. Aprobar las tareas realizadas por el citado organismo de calificación en la reunión mencionada, respecto a las medidas que seguidamente se detallan: ARTÍCULO 2º. Clasificar como “NO APTO PARA PRESTAR LA FUNCIÓN DE GENDARME” en su tratamiento como “Caso Especial”, a tenor del Nro. 74, Inciso 3), de la reglamentación del Título II, Capítulo VIII “DE LOS ASCENSOS”, al personal que seguidamente se detalla: (...) Cabo Primero Escalafón General, Especialidad Seguridad Aptitud Auxiliar Técnico Universitario en Seguridad Pública y Ciudadana Hugo Manuel GOMEZ (DNl 38.242.315), sobre la base del siguiente juicio concreto: “Por los antecedentes negativos que posee, en especial, el correctivo disciplinario de carácter grave, consistente en quince (15) días de arresto simple, que se desprende de la información Disciplinaria Nro. 01/25 (EX-2025-23011737-APN-ESANTERO#GNA), la que denota una total falta de adaptación al régimen institucional, erosionando y afectando gravemente la disciplina e influyendo negativamente en la organización, circunstancias que no le permiten continuar en las filas de la Fuerza, todo ello con total independencia del resultado de las Informaciones Disciplinarias Nro.(S) 09/24 (EX-2024-116931225-APNESANTERO#GNA), 07/25 (EX-2025-66947652-APN-ESANTERO#GNA), 13/25 (EX-2025105060626-APN- ESANTERO#GNA), Información Militar Sanitaria Nro. 12/25 (EX-2025-38003835-APN-ESANTERO#GNA) y de las causas judiciales que posee en trámite” (...) ARTÍCULO 8º. Comuníquese, tómese nota y archívese. - Fdo. Claudio Miguel BRILLONI – Comandante General (R) – JEFE DE LA GENDARMERÍA NACIONAL ARGENTINA”.\nGerman Hector Eduardo Garcia, Comandante Mayor Director, Dirección de Recursos Humanos.\ne. 03/12/2026 N° 90782/26 v. 09/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES  - ANTERIOR",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351539",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T22:33:29+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351539.html.gz",
+    "sha256": "31d060ef699d3ab8128ef29074022e9e2eef5d33da81d5305e9aa2ccc06060c0",
+    "bytes": 53844
+  },
+  "texto_sha256": "98d93cdfde91c3d6301838af219a80140085ed880635bb9f784b410efef9a400",
+  "estado": "descargado"
+}

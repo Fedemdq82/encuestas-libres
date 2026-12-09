@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646402",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2851/3 (MEyP) del 17/11/2026",
+  "fecha": "2026-12-09",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646402/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2851/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO Nº 2.851/3 (MEyP), del 17/11/2026.- \r\nVISTO que se hace necesario autorizar el traslado a la Ciudad de San Juan, del señor Director de Programación Económica del Ministerio de Economía y Producción, Lic. Felipe Fernández, categoría 24, el día 18/11/2026, a los fines de cumplir con la misión oficial encomendada, y \r\nCONSIDERANDO: \r\nQue el motivo del traslado es la participación del funcionario en reuniones del Consejo Federal de Responsabilidad Fiscal y de la Comisión Federal de Impuestos. \r\nQue, en consecuencia, resulta menester otorgar la autorización correspondiente, dictando para ello la pertinente medida administrativa. \r\nPor ello, y teniendo en cuenta las disposiciones del Decreto- Acuerdo N° 9/3(ME) de fecha 30 de enero de 2007 y modificatorios, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- Autorízase al Director de Programación Económica del Ministerio de Economía y Producción, Lic. Felipe Fernández, categoría 24, a trasladarse en misión oficial - usando l",
+  "texto": "DECRETO N° 2851/3 (MEyP) del 17/11/2026\nBoletin n°: 31.338 - Aviso n°: 276.352 - Fecha Boletín: 09/12/2026\nDECRETO Nº 2.851/3 (MEyP), del 17/11/2026.- \r\nVISTO que se hace necesario autorizar el traslado a la Ciudad de San Juan, del señor Director de Programación Económica del Ministerio de Economía y Producción, Lic. Felipe Fernández, categoría 24, el día 18/11/2026, a los fines de cumplir con la misión oficial encomendada, y \r\nCONSIDERANDO: \r\nQue el motivo del traslado es la participación del funcionario en reuniones del Consejo Federal de Responsabilidad Fiscal y de la Comisión Federal de Impuestos. \r\nQue, en consecuencia, resulta menester otorgar la autorización correspondiente, dictando para ello la pertinente medida administrativa. \r\nPor ello, y teniendo en cuenta las disposiciones del Decreto- Acuerdo N° 9/3(ME) de fecha 30 de enero de 2007 y modificatorios, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- Autorízase al Director de Programación Económica del Ministerio de Economía y Producción, Lic. Felipe Fernández, categoría 24, a trasladarse en misión oficial - usando la vía terrestre - el día 18/11/2026 a la Ciudad de San Juan a fin de participar en reuniones del Consejo Federal de Responsabilidad Fiscal y de la Comisión Federal de Impuestos, debiendo regresar a nuestra Provincia el día 21/11/2026. \r\nARTICULO 2°.- El gasto que demande el cumplimiento de lo dispuesto en el artículo anterior - pasajes terrestres y viáticos por los días hábiles - será atendido con las partidas específicas, con que cuenta a tales fines, la Unidad de Organización N° 420, en el Presupuesto General 2026. \r\nARTICULO 3°.- El presente Decreto será refrendado por el señor Ministro de Economía y Producción. \r\nARTICULO 4°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646402/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2851-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31338,
+    "numero_aviso": 276352,
+    "edicion": "Número 31.338 del miércoles, 9 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646402",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T22:33:56+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646402.html.gz",
+    "sha256": "2c1c81c616838c24b4baea82cac7c9f35dbc4fe42a6749746400d0478ac9b046",
+    "bytes": 6404
+  },
+  "texto_sha256": "df0d6c33ca9c0716fe23041139f8c08e9f131ca95a9a9f92cdcdef5326ba797b",
+  "estado": "descargado"
+}
