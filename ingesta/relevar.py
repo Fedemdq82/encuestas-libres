@@ -40,6 +40,9 @@ def relevar(url: str, s=None) -> None:
         print(f"  ERROR {type(e).__name__}: {e}")
         return
     print(f"  {r.status_code} {r.url} [{r.headers.get('content-type', '')}] {len(r.content)} bytes")
+    if "json" in r.headers.get("content-type", ""):
+        print("  " + r.text[:3000].replace("\n", "\n  "))
+        return
     if "html" not in r.headers.get("content-type", ""):
         return
     soup = BeautifulSoup(r.text, "lxml")

@@ -43,10 +43,21 @@ jobs:
         shell: cmd
         run: echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
       - uses: actions/checkout@v4
+      # En los servidores de GitHub se instala Python con setup-python. En un
+      # runner Windows propio, setup-python necesita permisos de administrador
+      # que el servicio del runner no tiene; ahí se usa el Python instalado en
+      # la máquina (winget install -e --id Python.Python.3.12 --scope machine)
+      # a través del lanzador py, dentro de un entorno virtual.
       - uses: actions/setup-python@v5
+        if: runner.os != 'Windows'
         with:
           python-version: "3.12"
           cache: pip
+      - name: Python de la máquina (Windows)
+        if: runner.os == 'Windows'
+        run: |
+          py -3.12 -m venv "$RUNNER_TEMP/venv"
+          echo "${RUNNER_TEMP}\\venv\\Scripts" >> "$GITHUB_PATH"
       - run: pip install -r requirements.txt
 
       - name: Descargar y procesar

@@ -1,11 +1,16 @@
 # Sitios a relevar con `python -m ingesta relevar` desde GitHub Actions
 # (workflow "Relevar sitios"). Una URL por línea.
-https://boletin.tucuman.gob.ar/
-https://www.tucuman.gob.ar/
-https://legislaturadetucuman.gob.ar/
-https://app2.legislaturadetucuman.gob.ar/
-https://www.smt.gob.ar/
-https://www.smt.gob.ar/boletin-oficial
-https://www.concejosmt.gob.ar/
-https://hcdsmt.gob.ar/
-https://www.cdsmt.gob.ar/
+https://boletin.tucuman.gob.ar/api/frontend/GetAvisosFromTodayBoletin/1
+https://boletin.tucuman.gob.ar/api/frontend/GetAvisosFromTodayBoletin/2
+https://boletin.tucuman.gob.ar/Aviso/Detalle/636422/2
+https://boletin.tucuman.gob.ar/Boletines/SearchBoletin
+https://boletin.tucuman.gob.ar/Aviso/Search
+https://www.legislaturadetucuman.gob.ar/consultaexpedientes/
+https://www.legislaturadetucuman.gob.ar/leyesydecretos/
+https://app2.legislaturadetucuman.gob.ar/sesiones
+http://www.smt.gob.ar/
+https://guiadetramites.smt.gob.ar/
+https://www.concejodeliberantesmt.gob.ar/
+https://concejo.smt.gob.ar/
+https://hcd.smt.gob.ar/
+https://www.cdsmt.gov.ar/
