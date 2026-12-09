@@ -99,6 +99,13 @@ construye con reglas que cualquiera puede revisar.
   primeras las puede responder cualquier ciudadano que leyó la ficha, y las
   últimas exigen la minuciosidad necesaria para distinguir a quien domina el
   tema y sus pormenores.
+- El cuestionario es adaptativo. Quien responde bien las primeras avanza
+  hacia las más minuciosas; quien falla las más fáciles no sigue a las
+  profundas, su cuestionario se acorta y su índice queda en la banda que le
+  corresponde. Así nadie se frustra con preguntas fuera de su alcance, y el
+  índice alto queda reservado para quien demostró dominar el tema.
+- En ningún caso un mal resultado impide votar: el voto se emite igual, vale
+  uno y lleva su índice.
 - El resultado es un índice de instrucción de 0 a 100 que acompaña a cada
   voto, calculado con una fórmula pública y versionada.
 - El voto sigue valiendo uno. Los resultados se muestran segmentados por
