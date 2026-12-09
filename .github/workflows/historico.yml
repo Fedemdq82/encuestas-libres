@@ -45,7 +45,8 @@ jobs:
           echo "${RUNNER_TEMP}\\venv\\Scripts" >> "$GITHUB_PATH"
       - run: pip install -r requirements.txt
       - name: Descargar
-        run: python -m ingesta historico --desde "${{ inputs.desde || '2021-01-01' }}"
+        # Argumentos extra (por ejemplo --fuente hcdn_tramite) en config/historico.txt.
+        run: python -m ingesta historico --desde "${{ inputs.desde || '2021-01-01' }}" $(grep -v '^#' config/historico.txt || true)
       - name: Guardar en la rama
         if: always()
         run: |

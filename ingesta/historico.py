@@ -106,6 +106,22 @@ def filas_ckan(s, portal: str, paquete: str, contiene: str | None = None) -> Ite
     yield from ckan.filas_csv(ckan.descargar_a_disco(s, recurso["url"]))
 
 
+def recursos_votaciones(s, desde_periodo: int = 139) -> dict[str, callable]:
+    """Votaciones nominales de Diputados: un CSV de cabecera (cada votación) y
+    otro de detalle (cada legislador) por período legislativo. El período 139
+    empieza en 2021."""
+    tareas = {}
+    for r in ckan.recursos(s, HCDN, "votaciones_nominales"):
+        nombre = r.get("name") or ""
+        m = re.search(r"(\d{3})", nombre)
+        if (r.get("format") or "").upper() not in ("CSV", "ZIP") or (m and int(m.group(1)) < desde_periodo):
+            continue
+        clave = "hcdn--votaciones--" + re.sub(r"[^a-z0-9]+", "-", ckan._norm(nombre)).strip("-")
+        tareas[clave] = (lambda url=r["url"]: ckan.filas_csv(ckan.descargar_a_disco(s, url)))
+    print(f"  votaciones nominales: {len(tareas)} archivos desde el período {desde_periodo}")
+    return tareas
+
+
 def paquetes_hcdn(s) -> list[str]:
     nombres = http.get(s, f"{HCDN}/api/3/action/package_list").json()["result"]
     print(f"  datasets de Diputados ({len(nombres)}): {', '.join(nombres)}")
@@ -144,8 +160,10 @@ def main(desde: str, fuentes: list[str] | None = None) -> int:
     if not fuentes or "hcdn_tramite" in fuentes:
         try:
             for p in paquetes_hcdn(s):
-                if p not in ("proyectos-parlamentarios", "votacionesnominales") and RE_TRAMITE.search(p):
+                if p not in ("proyectos-parlamentarios", "votacionesnominales", "votaciones_nominales") \
+                        and RE_TRAMITE.search(p):
                     tareas[f"hcdn--{p}"] = (lambda p=p: filas_ckan(s, HCDN, p))
+            tareas.update(recursos_votaciones(s))
         except http.SoloDesdeArgentina as e:
             print(f"  OMITIDO hcdn: {e}")
     for nombre, tarea in tareas.items():
