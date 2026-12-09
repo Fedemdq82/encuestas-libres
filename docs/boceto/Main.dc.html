@@ -51,13 +51,14 @@ Tu zona: San Miguel de Tucumán
 </sc-for>
 <div style="font-size: 14px; color: #555B63; line-height: 1.4; text-align: center; padding: 8px 12px">Podés leer todo lo que se discute en el país. Votás solo en lo que corresponde a tu domicilio.</div>
 <a href="Resultados.dc.html" style="align-self: center; font-size: 15px">Ver resultados de asuntos cerrados</a>
-<a href="Organismos.dc.html" style="align-self: center; font-size: 14px; color: #3A4048">Para la asociación: auditoría y reclamos</a>
+<sc-if value="{{aud}}" hint-placeholder-val="{{ false }}"><a href="Organismos.dc.html" style="text-decoration: none; color: #1B1F24; background: #FFFFFF; border: 2px solid #1B1F24; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #3A4048">SOLO PERFIL AUDITOR</span><span style="font-size: 18px; font-weight: 700">Panel de auditoría</span><span style="font-size: 15px; color: #3A4048">2 organismos sin datos · 1 pedido de información para revisar</span></a></sc-if>
+<button onClick="{{toggleAud}}" aria-pressed="{{aud}}" style="align-self: center; min-height: 44px; border: 1px dashed #8A8F96; border-radius: 10px; background: transparent; font: inherit; font-size: 14px; color: #3A4048; padding: 0 12px; cursor: pointer">{{audLabel}}</button>
 </main>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1160}}'>
 class Component extends DCLogic {
-  constructor(p){ super(p); this.state = { f: 'Todo' }; }
+  constructor(p){ super(p); this.state = { f: 'Todo', aud: false }; }
   renderVals() {
     const all = [
       { nivel: 'Provincia de Tucumán', cuando: 'Se vota en 9 días', titulo: 'Boleto estudiantil gratuito en colectivos', resumen: 'Estudiantes de escuelas públicas viajarían sin pagar en las líneas provinciales.', tema: 'Educación, cultura y deporte' },
@@ -71,7 +72,8 @@ class Component extends DCLogic {
       pick: () => this.setState({ f: l }),
       style: 'min-height: 44px; padding: 0 14px; border-radius: 999px; font: inherit; font-size: 15px; cursor: pointer; ' + (f === l ? 'background: #1B1F24; color: #FFFFFF; border: 1px solid #1B1F24; font-weight: 700' : 'background: #FFFFFF; color: #1B1F24; border: 1px solid #C9C6BC')
     }));
-    return { tabs, cards: f === 'Todo' ? all : all.filter(c => c.nivel === map[f]) };
+    const aud = this.state.aud;
+    return { aud, toggleAud: () => this.setState({ aud: !aud }), audLabel: aud ? 'Boceto: volver a ver como vecino' : 'Boceto: ver como usuario auditor', tabs, cards: f === 'Todo' ? all : all.filter(c => c.nivel === map[f]) };
   }
 }
 </script>
