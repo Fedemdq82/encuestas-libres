@@ -1,0 +1,2286 @@
+{
+ "version": 2,
+ "jurisdiccion": "Provincia de Tucumán",
+ "pareto": 0.8,
+ "rubros": {
+  "bienes": {
+   "nombre": "Bienes",
+   "metodo": "Precio por unidad frente a otras compras del mismo ítem, ajustado por IPC y en dólares."
+  },
+  "obras": {
+   "nombre": "Obras públicas",
+   "metodo": "Precio de cada ítem del cómputo (m³ de hormigón, m² de pavimento) frente a otras obras, ajustado por el Índice del Costo de la Construcción; adicionales, redeterminaciones y plazos."
+  },
+  "servicios": {
+   "nombre": "Servicios",
+   "metodo": "Costo por hora o por m² frente al costo reconstruido con el convenio colectivo del rubro."
+  }
+ },
+ "organismos": [
+  {
+   "id": "secretaria-medio-ambiente-dir-rec-hidricos",
+   "nombre": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+   "compras": [
+    5747,
+    6720
+   ],
+   "total_adjudicado": 2820930.6,
+   "indicadores": {
+    "adjudicado_vs_presupuesto": {
+     "adjudicado": 2820930.6,
+     "presupuesto": 2287502.0,
+     "desvio": 23.3,
+     "compras": 2
+    },
+    "desvio_mediano_precio": {
+     "ipc": 2.8,
+     "dolar": 19.4,
+     "items": 12,
+     "nota": "Solo ítems con comparabilidad alta."
+    },
+    "cobertura": {
+     "compras_con_montos": 2,
+     "items_comparados": 20,
+     "items_sin_comparar": 3
+    }
+   },
+   "rubros": {
+    "bienes": [
+     5747,
+     6720
+    ]
+   }
+  }
+ ],
+ "compras": [
+  {
+   "id_compra": 5747,
+   "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+   "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+   "expediente": "41/332-C-2022",
+   "fecha_adjudicacion": "2022-10-05",
+   "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+   "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+   "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+   "total_adjudicado": 1293742.6,
+   "renglones": 46,
+   "presupuesto_oficial": 1132837.0,
+   "cita_presupuesto": "Presupuesto oficial: $1.132.837,00.-",
+   "rubro": "LIBRERIA",
+   "tipo": "Compra de Bienes y Servicios",
+   "fuente_listado": "https://compras.tucuman.gov.ar/ver_llamados_compras_avanzado.php?n=1&pagina_actual=2&estado_compra=3",
+   "sha256_listado": "bb12ff00ed1aec92d209e332d388943422db2aa204a0a839c48752d43a9808ce",
+   "consultado": "2026-12-09",
+   "presupuesto_verificado": "a mano",
+   "en_pareto": true,
+   "participacion": 45.9
+  },
+  {
+   "id_compra": 6720,
+   "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+   "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+   "expediente": "1020/332-T-2023",
+   "fecha_adjudicacion": "2023-11-08",
+   "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+   "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+   "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+   "total_adjudicado": 1527188.0,
+   "renglones": 30,
+   "presupuesto_oficial": 1154665.0,
+   "cita_presupuesto": "Presupuesto oficial: $1.154.665,00.-",
+   "rubro": "LIBRERIA",
+   "tipo": "Compra de Bienes y Servicios",
+   "fuente_listado": "https://compras.tucuman.gov.ar/ver_llamados_compras_avanzado.php?n=1&pagina_actual=1&estado_compra=3",
+   "sha256_listado": "cc8bcdac81b9725d9bd55c5064c9161913468017d337d7cbfd0d49228397e3ad",
+   "consultado": "2026-12-09",
+   "presupuesto_verificado": "a mano",
+   "en_pareto": true,
+   "participacion": 54.1
+  }
+ ],
+ "items": [
+  {
+   "id": "tijera-grande",
+   "nombre": "Tijera grande",
+   "unidad": "tijera",
+   "comparabilidad": "baja",
+   "nota": "\"Grande\" no es una medida. Sin largo ni material no se sabe si es el mismo producto.",
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 28,
+     "cita": {
+      "descripcion": "TIJERAS GRANDES (10 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "10",
+      "monto": "$ 6.460,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 10.0,
+     "monto": 6460.0,
+     "contenido": 1,
+     "precio_unitario": 646.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 13,
+     "cita": {
+      "descripcion": "UNIDADES, TIJERAS GRANDES (5 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "5",
+      "monto": "$ 79.000,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 5.0,
+     "monto": 79000.0,
+     "contenido": 1,
+     "precio_unitario": 15800.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 1763.98,
+     "desvio": 795.7,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 4.3391,
+     "actual_usd": 45.1493,
+     "desvio": 940.5,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "goma-lapiz-tinta",
+   "nombre": "Goma de borrar lápiz y tinta",
+   "unidad": "goma",
+   "comparabilidad": "media",
+   "nota": "Ninguna descripción dice tamaño. Hay gomas chicas y grandes.",
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 38,
+     "cita": {
+      "descripcion": "GOMA LAPIZ Y TINTA (50 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "50",
+      "monto": "$ 700,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 50.0,
+     "monto": 700.0,
+     "contenido": 1,
+     "precio_unitario": 14.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 22,
+     "cita": {
+      "descripcion": "UNIDADES, GOMA LAPIZ Y TINTA (30 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "30",
+      "monto": "$ 6.000,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 30.0,
+     "monto": 6000.0,
+     "contenido": 1,
+     "precio_unitario": 200.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 38.23,
+     "desvio": 423.2,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 0.094,
+     "actual_usd": 0.5715,
+     "desvio": 507.8,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "folio-legal",
+   "nombre": "Folio tamaño legal",
+   "unidad": "folio",
+   "comparabilidad": "media",
+   "nota": "Ninguna de las dos descripciones dice material ni espesor. Un desvío grande puede deberse a eso.",
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 17,
+     "cita": {
+      "descripcion": "FOLIOS LEGAL (500 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "500",
+      "monto": "$ 8.240,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 500.0,
+     "monto": 8240.0,
+     "contenido": 1,
+     "precio_unitario": 16.48
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 7,
+     "cita": {
+      "descripcion": "UNIDADES, FOLIOS LEGAL (500 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "500",
+      "monto": "$ 95.000,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 500.0,
+     "monto": 95000.0,
+     "contenido": 1,
+     "precio_unitario": 190.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 45.0,
+     "desvio": 322.2,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 0.1107,
+     "actual_usd": 0.5429,
+     "desvio": 390.5,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "perforadora",
+   "nombre": "Perforadora",
+   "unidad": "perforadora",
+   "comparabilidad": "baja",
+   "nota": "Ninguna descripción dice tamaño ni capacidad de hojas. Hay perforadoras chicas y grandes con precios muy distintos.",
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 25,
+     "cita": {
+      "descripcion": "PERFORADORAS (10 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "10",
+      "monto": "$ 8.640,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 10.0,
+     "monto": 8640.0,
+     "contenido": 1,
+     "precio_unitario": 864.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 11,
+     "cita": {
+      "descripcion": "UNIDADES, PERFORADORES (5 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "5",
+      "monto": "$ 28.500,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 5.0,
+     "monto": 28500.0,
+     "contenido": 1,
+     "precio_unitario": 5700.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 2359.26,
+     "desvio": 141.6,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 5.8033,
+     "actual_usd": 16.288,
+     "desvio": 180.7,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "hilo-nylon-embalar",
+   "nombre": "Hilo de nylon para embalar, grande",
+   "unidad": "rollo",
+   "comparabilidad": "media",
+   "nota": null,
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 43,
+     "cita": {
+      "descripcion": "HILO NYLON EMBALAR GRANDE (8 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "8",
+      "monto": "$ 5.088,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 8.0,
+     "monto": 5088.0,
+     "contenido": 1,
+     "precio_unitario": 636.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 27,
+     "cita": {
+      "descripcion": "UNIDADES, HILO NYLON EMBALAR GRANDE (5 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "5",
+      "monto": "$ 2.500,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 5.0,
+     "monto": 2500.0,
+     "contenido": 1,
+     "precio_unitario": 500.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 1736.68,
+     "desvio": -71.2,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 4.2719,
+     "actual_usd": 1.4288,
+     "desvio": -66.6,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "boligoma",
+   "nombre": "Adhesivo en barra (boligoma)",
+   "unidad": "barra",
+   "comparabilidad": "media",
+   "nota": "Ninguna descripción dice gramos.",
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 39,
+     "cita": {
+      "descripcion": "BOLIGOMAS (15 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "15",
+      "monto": "$ 2.325,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 15.0,
+     "monto": 2325.0,
+     "contenido": 1,
+     "precio_unitario": 155.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 23,
+     "cita": {
+      "descripcion": "UNIDADES, BOLIGOMA (20 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "20",
+      "monto": "$ 11.800,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 20.0,
+     "monto": 11800.0,
+     "contenido": 1,
+     "precio_unitario": 590.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 423.25,
+     "desvio": 39.4,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 1.0411,
+     "actual_usd": 1.686,
+     "desvio": 61.9,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "cuaderno-tapa-dura-100",
+   "nombre": "Cuaderno tapa dura de 100 hojas",
+   "unidad": "cuaderno",
+   "comparabilidad": "alta",
+   "nota": "En 2022 dice \"amarillos\"; en 2023 no dice color.",
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 13,
+     "cita": {
+      "descripcion": "CUADERNOS AMARILLOS TAPA DURA X 100 HOJAS (60 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "60",
+      "monto": "$ 69.180,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 60.0,
+     "monto": 69180.0,
+     "contenido": 1,
+     "precio_unitario": 1153.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 6,
+     "cita": {
+      "descripcion": "UNIDADES X 100 HOJAS, CUADERNO TAPA DURA (20 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "20",
+      "monto": "$ 43.760,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 20.0,
+     "monto": 43760.0,
+     "contenido": 1,
+     "precio_unitario": 2188.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 3148.41,
+     "desvio": -30.5,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 7.7445,
+     "actual_usd": 6.2523,
+     "desvio": -19.3,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "libreta-recibo",
+   "nombre": "Libreta de recibos",
+   "unidad": "libreta",
+   "comparabilidad": "alta",
+   "nota": null,
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 26,
+     "cita": {
+      "descripcion": "LIBRETA DE RECIBO (10 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "10",
+      "monto": "$ 10.190,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 10.0,
+     "monto": 10190.0,
+     "contenido": 1,
+     "precio_unitario": 1019.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 12,
+     "cita": {
+      "descripcion": "UNIDADES, LIBRETA DE RECIBO (10 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "10",
+      "monto": "$ 35.400,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 10.0,
+     "monto": 35400.0,
+     "contenido": 1,
+     "precio_unitario": 3540.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 2782.5,
+     "desvio": 27.2,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 6.8444,
+     "actual_usd": 10.1157,
+     "desvio": 47.8,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "lapiz-negro",
+   "nombre": "Lápiz negro",
+   "unidad": "lápiz",
+   "comparabilidad": "alta",
+   "nota": null,
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 29,
+     "cita": {
+      "descripcion": "LAPIZ NEGRO (30 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "30",
+      "monto": "$ 1.650,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 30.0,
+     "monto": 1650.0,
+     "contenido": 1,
+     "precio_unitario": 55.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 15,
+     "cita": {
+      "descripcion": "UNIDADES, LAPIZ NEGRO (24 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "24",
+      "monto": "$ 4.560,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 24.0,
+     "monto": 4560.0,
+     "contenido": 1,
+     "precio_unitario": 190.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 150.18,
+     "desvio": 26.5,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 0.3694,
+     "actual_usd": 0.5429,
+     "desvio": 47.0,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "cinta-embalar",
+   "nombre": "Cinta de embalar",
+   "unidad": "rollo",
+   "comparabilidad": "media",
+   "nota": "Ninguna descripción dice ancho ni largo del rollo.",
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 36,
+     "cita": {
+      "descripcion": "CINTA DE EMBALAR (60 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "60",
+      "monto": "$ 18.540,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 60.0,
+     "monto": 18540.0,
+     "contenido": 1,
+     "precio_unitario": 309.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 20,
+     "cita": {
+      "descripcion": "UNIDADES, CINTA DE EMBALAR (30 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "30",
+      "monto": "$ 30.450,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 30.0,
+     "monto": 30450.0,
+     "contenido": 1,
+     "precio_unitario": 1015.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 843.76,
+     "desvio": 20.3,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 2.0755,
+     "actual_usd": 2.9004,
+     "desvio": 39.7,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "carpeta-transparente-oficio",
+   "nombre": "Carpeta con tapa transparente oficio",
+   "unidad": "carpeta",
+   "comparabilidad": "alta",
+   "nota": null,
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 11,
+     "cita": {
+      "descripcion": "CARPETA TRANSPARENTE OFOCIO (80 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "80",
+      "monto": "$ 16.480,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 80.0,
+     "monto": 16480.0,
+     "contenido": 1,
+     "precio_unitario": 206.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 5,
+     "cita": {
+      "descripcion": "UNIDADES, CARPETA TAPA TRNSPARENTE OFICIO (120 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "120",
+      "monto": "$ 56.400,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 120.0,
+     "monto": 56400.0,
+     "contenido": 1,
+     "precio_unitario": 470.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 562.51,
+     "desvio": -16.4,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 1.3837,
+     "actual_usd": 1.343,
+     "desvio": -2.9,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "carpeta-transparente-a4",
+   "nombre": "Carpeta con tapa transparente A4",
+   "unidad": "carpeta",
+   "comparabilidad": "alta",
+   "nota": null,
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 10,
+     "cita": {
+      "descripcion": "CARPETA TRANSPARENTE A4 (120 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "120",
+      "monto": "$ 19.560,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 120.0,
+     "monto": 19560.0,
+     "contenido": 1,
+     "precio_unitario": 163.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 4,
+     "cita": {
+      "descripcion": "UNIDADES, CARPETA TAPA TRNSPARENTE A4 (120 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "120",
+      "monto": "$ 46.000,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 120.0,
+     "monto": 46000.0,
+     "contenido": 1,
+     "precio_unitario": 383.3333
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 445.09,
+     "desvio": -13.9,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 1.0948,
+     "actual_usd": 1.0954,
+     "desvio": 0.1,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "abrochadora-21-6",
+   "nombre": "Abrochadora 21/6",
+   "unidad": "abrochadora",
+   "comparabilidad": "alta",
+   "nota": null,
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 20,
+     "cita": {
+      "descripcion": "ABROCHADORA 21/6 (20 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "20",
+      "monto": "$ 71.960,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 20.0,
+     "monto": 71960.0,
+     "contenido": 1,
+     "precio_unitario": 3598.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 10,
+     "cita": {
+      "descripcion": "UNIDADES, ABROCHADORA 21/6 (10 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "10",
+      "monto": "$ 110.000,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 10.0,
+     "monto": 110000.0,
+     "contenido": 1,
+     "precio_unitario": 11000.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 9824.78,
+     "desvio": 12.0,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 24.1671,
+     "actual_usd": 31.4331,
+     "desvio": 30.1,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "liquido-corrector",
+   "nombre": "Líquido corrector",
+   "unidad": "corrector",
+   "comparabilidad": "alta",
+   "nota": null,
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 35,
+     "cita": {
+      "descripcion": "LIQUIDO CORRECTOR (100 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "100",
+      "monto": "$ 17.500,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 100.0,
+     "monto": 17500.0,
+     "contenido": 1,
+     "precio_unitario": 175.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 19,
+     "cita": {
+      "descripcion": "UNIDADES, LIQUIDAO CORRECTOR (24 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "24",
+      "monto": "$ 12.672,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 24.0,
+     "monto": 12672.0,
+     "contenido": 1,
+     "precio_unitario": 528.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 477.86,
+     "desvio": 10.5,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 1.1754,
+     "actual_usd": 1.5088,
+     "desvio": 28.4,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "almohadilla-sello",
+   "nombre": "Almohadilla para sello",
+   "unidad": "almohadilla",
+   "comparabilidad": "alta",
+   "nota": null,
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 40,
+     "cita": {
+      "descripcion": "ALMOHADILLAS PARA SELLO (20 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "20",
+      "monto": "$ 12.200,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 20.0,
+     "monto": 12200.0,
+     "contenido": 1,
+     "precio_unitario": 610.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 25,
+     "cita": {
+      "descripcion": "UNIDADES, ALMOHADILLAS PARA SELLO (12 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "12",
+      "monto": "$ 17.952,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 12.0,
+     "monto": 17952.0,
+     "contenido": 1,
+     "precio_unitario": 1496.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 1665.68,
+     "desvio": -10.2,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 4.0973,
+     "actual_usd": 4.2749,
+     "desvio": 4.3,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": false
+  },
+  {
+   "id": "resaltador",
+   "nombre": "Resaltador",
+   "unidad": "resaltador",
+   "comparabilidad": "alta",
+   "nota": "En 2022 hay un renglón por color (amarillo y fucsia, mismo precio); se usa el amarillo.",
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 30,
+     "cita": {
+      "descripcion": "RESALTADOR AMARILLO FLUOR (30 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "30",
+      "monto": "$ 4.320,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 30.0,
+     "monto": 4320.0,
+     "contenido": 1,
+     "precio_unitario": 144.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 16,
+     "cita": {
+      "descripcion": "UNIDADES, RESALTADORES ( FLUOR 24U Y FUCSIA 24U) (48 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "48",
+      "monto": "$ 20.784,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 48.0,
+     "monto": 20784.0,
+     "contenido": 1,
+     "precio_unitario": 433.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 393.21,
+     "desvio": 10.1,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 0.9672,
+     "actual_usd": 1.2373,
+     "desvio": 27.9,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "marcador-permanente-negro",
+   "nombre": "Marcador permanente negro",
+   "unidad": "marcador",
+   "comparabilidad": "alta",
+   "nota": null,
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 32,
+     "cita": {
+      "descripcion": "FELPON NEGRO PERMANENTE (20 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "20",
+      "monto": "$ 3.660,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 20.0,
+     "monto": 3660.0,
+     "contenido": 1,
+     "precio_unitario": 183.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 17,
+     "cita": {
+      "descripcion": "UNIDADES, FELPONES NEGROS PERMANENTES (10 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "10",
+      "monto": "$ 4.500,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 10.0,
+     "monto": 4500.0,
+     "contenido": 1,
+     "precio_unitario": 450.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 499.7,
+     "desvio": -9.9,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 1.2292,
+     "actual_usd": 1.2859,
+     "desvio": 4.6,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": false
+  },
+  {
+   "id": "broche-21-6",
+   "nombre": "Broches para abrochadora 21/6",
+   "unidad": "broche",
+   "comparabilidad": "media",
+   "nota": "En 2022 se compraron 50.000 broches sueltos; en 2023, 20 cajas de 1.000. Se compara el precio por broche.",
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 22,
+     "cita": {
+      "descripcion": "BROCHES 21/6 (50000 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "50000",
+      "monto": "$ 9.450,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 50000.0,
+     "monto": 9450.0,
+     "contenido": 1,
+     "precio_unitario": 0.189
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 14,
+     "cita": {
+      "descripcion": "CAJAS X 1000, BROCHES 21/6 (20 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "20",
+      "monto": "$ 11.000,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 20.0,
+     "monto": 11000.0,
+     "contenido": 1000,
+     "precio_unitario": 0.55
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 0.52,
+     "desvio": 6.6,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 0.0013,
+     "actual_usd": 0.0016,
+     "desvio": 23.8,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "marcador-pizarra",
+   "nombre": "Marcador para pizarra",
+   "unidad": "marcador",
+   "comparabilidad": "alta",
+   "nota": "En 2022 hay un renglón por color (negro y rojo, mismo precio); se usa el negro.",
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 33,
+     "cita": {
+      "descripcion": "FELPONES PARA PIZARRA NEGRO (15 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "15",
+      "monto": "$ 3.675,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 15.0,
+     "monto": 3675.0,
+     "contenido": 1,
+     "precio_unitario": 245.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 18,
+     "cita": {
+      "descripcion": "UNIDADES, FELPONES PARA PIZARRA (NEGRO12U Y ROJO 12U) (24 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "24",
+      "monto": "$ 16.848,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 24.0,
+     "monto": 16848.0,
+     "contenido": 1,
+     "precio_unitario": 702.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 669.0,
+     "desvio": 4.9,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 1.6456,
+     "actual_usd": 2.006,
+     "desvio": 21.9,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "tinta-sello",
+   "nombre": "Tinta para sello",
+   "unidad": "frasco",
+   "comparabilidad": "alta",
+   "nota": null,
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 41,
+     "cita": {
+      "descripcion": "TINTA PARA SELLO (20 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "20",
+      "monto": "$ 6.520,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 20.0,
+     "monto": 6520.0,
+     "contenido": 1,
+     "precio_unitario": 326.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 26,
+     "cita": {
+      "descripcion": "UNIDADES, TITNA PARA SELLO (12 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "12",
+      "monto": "$ 10.752,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 12.0,
+     "monto": 10752.0,
+     "contenido": 1,
+     "precio_unitario": 896.0
+    }
+   ],
+   "comparable": true,
+   "actual": 6720,
+   "anterior": 5747,
+   "dias_entre_compras": 399,
+   "vistas": {
+    "misma_epoca": {
+     "referencia": null,
+     "desvio": null,
+     "casos": 0,
+     "texto": "No encontramos otra compra pública de este ítem con menos de 90 días de diferencia."
+    },
+    "ipc": {
+     "referencia": 890.18,
+     "desvio": 0.7,
+     "factor": 2.7306,
+     "region": "Noroeste",
+     "indice_anterior": {
+      "periodo": "202210",
+      "valor": 1060.4604
+     },
+     "indice_actual": {
+      "periodo": "202311",
+      "valor": 2895.7169
+     },
+     "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
+    },
+    "dolar": {
+     "anterior_usd": 2.1897,
+     "actual_usd": 2.5604,
+     "desvio": 16.9,
+     "cotizacion_anterior": {
+      "fecha": "2022-10-05",
+      "valor": 148.88
+     },
+     "cotizacion_actual": {
+      "fecha": "2023-11-08",
+      "valor": 349.95
+     },
+     "fuente": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+   },
+   "vistas_coinciden": true
+  },
+  {
+   "id": "resma-legal-80",
+   "nombre": "Resma tamaño legal 80 g",
+   "unidad": "resma",
+   "comparabilidad": "baja",
+   "nota": "En 2022 se compró por resma. En 2023 se compró por \"CAJAS\" y la página no dice cuántas resmas trae cada caja. Hay que mirarlo en el pliego o en la orden de compra.",
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 2,
+     "cita": {
+      "descripcion": "Resma autor legal 80 grs (80 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "80",
+      "monto": "$ 119.360,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 80.0,
+     "monto": 119360.0,
+     "contenido": 1,
+     "precio_unitario": 1492.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 1,
+     "cita": {
+      "descripcion": "CAJAS, RESMA AUTOR LEGAL 80G (10 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "10",
+      "monto": "$ 570.000,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 10.0,
+     "monto": 570000.0,
+     "contenido": null,
+     "motivo": "La fuente no dice cuántas unidades trae cada unidad comprada."
+    }
+   ],
+   "comparable": false,
+   "motivo": "La fuente no dice cuántas unidades trae cada unidad comprada."
+  },
+  {
+   "id": "broche-dorado",
+   "nombre": "Broches dorados (mariposa)",
+   "unidad": "broche",
+   "comparabilidad": "baja",
+   "nota": "En 2022 se compraron números 2 y 14; en 2023, cajas de 100 sin número en esta página (el pliego dice N° 5). Son tamaños distintos.",
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 18,
+     "cita": {
+      "descripcion": "BROCHES DORADOS N°2 (3000 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "3000",
+      "monto": "$ 6.150,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 3000.0,
+     "monto": 6150.0,
+     "contenido": 1,
+     "precio_unitario": 2.05
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 8,
+     "cita": {
+      "descripcion": "CAJAS X 100, DE BROCHES DORADOS (30 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "30",
+      "monto": "$ 20.510,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 30.0,
+     "monto": 20510.0,
+     "contenido": null,
+     "motivo": "La fuente no dice cuántas unidades trae cada unidad comprada."
+    }
+   ],
+   "comparable": false,
+   "motivo": "La fuente no dice cuántas unidades trae cada unidad comprada."
+  },
+  {
+   "id": "lapicera",
+   "nombre": "Lapiceras",
+   "unidad": "lapicera",
+   "comparabilidad": "baja",
+   "nota": "En 2022 se compraron por unidad; en 2023 por \"CAJAS\" sin decir cuántas trae cada una.",
+   "propuesta_por": "claude",
+   "revisada": false,
+   "puntos": [
+    {
+     "compra": 5747,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 01/2022",
+     "expediente": "41/332-C-2022",
+     "fecha": "2022-10-05",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=5747",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
+     "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
+     "renglon": 3,
+     "cita": {
+      "descripcion": "LAPICERAS, Trazo fino azul (400 unidad(es))",
+      "proveedor": "TODOLANDIA de Hugo O. Bellos",
+      "cantidad": "400",
+      "monto": "$ 19.600,00"
+     },
+     "adjudicado": true,
+     "proveedor": "TODOLANDIA de Hugo O. Bellos",
+     "cantidad": 400.0,
+     "monto": 19600.0,
+     "contenido": 1,
+     "precio_unitario": 49.0
+    },
+    {
+     "compra": 6720,
+     "organismo": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+     "procedimiento": "LICITACION PUBLICA Nº 02/2023",
+     "expediente": "1020/332-T-2023",
+     "fecha": "2023-11-08",
+     "url": "https://compras.tucuman.gov.ar/aplicacion/detalle_adjudicados.php?id_compra=6720",
+     "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
+     "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
+     "renglon": 2,
+     "cita": {
+      "descripcion": "CAJAS, LAPICERAS (FINO AZUL 2, GRUESO AZUL 2, GRUESO ROJO1 Y GRUESO NEGRO 1) (6 unidad(es))",
+      "proveedor": "STAMP S.R.L.",
+      "cantidad": "6",
+      "monto": "$ 152.000,00"
+     },
+     "adjudicado": true,
+     "proveedor": "STAMP S.R.L.",
+     "cantidad": 6.0,
+     "monto": 152000.0,
+     "contenido": null,
+     "motivo": "La fuente no dice cuántas unidades trae cada unidad comprada."
+    }
+   ],
+   "comparable": false,
+   "motivo": "La fuente no dice cuántas unidades trae cada unidad comprada."
+  }
+ ],
+ "cobertura": {
+  "contado": "2026-12-09",
+  "fuente": "https://compras.tucuman.gov.ar/ver_llamados_compras_avanzado.php?estado_compra=3",
+  "por_anio": {
+   "2009": 53,
+   "2010": 59,
+   "2011": 48,
+   "2012": 12,
+   "2013": 25,
+   "2014": 47,
+   "2015": 30,
+   "2016": 0,
+   "2017": 0,
+   "2018": 0,
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 8,
+   "2023": 2,
+   "2024": 0,
+   "2025": 0,
+   "2026": 0
+  },
+  "nota": "Compras con montos por renglón publicados en la sección 'Compras adjudicadas'. Un año con 0 no quiere decir que no hubo compras: quiere decir que no las encontramos publicadas con montos en este portal."
+ },
+ "metodologia": "https://github.com/fedemdq82/encuestas-libres/blob/main/docs/COMPRAS.md"
+}

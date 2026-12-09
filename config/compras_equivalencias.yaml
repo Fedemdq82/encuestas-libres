@@ -1,0 +1,266 @@
+# Qué renglones de distintas compras son "el mismo ítem".
+#
+# Es el paso más delicado de la auditoría: si se comparan dos cosas distintas
+# (una tijera de 13 cm con una de 25 cm), el desvío no dice nada. Por eso cada
+# equivalencia queda escrita acá, a la vista, con quién la propuso y si ya la
+# revisó una persona.
+#
+#   contenido: cuántas unidades base trae cada unidad comprada. Ej.: si el
+#              renglón compra "CAJAS X 1000" de broches y la unidad base es
+#              "broche", contenido = 1000. Si la descripción no lo dice,
+#              contenido: null y el ítem no se compara (se muestra igual, con
+#              el motivo).
+#   comparabilidad: alta (misma descripción), media (misma cosa, distinta
+#              presentación o falta un dato menor), baja (dudoso).
+#   propuesta_por: claude (control asistido) o el nombre de quien la cargó.
+#   revisada: false hasta que una persona la confirme (control humano).
+#
+# Fuentes: compras 5747 y 6720 del portal de Compras Públicas de Tucumán.
+
+region_ipc: Noroeste   # Tucumán está en la región Noroeste del IPC del INDEC
+
+items:
+  - id: carpeta-transparente-a4
+    nombre: Carpeta con tapa transparente A4
+    unidad: carpeta
+    comparabilidad: alta
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 10, contenido: 1}
+      - {compra: 6720, renglon: 4, contenido: 1}
+
+  - id: carpeta-transparente-oficio
+    nombre: Carpeta con tapa transparente oficio
+    unidad: carpeta
+    comparabilidad: alta
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 11, contenido: 1}
+      - {compra: 6720, renglon: 5, contenido: 1}
+
+  - id: cuaderno-tapa-dura-100
+    nombre: Cuaderno tapa dura de 100 hojas
+    unidad: cuaderno
+    comparabilidad: alta
+    nota: En 2022 dice "amarillos"; en 2023 no dice color.
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 13, contenido: 1}
+      - {compra: 6720, renglon: 6, contenido: 1}
+
+  - id: folio-legal
+    nombre: Folio tamaño legal
+    unidad: folio
+    comparabilidad: media
+    nota: Ninguna de las dos descripciones dice material ni espesor. Un desvío grande puede deberse a eso.
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 17, contenido: 1}
+      - {compra: 6720, renglon: 7, contenido: 1}
+
+  - id: abrochadora-21-6
+    nombre: Abrochadora 21/6
+    unidad: abrochadora
+    comparabilidad: alta
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 20, contenido: 1}
+      - {compra: 6720, renglon: 10, contenido: 1}
+
+  - id: broche-21-6
+    nombre: Broches para abrochadora 21/6
+    unidad: broche
+    comparabilidad: media
+    nota: En 2022 se compraron 50.000 broches sueltos; en 2023, 20 cajas de 1.000. Se compara el precio por broche.
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 22, contenido: 1}
+      - {compra: 6720, renglon: 14, contenido: 1000}
+
+  - id: perforadora
+    nombre: Perforadora
+    unidad: perforadora
+    comparabilidad: baja
+    nota: Ninguna descripción dice tamaño ni capacidad de hojas. Hay perforadoras chicas y grandes con precios muy distintos.
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 25, contenido: 1}
+      - {compra: 6720, renglon: 11, contenido: 1}
+
+  - id: libreta-recibo
+    nombre: Libreta de recibos
+    unidad: libreta
+    comparabilidad: alta
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 26, contenido: 1}
+      - {compra: 6720, renglon: 12, contenido: 1}
+
+  - id: tijera-grande
+    nombre: Tijera grande
+    unidad: tijera
+    comparabilidad: baja
+    nota: '"Grande" no es una medida. Sin largo ni material no se sabe si es el mismo producto.'
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 28, contenido: 1}
+      - {compra: 6720, renglon: 13, contenido: 1}
+
+  - id: lapiz-negro
+    nombre: Lápiz negro
+    unidad: lápiz
+    comparabilidad: alta
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 29, contenido: 1}
+      - {compra: 6720, renglon: 15, contenido: 1}
+
+  - id: resaltador
+    nombre: Resaltador
+    unidad: resaltador
+    comparabilidad: alta
+    nota: En 2022 hay un renglón por color (amarillo y fucsia, mismo precio); se usa el amarillo.
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 30, contenido: 1}
+      - {compra: 6720, renglon: 16, contenido: 1}
+
+  - id: marcador-permanente-negro
+    nombre: Marcador permanente negro
+    unidad: marcador
+    comparabilidad: alta
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 32, contenido: 1}
+      - {compra: 6720, renglon: 17, contenido: 1}
+
+  - id: marcador-pizarra
+    nombre: Marcador para pizarra
+    unidad: marcador
+    comparabilidad: alta
+    nota: En 2022 hay un renglón por color (negro y rojo, mismo precio); se usa el negro.
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 33, contenido: 1}
+      - {compra: 6720, renglon: 18, contenido: 1}
+
+  - id: liquido-corrector
+    nombre: Líquido corrector
+    unidad: corrector
+    comparabilidad: alta
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 35, contenido: 1}
+      - {compra: 6720, renglon: 19, contenido: 1}
+
+  - id: cinta-embalar
+    nombre: Cinta de embalar
+    unidad: rollo
+    comparabilidad: media
+    nota: Ninguna descripción dice ancho ni largo del rollo.
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 36, contenido: 1}
+      - {compra: 6720, renglon: 20, contenido: 1}
+
+  - id: goma-lapiz-tinta
+    nombre: Goma de borrar lápiz y tinta
+    unidad: goma
+    comparabilidad: media
+    nota: Ninguna descripción dice tamaño. Hay gomas chicas y grandes.
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 38, contenido: 1}
+      - {compra: 6720, renglon: 22, contenido: 1}
+
+  - id: boligoma
+    nombre: Adhesivo en barra (boligoma)
+    unidad: barra
+    comparabilidad: media
+    nota: Ninguna descripción dice gramos.
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 39, contenido: 1}
+      - {compra: 6720, renglon: 23, contenido: 1}
+
+  - id: almohadilla-sello
+    nombre: Almohadilla para sello
+    unidad: almohadilla
+    comparabilidad: alta
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 40, contenido: 1}
+      - {compra: 6720, renglon: 25, contenido: 1}
+
+  - id: tinta-sello
+    nombre: Tinta para sello
+    unidad: frasco
+    comparabilidad: alta
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 41, contenido: 1}
+      - {compra: 6720, renglon: 26, contenido: 1}
+
+  - id: hilo-nylon-embalar
+    nombre: Hilo de nylon para embalar, grande
+    unidad: rollo
+    comparabilidad: media
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 43, contenido: 1}
+      - {compra: 6720, renglon: 27, contenido: 1}
+
+  # --- No se pueden comparar todavía: falta un dato en la fuente ---
+
+  - id: resma-legal-80
+    nombre: Resma tamaño legal 80 g
+    unidad: resma
+    comparabilidad: baja
+    nota: En 2022 se compró por resma. En 2023 se compró por "CAJAS" y la página no dice cuántas resmas trae cada caja. Hay que mirarlo en el pliego o en la orden de compra.
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 2, contenido: 1}
+      - {compra: 6720, renglon: 1, contenido: null}
+
+  - id: broche-dorado
+    nombre: Broches dorados (mariposa)
+    unidad: broche
+    comparabilidad: baja
+    nota: En 2022 se compraron números 2 y 14; en 2023, cajas de 100 sin número en esta página (el pliego dice N° 5). Son tamaños distintos.
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 18, contenido: 1}
+      - {compra: 6720, renglon: 8, contenido: null}
+
+  - id: lapicera
+    nombre: Lapiceras
+    unidad: lapicera
+    comparabilidad: baja
+    nota: En 2022 se compraron por unidad; en 2023 por "CAJAS" sin decir cuántas trae cada una.
+    propuesta_por: claude
+    revisada: false
+    compras:
+      - {compra: 5747, renglon: 3, contenido: 1}
+      - {compra: 6720, renglon: 2, contenido: null}

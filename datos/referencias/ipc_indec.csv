@@ -1,0 +1,21 @@
+# Índice de Precios al Consumidor (INDEC), nivel general, base diciembre 2016 = 100.
+# Fuente: https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv (descargado 2026-12-09)
+# Página: https://www.indec.gob.ar/Nivel4/Tema/3/5/31
+# Filas copiadas tal cual (Codigo 0, NIVEL GENERAL). Solo los meses que usa el prototipo.
+periodo;region;indice
+202208;Noroeste;940,0434
+202208;Nacional;911,1316
+202209;Noroeste;997,7785
+202209;Nacional;967,3076
+202210;Noroeste;1060,4604
+202210;Nacional;1028,706
+202211;Noroeste;1108,8388
+202211;Nacional;1079,2787
+202310;Noroeste;2589,8147
+202310;Nacional;2496,273
+202311;Noroeste;2895,7169
+202311;Nacional;2816,0628
+202607;Noroeste;12181,1952
+202607;Nacional;12076,3937
+202610;Noroeste;12841,1929
+202610;Nacional;12785,9321
