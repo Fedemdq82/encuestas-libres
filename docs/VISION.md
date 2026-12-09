@@ -55,6 +55,38 @@ construye con reglas que cualquiera puede revisar.
   electoral. Muestra lado a lado el voto y el texto citado de la plataforma
   del partido, y son las personas quienes opinan si hay contradicción.
 
+**Circuito de control de fichas.** Cada ficha pasa por tres capas, de la más
+barata a la más cara, y la app muestra en qué punto está:
+
+1. **Script:** cada cita aparece tal cual en el documento oficial
+   descargado. Si una falla, la ficha no se publica (`python -m piloto`).
+2. **LLM auditor:** un segundo modelo, que no escribió la ficha, busca
+   afirmaciones sin respaldo, lenguaje valorativo, desequilibrios y omisiones
+   (`ingesta/auditar.py`). Se prevé sumar un auditor de otro proveedor.
+3. **Revisión humana:** al menos dos personas de posturas distintas aprueban
+   la ficha. Mientras no lo hacen, la ficha dice "falta revisión humana".
+   Quienes revisan fichas no son los mismos expertos que aportan argumentos
+   sobre esa norma, para que nadie pueda decir que la ficha se inclina hacia
+   su postura. Cualquier persona puede marcar un error, y cada corrección
+   queda pública: qué cambió, cuándo y quién la aprobó.
+
+**Tres tipos de control de los requisitos legales.** El catálogo legal
+clasifica cada regla según quién puede verificarla, y la app muestra el tipo
+junto a cada resultado para no confundir una verificación con una opinión:
+
+- **Automático (script):** datos que están o no están y números que se
+  comparan. Por ejemplo, publicación en el Boletín Oficial, plazo de
+  reglamentación vencido, mayoría alcanzada en la votación o presencia del
+  informe de impacto fiscal.
+- **Asistido (LLM + script):** el LLM encuentra y cita el artículo y el
+  script comprueba la cita. Por ejemplo, si autoriza un gasto nuevo, si nombra
+  la fuente de financiamiento o qué ley modifica. Un "no lo dice" lo
+  confirma una persona, porque el LLM puede no encontrar algo que sí está.
+- **Humano (criterio experto):** lo que admite interpretación. Por ejemplo,
+  si la fuente de financiamiento alcanza, si hay un choque constitucional o si
+  la urgencia de un decreto está justificada. Lo firman expertos
+  identificados de posturas distintas.
+
 ### 2. Fuentes oficiales y verificables
 
 - Todo sale de fuentes públicas oficiales: boletines oficiales, cámaras
