@@ -180,6 +180,23 @@ con ella:
 Así, de las miles de normas y proyectos por año, la consulta activa queda en
 unas pocas centenas en Nación, y la opinión se concentra donde puede pesar.
 
+## Lo que ve la persona
+
+Los separadores son para ordenar por dentro, no para mostrar. La plataforma
+tiene que poder usarla cualquiera, sin importar estudios, edad o recursos, y
+el voto de cada persona vale lo mismo. Entonces:
+
+- La pantalla principal muestra pocas cosas: lo que se decide pronto en la
+  zona de la persona (consulta activa), ordenado por fecha de votación. Rara
+  vez son más de unas pocas por semana.
+- Cada ficha está en lenguaje simple: qué cambia, a quién alcanza y cuándo se
+  decide, con la fuente oficial a un toque para quien quiera leer más.
+- Votar es una sola acción. Las categorías, comisiones, organismos e
+  importancia quedan como filtros opcionales del archivo, para quien quiera
+  profundizar.
+- Nada exige saber cómo funciona el Congreso: la plataforma traduce la etapa
+  ("se vota en 9 días") en vez de nombrar el trámite ("orden del día").
+
 ## Qué cambia en el código
 
 - `config/categorias.yaml`: las categorías pasan a seguir las comisiones.
