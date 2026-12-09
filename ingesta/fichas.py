@@ -194,6 +194,27 @@ def _bloques(msg) -> list[dict]:
     return out
 
 
+RE_MARCA = re.compile(r"\s*⟦(.+?)⟧\.?", re.DOTALL)
+
+
+def _bloques_desde_marcas(texto: str, documento: str) -> tuple[list[dict], list[str]]:
+    """Convierte 'Frase. ⟦cita literal⟧' (motor Claude Code) en el mismo formato
+    de bloques que devuelve la función de citas de la API. Solo cuenta como cita
+    la que aparece tal cual en el documento; las demás se informan aparte."""
+    bloques, no_verificadas, pos = [], [], 0
+    for m in RE_MARCA.finditer(texto):
+        frase = texto[pos:m.start()]
+        cita = m.group(1).strip()
+        ok = metricas.cita_verificada(cita, documento, minimo=10)
+        if not ok:
+            no_verificadas.append(cita)
+        bloques.append({"texto": frase, "citas": [{"texto_citado": cita}] if ok else []})
+        pos = m.end()
+    if pos < len(texto):
+        bloques.append({"texto": texto[pos:], "citas": []})
+    return bloques, no_verificadas
+
+
 def _markdown(ficha: dict) -> str:
     """Ficha legible con notas al pie que muestran la cita literal."""
     partes, notas, n = [f"# {ficha['titulo']}\n",
@@ -222,9 +243,15 @@ def manejar(item_id: str, meta: dict, msg) -> None:
         return
     texto_doc = ruta(item_id, "txt").read_text(encoding="utf-8")
     if meta["parte"] == "ficha":
-        bloques = _bloques(msg)
+        if meta.get("citas_en_linea"):
+            texto_msg = "".join(b.text for b in msg.content if b.type == "text")
+            bloques, no_verificadas = _bloques_desde_marcas(texto_msg, texto_doc)
+            ficha["citas_no_verificadas"] = no_verificadas
+        else:
+            bloques = _bloques(msg)
         ficha["bloques"] = bloques
-        ficha["redaccion"] = {"modelo": msg.model, "prompt": meta["prompt"]}
+        ficha["redaccion"] = {"modelo": msg.model, "prompt": meta["prompt"],
+                              "motor": meta.get("motor", "api")}
         texto = "".join(b["texto"] for b in bloques)
         ficha["metricas"] = {
             **metricas.cobertura_citas(bloques),

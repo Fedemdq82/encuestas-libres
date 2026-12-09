@@ -16,7 +16,7 @@ import sys
 import traceback
 from datetime import date, timedelta
 
-from . import almacen, auditar, clasificar, config, fichas, http, lotes
+from . import almacen, auditar, clasificar, config, fichas, http, lotes, motor_cli
 from .conectores import todos
 
 SOLAPAMIENTO = {"hcdn": 15, "senado": 7, "infoleg": 21, "saij_provincial": 30}
@@ -106,12 +106,16 @@ MANEJADORES = {
 
 
 def procesar(args) -> None:
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        print("Sin ANTHROPIC_API_KEY: se omite el procesamiento con IA.")
+    if not os.environ.get("ANTHROPIC_API_KEY") and not motor_cli.disponible():
+        print("Sin ANTHROPIC_API_KEY ni CLAUDE_CODE_OAUTH_TOKEN: se omite el procesamiento con IA.")
         return
+    print("Motor de IA:", "Claude Code con la suscripción" if motor_cli.disponible()
+          else "Batches API con clave de API")
+    lotes.MANEJADORES.update(MANEJADORES)
     esperar = args.esperar
-    print("Recogiendo lotes pendientes de corridas anteriores")
-    lotes.recoger(MANEJADORES)
+    if not motor_cli.disponible():
+        print("Recogiendo lotes pendientes de corridas anteriores")
+        lotes.recoger(MANEJADORES)
     for paso, enviar in (("Clasificar", clasificar.enviar), ("Redactar fichas", fichas.enviar),
                          ("Auditar fichas", auditar.enviar)):
         print(paso)

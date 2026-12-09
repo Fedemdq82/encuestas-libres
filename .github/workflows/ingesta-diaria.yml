@@ -15,6 +15,12 @@ on:
 permissions:
   contents: write
 
+# Los pasos están escritos en bash. En un runner Windows se usa el bash que
+# trae Git for Windows, así no dependen de PowerShell.
+defaults:
+  run:
+    shell: bash
+
 concurrency:
   group: ingesta
   cancel-in-progress: false
@@ -39,9 +45,16 @@ jobs:
       - name: Descargar y procesar
         id: ingesta
         env:
-          # Sin este secreto la ingesta igual descarga y guarda; solo se
-          # saltea la clasificación y las fichas con IA.
+          # Credencial de IA, una de las dos:
+          # - CLAUDE_CODE_OAUTH_TOKEN: usa la suscripción de Claude (Pro, Max)
+          #   a través de Claude Code, que tiene que estar instalado en el runner.
+          # - ANTHROPIC_API_KEY: usa la Batches API y se paga por token.
+          # Sin ninguna, la ingesta igual descarga y guarda; solo se saltea la IA.
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Ruta al ejecutable de Claude Code si el servicio del runner no lo
+          # encuentra en el PATH (por ejemplo C:/Users/<vos>/.local/bin/claude.exe).
+          CLAUDE_BIN: ${{ vars.CLAUDE_BIN }}
         run: |
           ARGS="--esperar 45"
           if [ "${{ inputs.forzar_semanales }}" = "true" ]; then ARGS="$ARGS --forzar-semanales"; fi
