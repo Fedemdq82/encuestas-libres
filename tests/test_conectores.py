@@ -93,3 +93,17 @@ def test_boletin_tucuman_avisos_y_normas():
     assert res["norma"] == "Resolución 525" and res["organismo"] == "SI.PRO.SA."
     assert bt.norma_de_titulo("ACORDADA Nº 1189 CSJ", "2026-12-04")["clave_norma"] == "tucuman/acordada-1189-2026"
     assert bt.norma_de_titulo("ESTADOS CONTABLES OCTUBRE 2026", "2026-12-04") == {}
+
+
+def test_legislatura_tucuman_documentos():
+    from ingesta.conectores import legislatura_tucuman as lt
+    doc = {"id": 3579, "rutaBase": "/pdfs", "tipo": "nomina",
+           "url": "/sesiones/nominas/NÃ³mina 25-11-26  (1)-1795718802489.pdf"}
+    assert lt.reparar("NÃ³mina") == "Nómina"
+    assert lt.reparar("Nómina") == "Nómina"
+    assert lt.url_pdf(doc) == ("https://legislaturadetucuman.gob.ar/pdfs/sesiones/nominas/"
+                               "N%C3%B3mina%2025-11-26%20%20(1)-1795718802489.pdf")
+    datos = {"data": {"data": [{"idsesion": 2252, "fechainicio": "2026-11-25"}]}}
+    assert lt.sesiones(datos)[0]["idsesion"] == 2252
+    assert lt.texto_html("<p><strong>ASUNTOS SANCIONADOS</strong></p><p>1.- Dict&aacute;menes</p>") \
+        == "ASUNTOS SANCIONADOS\n1.- Dictámenes"

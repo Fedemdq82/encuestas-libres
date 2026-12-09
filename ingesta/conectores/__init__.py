@@ -9,15 +9,18 @@ import yaml
 from .base import Conector, Descarga
 from .boletin_oficial import BoletinOficial
 from .boletin_tucuman import BoletinTucuman
+from .concejo_smt import ConcejoSmt
 from .hcdn import Hcdn
 from .infoleg import Infoleg, SaijProvincial
+from .legislatura_tucuman import LegislaturaTucuman
 from .pagina_listado import PaginaListado
 from .senado import Senado
 
 CONFIG = Path(__file__).resolve().parents[2] / "config" / "fuentes.yaml"
 
 CONECTORES: list[type[Conector]] = [BoletinOficial, Hcdn, Senado, Infoleg, SaijProvincial,
-                                    BoletinTucuman]
+                                    # Piloto Tucumán (provincia y San Miguel de Tucumán)
+                                    BoletinTucuman, LegislaturaTucuman, ConcejoSmt]
 
 
 def todos() -> list[Conector]:

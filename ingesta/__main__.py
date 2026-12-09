@@ -20,7 +20,8 @@ from datetime import date, timedelta
 from . import almacen, auditar, clasificar, config, fichas, http, lotes, motor_cli
 from .conectores import todos
 
-SOLAPAMIENTO = {"hcdn": 15, "senado": 7, "infoleg": 21, "saij_provincial": 30}
+SOLAPAMIENTO = {"hcdn": 15, "senado": 7, "infoleg": 21, "saij_provincial": 30,
+                "legislatura_tucuman": 14, "concejo_smt": 14}
 
 
 def ventana(conector, hoy: date) -> tuple[date, date]:
