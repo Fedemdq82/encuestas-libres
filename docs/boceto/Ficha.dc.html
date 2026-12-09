@@ -89,20 +89,27 @@ a{color:#1F4E8C}a:hover{color:#163A69}
 </div>
 </div>
 </section>
-<a href="Propuestas.dc.html" style="min-height: 56px; border-radius: 14px; border: 2px solid #1F4E8C; background: #FFFFFF; color: #1F4E8C; font-size: 18px; font-weight: 700; text-decoration: none; display: flex; align-items: center; justify-content: center">Proponer un cambio · cierra en 2 días</a>
-<a href="Debate.dc.html" style="min-height: 56px; border-radius: 14px; border: 2px solid #1F4E8C; background: #FFFFFF; color: #1F4E8C; font-size: 18px; font-weight: 700; text-decoration: none; display: flex; align-items: center; justify-content: center">Ver qué piensa la gente</a>
-<a href="Cuestionario.dc.html" style="min-height: 56px; border-radius: 14px; background: #1F4E8C; color: #FFFFFF; font-size: 18px; font-weight: 700; text-decoration: none; display: flex; align-items: center; justify-content: center">Quiero opinar</a>
+<a href="Voto.dc.html" style="min-height: 60px; border-radius: 14px; background: #1F4E8C; color: #FFFFFF; font-size: 19px; font-weight: 700; text-decoration: none; display: flex; align-items: center; justify-content: center">Votar</a>
+<button onClick="{{toggleMas}}" aria-expanded="{{mas}}" style="min-height: 48px; border: 0; background: transparent; font: inherit; font-size: 16px; font-weight: 700; color: #1F4E8C; cursor: pointer; text-decoration: underline">{{masLabel}}</button>
+<sc-if value="{{mas}}" hint-placeholder-val="{{ false }}"><div style="display: flex; flex-direction: column; gap: 8px">
+<a href="Cuestionario.dc.html" style="min-height: 48px; border-radius: 12px; border: 1px solid #C9C6BC; background: #FFFFFF; color: #1F4E8C; font-size: 16px; font-weight: 700; text-decoration: none; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 12px">Responder 5 preguntas para entenderlo mejor</a>
+<a href="Debate.dc.html" style="min-height: 48px; border-radius: 12px; border: 1px solid #C9C6BC; background: #FFFFFF; color: #1F4E8C; font-size: 16px; font-weight: 700; text-decoration: none; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 12px">Ver qué piensa la gente</a>
+<a href="Legislador.dc.html" style="min-height: 48px; border-radius: 12px; border: 1px solid #C9C6BC; background: #FFFFFF; color: #1F4E8C; font-size: 16px; font-weight: 700; text-decoration: none; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 12px">Ver a los autores y cómo votan</a>
+<a href="Propuestas.dc.html" style="min-height: 48px; border-radius: 12px; border: 1px solid #C9C6BC; background: #FFFFFF; color: #1F4E8C; font-size: 16px; font-weight: 700; text-decoration: none; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 12px">Proponer un cambio · cierra en 2 días</a>
+</div></sc-if>
 <div style="font-size: 14px; color: #555B63; text-align: center; line-height: 1.4">Antes de votar, unas preguntas cortas. Tu voto vale uno igual.</div>
 </main>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1600}}'>
 class Component extends DCLogic {
-  constructor(p){ super(p); this.state = { det: false, of: false, exig: false }; }
+  constructor(p){ super(p); this.state = { det: false, of: false, exig: false, mas: false }; }
   renderVals() {
-    const { det, of, exig } = this.state;
+    const { det, of, exig, mas } = this.state;
     return {
-      det, of, exig,
+      det, of, exig, mas,
+      toggleMas: () => this.setState({ mas: !mas }),
+      masLabel: mas ? 'Ocultar opciones' : 'Ver más opciones (no hace falta para votar)',
       exigir: () => this.setState({ exig: !exig }),
       exigLabel: exig ? 'Sumaste tu firma · 1.419 firmas' : 'Exigir que se cumpla',
       exigNota: exig ? 'Tu firma se suma a una petición formal a los autores y a la comisión para que indiquen el financiamiento (art. 14, Constitución Nacional). Podés retirarla tocando de nuevo.' : 'Suma tu firma a una petición formal a los autores y a la comisión (art. 14, Constitución Nacional). 1.418 personas ya firmaron.',
