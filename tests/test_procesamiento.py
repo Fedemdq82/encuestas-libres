@@ -96,3 +96,5 @@ def test_categorias_siguen_comisiones_y_organismos():
     assert config.categoria_por_organismo("ENTE NACIONAL REGULADOR DEL GAS") == "energia_mineria"
     assert config.categoria_por_organismo("SECRETARIA DE TRABAJO") == "trabajo_seguridad_social"
     assert config.categoria_por_organismo("PODER EJECUTIVO NACIONAL (P.E.N.)") is None
+    assert config.categoria_por_comision("Salud Pública") == "salud_desarrollo_social"
+    assert set(config.comisiones()["comisiones_tucuman"].values()) <= set(cats)

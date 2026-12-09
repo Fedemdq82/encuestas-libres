@@ -44,7 +44,9 @@ def categoria_por_organismo(organismo: str | None) -> str | None:
 
 def categoria_por_comision(comision: str | None) -> str | None:
     """Categoría de la comisión de primer giro (config/comisiones.yaml)."""
-    return comisiones()["comisiones"].get((comision or "").strip().upper())
+    clave = (comision or "").strip().upper()
+    c = comisiones()
+    return c["comisiones"].get(clave) or (c.get("comisiones_tucuman") or {}).get(clave)
 
 
 @cache

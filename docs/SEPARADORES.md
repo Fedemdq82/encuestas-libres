@@ -14,7 +14,9 @@ cada proyecto.
 | Diputados, proyectos | 29.949 proyectos (11.246 de ley) | Tipo, autor, fecha de presentación |
 | Diputados, giros a comisión | 51.500 giros de esos proyectos | Comisión y orden del giro |
 | Diputados, leyes sancionadas | 215 leyes sancionadas | Fechas de media sanción y sanción definitiva |
-| Legislatura de Tucumán, expedientes | ~49.000 expedientes | Estado, tipo, autores, historial de trámites |
+| Diputados, órdenes del día y resultados | 103.063 registros | Fecha de orden del día, media sanción, sanción |
+| Diputados, movimientos | 128.084 movimientos | Cada paso del trámite con fecha |
+| Legislatura de Tucumán, expedientes | 49.390 expedientes (6.202 ingresados desde 2021) | Estado, tipo, origen, historial de trámites con fechas |
 
 ## Tres separadores
 
@@ -94,14 +96,46 @@ tarifas para todo el país, pero parte de este nivel.
 
 ### 3. Etapa: cuándo se consulta
 
-Pendiente de completar con los dictámenes, movimientos y votaciones de
-Diputados y el historial de trámites de Tucumán.
+Las etapas salen del propio trámite y se detectan en las fuentes:
 
-Primer dato: de los 11.246 proyectos de ley presentados en Diputados desde
-2021, 73 llegaron a ser ley. Entre la presentación y la sanción definitiva
-pasaron en mediana unos 300 días: 183 días para los del Poder Ejecutivo y
-unos 360 para los de legisladores. Consultar solo al ingreso deja la
-opinión muy lejos del momento de la decisión.
+| Etapa | Cómo se detecta | Nación (Diputados) | Tucumán (Legislatura) |
+|---|---|---|---|
+| Ingreso | Publicación del proyecto, nómina de asuntos entrados | Datos abiertos, Senado | Nómina de asuntos entrados, trámite `INGRESO_MESA_ENTRADAS` |
+| Dictamen u orden del día | Orden del Día publicado, trámite `DICTAMEN_COMISION` | Resultados de proyectos (`od_publicacion`) | Orden del día de la sesión, historial de trámites |
+| Votación | Media sanción o sanción, voto nominal | Leyes sancionadas, votaciones nominales | Trámite `SANCION`, asuntos sancionados |
+| Publicación | Norma en el Boletín Oficial | Boletín Oficial | Boletín Oficial de Tucumán |
+
+Lo que muestran los datos de 2021 a 2026:
+
+| | Diputados (Nación) | Legislatura de Tucumán |
+|---|---|---|
+| Proyectos que llegan a dictamen u orden del día | 3,8% (1.125 de 29.949) | 33% |
+| De ingreso a dictamen, mediana | 113 días | 26 días |
+| De orden del día a votación, mediana | 26 días hasta la media sanción. El 25% se vota en 6 días o menos | 9 días hasta la sanción. El 25% se vota en 3 días o menos |
+| De ingreso a ley, mediana | unos 300 días | 34 días |
+
+Las conclusiones para el diseño son tres.
+
+- **La etapa clave es el dictamen.** Casi nada de lo que ingresa llega a
+  debatirse en Nación, así que abrir una consulta fuerte con cada ingreso
+  diluye la atención. En cambio, cuando un proyecto tiene orden del día, la
+  votación llega en semanas en Nación y en días en Tucumán. Es la ventana en
+  la que la opinión pública puede influir.
+- **La consulta tiene que abrirse el mismo día del dictamen.** En Tucumán, la
+  mitad de los proyectos se vota dentro de los 9 días del dictamen y una
+  cuarta parte dentro de los 3. Por eso la ingesta es diaria y el orden del día
+  dispara la consulta.
+- **Al ingreso alcanza con informar.** La ficha se arma, y la gente puede
+  seguir el tema y dar una opinión temprana. La consulta destacada queda para
+  el dictamen, y la consulta sobre el voto para después de la votación.
+
+En Diputados, 11.569 movimientos son aprobaciones por el artículo 114 del
+reglamento, que se dan sin debate en el recinto y corresponden casi siempre
+a declaraciones y resoluciones. Van al separador ceremonial o de baja
+importancia.
+
+Las votaciones nominales de Diputados se están descargando aparte. Con ellas
+se arma la etapa posterior a la votación: quién votó qué.
 
 ## Qué cambia en el código
 
