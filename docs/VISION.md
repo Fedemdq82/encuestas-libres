@@ -156,6 +156,44 @@ alcanza.
   ejercicio, y ningún financiador supera un tope del presupuesto anual.
 - El código es abierto y los datos descargados quedan en el repositorio.
 
+### 9. Opinión experta calificada, abierta a todas las posturas
+
+La plataforma articula una red de expertos y organizaciones no
+gubernamentales homologadas que aportan opinión calificada y reconocida.
+
+- **Quiénes.** Cualquier profesional que quiera registrarse como consultor en
+  los temas de su especialidad: abogados, ingenieros, investigadores,
+  licenciados y graduados de todas las ramas. También ONG, colegios
+  profesionales y universidades.
+- **Qué acreditan.**
+  - Título universitario, verificable en el Registro Público de Graduados
+    Universitarios del SIU (Resolución 3723/2017 del Ministerio de
+    Educación), o matrícula vigente en el colegio profesional.
+  - Certificado de antecedentes penales del Registro Nacional de
+    Reincidencia.
+  - Declaración pública de conflictos de interés: afiliación partidaria,
+    cargos públicos actuales o pasados y fuentes de financiamiento
+    relacionadas con el tema.
+- **Qué hacen.** Nuclean consultas sobre los temas de su especialidad,
+  redactan argumentos para las fichas y elevan propuestas de corrección a
+  normas y proyectos.
+- **Cómo se preserva la imparcialidad.**
+  - El registro está abierto a todas las posturas, con los mismos requisitos
+    para todos.
+  - Las declaraciones de conflictos de interés son públicas.
+  - La opinión experta se muestra al lado de la ciudadana, nunca la pondera:
+    el voto de un experto vale uno, igual que el de cualquier persona.
+  - Cada propuesta de corrección se publica con su autor, su acreditación y
+    sus fuentes, y la ciudadanía puede opinar sobre ella como sobre cualquier
+    otro asunto.
+- **Datos de acreditación.** Se tratan según la Ley 25.326: consentimiento
+  informado, finalidad declarada y minimización. Los antecedentes penales
+  merecen un cuidado especial, porque el art. 7 de esa ley reserva su
+  tratamiento a las autoridades públicas competentes. Por eso la plataforma
+  no guarda el certificado: lo verifica, registra solo que fue presentado y
+  su fecha, y lo descarta. El criterio final se confirma con asesoramiento
+  legal antes de abrir el registro.
+
 ## Alcance
 
 **Sí hace:**
@@ -163,6 +201,8 @@ alcanza.
 - Una app simple y accesible, con fichas cortas en lenguaje simple y el
   detalle disponible para quien lo pida.
 - Ingesta diaria de fuentes oficiales y fichas en lenguaje simple con citas.
+- Red de expertos y ONG acreditadas que nuclean consultas y elevan
+  propuestas de corrección, publicadas con autor.
 - Encuesta previa e índice de instrucción por asunto.
 - Voto único, privado y auditable, según la jurisdicción del domicilio.
 - Consulta en las tres etapas de cada proyecto.
