@@ -164,6 +164,8 @@
       avisoModo() +
       '<p class="chico">' + hechas + ' de ' + normas.length + ' respondidas en este celular.</p>' +
       '<ul class="lista-normas">' + items + '</ul>' +
+      '<a class="norma-link" href="#/compras"><div class="chips"><span class="chip">Auditoría ciudadana</span><span class="chip aviso">Prototipo</span></div>' +
+        '<span class="t">¿A qué precio compra el Estado?</span><span class="meta">Precios por unidad de compras de Tucumán, comparados con la compra anterior del mismo ítem</span></a>' +
       '<div class="tarjeta nota"><p class="chico">No pedimos tu nombre ni tu DNI. Por eso esta encuesta <strong>no es representativa</strong>: muestra lo que opinan quienes la respondieron. La validación de identidad llega en una etapa siguiente.</p>' +
       '<a href="#/como-funciona">Cómo armamos las fichas y qué guardamos →</a></div>' +
       '</main>', 'Piloto Tucumán');
@@ -383,6 +385,144 @@
     });
   }
 
+
+  // ---------- auditoría ciudadana de compras ----------
+  var compras = null;   // datos/compras.json, se carga la primera vez que se entra
+  function cargarCompras() {
+    if (compras) return Promise.resolve(compras);
+    return fetch('datos/compras.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { compras = j; return j; });
+  }
+  function pesos(x) {
+    if (x == null) return '—';
+    var d = x < 10 ? 2 : 0;
+    return '$ ' + x.toLocaleString('es-AR', { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+  function dolares(x) { return x == null ? '—' : 'US$ ' + x.toLocaleString('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: x < 1 ? 4 : 2 }); }
+  function desvioTxt(d) {
+    if (d == null) return 'sin referencia';
+    if (Math.abs(d) < 0.5) return 'igual a la referencia';
+    return Math.abs(d).toLocaleString('es-AR', { maximumFractionDigits: 1 }) + ' % ' + (d > 0 ? 'por encima' : 'por debajo');
+  }
+  function desvioChip(etiqueta, d) {
+    var cls = d == null ? '' : (d > 0 ? ' arriba' : ' abajo');
+    return '<span class="chip desvio' + cls + '">' + esc(etiqueta) + ': ' + esc(desvioTxt(d)) + '</span>';
+  }
+  var MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  function periodo(p) { return MESES[Number(p.slice(4, 6)) - 1] + '-' + p.slice(0, 4); }
+  var COMPARABILIDAD = { alta: 'Mismo ítem', media: 'Mismo ítem, falta un dato', baja: 'Puede no ser el mismo ítem' };
+  function compraPorId(id) { return compras.compras.filter(function (c) { return c.id_compra === id; })[0]; }
+  function procCorto(p) { return p.procedimiento.replace(/LICITACION PUBLICA/i, 'Licitación Pública'); }
+
+  function comprasInicio() {
+    pintar(barra({ volver: '#/', volverTexto: 'Inicio' }) + '<main><p class="cargando">Cargando compras…</p></main>', 'Compras');
+    cargarCompras().then(function (d) {
+      var comp = d.items.filter(function (i) { return i.comparable; });
+      var sin = d.items.filter(function (i) { return !i.comparable; });
+      var lista = comp.map(function (i) {
+        var v = i.vistas;
+        return '<li><a class="norma-link" href="#/compras/' + esc(i.id) + '">' +
+          '<div class="chips"><span class="chip">' + esc(COMPARABILIDAD[i.comparabilidad]) + '</span>' +
+          (i.revisada ? '' : '<span class="chip aviso">Falta revisión humana</span>') + '</div>' +
+          '<span class="t">' + esc(i.nombre) + '</span>' +
+          '<div class="chips">' + desvioChip('Por inflación', v.ipc.desvio) + desvioChip('En dólares', v.dolar.desvio) + '</div></a></li>';
+      }).join('');
+      var listaSin = sin.map(function (i) {
+        return '<li><a href="#/compras/' + esc(i.id) + '">' + esc(i.nombre) + '</a><br><span class="chico">' + esc(i.motivo) + '</span></li>';
+      }).join('');
+      var cs = d.compras.map(function (c) {
+        return '<li><a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(procCorto(c)) + '</a> · adjudicada el ' + esc(fecha(c.fecha_adjudicacion)) +
+          ' · ' + c.renglones + ' renglones · ' + esc(pesos(c.total_adjudicado)) + '</li>';
+      }).join('');
+      var anios = Object.keys(d.cobertura.por_anio);
+      var max = Math.max.apply(null, anios.map(function (a) { return d.cobertura.por_anio[a]; }));
+      var cob = anios.map(function (a) {
+        var n = d.cobertura.por_anio[a];
+        return '<div class="cob"><span>' + a + '</span><span class="pista"><i style="width:' + (100 * n / max) + '%"></i></span><b>' + n + '</b></div>';
+      }).join('');
+      pintar(barra({ volver: '#/', volverTexto: 'Inicio' }) +
+        '<main>' +
+        '<div class="chips"><span class="chip">Auditoría ciudadana</span><span class="chip">' + esc(d.jurisdiccion) + '</span><span class="chip aviso">Prototipo</span></div>' +
+        '<h1>¿A qué precio compra el Estado?</h1>' +
+        '<p>Tomamos lo que pagó un organismo por cada cosa y lo comparamos con lo que pagó antes por lo mismo. Cada número sale de la página oficial de la compra, con el renglón citado.</p>' +
+        '<div class="tarjeta nota"><p class="chico">Un precio más alto que la referencia <strong>no prueba nada por sí solo</strong>: puede ser otro modelo, otra calidad u otra cantidad. Es una pregunta para mirar el expediente, no una acusación. La inflación en Argentina hace difícil comparar en el tiempo, por eso mostramos dos ajustes distintos lado a lado.</p></div>' +
+        '<section class="tarjeta"><h2>Compras analizadas</h2><p class="chico">Secretaría de Medio Ambiente, Dirección de Recursos Hídricos (Tucumán). Portal de Compras Públicas de la Provincia.</p><ul class="chico lista-simple">' + cs + '</ul></section>' +
+        '<ul class="lista-normas">' + lista + '</ul>' +
+        '<section class="tarjeta"><h2>No se pueden comparar todavía</h2><ul class="chico lista-simple">' + listaSin + '</ul></section>' +
+        '<section class="tarjeta"><h2>Qué hay publicado en el portal</h2><p class="chico">Compras adjudicadas con montos por renglón, por año. ' + esc(d.cobertura.nota) + '</p>' + cob +
+        '<p class="chico">Contado el ' + esc(fecha(d.cobertura.contado)) + ' en <a href="' + esc(d.cobertura.fuente) + '" target="_blank" rel="noopener">compras.tucuman.gov.ar</a>.</p></section>' +
+        '<a class="boton secundario" href="#/compras/metodo">Cómo comparamos</a>' +
+        '</main>', 'Compras');
+    }).catch(function () { pintar(barra({ volver: '#/', volverTexto: 'Inicio' }) + '<main><p class="cargando">No se pudieron cargar las compras.</p></main>'); });
+  }
+
+  function citaCompra(p) {
+    var c = p.cita;
+    var filas = '«' + esc(c.descripcion) + '»';
+    if (c.proveedor) filas += '<br>Adjudicado a: «' + esc(c.proveedor) + '» · Cantidades: «' + esc(c.cantidad) + '» · Montos: «' + esc(c.monto) + '»';
+    return '<details class="cita"><summary>Ver el renglón en la página oficial</summary><blockquote>' + filas +
+      '<footer>' + esc(procCorto(p)) + ', renglón Nº ' + p.renglon + ' · <a href="' + esc(p.url) + '" target="_blank" rel="noopener">página oficial</a> · ' +
+      '<a href="' + esc(p.url_pliego) + '" target="_blank" rel="noopener">pliego</a><br><span class="huella">SHA-256 ' + esc(p.sha256) + '</span></footer></blockquote></details>';
+  }
+
+  function compraItem(id) {
+    cargarCompras().then(function (d) {
+      var i = d.items.filter(function (x) { return x.id === id; })[0];
+      if (!i) return noEncontrada();
+      var puntos = i.puntos.map(function (p) {
+        var precio = p.precio_unitario != null
+          ? '<p class="precio">' + esc(pesos(p.precio_unitario)) + ' <span class="chico">por ' + esc(i.unidad) + '</span></p>' +
+            '<p class="chico">' + esc(pesos(p.monto)) + ' ÷ ' + p.cantidad + (p.contenido > 1 ? ' ÷ ' + p.contenido + ' (unidades por caja)' : '') + '</p>'
+          : '<p class="chico"><strong>Sin precio por ' + esc(i.unidad) + ':</strong> ' + esc(p.motivo || '') + '</p>';
+        return '<section class="tarjeta"><h2>' + esc(fecha(p.fecha)) + ' · ' + esc(procCorto(p)) + '</h2>' + precio +
+          '<p class="chico">Proveedor: ' + esc(p.proveedor || '—') + '. Expediente ' + esc(p.expediente) + '.</p>' + citaCompra(p) + '</section>';
+      }).join('');
+      var vistas = '';
+      if (i.comparable) {
+        var v = i.vistas, ant = compraPorId(i.anterior), act = compraPorId(i.actual);
+        vistas = '<section class="tarjeta"><h2>Tres formas de comparar</h2>' +
+          '<div class="vista"><b>1. Con otra compra de la misma época</b><p class="chico">' +
+            (v.misma_epoca.desvio == null ? esc(v.misma_epoca.texto) : desvioTxt(v.misma_epoca.desvio) + ' (' + v.misma_epoca.casos + ' compras)') + '</p></div>' +
+          '<div class="vista"><b>2. Ajustando por inflación: ' + esc(desvioTxt(v.ipc.desvio)) + '</b><p class="chico">El precio de ' + esc(fecha(ant.fecha_adjudicacion)) +
+            ' multiplicado por la suba de precios (IPC del INDEC, región ' + esc(v.ipc.region) + ', ' + periodo(v.ipc.indice_anterior.periodo) + ' → ' + periodo(v.ipc.indice_actual.periodo) +
+            ': ×' + v.ipc.factor.toLocaleString('es-AR') + ') da ' + esc(pesos(v.ipc.referencia)) + '. En ' + esc(fecha(act.fecha_adjudicacion)) + ' se pagó ' +
+            esc(pesos(i.puntos.filter(function (p) { return p.compra === i.actual; })[0].precio_unitario)) + ' por ' + esc(i.unidad) + '. <a href="' + esc(v.ipc.fuente) + '" target="_blank" rel="noopener">Serie del INDEC</a></p></div>' +
+          '<div class="vista"><b>3. En dólares oficiales: ' + esc(desvioTxt(v.dolar.desvio)) + '</b><p class="chico">' + esc(dolares(v.dolar.anterior_usd)) + ' (dólar ' +
+            esc(pesos(v.dolar.cotizacion_anterior.valor)) + ' del ' + esc(fecha(v.dolar.cotizacion_anterior.fecha)) + ') frente a ' + esc(dolares(v.dolar.actual_usd)) +
+            ' (dólar ' + esc(pesos(v.dolar.cotizacion_actual.valor)) + ' del ' + esc(fecha(v.dolar.cotizacion_actual.fecha)) + '). Tipo de cambio de referencia del BCRA (Com. A 3500).</p></div>' +
+          (i.vistas_coinciden ? '' : '<p class="chico"><strong>Las vistas no coinciden.</strong> Una da por encima y otra por debajo: la diferencia está dentro de lo que puede mover el método, no en la compra.</p>') +
+          '</section>';
+      }
+      pintar(barra({ volver: '#/compras', volverTexto: 'Compras' }) +
+        '<main><div class="chips"><span class="chip">' + esc(COMPARABILIDAD[i.comparabilidad]) + '</span>' +
+        (i.revisada ? '<span class="chip ok">Revisado por una persona</span>' : '<span class="chip aviso">Falta revisión humana</span>') + '</div>' +
+        '<h1>' + esc(i.nombre) + '</h1>' +
+        (i.nota ? '<div class="tarjeta alerta"><p class="chico">' + esc(i.nota) + '</p></div>' : '') +
+        (i.comparable ? '' : '<div class="tarjeta alerta"><p class="chico"><strong>No se compara:</strong> ' + esc(i.motivo) + '</p></div>') +
+        vistas + puntos +
+        '<p class="chico">Que dos renglones sean "el mismo ítem" lo propuso ' + (i.propuesta_por === 'claude' ? 'una IA (Claude)' : esc(i.propuesta_por)) +
+        ' y queda escrito en <a href="' + REPO + '/blob/main/config/compras_equivalencias.yaml" target="_blank" rel="noopener">un archivo público</a>. Si ves un error, avisá.</p>' +
+        '</main>', i.nombre);
+    }).catch(function () { noEncontrada(); });
+  }
+
+  function comprasMetodo() {
+    pintar(barra({ volver: '#/compras', volverTexto: 'Compras' }) +
+      '<main><h1>Cómo comparamos los precios</h1>' +
+      '<section class="tarjeta"><h2>1. De dónde salen los datos</h2><p>Del <a href="https://compras.tucuman.gov.ar" target="_blank" rel="noopener">portal de Compras Públicas de Tucumán</a>. Para cada compra adjudicada publica cada renglón: qué se compró, cuántas unidades, a quién y por cuánto. Guardamos cada página tal cual, con su huella digital, y antes de mostrar un número comprobamos que el texto citado esté en esa página.</p></section>' +
+      '<section class="tarjeta"><h2>2. Precio por unidad</h2><p>Monto del renglón dividido la cantidad. Si se compró por cajas y la fuente dice cuántas trae la caja, dividimos también por eso. Si no lo dice, no comparamos y lo mostramos con el motivo.</p></section>' +
+      '<section class="tarjeta"><h2>3. Qué es "el mismo ítem"</h2><p>Dos renglones se comparan solo si describen lo mismo. Lo propone una IA, se escribe en un archivo público y lo confirma una persona. Cada ítem dice si es el mismo, si falta un dato (tamaño, material) o si puede no ser el mismo.</p></section>' +
+      '<section class="tarjeta"><h2>4. Tres formas de comparar, siempre juntas</h2>' +
+        '<p><strong>Misma época:</strong> otra compra pública del mismo ítem con menos de 90 días de diferencia. Es la comparación más justa porque no necesita ajuste. Si no hay, lo decimos.</p>' +
+        '<p><strong>Por inflación:</strong> el precio anterior llevado a la fecha nueva con el IPC del INDEC de la región del organismo.</p>' +
+        '<p><strong>En dólares oficiales:</strong> cada precio pasado a dólares con el tipo de cambio oficial del BCRA del día. Con restricciones cambiarias el dólar oficial puede quedar atrasado frente a la inflación, por eso no reemplaza a la vista anterior.</p>' +
+        '<p>Si las tres no coinciden, mostramos todas y lo avisamos. No elegimos la que más conviene.</p></section>' +
+      '<section class="tarjeta"><h2>5. Qué no hacemos</h2><p>No decimos "sobreprecio", no armamos rankings ni ponemos notas a una gestión. Mostramos cuánto se apartó cada precio de la referencia y de dónde sale cada número. Las conclusiones las saca cada persona.</p></section>' +
+      '<a class="boton secundario" href="' + REPO + '/blob/main/docs/COMPRAS.md" target="_blank" rel="noopener">Metodología completa en el repositorio</a>' +
+      '</main>', 'Cómo comparamos');
+  }
+
   function noEncontrada() {
     pintar(barra() + '<main><h1>No encontramos esa página</h1><a class="boton secundario" href="#/">Ir al inicio</a></main>');
   }
@@ -393,6 +533,7 @@
     var p = h.split('/');
     if (!h) return inicio();
     if (p[0] === 'como-funciona') return comoFunciona();
+    if (p[0] === 'compras') { if (!p[1]) return comprasInicio(); if (p[1] === 'metodo') return comprasMetodo(); return compraItem(p[1]); }
     if (p[0] === 'n' && porId[p[1]]) {
       var n = porId[p[1]];
       if (!p[2]) return ficha(n);

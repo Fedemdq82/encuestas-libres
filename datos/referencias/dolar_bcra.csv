@@ -1,0 +1,14 @@
+# Tipo de cambio de referencia Comunicación A 3500 (BCRA), pesos por dólar.
+# Fuente: https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde=AAAA-MM-DD&fechahasta=AAAA-MM-DD (consultado 2026-12-09)
+# Es el dólar oficial. En 2022-2023 había restricciones cambiarias y otros tipos de cambio muy distintos: ver docs/COMPRAS.md.
+fecha;pesos_por_dolar
+2022-10-03;148,23
+2022-10-04;148,59
+2022-10-05;148,88
+2022-10-06;149,20
+2023-11-07;350,00
+2023-11-08;349,95
+2023-11-09;349,95
+2023-11-10;349,95
+2026-07-27;1497,00
+2026-07-31;1485,00

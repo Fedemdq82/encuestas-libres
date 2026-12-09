@@ -13,4 +13,6 @@ ver qué se descargó, cuándo y con qué hash.
 | `estado/` | Hasta qué fecha llegó cada fuente |
 | `corridas/` | Reporte de salud de cada día |
 | `costos/` | Tokens y costo estimado de cada lote de IA, por mes |
+| `compras/<jurisdicción>/originales/` | Páginas de compras adjudicadas tal como las sirvió el portal (gzip). Las lee `python -m compras` (ver docs/COMPRAS.md) |
+| `referencias/` | Series oficiales usadas para comparar precios (IPC del INDEC, dólar del BCRA), con su fuente en la cabecera |
 | `lotes/` | Lotes de IA enviados que todavía no terminaron |
