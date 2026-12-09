@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Resultados</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1F4E8C}a:hover{color:#163A69}
+</style>
+</helmet>
+<div style="width: 100%; max-width: 480px; margin: 0 auto; min-height: 100vh; box-sizing: border-box; background: #F6F5F1; color: #1B1F24; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; display: flex; flex-direction: column">
+<header style="padding: 12px 16px; background: #FFFFFF; border-bottom: 1px solid #E2E0D8; display: flex; align-items: center">
+<a href="Main.dc.html" style="min-height: 44px; display: flex; align-items: center; font-size: 16px; text-decoration: none">← Inicio</a>
+</header>
+<main style="padding: 20px; display: flex; flex-direction: column; gap: 16px">
+<div style="font-size: 14px; color: #555B63">Boleto estudiantil gratuito · Provincia de Tucumán</div>
+<h1 style="margin: 0; font-size: 26px; line-height: 1.2">Cómo votó la gente y cómo salió la ley</h1>
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 13px; font-weight: 700; color: #555B63">CONSULTA CERRADA · LEY PROMULGADA</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<div style="background: #F6F5F1; border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; color: #555B63; font-weight: 700">LA GENTE</span><span style="font-size: 22px; font-weight: 700">61 % Sí</span><span style="font-size: 13px; color: #3A4048">31 % No</span></div>
+<div style="background: #F6F5F1; border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; color: #555B63; font-weight: 700">LA LEGISLATURA</span><span style="font-size: 22px; font-weight: 700">Aprobada</span><span style="font-size: 13px; color: #3A4048">28 a favor, 21 en contra</span></div>
+</div>
+<div style="font-size: 14px; color: #3A4048; line-height: 1.45">Los resultados se muestran recién cuando cierra la consulta, para que nadie vote influido por lo que vota la mayoría.</div>
+</div>
+<div style="font-size: 14px; color: #8A3B12; font-weight: 700">Datos de ejemplo · 4.812 votos validados</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; background: #ECEAE3; border-radius: 14px; padding: 4px">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="3">
+<button onClick="{{t.pick}}" aria-pressed="{{t.pressed}}" style="{{t.style}}">{{t.label}}</button>
+</sc-for>
+</div>
+<div aria-hidden="true" style="display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px">
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #1F4E8C"></span>Sí</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #E39A4F"></span>No</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #C9C6BC"></span>Sin posición</span>
+</div>
+<sc-if value="{{showBars}}" hint-placeholder-val="{{ true }}">
+<div style="font-size: 15px; color: #3A4048; line-height: 1.5">{{intro}}</div>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="4">
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; font-size: 15px"><strong>{{r.label}}</strong><span style="color: #555B63">{{r.n}} votos</span></div>
+<div aria-hidden="true" style="display: flex; height: 22px; border-radius: 6px; overflow: hidden; gap: 2px">
+<div style="{{r.siStyle}}"></div><div style="{{r.noStyle}}"></div><div style="{{r.abStyle}}"></div>
+</div>
+<div style="display: flex; justify-content: space-between; font-size: 14px; color: #3A4048"><span>Sí {{r.si}} %</span><span>No {{r.no}} %</span><span>Sin posición {{r.ab}} %</span></div>
+</div>
+</sc-for>
+<div style="font-size: 14px; color: #555B63; line-height: 1.5">Cada voto vale uno. Los grupos solo separan los resultados; nadie pesa más que otro.</div>
+</sc-if>
+<sc-if value="{{showQuien}}" hint-placeholder-val="{{ false }}">
+<div style="font-size: 15px; color: #3A4048; line-height: 1.5">La Legislatura ya votó. Acá ves qué votó cada legislador, que es público, y qué prometió su partido. Vos decidís si hay coherencia. El voto de la gente es siempre secreto.</div>
+<sc-for list="{{leg}}" as="l" hint-placeholder-count="2">
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center"><strong style="font-size: 16px">{{l.nombre}}</strong><span style="font-size: 13px; color: #555B63">{{l.bloque}}</span></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<div style="background: #F6F5F1; border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; color: #555B63; font-weight: 700">VOTÓ</span><span style="font-size: 16px; font-weight: 700">{{l.voto}}</span></div>
+<div style="background: #F6F5F1; border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; color: #555B63; font-weight: 700">SU PLATAFORMA DECÍA</span><span style="font-size: 14px; font-style: italic; line-height: 1.35">{{l.cita}}</span></div>
+</div>
+<div style="font-size: 14px; color: #3A4048">¿Te parece coherente?</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<button style="min-height: 44px; border-radius: 10px; border: 2px solid #C9C6BC; background: #FFFFFF; font: inherit; font-size: 16px; cursor: pointer">Sí</button>
+<button style="min-height: 44px; border-radius: 10px; border: 2px solid #C9C6BC; background: #FFFFFF; font: inherit; font-size: 16px; cursor: pointer">No</button>
+</div>
+<div style="font-size: 13px; color: #555B63">{{l.gente}}</div>
+<a href="Legislador.dc.html" style="min-height: 44px; display: flex; align-items: center; font-size: 16px; font-weight: 700">Ver perfil, objeciones y descargo →</a>
+</div>
+</sc-for>
+</sc-if>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1240}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { tab: 0 }; }
+  renderVals() {
+    const tab = this.state.tab;
+    const tabs = ['Por instrucción', 'Expertos', 'Legisladores'].map((label, k) => ({
+      label, pressed: tab === k, pick: () => this.setState({ tab: k }),
+      style: 'min-height: 48px; border-radius: 10px; border: 0; font: inherit; font-size: 14px; line-height: 1.15; cursor: pointer; ' + (tab === k ? 'background: #FFFFFF; font-weight: 700; color: #1B1F24' : 'background: transparent; color: #3A4048')
+    }));
+    const seg = (c, v) => 'background: ' + c + '; width: ' + v + '%';
+    const mk = (label, n, si, no, ab) => ({ label, n, si, no, ab, siStyle: seg('#1F4E8C', si), noStyle: seg('#E39A4F', no), abStyle: seg('#C9C6BC', ab) });
+    const bandas = [mk('Todos', '4.812', 61, 31, 8), mk('Banda inicial (0 a 39)', '1.530', 70, 22, 8), mk('Banda media (40 a 69)', '1.985', 60, 32, 8), mk('Banda alta (70 a 100)', '1.297', 51, 42, 7)];
+    const expertos = [mk('Todos los votantes', '4.812', 61, 31, 8), mk('Expertos acreditados', '188', 47, 45, 8), mk('Expertos con banda alta', '142', 44, 50, 6)];
+    const leg = [
+      { nombre: 'Legisladora A', bloque: 'Bloque 1', voto: 'Sí', cita: '“Vamos a garantizar el transporte gratuito para estudiantes.” [cita de ejemplo]', gente: 'Hasta ahora, 74 % de quienes opinaron ve coherencia.' },
+      { nombre: 'Legislador B', bloque: 'Bloque 2', voto: 'No', cita: '“Ningún gasto nuevo sin una fuente de financiamiento.” [cita de ejemplo]', gente: 'Hasta ahora, 66 % de quienes opinaron ve coherencia.' }
+    ];
+    return {
+      tabs, leg,
+      showBars: tab !== 2, showQuien: tab === 2,
+      rows: tab === 1 ? expertos : bandas,
+      intro: tab === 1 ? 'Expertos acreditados en el tema, al lado de la opinión general. Responden el mismo cuestionario que todos.' : 'La misma consulta, separada por el resultado del cuestionario previo.'
+    };
+  }
+}
+</script>
+</body>
+</html>

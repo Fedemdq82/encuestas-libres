@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Propuestas de cambio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1F4E8C}a:hover{color:#163A69}
+</style>
+</helmet>
+<div style="width: 100%; max-width: 480px; margin: 0 auto; min-height: 100vh; box-sizing: border-box; background: #F6F5F1; color: #1B1F24; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; display: flex; flex-direction: column">
+<header style="padding: 12px 16px; background: #FFFFFF; border-bottom: 1px solid #E2E0D8; display: flex; align-items: center">
+<a href="Ficha.dc.html" style="min-height: 44px; display: flex; align-items: center; font-size: 16px; text-decoration: none">← Volver a la ficha</a>
+</header>
+<main style="padding: 20px; display: flex; flex-direction: column; gap: 18px">
+<div style="font-size: 14px; color: #555B63">Boleto estudiantil gratuito · Provincia de Tucumán</div>
+<h1 style="margin: 0; font-size: 26px; line-height: 1.2">Propuestas de cambio</h1>
+<div style="background: #FBEBDD; border-radius: 12px; padding: 14px; font-size: 17px; font-weight: 700; color: #1B1F24; line-height: 1.35">Podés proponer y apoyar hasta el miércoles a las 20 h</div>
+<div style="font-size: 14px; color: #3A4048; line-height: 1.45">Ves esta opción porque el asunto es de tu provincia. Solo podés proponer en lo que te toca votar por tu domicilio: tu comuna o municipio, tu provincia y la Nación.</div>
+<button onClick="{{toggleForm}}" aria-expanded="{{form}}" style="min-height: 56px; border-radius: 14px; border: 0; background: #1F4E8C; color: #FFFFFF; font: inherit; font-size: 18px; font-weight: 700; cursor: pointer">{{formLabel}}</button>
+<sc-if value="{{form}}" hint-placeholder-val="{{ false }}">
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 12px">
+<label for="art" style="font-size: 15px; font-weight: 700">¿Qué parte querés cambiar?</label>
+<select id="art" style="min-height: 48px; border-radius: 10px; border: 2px solid #C9C6BC; font: inherit; font-size: 16px; padding: 0 10px; background: #FFFFFF"><option>Art. 1: quiénes reciben el boleto</option><option>Art. 3: cómo se paga a las empresas</option><option>Art. 5: controles de uso</option><option>Otra parte o algo que falta</option></select>
+<label for="txt" style="font-size: 15px; font-weight: 700">Tu propuesta, en pocas palabras</label>
+<textarea id="txt" rows="4" placeholder="Por ejemplo: que también incluya a estudiantes de terciarios públicos." style="border-radius: 10px; border: 2px solid #C9C6BC; font: inherit; font-size: 16px; padding: 10px; resize: vertical"></textarea>
+<div style="font-size: 14px; color: #555B63; line-height: 1.4">Se publica con tu nombre de usuario. Una propuesta por persona en cada asunto.</div>
+<button style="min-height: 52px; border-radius: 12px; border: 2px solid #1F4E8C; background: #FFFFFF; color: #1F4E8C; font: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Enviar propuesta</button>
+</div>
+</sc-if>
+<section aria-label="Propuestas" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 20px">Lo que propone la gente</h2>
+<sc-for list="{{props}}" as="p" hint-placeholder-count="3">
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 17px; font-weight: 700; line-height: 1.3">{{p.titulo}}</div>
+<div style="font-size: 13px; color: #555B63">{{p.autor}}</div>
+<div style="font-size: 15px; font-weight: 700; color: {{p.color}}">{{p.estado}}</div>
+<div aria-hidden="true" style="height: 8px; background: #E2E0D8; border-radius: 999px; overflow: hidden"><div style="{{p.bar}}"></div></div>
+<div style="font-size: 14px; color: #3A4048">{{p.apoyosTxt}}</div>
+<button onClick="{{p.apoyar}}" aria-pressed="{{p.on}}" style="{{p.btn}}">{{p.btnTxt}}</button>
+</div>
+</sc-for>
+</section>
+<button onClick="{{toggleTr}}" aria-expanded="{{tr}}" style="min-height: 52px; border-radius: 12px; border: 1px solid #C9C6BC; background: #FFFFFF; font: inherit; font-size: 16px; font-weight: 700; color: #1F4E8C; cursor: pointer">{{trLabel}}</button>
+<sc-if value="{{tr}}" hint-placeholder-val="{{ false }}">
+<section aria-label="Plazos" style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 18px">Tus tiempos para que la opinión llegue</h2>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
+<li style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 14px; height: 14px; margin-top: 4px; border-radius: 999px; background: #A34A14; flex-shrink: 0" aria-hidden="true"></span><div><div style="font-size: 16px; font-weight: 700">Propuestas y apoyos: cierran en 2 días</div><div style="font-size: 14px; color: #3A4048">Ahora estás acá. Miércoles a las 20 h.</div></div></li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 14px; height: 14px; margin-top: 4px; border-radius: 999px; border: 2px solid #1B1F24; box-sizing: border-box; flex-shrink: 0" aria-hidden="true"></span><div><div style="font-size: 16px; font-weight: 700">El panel de expertos responde: 72 horas</div><div style="font-size: 14px; color: #3A4048">Hasta el sábado a las 20 h.</div></div></li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 14px; height: 14px; margin-top: 4px; border-radius: 999px; border: 2px solid #1B1F24; box-sizing: border-box; flex-shrink: 0" aria-hidden="true"></span><div><div style="font-size: 16px; font-weight: 700">Se envían a la comisión: en 6 días</div><div style="font-size: 14px; color: #3A4048">Antes de que vuelva a reunirse.</div></div></li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 14px; height: 14px; margin-top: 4px; border-radius: 999px; border: 2px solid #1B1F24; box-sizing: border-box; flex-shrink: 0" aria-hidden="true"></span><div><div style="font-size: 16px; font-weight: 700">Votación en la Legislatura: en 9 días</div><div style="font-size: 14px; color: #3A4048">Las propuestas viables se suman a tu voto como opción.</div></div></li>
+</ol>
+</section>
+<section aria-label="Cumplimiento de los paneles" style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 18px">¿Los paneles cumplen los plazos?</h2>
+<p style="margin: 0; font-size: 14px; color: #3A4048; line-height: 1.45">Integrantes sorteados entre expertos acreditados de universidades, colegios profesionales y ONG. Su cumplimiento es público.</p>
+<sc-for list="{{panels}}" as="x" hint-placeholder-count="2">
+<div style="border-top: 1px solid #E2E0D8; padding-top: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; gap: 8px"><strong style="font-size: 16px">{{x.nombre}}</strong><span style="font-size: 16px; font-weight: 700; color: {{x.color}}">{{x.pct}}</span></div>
+<div style="font-size: 14px; color: #3A4048">{{x.detalle}}</div>
+</div>
+</sc-for>
+<div style="background: #F6F5F1; border-radius: 10px; padding: 12px; font-size: 14px; line-height: 1.45; color: #3A4048">Quien no responde a tiempo queda marcado en su perfil y sale del sorteo por 6 meses. Cada demora se publica con el descargo del panel.</div>
+</section>
+</sc-if>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1400}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { form: false, ap: {}, tr: false }; }
+  renderVals() {
+    const { form, ap, tr } = this.state;
+    const base = [
+      { id: 'a', titulo: 'Incluir a estudiantes de terciarios públicos', autor: 'Ciudadana validada · San Miguel de Tucumán', n: 312, est: 'Juntando apoyos', color: '#3A4048' },
+      { id: 'b', titulo: 'Pagar a las empresas solo por viajes validados con la tarjeta', autor: 'ONG acreditada · transparencia', n: 641, est: 'En revisión del panel · vence en 31 h', color: '#8A3B12' },
+      { id: 'c', titulo: 'Limitar el uso a días y horarios de clase', autor: 'Ciudadano validado · Yerba Buena', n: 588, est: 'Dictamen: viable con ajustes · se vota como opción', color: '#1F4E8C' }
+    ];
+    const props = base.map(p => {
+      const on = !!ap[p.id];
+      const n = p.n + (on ? 1 : 0);
+      return {
+        ...p, on,
+        estado: p.est,
+        apoyosTxt: n + ' apoyos de 500 necesarios',
+        bar: 'height: 100%; background: #1F4E8C; width: ' + Math.min(100, Math.round(n / 5)) + '%',
+        apoyar: () => this.setState({ ap: { ...ap, [p.id]: !on } }),
+        btnTxt: on ? 'Apoyaste esta propuesta' : 'Apoyar',
+        btn: 'min-height: 48px; border-radius: 12px; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; ' + (on ? 'background: #E3EDF8; border: 2px solid #1F4E8C; color: #1F4E8C' : 'background: #FFFFFF; border: 2px solid #C9C6BC; color: #1B1F24')
+      };
+    });
+    const panels = [
+      { nombre: 'Panel de Educación', pct: '90 % a tiempo', color: '#1F4E8C', detalle: 'Respondió 18 de 20 propuestas en plazo. 5 integrantes: 2 universidades, 1 colegio profesional, 2 ONG.' },
+      { nombre: 'Panel de Transporte', pct: '69 % a tiempo', color: '#8A3B12', detalle: 'Respondió 11 de 16 en plazo. 5 demoras publicadas, con descargo.' }
+    ];
+    return {
+      form, props, panels, tr,
+      trLabel: tr ? 'Ocultar transparencia' : 'Transparencia: plazos completos y paneles',
+      toggleTr: () => this.setState({ tr: !tr }),
+      formLabel: form ? 'Cerrar' : 'Proponer un cambio',
+      toggleForm: () => this.setState({ form: !form })
+    };
+  }
+}
+</script>
+</body>
+</html>

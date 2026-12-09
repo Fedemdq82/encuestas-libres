@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cuestionario</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1F4E8C}a:hover{color:#163A69}
+</style>
+</helmet>
+<div style="width: 100%; max-width: 480px; margin: 0 auto; min-height: 100vh; box-sizing: border-box; background: #F6F5F1; color: #1B1F24; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; display: flex; flex-direction: column">
+<header style="padding: 12px 16px; background: #FFFFFF; border-bottom: 1px solid #E2E0D8; display: flex; align-items: center; justify-content: space-between">
+<a href="Ficha.dc.html" style="min-height: 44px; display: flex; align-items: center; font-size: 16px; text-decoration: none">← Volver a la ficha</a>
+<button onClick="{{reset}}" style="min-height: 44px; border: 0; background: none; font: inherit; font-size: 14px; color: #555B63; cursor: pointer">Reiniciar</button>
+</header>
+<main style="padding: 20px; display: flex; flex-direction: column; gap: 18px">
+<sc-if value="{{playing}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; font-size: 14px; color: #555B63"><span>Pregunta {{num}} de hasta 5</span><span>{{nivel}}</span></div>
+<div role="progressbar" aria-label="Avance del cuestionario" aria-valuemin="0" aria-valuemax="5" aria-valuenow="{{num}}" style="height: 8px; background: #E2E0D8; border-radius: 999px; overflow: hidden"><div style="{{barStyle}}"></div></div>
+</div>
+<h1 style="margin: 0; font-size: 23px; line-height: 1.3">{{q.texto}}</h1>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<button onClick="{{leer}}" aria-label="Escuchar la pregunta y las opciones" style="min-height: 48px; border-radius: 12px; border: 2px solid #1B1F24; background: #FFFFFF; font: inherit; font-size: 16px; font-weight: 700; color: #1B1F24; cursor: pointer">Escuchar</button>
+<button onClick="{{hablar}}" aria-label="Responder con la voz: decí uno, dos o tres" style="min-height: 48px; border-radius: 12px; border: 2px solid #1B1F24; background: #FFFFFF; font: inherit; font-size: 16px; font-weight: 700; color: #1B1F24; cursor: pointer">Responder con la voz</button>
+</div>
+<div aria-live="polite" style="font-size: 15px; color: #3A4048; min-height: 4px">{{voz}}</div>
+<div role="group" aria-label="Opciones de respuesta" style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{opts}}" as="o" hint-placeholder-count="3">
+<button onClick="{{o.pick}}" aria-pressed="{{o.pressed}}" style="{{o.style}}">{{o.label}}</button>
+</sc-for>
+</div>
+<sc-if value="{{answered}}" hint-placeholder-val="{{ false }}">
+<div role="status" aria-live="polite" style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 14px; padding: 14px; font-size: 16px; line-height: 1.4">{{feedback}}</div>
+<button onClick="{{next}}" style="min-height: 56px; border-radius: 14px; border: 0; background: #1F4E8C; color: #FFFFFF; font: inherit; font-size: 18px; font-weight: 700; cursor: pointer">Siguiente</button>
+</sc-if>
+<p style="margin: 0; font-size: 14px; color: #555B63; line-height: 1.4">Las primeras son fáciles y después se ponen más finas. Si las primeras no salen, el cuestionario se acorta. Nadie se queda sin votar.</p>
+</sc-if>
+<sc-if value="{{done}}" hint-placeholder-val="{{ false }}">
+<h1 style="margin: 0; font-size: 26px; line-height: 1.2">¡Listo! Ya podés votar</h1>
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 10px; align-items: center">
+<div style="font-size: 15px; color: #555B63">Tu índice de instrucción en este tema</div>
+<div style="font-size: 56px; font-weight: 700; line-height: 1">{{indice}}</div>
+<div style="font-size: 16px; font-weight: 700; background: #ECEAE3; border-radius: 999px; padding: 6px 14px">Banda {{banda}}</div>
+</div>
+<div style="font-size: 16px; line-height: 1.5">{{cierre}}</div>
+<div style="font-size: 16px; line-height: 1.5; font-weight: 700">Tu voto vale uno, igual que el de cualquier persona. El índice solo sirve para mostrar los resultados por grupos.</div>
+<a href="Voto.dc.html" style="min-height: 56px; border-radius: 14px; background: #1F4E8C; color: #FFFFFF; font-size: 18px; font-weight: 700; text-decoration: none; display: flex; align-items: center; justify-content: center">Ir a votar</a>
+</sc-if>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { i: 0, sel: null, ok: [], done: false }; }
+  renderVals() {
+    const Q = [
+      { texto: '¿Quiénes viajarían gratis?', nivel: 'Fácil', pts: 10, ops: ['Todos los estudiantes', 'Alumnos de escuelas públicas', 'Docentes y alumnos'], c: 1 },
+      { texto: '¿Cuánto costaría por año, según el dato oficial?', nivel: 'Fácil', pts: 10, ops: ['Nada: lo pagan las empresas de colectivos', 'Unos $18.000 millones, que pagamos entre todos', 'Unos $500 millones'], c: 1 },
+      { texto: '¿En qué punto del trámite está el proyecto?', nivel: 'Media', pts: 20, ops: ['Recién lo presentaron', 'Tiene dictamen y va a sesión', 'Ya es ley'], c: 1 },
+      { texto: '¿Cómo se calcularía lo que la provincia paga a las empresas?', nivel: 'Minuciosa', pts: 30, ops: ['Un monto fijo por mes', 'Según los viajes registrados', 'Según los alumnos inscriptos'], c: 1 },
+      { texto: '¿Cuál es uno de los argumentos en contra?', nivel: 'Minuciosa', pts: 30, ops: ['Sube el boleto para el resto', 'Puede recortar otras áreas del presupuesto', 'Los alumnos faltarían más'], c: 1 }
+    ];
+    const { i, sel, ok, done } = this.state;
+    const q = Q[i];
+    const answered = sel !== null;
+    const right = answered && sel === q.c;
+    const indice = ok.reduce((s, k) => s + Q[k].pts, 0);
+    const corto = done && ok.length === 0 && i <= 1;
+    const banda = indice >= 70 ? 'alta (70 a 100)' : indice >= 40 ? 'media (40 a 69)' : 'inicial (0 a 39)';
+    const opts = q.ops.map((label, k) => {
+      let look = 'background: #FFFFFF; border: 2px solid #C9C6BC; color: #1B1F24';
+      if (answered && k === q.c) look = 'background: #E3EDF8; border: 2px solid #1F4E8C; color: #1B1F24; font-weight: 700';
+      else if (answered && k === sel) look = 'background: #FBEBDD; border: 2px solid #A34A14; color: #1B1F24';
+      return { label: (k + 1) + '. ' + label, pressed: sel === k, pick: () => { if (!answered) this.setState({ sel: k }); }, style: 'min-height: 60px; padding: 12px 16px; border-radius: 14px; font: inherit; font-size: 17px; text-align: left; cursor: pointer; ' + look };
+    });
+    const next = () => {
+      const ok2 = right ? ok.concat([i]) : ok;
+      const failedEasy = i === 1 && ok2.length === 0;
+      if (i === Q.length - 1 || failedEasy) this.setState({ ok: ok2, done: true, sel: null });
+      else this.setState({ ok: ok2, i: i + 1, sel: null, voz: '' });
+    };
+    const decir = (t) => { const s = window.speechSynthesis; if (!s) return; s.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'es-AR'; u.rate = 0.95; s.speak(u); };
+    const leer = () => decir(answered ? (right ? 'Correcto.' : 'La respuesta era: ' + q.ops[q.c]) : q.texto + ' ' + q.ops.map((o, k) => 'Opción ' + (k + 1) + ': ' + o + '.').join(' '));
+    const hablar = () => {
+      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SR) { this.setState({ voz: 'Este navegador no permite responder por voz. Podés tocar la opción.' }); return; }
+      const r = new SR(); r.lang = 'es-AR';
+      r.onresult = (e) => {
+        const t = e.results[0][0].transcript.toLowerCase();
+        const k = /(\b1\b|uno|primera)/.test(t) ? 0 : /(\b2\b|dos|segunda)/.test(t) ? 1 : /(\b3\b|tres|tercera)/.test(t) ? 2 : -1;
+        if (k < 0) { this.setState({ voz: 'No entendí. Decí uno, dos o tres.' }); return; }
+        if (this.state.sel === null) { this.setState({ sel: k, voz: 'Elegiste la opción ' + (k + 1) + '.' }); decir(k === q.c ? 'Correcto.' : 'La respuesta era: ' + q.ops[q.c]); }
+      };
+      r.start(); this.setState({ voz: 'Te escucho: decí uno, dos o tres.' });
+    };
+    return {
+      playing: !done, done, q, opts, answered, next, leer, hablar, voz: this.state.voz || '', num: i + 1, nivel: q.nivel,
+      barStyle: 'height: 100%; background: #1F4E8C; width: ' + ((i + (answered ? 1 : 0)) * 20) + '%',
+      feedback: right ? 'Correcto.' : 'La respuesta era: ' + q.ops[q.c] + '. Está en la ficha, en “' + (i === 1 ? 'Cuánto cuesta' : i < 2 ? 'Lo esencial' : i < 4 ? 'Ver más detalle' : 'Qué dicen las dos partes') + '”.',
+      indice, banda,
+      cierre: corto ? 'Como las dos primeras no salieron, no te hicimos las más difíciles. Si querés, podés releer la ficha y volver a intentarlo.' : 'Respondiste bien ' + ok.length + ' de ' + (i + 1) + ' preguntas.',
+      reset: () => this.setState({ i: 0, sel: null, ok: [], done: false, voz: '' })
+    };
+  }
+}
+</script>
+</body>
+</html>
