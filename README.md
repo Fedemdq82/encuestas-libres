@@ -17,3 +17,8 @@ pip install -r requirements-dev.txt
 pytest -q                                  # pruebas sin internet
 python -m ingesta descargar --prueba       # mira las fuentes reales sin guardar nada
 ```
+
+## Licencia
+
+- **Código:** [GNU AGPL-3.0 o posterior](LICENSE). Cualquiera puede usarlo, auditarlo y modificarlo; quien lo ofrezca como servicio web debe publicar sus cambios con la misma licencia.
+- **Textos y datos** (fichas, resúmenes, resultados publicados): [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Se pueden citar y reusar indicando la fuente y compartiendo con la misma licencia. Los documentos oficiales citados (Boletín Oficial, proyectos de ley) son públicos y conservan su propio régimen.
