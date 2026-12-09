@@ -126,9 +126,8 @@ Plan B: si más adelante hace falta toda la suite de participación (procesos,
 reuniones, presupuestos), montar **Decidim** al lado, sin votos, y enlazarlo
 por su API.
 
-Pendiente de definir: la licencia de este repo (hoy no tiene). Si se incrusta
-o modifica Pol.is, conviene que el proyecto sea AGPL-3.0 también; es coherente
-con la idea de transparencia.
+Licencia: el repo adoptó **AGPL-3.0** para el código y **CC BY-SA 4.0** para
+textos y datos (ver README), compatible con reusar Pol.is, Decidim o Consul.
 
 ## Fuentes
 
