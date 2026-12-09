@@ -82,3 +82,21 @@ def test_sin_contenido_no_se_compara():
 def test_el_json_de_la_app_esta_al_dia():
     publicado = json.loads(comparar.SALIDA.read_text(encoding="utf-8"))
     assert publicado == json.loads(json.dumps(comparar.armar(), ensure_ascii=False))
+
+
+def test_organismo_tres_indicadores_y_pareto():
+    datos = comparar.armar()
+    (org,) = datos["organismos"]
+    x = org["indicadores"]
+    # (1.293.742,60 + 1.527.188) / (1.132.837 + 1.154.665) - 1
+    assert x["adjudicado_vs_presupuesto"]["desvio"] == 23.3
+    assert x["desvio_mediano_precio"]["items"] == 12
+    assert x["cobertura"] == {"compras_con_montos": 2, "items_comparados": 20, "items_sin_comparar": 3}
+    assert org["rubros"] == {"bienes": [5747, 6720]}
+    assert all(c["en_pareto"] for c in datos["compras"])
+
+
+def test_pareto_deja_afuera_lo_chico():
+    cs = [{"total_adjudicado": v} for v in (700, 200, 60, 40)]
+    comparar.pareto(cs)
+    assert [c["en_pareto"] for c in cs] == [True, True, False, False]

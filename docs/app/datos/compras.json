@@ -1,6 +1,57 @@
 {
- "version": 1,
+ "version": 2,
  "jurisdiccion": "Provincia de Tucumán",
+ "pareto": 0.8,
+ "rubros": {
+  "bienes": {
+   "nombre": "Bienes",
+   "metodo": "Precio por unidad frente a otras compras del mismo ítem, ajustado por IPC y en dólares."
+  },
+  "obras": {
+   "nombre": "Obras públicas",
+   "metodo": "Precio de cada ítem del cómputo (m³ de hormigón, m² de pavimento) frente a otras obras, ajustado por el Índice del Costo de la Construcción; adicionales, redeterminaciones y plazos."
+  },
+  "servicios": {
+   "nombre": "Servicios",
+   "metodo": "Costo por hora o por m² frente al costo reconstruido con el convenio colectivo del rubro."
+  }
+ },
+ "organismos": [
+  {
+   "id": "secretaria-medio-ambiente-dir-rec-hidricos",
+   "nombre": "SECRETARIA MEDIO AMBIENTE - DIR. REC. HIDRICOS",
+   "compras": [
+    5747,
+    6720
+   ],
+   "total_adjudicado": 2820930.6,
+   "indicadores": {
+    "adjudicado_vs_presupuesto": {
+     "adjudicado": 2820930.6,
+     "presupuesto": 2287502.0,
+     "desvio": 23.3,
+     "compras": 2
+    },
+    "desvio_mediano_precio": {
+     "ipc": 2.8,
+     "dolar": 19.4,
+     "items": 12,
+     "nota": "Solo ítems con comparabilidad alta."
+    },
+    "cobertura": {
+     "compras_con_montos": 2,
+     "items_comparados": 20,
+     "items_sin_comparar": 3
+    }
+   },
+   "rubros": {
+    "bienes": [
+     5747,
+     6720
+    ]
+   }
+  }
+ ],
  "compras": [
   {
    "id_compra": 5747,
@@ -12,7 +63,17 @@
    "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion5747.pdf",
    "sha256": "fa380bce4bf5aa83ba00bf19100f1d37bc812efabb233f6cee4e3892bef82ece",
    "total_adjudicado": 1293742.6,
-   "renglones": 46
+   "renglones": 46,
+   "presupuesto_oficial": 1132837.0,
+   "cita_presupuesto": "Presupuesto oficial: $1.132.837,00.-",
+   "rubro": "LIBRERIA",
+   "tipo": "Compra de Bienes y Servicios",
+   "fuente_listado": "https://compras.tucuman.gov.ar/ver_llamados_compras_avanzado.php?n=1&pagina_actual=2&estado_compra=3",
+   "sha256_listado": "bb12ff00ed1aec92d209e332d388943422db2aa204a0a839c48752d43a9808ce",
+   "consultado": "2026-12-09",
+   "presupuesto_verificado": "a mano",
+   "en_pareto": true,
+   "participacion": 45.9
   },
   {
    "id_compra": 6720,
@@ -24,7 +85,17 @@
    "url_pliego": "https://compras.tucuman.gov.ar/aplicacion/a_pdf/Licitacion6720.pdf",
    "sha256": "f0c50744ad5f89511ae112e225843e1c47baf98d52020fda5b404dcf5cc1c937",
    "total_adjudicado": 1527188.0,
-   "renglones": 30
+   "renglones": 30,
+   "presupuesto_oficial": 1154665.0,
+   "cita_presupuesto": "Presupuesto oficial: $1.154.665,00.-",
+   "rubro": "LIBRERIA",
+   "tipo": "Compra de Bienes y Servicios",
+   "fuente_listado": "https://compras.tucuman.gov.ar/ver_llamados_compras_avanzado.php?n=1&pagina_actual=1&estado_compra=3",
+   "sha256_listado": "cc8bcdac81b9725d9bd55c5064c9161913468017d337d7cbfd0d49228397e3ad",
+   "consultado": "2026-12-09",
+   "presupuesto_verificado": "a mano",
+   "en_pareto": true,
+   "participacion": 54.1
   }
  ],
  "items": [

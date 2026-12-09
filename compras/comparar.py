@@ -33,6 +33,22 @@ EQUIVALENCIAS = RAIZ / "config" / "compras_equivalencias.yaml"
 IPC = RAIZ / "datos" / "referencias" / "ipc_indec.csv"
 DOLAR = RAIZ / "datos" / "referencias" / "dolar_bcra.csv"
 SALIDA = RAIZ / "docs" / "app" / "datos" / "compras.json"
+LISTADO = RAIZ / "datos" / "compras" / "tucuman" / "listado.yaml"
+
+# Pareto: se audita en detalle el grupo de compras más grandes que suma este
+# porcentaje del monto total; el resto queda listado con su fuente.
+PARETO = 0.80
+
+# Rubros grandes. Cada uno tiene su propio método (docs/COMPRAS.md).
+RUBROS = {
+    "bienes": {"nombre": "Bienes", "metodo": "Precio por unidad frente a otras compras del mismo ítem, ajustado por IPC y en dólares."},
+    "obras": {"nombre": "Obras públicas", "metodo": "Precio de cada ítem del cómputo (m³ de hormigón, m² de pavimento) frente a otras obras, ajustado por el Índice del Costo de la Construcción; adicionales, redeterminaciones y plazos."},
+    "servicios": {"nombre": "Servicios", "metodo": "Costo por hora o por m² frente al costo reconstruido con el convenio colectivo del rubro."},
+}
+# Rubro del portal -> rubro grande. Lo que no está acá queda sin clasificar.
+RUBRO_PORTAL = {"LIBRERIA": "bienes", "NEUMATICOS": "bienes", "ROPA E INDUMENTARIA": "bienes",
+                "LIMPIEZA ASEO Y FUMIGACION": "servicios",
+                "MANTENIMIENTO Y REPARACION DE EDIFICIOS": "obras"}
 
 FUENTE_IPC = "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv"
 FUENTE_DOLAR = "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
@@ -201,6 +217,62 @@ def comparar_item(item: dict, compras: dict[int, dict], textos: dict[int, str],
     return salida
 
 
+def mediana(xs: list[float]) -> float | None:
+    xs = sorted(xs)
+    if not xs:
+        return None
+    m = len(xs) // 2
+    return xs[m] if len(xs) % 2 else round((xs[m - 1] + xs[m]) / 2, 1)
+
+
+def pareto(compras: list[dict], corte: float = PARETO) -> None:
+    """Marca las compras más grandes que juntas suman `corte` del monto total."""
+    total = sum(c["total_adjudicado"] for c in compras) or 1
+    acumulado = 0.0
+    for c in sorted(compras, key=lambda c: -c["total_adjudicado"]):
+        c["en_pareto"] = acumulado < corte * total
+        acumulado += c["total_adjudicado"]
+        c["participacion"] = round(100 * c["total_adjudicado"] / total, 1)
+
+
+def organismos(compras: list[dict], items: list[dict]) -> list[dict]:
+    """Nivel 1: tres indicadores por organismo."""
+    salida = []
+    for nombre in sorted({c["organismo"] for c in compras}):
+        cs = [c for c in compras if c["organismo"] == nombre]
+        ids = {c["id_compra"] for c in cs}
+        con_pres = [c for c in cs if c.get("presupuesto_oficial")]
+        adj = sum(c["total_adjudicado"] for c in con_pres)
+        pres = sum(c["presupuesto_oficial"] for c in con_pres)
+        comp = [i for i in items if i["comparable"] and i["actual"] in ids]
+        altas = [i for i in comp if i["comparabilidad"] == "alta"]
+        rubros = {}
+        for c in cs:
+            r = RUBRO_PORTAL.get(c.get("rubro") or "", "sin_clasificar")
+            rubros.setdefault(r, []).append(c["id_compra"])
+        salida.append({
+            "id": re.sub(r"[^a-z0-9]+", "-", nombre.lower()).strip("-"),
+            "nombre": nombre,
+            "compras": sorted(ids),
+            "total_adjudicado": round(sum(c["total_adjudicado"] for c in cs), 2),
+            "indicadores": {
+                "adjudicado_vs_presupuesto": {
+                    "adjudicado": round(adj, 2), "presupuesto": round(pres, 2),
+                    "desvio": _desvio(adj, pres) if pres else None, "compras": len(con_pres)},
+                "desvio_mediano_precio": {
+                    "ipc": mediana([i["vistas"]["ipc"]["desvio"] for i in altas]),
+                    "dolar": mediana([i["vistas"]["dolar"]["desvio"] for i in altas]),
+                    "items": len(altas),
+                    "nota": "Solo ítems con comparabilidad alta."},
+                "cobertura": {"compras_con_montos": len(cs),
+                              "items_comparados": len(comp),
+                              "items_sin_comparar": len([i for i in items if not i["comparable"] and i["puntos"][-1]["compra"] in ids])},
+            },
+            "rubros": rubros,
+        })
+    return salida
+
+
 def armar(equivalencias: Path = EQUIVALENCIAS) -> dict:
     conf = yaml.safe_load(equivalencias.read_text(encoding="utf-8"))
     compras = portal_tucuman.cargar()
@@ -214,7 +286,17 @@ def armar(equivalencias: Path = EQUIVALENCIAS) -> dict:
                         "total_adjudicado": round(sum(a["monto"] or 0 for r in c["renglones"] for a in r["adjudicatarios"]), 2),
                         "renglones": len(c["renglones"])}
                        for c in sorted(compras.values(), key=lambda c: c["fecha_adjudicacion"])]
-    return {"version": 1, "jurisdiccion": "Provincia de Tucumán", "compras": resumen_compras,
+    listado = yaml.safe_load(LISTADO.read_text(encoding="utf-8")) if LISTADO.exists() else {}
+    for c in resumen_compras:
+        extra = listado.get(c["id_compra"]) or {}
+        for k in ("presupuesto_oficial", "cita_presupuesto", "rubro", "tipo", "fuente", "sha256_listado", "consultado"):
+            if k in extra:
+                c[k if k != "fuente" else "fuente_listado"] = extra[k]
+        if extra:
+            c["presupuesto_verificado"] = "a mano"
+    pareto(resumen_compras)
+    return {"version": 2, "jurisdiccion": "Provincia de Tucumán", "pareto": PARETO, "rubros": RUBROS,
+            "organismos": organismos(resumen_compras, items), "compras": resumen_compras,
             "items": items, "cobertura": COBERTURA,
             "metodologia": "https://github.com/fedemdq82/encuestas-libres/blob/main/docs/COMPRAS.md"}
 

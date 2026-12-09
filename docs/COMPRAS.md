@@ -15,6 +15,31 @@ Sirve hacia adelante (compras nuevas) y hacia atrás: mirar las compras de una
 gestión ya terminada es una "autopsia" de costos sin sesgo, siempre que se
 cumplan las reglas de la sección "Comparar gestiones" de abajo.
 
+## Cómo se ordena para no abrumar
+
+La desagregación posible es casi infinita (cada renglón de cada compra de cada
+organismo de cada nivel). Para que se entienda, la información se ordena igual
+en cualquier jurisdicción:
+
+**Primero lo grande (filtro de Pareto).** Se audita en detalle el grupo de
+compras más grandes que suma el 80 % del monto adjudicado. El resto queda
+listado con su fuente, sin análisis.
+
+**Tres niveles:**
+
+1. **Organismo.** Tres números por organismo:
+   - *Adjudicado frente a presupuesto oficial* (en %). El presupuesto se arma
+     antes de licitar; con inflación alta lo adjudicado puede superarlo sin que
+     eso diga nada de la compra, por eso se muestra compra por compra.
+   - *Desvío típico del precio por unidad*: mediana de los desvíos de los ítems
+     con comparabilidad alta, por inflación y en dólares.
+   - *Cobertura de datos*: cuántas compras e ítems hay. Un número sin cobertura
+     no se lee.
+2. **Rubro.** Bienes, obras y servicios, cada uno con su método (sección 3 y
+   "Obras y servicios" más abajo).
+3. **Renglón.** Cada ítem con la cita del documento oficial, solo cuando la
+   persona lo abre.
+
 ## 1. De dónde salen las compras con precio unitario
 
 | Nivel | Fuente | ¿Trae precio por renglón? | Estado |
@@ -39,6 +64,20 @@ cumplan las reglas de la sección "Comparar gestiones" de abajo.
 | Índice del Costo de la Construcción (INDEC) y Cámara Argentina de la Construcción | Costo de construir: materiales, mano de obra, gastos generales; el INDEC lo publica también por ítem de obra | Sí, CSV | Ajuste para obra pública; los ítems de obra permiten comparar más fino |
 | Dólar oficial del BCRA (Com. A 3500) | Tipo de cambio de referencia diario | Sí, API | Segunda vista del ajuste |
 | Precios mayoristas (IPIM, INDEC) | Precios al por mayor | Sí | Para insumos industriales y materiales |
+
+## Obras y servicios
+
+- **Obras.** No se compara "la obra" sino cada ítem del cómputo (m³ de
+  hormigón, m² de pavimento, ml de cañería) frente a obras parecidas, ajustado
+  por el Índice del Costo de la Construcción del INDEC por ítem de obra. Además,
+  indicadores del propio expediente: adjudicado frente a presupuesto oficial,
+  adicionales y ampliaciones, redeterminaciones de precio y plazo real frente a
+  plazo contratado. Los cómputos vienen en PDF o planillas: el LLM extrae y
+  cita, el script verifica.
+- **Servicios** (limpieza, seguridad, mantenimiento). El precio depende de
+  horas, personal y alcance. La referencia es el costo reconstruido con el
+  convenio colectivo del rubro más cargas sociales, comparado por hora o por
+  m². Es control humano.
 
 ## 3. Cómo se calcula
 
@@ -123,9 +162,12 @@ pueden comparar porque la fuente no dice cuántas unidades trae cada caja.
 - Los desvíos más grandes (tijera, goma, folio, perforadora) son ítems cuya
   descripción no dice tamaño ni material. Antes de leer algo en esos números,
   una persona tiene que mirar el pliego o la orden de compra.
-- Dato de contexto, sin comparar todavía: según el listado del portal, el
-  presupuesto oficial de la compra de 2023 era $ 1.154.665 y la suma de lo
-  adjudicado da $ 1.527.188.
+- Presupuesto oficial frente a adjudicado (listado del portal, verificado a
+  mano): 2022, $ 1.132.837 frente a $ 1.293.743 (+14,2 %); 2023, $ 1.154.665
+  frente a $ 1.527.188 (+32,3 %). El presupuesto se copió del listado de
+  compras adjudicadas con la huella de la página de ese día
+  (`datos/compras/tucuman/listado.yaml`); el original del listado se guardará
+  cuando corra la descarga desde Argentina.
 
 Para regenerar: `python -m compras` (lee lo descargado y escribe
 `docs/app/datos/compras.json`). Para bajar más compras, desde una máquina en

@@ -1,0 +1,27 @@
+# Datos de cabecera de cada compra que el portal muestra en el listado de
+# "Compras adjudicadas" y no en la página de adjudicación: presupuesto oficial
+# y rubro. Copiados tal cual del listado el 2026-12-09.
+#
+# El listado cambia de página a medida que se suman compras, así que se anota
+# la página y la huella SHA-256 que tenía ese día. El original del listado no
+# está guardado todavía: lo guardará `python -m compras descargar` cuando corra
+# desde una máquina en Argentina. Hasta entonces este dato es "verificado a
+# mano" y no "verificado por el script" (ver docs/COMPRAS.md).
+6720:
+  presupuesto_oficial: 1154665.00
+  cita_presupuesto: "Presupuesto oficial: $1.154.665,00.-"
+  rubro: LIBRERIA
+  cita_rubro: "-Rubro: LIBRERIA"
+  tipo: Compra de Bienes y Servicios
+  fuente: https://compras.tucuman.gov.ar/ver_llamados_compras_avanzado.php?n=1&pagina_actual=1&estado_compra=3
+  sha256_listado: cc8bcdac81b9725d9bd55c5064c9161913468017d337d7cbfd0d49228397e3ad
+  consultado: "2026-12-09"
+5747:
+  presupuesto_oficial: 1132837.00
+  cita_presupuesto: "Presupuesto oficial: $1.132.837,00.-"
+  rubro: LIBRERIA
+  cita_rubro: "-Rubro: LIBRERIA"
+  tipo: Compra de Bienes y Servicios
+  fuente: https://compras.tucuman.gov.ar/ver_llamados_compras_avanzado.php?n=1&pagina_actual=2&estado_compra=3
+  sha256_listado: bb12ff00ed1aec92d209e332d388943422db2aa204a0a839c48752d43a9808ce
+  consultado: "2026-12-09"
