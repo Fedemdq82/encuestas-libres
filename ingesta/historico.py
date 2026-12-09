@@ -32,6 +32,7 @@ from .modelo import fecha_iso
 
 SALIDA = Path("historico")
 MAX_TEXTO = 600
+MAX_LISTA = 6000  # listas como el historial de trámites: se necesitan enteras para medir tiempos
 JUS = "https://datos.jus.gob.ar"
 HCDN = "https://datos.hcdn.gob.ar"
 TUCUMAN_EXPEDIENTES = ("https://legislaturadetucuman.gob.ar/expedientedigital-back/expedientes/"
@@ -60,7 +61,7 @@ def _plano(fila: dict, prefijo: str = "") -> dict:
         if isinstance(v, dict):
             out.update(_plano(v, clave + "."))
         elif isinstance(v, list):
-            out[clave] = json.dumps(v, ensure_ascii=False)[:MAX_TEXTO]
+            out[clave] = json.dumps(v, ensure_ascii=False)[:MAX_LISTA]
         else:
             texto = "" if v is None else str(v)
             out[clave] = texto[:MAX_TEXTO]
