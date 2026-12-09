@@ -1,0 +1,228 @@
+{
+  "infoleg": {
+    "filas": 85428,
+    "sin_fecha": 0,
+    "desde": "2021-01-02",
+    "hasta": "2026-11-27",
+    "columnas": [
+      "id_norma",
+      "tipo_norma",
+      "numero_norma",
+      "clase_norma",
+      "organismo_origen",
+      "fecha_sancion",
+      "numero_boletin",
+      "fecha_boletin",
+      "pagina_boletin",
+      "titulo_resumido",
+      "titulo_sumario",
+      "texto_resumido",
+      "observaciones",
+      "texto_original",
+      "texto_actualizado",
+      "modificada_por",
+      "modifica_a"
+    ],
+    "bytes": 10268917
+  },
+  "saij_provincial": {
+    "filas": 6977,
+    "sin_fecha": 0,
+    "desde": "2021-01-01",
+    "hasta": "2026-11-30",
+    "columnas": [
+      "provincia_nombre",
+      "tipo_norma",
+      "numero_norma",
+      "estado_vigencia",
+      "fecha",
+      "fecha_publicacion",
+      "nombre_norma",
+      "titulo_resumido",
+      "titulo_sumario",
+      "informacion_digesto",
+      "texto_actualizado",
+      "provincia_id"
+    ],
+    "bytes": 458849
+  },
+  "hcdn_proyectos": {
+    "filas": 29949,
+    "sin_fecha": 0,
+    "desde": "2021-01-04",
+    "hasta": "2026-10-06",
+    "columnas": [
+      "proyecto_id",
+      "titulo",
+      "publicacion_fecha",
+      "publicacion_id",
+      "camara_origen",
+      "exp_diputados",
+      "exp_senado",
+      "tipo",
+      "autor"
+    ],
+    "bytes": 1791440
+  },
+  "tucuman_expedientes": {
+    "filas": 100,
+    "sin_fecha": 0,
+    "desde": "2026-11-13",
+    "hasta": "2026-11-13",
+    "columnas": [
+      "id",
+      "createdat",
+      "numero_expediente",
+      "tema",
+      "resumen",
+      "numero_ley",
+      "notas",
+      "fecha_ingreso",
+      "folio",
+      "cantidad_folio",
+      "periodolegislativo.id",
+      "periodolegislativo.numero",
+      "periodolegislativo.fecha_inicio",
+      "periodolegislativo.fecha_fin",
+      "periodolegislativo.activo",
+      "periodolegislativo.libro",
+      "tipoexpediente.id",
+      "tipoexpediente.codigo",
+      "tipoexpediente.nombre",
+      "tipoexpediente.requiere_dictamen",
+      "estadoactual.id",
+      "estadoactual.descripcion",
+      "estadoactual.identificador",
+      "oficinaactual",
+      "origen.id",
+      "origen.descripcion",
+      "origen.identificador",
+      "cabecera",
+      "normalegislativa.id",
+      "normalegislativa.descripcion",
+      "normalegislativa.sigla",
+      "normalegislativa.identificador",
+      "fecha_vencimiento",
+      "esta_vencido",
+      "visibilidad",
+      "formasancion",
+      "autores",
+      "tramites",
+      "archivos"
+    ],
+    "bytes": 30484
+  },
+  "hcdn--comisiones": {
+    "filas": 2,
+    "sin_fecha": 0,
+    "desde": "2025-04-15",
+    "hasta": "2025-09-17",
+    "columnas": [
+      "id",
+      "nombre",
+      "grupo",
+      "periodo_de_inicio",
+      "periodo_de_finalizacion",
+      "fecha_de_inicio",
+      "fecha_de_finalizacion",
+      "tipo_de_comision"
+    ],
+    "bytes": 273
+  },
+  "hcdn--diarios-de-sesiones": {
+    "filas": 16,
+    "sin_fecha": 0,
+    "desde": "2021-02-11",
+    "hasta": "2022-03-10",
+    "columnas": [
+      "periodo",
+      "reunion",
+      "sesion",
+      "tipo_sesion",
+      "fecha"
+    ],
+    "bytes": 356
+  },
+  "hcdn--dictamenes": {
+    "error": "AttributeError: 'list' object has no attribute 'strip'"
+  },
+  "hcdn--giro-a-comisiones": {
+    "filas": 426529,
+    "sin_fecha": 426529,
+    "desde": "",
+    "hasta": "",
+    "columnas": [
+      "proyecto_id",
+      "comision",
+      "orden"
+    ],
+    "bytes": 1686004
+  },
+  "hcdn--leyes-promulgadas": {
+    "filas": 0,
+    "sin_fecha": 0,
+    "desde": "",
+    "hasta": "",
+    "columnas": [],
+    "bytes": 53
+  },
+  "hcdn--leyes-sancionadas": {
+    "filas": 1350,
+    "sin_fecha": 1350,
+    "desde": "",
+    "hasta": "",
+    "columnas": [
+      "proyecto_id",
+      "camara_sancionadora",
+      "sancion_definitiva",
+      "ley",
+      "expediente_inicial",
+      "primera_media_sancion",
+      "segunda_media_sancion"
+    ],
+    "bytes": 17448
+  },
+  "hcdn--leyes-sumario": {
+    "filas": 1194,
+    "sin_fecha": 1194,
+    "desde": "",
+    "hasta": "",
+    "columnas": [
+      "ley",
+      "titulo",
+      "sumario",
+      "referencias"
+    ],
+    "bytes": 176212
+  },
+  "hcdn--movimientos-de-proyectos": {
+    "error": "AttributeError: 'list' object has no attribute 'strip'"
+  },
+  "hcdn--sesiones": {
+    "filas": 409,
+    "sin_fecha": 409,
+    "desde": "",
+    "hasta": "",
+    "columnas": [
+      "reunion_no",
+      "reunion_tipo",
+      "sesion_no",
+      "reunion_inicio",
+      "reunion_fin",
+      "sesion_camara",
+      "periodo_id"
+    ],
+    "bytes": 7023
+  },
+  "hcdn--votacionesnominales": {
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://datos.hcdn.gob.ar/api/3/action/package_show?id=votacionesnominales"
+  },
+  "hcdn--votaciones_nominales": {
+    "filas": 0,
+    "sin_fecha": 0,
+    "desde": "",
+    "hasta": "",
+    "columnas": [],
+    "bytes": 56
+  }
+}
