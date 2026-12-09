@@ -162,6 +162,84 @@ alcanza.
 - No decide por la gente si un representante contradijo su plataforma:
   muestra los textos y cuenta opiniones.
 
+## Hoja de ruta por etapas
+
+El proyecto avanza en etapas. Al principio informa; con el tiempo busca ser
+parte de cómo se toman las decisiones. Cada etapa se apoya en la credibilidad
+que haya ganado la anterior.
+
+### Etapa 1: informar
+
+Fichas claras de cada asunto, encuesta previa, opinión y voto. El objetivo es
+ganar masa crítica de usuarios validados y, sobre todo, credibilidad: que
+personas de posturas distintas confíen en la imparcialidad de la plataforma.
+
+### Etapa 2: hacer llegar la opinión
+
+- Enviar los resultados de cada asunto, separados por jurisdicción y por
+  nivel de instrucción, a los legisladores y a las comisiones que lo tratan,
+  antes de que firmen el dictamen.
+- Publicar los datos abiertos para que la prensa, las universidades y las
+  organizaciones civiles los usen y los citen.
+
+### Etapa 3: usar los canales formales que ya existen
+
+La plataforma puede ayudar a la ciudadanía a usar los mecanismos de
+participación previstos por la ley, sin reemplazarlos:
+
+- **Iniciativa popular** (art. 39 de la Constitución Nacional, Ley 24.747).
+  Un proyecto de ley que reúne firmas del 1,5 % del padrón nacional,
+  distribuidas en al menos seis distritos, obliga al Congreso a tratarlo. No
+  puede versar sobre reforma constitucional, tratados internacionales,
+  tributos, presupuesto ni materia penal. En 2026 la Cámara Nacional Electoral
+  habilitó una prueba piloto de firma electrónica, complementaria al papel.
+- **Consulta popular** (art. 40, Ley 25.432). La convocan el Congreso
+  (vinculante, con voto obligatorio) o el Congreso o el Poder Ejecutivo (no
+  vinculante, con voto optativo). La plataforma no puede convocarla, pero sí
+  mostrar qué temas tienen apoyo suficiente para pedirla.
+- **Audiencias públicas y elaboración participativa de normas** (Decreto
+  1172/2003, anexos I y V). Permiten opinar sobre reglamentos del Poder
+  Ejecutivo nacional antes de dictarlos. La plataforma puede avisar cuándo se
+  abren y facilitar el envío de comentarios.
+- **Banca del vecino** y mecanismos similares en los Concejos Deliberantes,
+  donde el reglamento de cada concejo los prevé.
+
+### Etapa 4: integración institucional
+
+Convenios con una Legislatura o un Concejo Deliberante para que la opinión
+de la plataforma se incorpore formalmente al trámite, por ejemplo como
+informe obligatorio de consulta antes del dictamen. El primer candidato es
+Tucumán, la jurisdicción piloto.
+
+## Riesgos y resguardos
+
+Un proyecto que da a la ciudadanía herramientas para controlar a sus
+representantes va a incomodar a parte de la política tradicional. Puede haber
+intentos de desacreditarlo, de capturarlo o de bloquearlo. La mejor defensa
+es que no haya de dónde agarrarse:
+
+- **Apartidismo estricto.** Ni el proyecto ni su equipo apoyan partidos ni
+  candidatos. Las reglas de imparcialidad aplican a todos por igual.
+- **Código y metodología abiertos.** Cualquiera puede revisar cómo se arman
+  las fichas, las preguntas y el índice, y recontar los votos.
+- **Financiamiento independiente.** Sin dinero de partidos, candidatos ni
+  gobiernos en ejercicio, con un tope por financiador y cuentas públicas.
+- **Solo datos oficiales.** Todo lo que se muestra sale de documentos
+  oficiales citados. Así se discuten los datos, no la plataforma.
+- **Complemento, no reemplazo.** La plataforma se presenta como una
+  herramienta que fortalece la democracia representativa, no como algo que
+  la sustituye. Los representantes siguen decidiendo; la ciudadanía opina
+  mejor informada y a tiempo.
+- **Aliados de distintos sectores.** Universidades, organizaciones de
+  transparencia y legisladores de distintos bloques que avalen la
+  metodología. Un apoyo plural protege de la acusación de parcialidad.
+- **Solidez legal.** Cumplimiento estricto de la Ley 25.326 de protección de
+  datos personales: consentimiento informado, base inscripta, minimización de
+  datos y votos que no se pueden vincular con la identidad.
+- **Resiliencia técnica.** Copias del código y de los datos en más de un
+  lugar, protección ante ataques de denegación de servicio y ante cuentas
+  falsas, y un registro de votos sellado que no se puede reescribir.
+
 ## Piloto
 
 La primera jurisdicción local es San Miguel de Tucumán: Boletín Oficial de la
