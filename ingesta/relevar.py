@@ -74,7 +74,7 @@ def relevar(url: str, s=None, contextos: tuple[str, ...] = ()) -> None:
         if apariciones:
             print(f"  contexto de {texto!r}:")
         for i in apariciones:
-            print("    …" + codigo[max(0, i - 120):i + 200].replace("\n", " ") + "…")
+            print("    …" + codigo[max(0, i - 150):i + 900].replace("\n", " ") + "…")
     if rutas:
         print("  rutas en scripts:")
         for x in rutas[:80]:

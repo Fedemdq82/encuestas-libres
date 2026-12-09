@@ -1,14 +1,9 @@
 # Sitios a relevar con `python -m ingesta relevar` desde GitHub Actions
 # (workflow "Relevar sitios"). Una URL por línea; las líneas que empiezan con
 # "--contexto" buscan ese texto en los scripts de las páginas.
---contexto expedientedigital-back
---contexto gestionlegislativaback
---contexto leyesback
+--contexto Rge={auth
 https://www.legislaturadetucuman.gob.ar/consultaexpedientes/
-https://legislaturadetucuman.gob.ar/lyd/
-https://legislaturadetucuman.gob.ar/carganoticiasback/module_noticias/sesiones?limit=3&page=1&order=desc
-https://hcdtucuman.com.ar/
-https://hcdtucuman.com.ar/sesiones/
-https://hcdtucuman.com.ar/wp-json/wp/v2/types
-https://www.dimsmt.gob.ar/
-https://www.legislaturasconectadas.gob.ar/Legislatura/247/Honorable-Concejo-Deliberante-de-San-Miguel-de-Tucuman
+https://legislaturadetucuman.gob.ar/carganoticiasback/module_noticias/sesiones?limit=1&page=1&order=desc
+https://hcdtucuman.com.ar/wp-json/wp/v2/media?mime_type=application/pdf&per_page=8&_fields=id,date,title,source_url,post,media_type
+https://hcdtucuman.com.ar/wp-json/wp/v2/categories?per_page=50&_fields=id,name,slug,count
+https://www.smt.gob.ar/

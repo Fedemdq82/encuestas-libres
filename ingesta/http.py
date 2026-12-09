@@ -5,8 +5,13 @@ pedidos al mismo sitio y reintentos con espera creciente alcanzan.
 """
 from __future__ import annotations
 
+import tempfile
 import time
+from functools import lru_cache
+from pathlib import Path
 from urllib.parse import urlparse
+
+import certifi
 
 import requests
 from requests.adapters import HTTPAdapter
@@ -19,9 +24,30 @@ TIMEOUT = 60
 _ultimo_pedido: dict[str, float] = {}
 
 
+# Algunos sitios oficiales (por ejemplo www.smt.gob.ar) mandan su certificado
+# sin el intermedio de la cadena. Los navegadores lo completan solos; acá se
+# suman los intermedios públicos que faltan, guardados en config/certificados.
+# La verificación TLS sigue activa: solo se completa la cadena.
+CERTIFICADOS_EXTRA = Path(__file__).resolve().parents[1] / "config" / "certificados"
+
+
+@lru_cache(maxsize=1)
+def _bundle() -> str:
+    extras = sorted(CERTIFICADOS_EXTRA.glob("*.pem")) if CERTIFICADOS_EXTRA.exists() else []
+    if not extras:
+        return certifi.where()
+    f = tempfile.NamedTemporaryFile("w", suffix=".pem", delete=False, encoding="utf-8")
+    f.write(Path(certifi.where()).read_text(encoding="utf-8"))
+    for e in extras:
+        f.write("\n" + e.read_text(encoding="utf-8"))
+    f.close()
+    return f.name
+
+
 def sesion() -> requests.Session:
     s = requests.Session()
     s.headers["User-Agent"] = USER_AGENT
+    s.verify = _bundle()
     reintentos = Retry(
         total=4,
         backoff_factor=2,

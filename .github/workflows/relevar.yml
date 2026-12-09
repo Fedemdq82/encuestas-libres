@@ -21,6 +21,16 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      # Intermedio que www.smt.gob.ar no manda (Sectigo DV R36), bajado de la
+      # dirección AIA del propio certificado. Se imprime para guardarlo en
+      # config/certificados.
+      - name: Intermedio de smt.gob.ar
+        run: |
+          AIA=$(echo | openssl s_client -connect www.smt.gob.ar:443 -servername www.smt.gob.ar 2>/dev/null \
+            | openssl x509 -noout -ext authorityInfoAccess | grep -o 'CA Issuers - URI:[^ ]*' | sed 's/CA Issuers - URI://')
+          echo "AIA: $AIA"
+          curl -sS "$AIA" -o /tmp/inter.crt
+          openssl x509 -inform DER -in /tmp/inter.crt -out config/certificados/sectigo-dv-r36.pem
+          openssl x509 -in config/certificados/sectigo-dv-r36.pem -noout -subject -issuer -enddate -fingerprint -sha256
+          cat config/certificados/sectigo-dv-r36.pem
       - run: python -m ingesta relevar $(grep -v "^#" config/relevar.txt)
-      - name: Certificado de smt.gob.ar
-        run: echo | openssl s_client -connect www.smt.gob.ar:443 -servername www.smt.gob.ar -showcerts 2>&1 | grep -E "s:|i:|verify|Verify" || true
