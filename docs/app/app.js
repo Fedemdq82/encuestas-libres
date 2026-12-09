@@ -374,9 +374,12 @@
         '<p>La app se publica gratis en GitHub Pages y las respuestas se guardan en una planilla de Google, también gratis.</p>' +
       '</section>' +
       '</main>', 'Cómo funciona');
-    document.getElementById('borrar').addEventListener('click', function () {
-      if (!window.confirm('¿Borrar tus respuestas de este celular? Las que ya se enviaron siguen contando en los resultados.')) return;
-      localStorage.removeItem(CLAVE); resultadosCache = null; location.hash = '#/';
+    var borrar = document.getElementById('borrar'), seguro = false;
+    borrar.addEventListener('click', function () {
+      // Confirmación en dos toques (los cuadros de confirm() no andan en todos lados).
+      if (!seguro) { seguro = true; borrar.textContent = 'Tocá de nuevo para borrar. Las ya enviadas siguen contando.'; return; }
+      try { localStorage.removeItem(CLAVE); } catch (e) { /* sin almacenamiento */ }
+      resultadosCache = null; location.hash = '#/';
     });
   }
 
