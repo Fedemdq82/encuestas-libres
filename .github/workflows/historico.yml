@@ -1,0 +1,58 @@
+name: Histórico para análisis
+
+# Descarga histórica sin IA (ver ingesta/historico.py). Corre en el runner de
+# la ingesta diaria, porque Diputados solo responde desde Argentina, y guarda
+# los CSV en historico/ de la misma rama.
+on:
+  workflow_dispatch:
+    inputs:
+      desde:
+        description: "Fecha inicial (AAAA-MM-DD)"
+        default: "2021-01-01"
+  push:
+    branches: ["claude/**"]
+    paths: [.github/workflows/historico.yml, config/historico.txt]
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: ingesta
+  cancel-in-progress: false
+
+jobs:
+  historico:
+    runs-on: ${{ vars.RUNNER_INGESTA || 'ubuntu-latest' }}
+    timeout-minutes: 180
+    steps:
+      - name: Usar Git Bash en Windows
+        if: runner.os == 'Windows'
+        shell: cmd
+        run: echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        if: runner.os != 'Windows'
+        with:
+          python-version: "3.12"
+      - name: Python de la máquina (Windows)
+        if: runner.os == 'Windows'
+        run: |
+          py -3.12 -m venv "$RUNNER_TEMP/venv"
+          echo "${RUNNER_TEMP}\\venv\\Scripts" >> "$GITHUB_PATH"
+      - run: pip install -r requirements.txt
+      - name: Descargar
+        run: python -m ingesta historico --desde "${{ inputs.desde || '2021-01-01' }}"
+      - name: Guardar en la rama
+        if: always()
+        run: |
+          git config user.name "encuestas-libres-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add historico/
+          if git diff --cached --quiet; then echo "Sin cambios"; else
+            git commit -m "Histórico para análisis $(date -u +%Y-%m-%d)"
+            git push
+          fi

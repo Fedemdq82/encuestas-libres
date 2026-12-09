@@ -6,6 +6,7 @@
     python -m ingesta diaria               # las dos cosas, como corre en GitHub Actions
     python -m ingesta estado               # cuántos items hay en cada estado
     python -m ingesta relevar URL          # enlaces de un sitio, para armar un conector
+    python -m ingesta historico --desde 2021-01-01   # histórico sin IA, para análisis
 """
 from __future__ import annotations
 
@@ -150,6 +151,10 @@ def main(argv=None) -> int:
     sp.add_argument("--esperar", type=float, default=45)
     sub.add_parser("estado")
     sub.add_parser("diagnostico", help="qué responde cada sitio oficial")
+    sp = sub.add_parser("historico", help="descarga histórica sin IA, para análisis")
+    sp.add_argument("--desde", default="2021-01-01")
+    sp.add_argument("--fuente", action="append", help="infoleg, saij_provincial, hcdn_proyectos, "
+                    "hcdn_tramite, tucuman_expedientes (repetible)")
     sp = sub.add_parser("relevar", help="enlaces y rutas de API de un sitio, para armar un conector")
     sp.add_argument("urls", nargs="+")
     sp.add_argument("--contexto", action="append", default=[],
@@ -159,6 +164,9 @@ def main(argv=None) -> int:
     if args.cmd == "diagnostico":
         from . import diagnostico
         return diagnostico.main()
+    if args.cmd == "historico":
+        from . import historico
+        return historico.main(args.desde, args.fuente)
     if args.cmd == "relevar":
         from . import relevar
         s = http.sesion()
