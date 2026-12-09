@@ -7,25 +7,32 @@ documento.
 
 ## Misión
 
-Acercar al pueblo toda la discusión política, para democratizar las
-decisiones. Cada norma y cada proyecto, de cualquier nivel de gobierno
-(nacional, provincial, municipal o comunal), se presenta de forma clara,
-imparcial y verificable contra la fuente oficial. Cada ciudadano puede
-informarse, demostrar cuánto sabe del tema, opinar y hacer llegar esa opinión
-a quienes deciden, desde una app ágil y amigable que puede usar cualquier
-persona, aunque tenga conocimientos informáticos mínimos.
+Poner al alcance de cualquier ciudadano la discusión política que lo afecta,
+en el nivel nacional, provincial, municipal o comunal, para que pueda
+entenderla, formarse una opinión propia y hacerla llegar a quienes deciden
+mientras todavía están decidiendo.
+
+Para lograrlo, la plataforma traduce los documentos oficiales a un lenguaje
+claro e imparcial, siempre verificable contra la fuente. Lo hace desde una
+app ágil y amigable, pensada para que la use cualquier persona, aunque tenga
+conocimientos informáticos mínimos. Primero muestra lo esencial, sin abrumar,
+y deja el detalle a mano para quien quiera profundizar. Antes de votar, unas
+pocas preguntas, breves pero exigentes, le permiten a cada persona mostrar
+cuánto conoce del tema, y ese dato acompaña su voto.
 
 ## Visión
 
-Ser la voz del pueblo libre: que cada ciudadano pueda expresarse y controlar a
-sus servidores públicos, los legisladores, y juzgar su desempeño.
+Ser la voz del pueblo libre: un espacio donde la ciudadanía se expresa con
+identidad validada y, con la información a la vista, ejerce un control
+constante sobre sus representantes.
 
-Un país donde la opinión pública informada llega a tiempo a cada etapa del
-proceso legislativo y funciona como contrapeso de lo que discute la política,
-y donde cualquier persona puede ver cómo votó cada representante y compararlo
-con lo que prometió. El juicio sobre cada representante lo hace la
-ciudadanía; la app aporta los documentos oficiales y registra esa opinión, sin
-emitir un veredicto propio.
+Imaginamos un país donde la opinión pública informada llega en cada etapa del
+proceso legislativo, desde que un proyecto ingresa hasta después de que se
+vota, y funciona como contrapeso real de lo que discute la política. En ese
+país, cualquier persona puede ver cómo votó cada legislador, compararlo con lo
+que prometió en campaña y evaluar su desempeño. La plataforma pone los
+documentos lado a lado y registra lo que la gente opina; el juicio sobre cada
+representante es siempre de la ciudadanía, nunca de la app.
 
 ## Principios
 
