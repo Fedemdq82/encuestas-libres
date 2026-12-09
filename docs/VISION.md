@@ -12,7 +12,8 @@ decisiones. Cada norma y cada proyecto, de cualquier nivel de gobierno
 (nacional, provincial, municipal o comunal), se presenta de forma clara,
 imparcial y verificable contra la fuente oficial. Cada ciudadano puede
 informarse, demostrar cuánto sabe del tema, opinar y hacer llegar esa opinión
-a quienes deciden.
+a quienes deciden, desde una app ágil y amigable que puede usar cualquier
+persona, aunque tenga conocimientos informáticos mínimos.
 
 ## Visión
 
@@ -87,7 +88,20 @@ construye con reglas que cualquiera puede revisar.
   nivel de instrucción, no ponderados, para que se vea la diferencia entre la
   opinión general y la opinión informada sin dejar a nadie afuera.
 
-### 6. La opinión tiene que llegar a tiempo
+### 6. Simple, accesible y sin abrumar
+
+- La app tiene que poder usarla cualquier ciudadano, con conocimientos
+  informáticos mínimos: pocos pasos, lenguaje cotidiano, letra legible y
+  pensada primero para el celular.
+- La información se muestra por capas. Primero lo esencial en pocas líneas
+  (qué cambia, a quién afecta, qué se vota); el detalle, los argumentos y el
+  texto oficial completo quedan a un toque para quien quiera profundizar.
+- Las preguntas de la encuesta son concisas, pero lo bastante profundas para
+  evaluar si la persona conoce el tema y sus pormenores, no solo el titular.
+- Se respetan pautas de accesibilidad web (contraste, tamaño de letra,
+  lectores de pantalla) para que nadie quede afuera.
+
+### 7. La opinión tiene que llegar a tiempo
 
 El momento en que se consulta importa tanto como la pregunta. Cada asunto se
 consulta en tres etapas:
@@ -104,7 +118,7 @@ chica de los proyectos de ley llega a sancionarse, y entre la presentación y
 la sanción pasan en mediana unos 300 días. Consultar solo al ingreso no
 alcanza.
 
-### 7. Sostenibilidad, independencia y transparencia de costos
+### 8. Sostenibilidad, independencia y transparencia de costos
 
 - Procesar la información a diario con IA tiene un costo. Mientras el
   proyecto es un piloto, se usa la suscripción de Claude del fundador. Cuando
@@ -118,6 +132,8 @@ alcanza.
 
 **Sí hace:**
 
+- Una app simple y accesible, con fichas cortas en lenguaje simple y el
+  detalle disponible para quien lo pida.
 - Ingesta diaria de fuentes oficiales y fichas en lenguaje simple con citas.
 - Encuesta previa e índice de instrucción por asunto.
 - Voto único, privado y auditable, según la jurisdicción del domicilio.
