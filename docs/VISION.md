@@ -7,19 +7,32 @@ documento.
 
 ## Misión
 
-Acercar al pueblo toda la discusión política, para democratizar las
-decisiones. Cada norma y cada proyecto, de cualquier nivel de gobierno
-(nacional, provincial, municipal o comunal), se presenta de forma clara,
-imparcial y verificable contra la fuente oficial. Cada ciudadano puede
-informarse, demostrar cuánto sabe del tema, opinar y hacer llegar esa opinión
-a quienes deciden.
+Poner al alcance de cualquier ciudadano la discusión política que lo afecta,
+en el nivel nacional, provincial, municipal o comunal, para que pueda
+entenderla, formarse una opinión propia y hacerla llegar a quienes deciden
+mientras todavía están decidiendo.
+
+Para lograrlo, la plataforma traduce los documentos oficiales a un lenguaje
+claro e imparcial, siempre verificable contra la fuente. Lo hace desde una
+app ágil y amigable, pensada para que la use cualquier persona, aunque tenga
+conocimientos informáticos mínimos. Primero muestra lo esencial, sin abrumar,
+y deja el detalle a mano para quien quiera profundizar. Antes de votar, unas
+pocas preguntas, breves pero exigentes, le permiten a cada persona mostrar
+cuánto conoce del tema, y ese dato acompaña su voto.
 
 ## Visión
 
-Un país donde la opinión pública informada llega a tiempo a cada etapa del
-proceso legislativo y funciona como contrapeso de lo que discute la política,
-y donde cualquier persona puede ver cómo votó cada representante y compararlo
-con lo que prometió.
+Ser la voz del pueblo libre: un espacio donde la ciudadanía se expresa con
+identidad validada y, con la información a la vista, ejerce un control
+constante sobre sus representantes.
+
+Imaginamos un país donde la opinión pública informada llega en cada etapa del
+proceso legislativo, desde que un proyecto ingresa hasta después de que se
+vota, y funciona como contrapeso real de lo que discute la política. En ese
+país, cualquier persona puede ver cómo votó cada legislador, compararlo con lo
+que prometió en campaña y evaluar su desempeño. La plataforma pone los
+documentos lado a lado y registra lo que la gente opina; el juicio sobre cada
+representante es siempre de la ciudadanía, nunca de la app.
 
 ## Principios
 
@@ -87,7 +100,20 @@ construye con reglas que cualquiera puede revisar.
   nivel de instrucción, no ponderados, para que se vea la diferencia entre la
   opinión general y la opinión informada sin dejar a nadie afuera.
 
-### 6. La opinión tiene que llegar a tiempo
+### 6. Simple, accesible y sin abrumar
+
+- La app tiene que poder usarla cualquier ciudadano, con conocimientos
+  informáticos mínimos: pocos pasos, lenguaje cotidiano, letra legible y
+  pensada primero para el celular.
+- La información se muestra por capas. Primero lo esencial en pocas líneas
+  (qué cambia, a quién afecta, qué se vota); el detalle, los argumentos y el
+  texto oficial completo quedan a un toque para quien quiera profundizar.
+- Las preguntas de la encuesta son concisas, pero lo bastante profundas para
+  evaluar si la persona conoce el tema y sus pormenores, no solo el titular.
+- Se respetan pautas de accesibilidad web (contraste, tamaño de letra,
+  lectores de pantalla) para que nadie quede afuera.
+
+### 7. La opinión tiene que llegar a tiempo
 
 El momento en que se consulta importa tanto como la pregunta. Cada asunto se
 consulta en tres etapas:
@@ -104,7 +130,7 @@ chica de los proyectos de ley llega a sancionarse, y entre la presentación y
 la sanción pasan en mediana unos 300 días. Consultar solo al ingreso no
 alcanza.
 
-### 7. Sostenibilidad, independencia y transparencia de costos
+### 8. Sostenibilidad, independencia y transparencia de costos
 
 - Procesar la información a diario con IA tiene un costo. Mientras el
   proyecto es un piloto, se usa la suscripción de Claude del fundador. Cuando
@@ -118,6 +144,8 @@ alcanza.
 
 **Sí hace:**
 
+- Una app simple y accesible, con fichas cortas en lenguaje simple y el
+  detalle disponible para quien lo pida.
 - Ingesta diaria de fuentes oficiales y fichas en lenguaje simple con citas.
 - Encuesta previa e índice de instrucción por asunto.
 - Voto único, privado y auditable, según la jurisdicción del domicilio.
@@ -133,6 +161,84 @@ alcanza.
 - No pregunta afiliación ni voto partidario.
 - No decide por la gente si un representante contradijo su plataforma:
   muestra los textos y cuenta opiniones.
+
+## Hoja de ruta por etapas
+
+El proyecto avanza en etapas. Al principio informa; con el tiempo busca ser
+parte de cómo se toman las decisiones. Cada etapa se apoya en la credibilidad
+que haya ganado la anterior.
+
+### Etapa 1: informar
+
+Fichas claras de cada asunto, encuesta previa, opinión y voto. El objetivo es
+ganar masa crítica de usuarios validados y, sobre todo, credibilidad: que
+personas de posturas distintas confíen en la imparcialidad de la plataforma.
+
+### Etapa 2: hacer llegar la opinión
+
+- Enviar los resultados de cada asunto, separados por jurisdicción y por
+  nivel de instrucción, a los legisladores y a las comisiones que lo tratan,
+  antes de que firmen el dictamen.
+- Publicar los datos abiertos para que la prensa, las universidades y las
+  organizaciones civiles los usen y los citen.
+
+### Etapa 3: usar los canales formales que ya existen
+
+La plataforma puede ayudar a la ciudadanía a usar los mecanismos de
+participación previstos por la ley, sin reemplazarlos:
+
+- **Iniciativa popular** (art. 39 de la Constitución Nacional, Ley 24.747).
+  Un proyecto de ley que reúne firmas del 1,5 % del padrón nacional,
+  distribuidas en al menos seis distritos, obliga al Congreso a tratarlo. No
+  puede versar sobre reforma constitucional, tratados internacionales,
+  tributos, presupuesto ni materia penal. En 2026 la Cámara Nacional Electoral
+  habilitó una prueba piloto de firma electrónica, complementaria al papel.
+- **Consulta popular** (art. 40, Ley 25.432). La convocan el Congreso
+  (vinculante, con voto obligatorio) o el Congreso o el Poder Ejecutivo (no
+  vinculante, con voto optativo). La plataforma no puede convocarla, pero sí
+  mostrar qué temas tienen apoyo suficiente para pedirla.
+- **Audiencias públicas y elaboración participativa de normas** (Decreto
+  1172/2003, anexos I y V). Permiten opinar sobre reglamentos del Poder
+  Ejecutivo nacional antes de dictarlos. La plataforma puede avisar cuándo se
+  abren y facilitar el envío de comentarios.
+- **Banca del vecino** y mecanismos similares en los Concejos Deliberantes,
+  donde el reglamento de cada concejo los prevé.
+
+### Etapa 4: integración institucional
+
+Convenios con una Legislatura o un Concejo Deliberante para que la opinión
+de la plataforma se incorpore formalmente al trámite, por ejemplo como
+informe obligatorio de consulta antes del dictamen. El primer candidato es
+Tucumán, la jurisdicción piloto.
+
+## Riesgos y resguardos
+
+Un proyecto que da a la ciudadanía herramientas para controlar a sus
+representantes va a incomodar a parte de la política tradicional. Puede haber
+intentos de desacreditarlo, de capturarlo o de bloquearlo. La mejor defensa
+es que no haya de dónde agarrarse:
+
+- **Apartidismo estricto.** Ni el proyecto ni su equipo apoyan partidos ni
+  candidatos. Las reglas de imparcialidad aplican a todos por igual.
+- **Código y metodología abiertos.** Cualquiera puede revisar cómo se arman
+  las fichas, las preguntas y el índice, y recontar los votos.
+- **Financiamiento independiente.** Sin dinero de partidos, candidatos ni
+  gobiernos en ejercicio, con un tope por financiador y cuentas públicas.
+- **Solo datos oficiales.** Todo lo que se muestra sale de documentos
+  oficiales citados. Así se discuten los datos, no la plataforma.
+- **Complemento, no reemplazo.** La plataforma se presenta como una
+  herramienta que fortalece la democracia representativa, no como algo que
+  la sustituye. Los representantes siguen decidiendo; la ciudadanía opina
+  mejor informada y a tiempo.
+- **Aliados de distintos sectores.** Universidades, organizaciones de
+  transparencia y legisladores de distintos bloques que avalen la
+  metodología. Un apoyo plural protege de la acusación de parcialidad.
+- **Solidez legal.** Cumplimiento estricto de la Ley 25.326 de protección de
+  datos personales: consentimiento informado, base inscripta, minimización de
+  datos y votos que no se pueden vincular con la identidad.
+- **Resiliencia técnica.** Copias del código y de los datos en más de un
+  lugar, protección ante ataques de denegación de servicio y ante cuentas
+  falsas, y un registro de votos sellado que no se puede reescribir.
 
 ## Piloto
 
