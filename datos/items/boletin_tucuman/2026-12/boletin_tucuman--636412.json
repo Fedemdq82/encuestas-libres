@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "636412",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2899/3 (SH) del 18/11/2026",
+  "fecha": "2026-12-04",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636412/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2899/3",
+  "organismo": "SH",
+  "sumario_oficial": "DECRETO N° 2.899/3 (SH), del 18/11/2026. \r\nEXPEDIENTE N° 720/370-L-2026 \r\nVISTO las presentes actuaciones mediante las cuales la Honorable Legislatura de Tucumán gestiona ampliación de crédito presupuestario para la Partida Principal 100 -Gastos en Personal- para hacer frente al pago de haberes, y \r\nCONSIDERANDO: \r\nQue teniendo en cuenta lo dispuesto por el Artículo 10° del Decreto N° 2751/3(SH) -2026, corresponde realizar una adecuación de créditos presupuestarios para incrementar la Partida Subparcial 111 - Retribución del Cargo. \r\nQue corresponde dictar la pertinente medida administrativa teniendo en cuenta los informes de la Dirección General de Presupuesto a fs. 3 y Contaduría General de la Provincia a fs. 4. \r\nPor ello, atento al pronunciamiento legal de la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a fs. 5 y al Dictamen Fiscal N° 2070 del 17 de noviembre de 2026 adjunto a fs. 7 de estos actuados, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICUL",
+  "texto": "DECRETO N° 2899/3 (SH) del 18/11/2026\nBoletin n°: 31.337 - Aviso n°: 276.324 - Fecha Boletín: 04/12/2026\nDECRETO N° 2.899/3 (SH), del 18/11/2026. \r\nEXPEDIENTE N° 720/370-L-2026 \r\nVISTO las presentes actuaciones mediante las cuales la Honorable Legislatura de Tucumán gestiona ampliación de crédito presupuestario para la Partida Principal 100 -Gastos en Personal- para hacer frente al pago de haberes, y \r\nCONSIDERANDO: \r\nQue teniendo en cuenta lo dispuesto por el Artículo 10° del Decreto N° 2751/3(SH) -2026, corresponde realizar una adecuación de créditos presupuestarios para incrementar la Partida Subparcial 111 - Retribución del Cargo. \r\nQue corresponde dictar la pertinente medida administrativa teniendo en cuenta los informes de la Dirección General de Presupuesto a fs. 3 y Contaduría General de la Provincia a fs. 4. \r\nPor ello, atento al pronunciamiento legal de la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a fs. 5 y al Dictamen Fiscal N° 2070 del 17 de noviembre de 2026 adjunto a fs. 7 de estos actuados, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- EFECTÚASE la siguiente adecuación de créditos presupuestarios: \r\nEXTRÁESE de la Jurisdicción 50: SAF OBLIGACIONES A CARGO DEL TESORO, Programa 93: Erogaciones Varias, Finalidad/Función 199, Subprograma 00, Proyecto 00, Actividad 03: Créditos Adicionales, Financiamiento 10: Recursos Tesoro General de la Provincia, Partida Subparcial 111: Retribución del Cargo, la suma de PESOS DIECISEIS MIL CIEN MILLONES ($16.100.000.000.-). \r\nINCREMÉNTASE en la Jurisdicción 01: PODER LEGISLATIVO, Programa 11: U.O. N° 005: Honorable Legislatura, Finalidad/Función 110, Subprograma 00, Proyecto 00, Actividad 01: U.O. Nº 005: Honorable Legislatura, Financiamiento 10: Recursos Tesoro General de la Provincia, la Partida Subparcial 111: Retribución del Cargo, por la suma de PESOS DIECISEIS MIL CIEN MILLONES ($16.100.000.000.-). \r\nTodo ello del Presupuesto General 2026. \r\nARTICULO 2°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción, y firmado por el señor Secretario de Estado de Hacienda. \r\nARTICULO 3°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636412/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2899-2026",
+    "rubro": "DECRETO",
+    "numero_boletin": 31337,
+    "numero_aviso": 276324,
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--636412",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T00:36:44+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--636412.html.gz",
+    "sha256": "2ef4aca40fcde16ae63dbf4e76cd10c68360eeeb014d6c777d13ea88ca4b7ce4",
+    "bytes": 6833
+  },
+  "texto_sha256": "20556dee5a45e1c556ab8ac059ad23580931a428e9b6e30604d992b74403567b",
+  "estado": "descargado"
+}

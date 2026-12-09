@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "636461",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2975/3 (MEyP) del 27/11/2026",
+  "fecha": "2026-12-04",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636461/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2975/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 2.975/3 (MEyP), del 27/11/2026.\r\nVISTO el Decreto N° 2.974/3 (MEyP)-2026, y\r\nCONSIDERANDO:\r\nQue mediante el Decreto citado en el Visto, se prorrogó hasta el 30 de Diciembre de 2026, el Régimen de Regularización de Deudas Fiscales establecido por el Decreto N° 1243/3 (ME)-2021;\r\nQue por su parte, el Decreto N° 1013/3 (MEyP)-2025 estableció que, para la actividad de transporte automotor urbano e interurbano de pasajeros desarrollada en la Provincia de Tucumán, resulta de aplicación el mentado Régimen de Regularización, con determinadas particularidades;\r\nQue en virtud de la prórroga dispuesta, y persistiendo las causales que motivaron el dictado del Decreto N° 1013/3 (MEyP)-2025, corresponde adecuar lo establecido en los incisos a) y b) de su artículo 1°;\r\nPor ello, y de conformidad con la facultad establecida por el artículo 44 del Código Tributario Provincial,\r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA:\r\n\r\nARTICULO 1°.- Sustituir los incisos a) y b) del artículo 1° del Decre",
+  "texto": "DECRETO N° 2975/3 (MEyP) del 27/11/2026\nBoletin n°: 31.337 - Aviso n°: 276.344 - Fecha Boletín: 04/12/2026\nDECRETO N° 2.975/3 (MEyP), del 27/11/2026.\r\nVISTO el Decreto N° 2.974/3 (MEyP)-2026, y\r\nCONSIDERANDO:\r\nQue mediante el Decreto citado en el Visto, se prorrogó hasta el 30 de Diciembre de 2026, el Régimen de Regularización de Deudas Fiscales establecido por el Decreto N° 1243/3 (ME)-2021;\r\nQue por su parte, el Decreto N° 1013/3 (MEyP)-2025 estableció que, para la actividad de transporte automotor urbano e interurbano de pasajeros desarrollada en la Provincia de Tucumán, resulta de aplicación el mentado Régimen de Regularización, con determinadas particularidades;\r\nQue en virtud de la prórroga dispuesta, y persistiendo las causales que motivaron el dictado del Decreto N° 1013/3 (MEyP)-2025, corresponde adecuar lo establecido en los incisos a) y b) de su artículo 1°;\r\nPor ello, y de conformidad con la facultad establecida por el artículo 44 del Código Tributario Provincial,\r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA:\r\n\r\nARTICULO 1°.- Sustituir los incisos a) y b) del artículo 1° del Decreto N° 1013/3 (MEyP)-2025, por los siguientes:\r\n\"a) Las deudas a las cuales se refiere el primer párrafo de su artículo 1° serán las vencidas y exigibles al 30 de Noviembre de 2026, inclusive.\r\nb) La fecha a la cual se refiere el primer párrafo de su articulo 3º será el 1° de Diciembre de 2026.\".\r\nARTICULO 2º.- Déjase establecido que la actividad de transporte automotor urbano e interurbano de pasajeros desarrollada en la Provincia de Tucumán gozará de hasta el máximo de cuotas indicadas en el Art. 9° Apartado A Inc. 2 a) del Decreto N° 1243/3 (ME)-2021 para los pagos parciales, sin que sea de aplicación la restricción prevista en dicho artículo, incluyéndose las deudas que se encontraren judicializadas, como también los planes de facilidades de pago caducos y/o no formalizados.\r\nARTICULO 3°.- El presente Decreto entrará en vigencia a partir del día de su publicación en el Boletín Oficial.\r\nARTICULO 4°.- El presente Decreto será refrendado por el Señor Ministro de Economía y Producción. \r\nARTICULO 5°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636461/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2975-2026",
+    "rubro": "DECRETO",
+    "numero_boletin": 31337,
+    "numero_aviso": 276344,
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--636461",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T00:36:55+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--636461.html.gz",
+    "sha256": "5d9bb0896d6604708374d018d67d9544d8b202ea54749f712ea7ee4e88fe23fb",
+    "bytes": 6903
+  },
+  "texto_sha256": "6195aef4d06cac94b2f53f97ff47e4c648b6e6072fbf639e647d475dad16bb6f",
+  "estado": "descargado"
+}

@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "369-PE-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Remite mensaje nº 50/26 que comunica el dictado del decreto de necesidad y urgencia nº 1391/26, que modifica el presupuesto general de la administracion nacional para el ejercicio 2026.",
+  "fecha": "2026-12-03",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/369.26/PE/DC",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 369-PE-2026 (DC)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "JEFATURA DE GABINETE: REMITE MENSAJE Nº 50/26 QUE COMUNICA EL DICTADO DEL DECRETO DE NECESIDAD Y URGENCIA Nº 1391/26, QUE MODIFICA EL PRESUPUESTO GENERAL DE LA ADMINISTRACION NACIONAL PARA EL EJERCICIO 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "369-PE-2026",
+    "tipo_proyecto": "DC",
+    "autor": "JEFATURA DE GABINETE",
+    "exp_hcd": null
+  },
+  "id": "senado--369-pe-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T00:36:12+00:00",
+  "estado": "descargado"
+}

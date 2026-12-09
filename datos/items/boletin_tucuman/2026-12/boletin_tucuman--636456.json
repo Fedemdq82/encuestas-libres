@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "636456",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 4750 (DGC) del 02/12/2026",
+  "fecha": "2026-12-04",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636456/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 4750",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 4750 (DGC) del 02/12/2026\nBoletin n°: 31.337 - Aviso n°: 276.337 - Fecha Boletín: 04/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636456/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-4750-2026",
+    "rubro": "RESOLUCIONES",
+    "numero_boletin": 31337,
+    "numero_aviso": 276337,
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--636456",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T00:36:37+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--636456.html.gz",
+    "sha256": "f5b068cc21060cfddfebfc16dc258930b00da390b86de01307d4c3ddf9e48dac",
+    "bytes": 4657
+  },
+  "texto_sha256": "d295b804615a10244aa35b88479da64bb35f8fe209b27d5525d2fd488483ea25",
+  "estado": "descargado"
+}

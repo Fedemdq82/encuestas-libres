@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "636419",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 22 (JET) del 03/12/2026",
+  "fecha": "2026-12-04",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636419/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 22",
+  "organismo": "JET",
+  "sumario_oficial": "JUNTA ELECTORAL TUCUMAN. RESOLUCION  Nº   22 /2026 H.J.E.P (E), del 03/12/2026.-\r\nVISTO: La solicitud de cambio de nombre efectuada por el  apoderado del “Partido Tercera Posición” Nº 815, y \r\nCONSIDERANDO\r\nQue, por la presentación vista, el Dr. Fausto Adrián Córdoba, apoderado del “Partido Tercera Posición” N° 815, acompaña copia certificada de la resolución de cambio de nombre del “Partido Tercera Posición” (P3P) a “Partido Trabajar” (Trabaj.AR), emitida por el Juzgado Federal de Tucumán N° 1, en fecha 07/05/2026. En virtud de ello, solicita se inscriba el nuevo nombre en el registro de la Honorable Junta Electoral Provincial.   \r\nPor proveído de fecha 06/11/2026, obrante a fs. 265, se convocó, mediante correo electrónico, a los apoderados de las distintas agrupaciones políticas a una audiencia fijada para el día 12/11/2026 a horas 08:00 conforme Art. 2 inc. b) del Decreto 1835/14 (SSG), reglamentario de la Ley Nº 5454, con el propósito que  se puedan formular observaciones al cambio",
+  "texto": "RESOLUCIONES N° 22 (JET) del 03/12/2026\nBoletin n°: 31.337 - Aviso n°: 276.334 - Fecha Boletín: 04/12/2026\nJUNTA ELECTORAL TUCUMAN. RESOLUCION  Nº   22 /2026 H.J.E.P (E), del 03/12/2026.-\r\nVISTO: La solicitud de cambio de nombre efectuada por el  apoderado del “Partido Tercera Posición” Nº 815, y \r\nCONSIDERANDO\r\nQue, por la presentación vista, el Dr. Fausto Adrián Córdoba, apoderado del “Partido Tercera Posición” N° 815, acompaña copia certificada de la resolución de cambio de nombre del “Partido Tercera Posición” (P3P) a “Partido Trabajar” (Trabaj.AR), emitida por el Juzgado Federal de Tucumán N° 1, en fecha 07/05/2026. En virtud de ello, solicita se inscriba el nuevo nombre en el registro de la Honorable Junta Electoral Provincial.   \r\nPor proveído de fecha 06/11/2026, obrante a fs. 265, se convocó, mediante correo electrónico, a los apoderados de las distintas agrupaciones políticas a una audiencia fijada para el día 12/11/2026 a horas 08:00 conforme Art. 2 inc. b) del Decreto 1835/14 (SSG), reglamentario de la Ley Nº 5454, con el propósito que  se puedan formular observaciones al cambio de nombre.\r\nA fs. 273 consta acta de audiencia, compareciendo el Dr. Fausto Adrián Córdoba y Diego Enrique Altier de León, en representación del “Partido Tercera Posición” Nº 815, quienes ratificaron el pedido de cambio de nombre.\r\nA fs. 276 corre glosado dictamen de la Sra. Fiscal en lo Civil, Comercial y del Trabajo de la Iª Nominación\r\nA fs. 279  interviene Asesoría Letrada de la Junta Electoral y emite dictamen jurídico.\r\nPor lo expuesto, habiéndose realizado el procedimiento de rigor, se autoriza el cambio de nombre del “Partido Tercera Posición” a “Partido Trabajar” sigla (Trabaj.AR).\r\nPor ello, la Honorable Junta Electoral Provincial,\r\n\r\nRESUELVE\r\n\r\nI.- AUTORIZAR el cambio de nombre del “Partido Tercera Posición”, cuya denominación, a partir de la presente será “Partido Trabajar” sigla “Trabaj.AR”, manteniendo el número oportunamente asignado.\r\nII.-  REGISTRAR el cambio de nombre en el libro respectivo.\r\nIII.- PUBLICAR en el Boletín Oficial de la Provincia por el término de un día, libre de derechos, la presente resolución.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636419/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-22-2026",
+    "rubro": "RESOLUCIONES",
+    "numero_boletin": 31337,
+    "numero_aviso": 276334,
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--636419",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T00:36:24+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--636419.html.gz",
+    "sha256": "2e13a5ca34b06c54e58faeb146c4bb76877b146f2b521877846a9db8c9571f0d",
+    "bytes": 6851
+  },
+  "texto_sha256": "6951af6cf3bbfa838e7735ee2bfc63e0d25ffb6ffa520042106e8b0f8b0ab0e2",
+  "estado": "descargado"
+}
