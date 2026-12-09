@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "25-CD-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Comunica resolución por la cual ratifica en su cargo como secretario parlamentario al señor adrián francisco pagan desde el 10 de diciembre de 2026 al 9 de diciembre de 2027.",
+  "fecha": "2026-12-02",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/25.26/CD/CD",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 25-CD-2026 (comunicación de diputados)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "PRESIDENCIA: COMUNICA RESOLUCIÓN POR LA CUAL RATIFICA EN SU CARGO COMO SECRETARIO PARLAMENTARIO AL SEÑOR ADRIÁN FRANCISCO PAGAN DESDE EL 10 DE DICIEMBRE DE 2026 AL 9 DE DICIEMBRE DE 2027.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "25-CD-2026",
+    "tipo_proyecto": "CD",
+    "autor": "PRESIDENCIA",
+    "exp_hcd": null
+  },
+  "id": "senado--25-cd-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T00:36:12+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "636444",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2852/3 (MEyP) del 17/11/2026",
+  "fecha": "2026-12-04",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636444/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2852/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 2.852/3 (MEyP), del 17/11/2026.- \r\nEXPEDIENTE N° 51/382-U-2026.- \r\nVISTO que se hace necesario autorizar el traslado en misión oficial a la Ciudad Autónoma de Buenos Aires, del señor Secretario de Estado de la Unidad Ejecutora Provincial del Ministerio de Economía y Producción (UEP) C.P.N. Pedro Pablo Sandilli, y \r\nCONSIDERANDO: \r\nQue dicho traslado, es a los efectos de que el referido funcionario asista a reuniones en la Secretaría de Hacienda de la Nación y en el C.F.I., durante los días 18 al 20 de noviembre del corriente año. \r\nQue, en consecuencia, resulta menester otorgar la autorización correspondiente, dictando para ello la pertinente medida administrativa. \r\nPor ello, y teniendo en cuenta las disposiciones del Decreto- Acuerdo N° 9/3 (ME) de fecha 30 de enero de 2007 y modificatorios, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- Autorízase al señor Secretario de Estado de la Unidad Ejecutora Provincial del Ministerio de Economía y Producción C. P. N.",
+  "texto": "DECRETO N° 2852/3 (MEyP) del 17/11/2026\nBoletin n°: 31.337 - Aviso n°: 276.319 - Fecha Boletín: 04/12/2026\nDECRETO N° 2.852/3 (MEyP), del 17/11/2026.- \r\nEXPEDIENTE N° 51/382-U-2026.- \r\nVISTO que se hace necesario autorizar el traslado en misión oficial a la Ciudad Autónoma de Buenos Aires, del señor Secretario de Estado de la Unidad Ejecutora Provincial del Ministerio de Economía y Producción (UEP) C.P.N. Pedro Pablo Sandilli, y \r\nCONSIDERANDO: \r\nQue dicho traslado, es a los efectos de que el referido funcionario asista a reuniones en la Secretaría de Hacienda de la Nación y en el C.F.I., durante los días 18 al 20 de noviembre del corriente año. \r\nQue, en consecuencia, resulta menester otorgar la autorización correspondiente, dictando para ello la pertinente medida administrativa. \r\nPor ello, y teniendo en cuenta las disposiciones del Decreto- Acuerdo N° 9/3 (ME) de fecha 30 de enero de 2007 y modificatorios, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- Autorízase al señor Secretario de Estado de la Unidad Ejecutora Provincial del Ministerio de Economía y Producción C. P. N. Pedro Pablo Sandilli a trasladarse -usando la vía aérea- el día 18/11/2026 a la Ciudad Autónoma de Buenos Aires a fin de participar de reuniones en la Secretaría de Hacienda de la Nación en el C.F.I., debiendo regresar a nuestra Provincia el día 20/11/2026 .\r\nARTICULO 2°.- El gasto que demande el cumplimiento de lo dispuesto en el artículo anterior, será atendido con las partidas específicas, con que cuenta a tales fines, la Unidad de Organización N° 420 -Ministerio de Economía y Producción- del Presupuesto General 2026. \r\nARTICULO 3°.- El presente Decreto será refrendado por el señor Ministro de Economía y Producción. \r\nARTICULO 4°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636444/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2852-2026",
+    "rubro": "DECRETO",
+    "numero_boletin": 31337,
+    "numero_aviso": 276319,
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--636444",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T00:36:50+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--636444.html.gz",
+    "sha256": "a80fc10f0073701639854632b37bebde44f05ab88d9d63edeee010b3c0ef51ff",
+    "bytes": 6402
+  },
+  "texto_sha256": "3146b710ae729bd06ea71077b0e7ddcaa6c8b43b7055e67ee276a005912c9515",
+  "estado": "descargado"
+}

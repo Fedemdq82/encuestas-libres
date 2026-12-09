@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "368-PE-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Remite mensaje nº 320/26 que comunica el dictado del decreto nº 1442/26, por el cual se amplia el temario de sesiones extraordinarias.",
+  "fecha": "2026-12-03",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/368.26/PE/DC",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 368-PE-2026 (DC)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "JEFATURA DE GABINETE: REMITE MENSAJE Nº 320/26 QUE COMUNICA EL DICTADO DEL DECRETO Nº 1442/26, POR EL CUAL SE AMPLIA EL TEMARIO DE SESIONES EXTRAORDINARIAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "368-PE-2026",
+    "tipo_proyecto": "DC",
+    "autor": "JEFATURA DE GABINETE",
+    "exp_hcd": null
+  },
+  "id": "senado--368-pe-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T00:36:12+00:00",
+  "estado": "descargado"
+}

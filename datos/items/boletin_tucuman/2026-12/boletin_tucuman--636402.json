@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "636402",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 4719 (DGC) del 01/12/2026",
+  "fecha": "2026-12-04",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636402/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 4719",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 4719 (DGC) del 01/12/2026\nBoletin n°: 31.337 - Aviso n°: 276.306 - Fecha Boletín: 04/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636402/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-4719-2026",
+    "rubro": "RESOLUCIONES",
+    "numero_boletin": 31337,
+    "numero_aviso": 276306,
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--636402",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T00:36:18+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--636402.html.gz",
+    "sha256": "de7ffb4f585ac52bc4e690875fb3198808a929241ea56ecb2fc8472f39c4b42e",
+    "bytes": 4657
+  },
+  "texto_sha256": "08c67f8a9549a1b9adad07272eed6ae774b636dcdbd8f56fa41b2621b4173dc6",
+  "estado": "descargado"
+}

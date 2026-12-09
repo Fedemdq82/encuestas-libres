@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "367-PE-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Mensaje n° 319/26 y proyecto de ley de fortalecimiento de la alianza estratégica republica argentina- estados unidos.",
+  "fecha": "2026-12-01",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/367.26/PE/PL",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 367-PE-2026 (ley)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "MENSAJE N° 319/26 Y PROYECTO DE LEY DE FORTALECIMIENTO DE LA ALIANZA ESTRATÉGICA REPUBLICA ARGENTINA- ESTADOS UNIDOS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "367-PE-2026",
+    "tipo_proyecto": "PL",
+    "autor": null,
+    "exp_hcd": null
+  },
+  "id": "senado--367-pe-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T00:36:12+00:00",
+  "estado": "descargado"
+}

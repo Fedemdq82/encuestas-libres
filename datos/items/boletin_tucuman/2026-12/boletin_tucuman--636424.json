@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "636424",
+  "tipo": "norma_vigente",
+  "titulo": "LEY N° 10033 del 03/12/2026",
+  "fecha": "2026-12-04",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636424/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Ley 10033",
+  "organismo": null,
+  "sumario_oficial": "Ley Nº 10.033\r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de\r\n\r\nLEY:\r\n\r\nArtículo 1°.- Modifícase la Ley N° 6930, en la forma que a continuación se indica:\r\n\r\n- En el Artículo 1°, reemplazar la expresión: \"los Poderes Legislativo y Judicial y el Honorable Tribunal de Cuentas\", por la siguiente: \"el Poder Legislativo, el Poder Judicial, Honorable Tribunal de Cuentas y Defensoría del Pueblo.\"\r\n\r\n- En el Art. 2°, reemplazar las siguientes expresiones:\r\n\r\n• \"de los Poderes Legislativo y Judicial y del Honorable Tribunal de Cuentas\", por la siguiente: \"del Poder Legislativo, Poder Judicial, Honorable Tribunal de Cuentas y Defensoría del Pueblo.\"\r\n• \"El Ministerio de Hacienda\", por la siguiente: \"El Ministerio de Economía y Producción.\"\r\n\r\n- En el Art. 4°, reemplazar las siguientes expresiones:\r\n\r\n• \"de los Poderes Legislativo y Judicial, como así también del Honorable Tribunal de Cuentas\", por la siguiente: \"del Poder Legislativo, Poder Judicial, Honorable Tribunal de C",
+  "texto": "LEY N° 10033 del 03/12/2026\nBoletin n°: 31.337 - Aviso n°: 276.343 - Fecha Boletín: 04/12/2026\nLey Nº 10.033\r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de\r\n\r\nLEY:\r\n\r\nArtículo 1°.- Modifícase la Ley N° 6930, en la forma que a continuación se indica:\r\n\r\n- En el Artículo 1°, reemplazar la expresión: \"los Poderes Legislativo y Judicial y el Honorable Tribunal de Cuentas\", por la siguiente: \"el Poder Legislativo, el Poder Judicial, Honorable Tribunal de Cuentas y Defensoría del Pueblo.\"\r\n\r\n- En el Art. 2°, reemplazar las siguientes expresiones:\r\n\r\n• \"de los Poderes Legislativo y Judicial y del Honorable Tribunal de Cuentas\", por la siguiente: \"del Poder Legislativo, Poder Judicial, Honorable Tribunal de Cuentas y Defensoría del Pueblo.\"\r\n• \"El Ministerio de Hacienda\", por la siguiente: \"El Ministerio de Economía y Producción.\"\r\n\r\n- En el Art. 4°, reemplazar las siguientes expresiones:\r\n\r\n• \"de los Poderes Legislativo y Judicial, como así también del Honorable Tribunal de Cuentas\", por la siguiente: \"del Poder Legislativo, Poder Judicial, Honorable Tribunal de Cuentas y Defensoría del Pueblo.\"\r\n\r\n• \"de la Honorable Legislatura, Corte Suprema de Justicia y Honorable Tribunal de Cuentas\", por la siguiente: \"de la Honorable Legislatura, Corte Suprema de Justicia, Honorable Tribunal de Cuentas y Defensoría del Pueblo.\"\r\n\r\nArt. 2°.- Comuníquese.\r\n\r\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los veinticinco días del mes de noviembre del año dos mil veintiséis. C.P.N. Miguel Angel Acevedo, Presidente H. Legislatura de Tucumán. Claudio Antonio Pérez, Secretario H. Legislatura de Tucumán.\r\n\r\nREGISTRADA BAJO EL Nº 10.033.-\r\nSan Miguel de Tucumán, 3 de Diciembre de 2026.-\r\n\r\nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Articulo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.-\r\nC.P.N. Osvaldo Francisco Jaldo,  Gobernador de Tucumán\r\nC.P. Daniel Victor Abad, Ministro de Economía y Producción",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636424/2",
+  "extra": {
+    "clave_norma": "tucuman/ley-10033-2026",
+    "rubro": "LEY",
+    "numero_boletin": 31337,
+    "numero_aviso": 276343,
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--636424",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T00:36:58+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--636424.html.gz",
+    "sha256": "e743f22dee467c50d97c28448c8b413cbebe40db307b0eec3dd441b17cfeca2d",
+    "bytes": 6926
+  },
+  "texto_sha256": "7b7e7845137b109a3865f6fc032ec40a26b83031ef0b62dfe38c3533c4b4f37c",
+  "estado": "descargado"
+}
