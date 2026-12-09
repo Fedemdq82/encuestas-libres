@@ -86,8 +86,13 @@ construye con reglas que cualquiera puede revisar.
   legislación de Mendoza. Cualquiera puede leer todo; la restricción es solo
   para votar.
 - Cada persona recibe un token por asunto, y el voto no se puede vincular con
-  su identidad. El registro de votos es público, recontable y se sella a
-  diario.
+  su identidad. El voto es anónimo pero tokenizado: la identidad validada
+  solo sirve para emitir el token, y el comprobante que recibe la persona es
+  ese token, sin nombre ni DNI. Con él puede buscar su voto en el registro
+  público y comprobar que se contó; nadie más, ni la plataforma, puede saber
+  qué votó. El registro de votos es público, recontable y se sella a diario.
+- "Quién votó qué" se refiere solo a los representantes, cuyo voto es
+  público. El voto ciudadano es siempre secreto.
 
 ### 5. Votar informado, sin excluir
 
@@ -111,6 +116,9 @@ construye con reglas que cualquiera puede revisar.
 - El voto sigue valiendo uno. Los resultados se muestran segmentados por
   nivel de instrucción, no ponderados, para que se vea la diferencia entre la
   opinión general y la opinión informada sin dejar a nadie afuera.
+- Los resultados parciales no se muestran mientras la consulta está abierta,
+  para que nadie vote influido por lo que vota la mayoría. Se publican al
+  cierre, junto con el resultado de la votación oficial, lado a lado.
 
 ### 6. Para todos por igual: simple, accesible y sin abrumar
 
@@ -139,7 +147,10 @@ voto.
   conexión de las fichas ya descargadas.
 - **Accesible.** Se respetan pautas de accesibilidad web (contraste, tamaño
   de letra, lectores de pantalla), para que nadie quede afuera por una
-  discapacidad.
+  discapacidad. Para personas ciegas: compatibilidad con TalkBack y
+  VoiceOver, botón "Escuchar" en fichas y preguntas, respuesta por voz y
+  una prueba de vida guiada por voz, con alternativa asistida (presencial o
+  por videollamada).
 
 ### 7. La opinión tiene que llegar a tiempo
 
@@ -158,7 +169,31 @@ chica de los proyectos de ley llega a sancionarse, y entre la presentación y
 la sanción pasan en mediana unos 300 días. Consultar solo al ingreso no
 alcanza.
 
-### 8. Sostenibilidad, independencia y transparencia de costos
+### 8. El costo a la vista
+
+Un proyecto que suma gasto parece gratis si nadie dice cuánto cuesta, y el
+costo suele subestimarse. Por eso:
+
+- Cada ficha de un proyecto con impacto fiscal muestra, dentro de lo
+  esencial, cuánto cuesta por año y cuánto representa por habitante, con
+  el cálculo y la fuente oficial a la vista. Si no hay estimación oficial,
+  la ficha lo dice en vez de inventar un número.
+- La ficha muestra de dónde sale la plata, entre las fuentes posibles:
+  impuesto o tasa nueva, deuda, recorte o reasignación de otra partida, o
+  derogación o compensación con otra norma. Si el proyecto no indica
+  ninguna, la ficha lo señala y cita la norma que lo exige en esa
+  jurisdicción: art. 38 de la Ley 24.156 en Nación y art. 52 de la Ley 6970
+  en Tucumán. Donde no haya una norma así, se muestra el dato sin citar
+  ley. La plataforma no califica el proyecto.
+- La partida que cita un proyecto se verifica contra el presupuesto oficial
+  vigente: si existe, cuánto tiene asignado y cuánto lleva ejecutado, con la
+  fecha del dato. Si no aparece, se dice "No encontramos esta partida en el
+  presupuesto oficial".
+- El cuestionario incluye una pregunta sobre el costo entre las fáciles, y
+  el costo se recuerda en la pantalla de voto. En los proyectos con gasto se
+  agrega la opción "Apoyo, pero exijo que aclare de dónde sale la plata".
+
+### 9. Sostenibilidad, independencia y transparencia de costos
 
 - Procesar la información a diario con IA tiene un costo. Mientras el
   proyecto es un piloto, se usa la suscripción de Claude del fundador. Cuando
@@ -168,7 +203,7 @@ alcanza.
   ejercicio, y ningún financiador supera un tope del presupuesto anual.
 - El código es abierto y los datos descargados quedan en el repositorio.
 
-### 9. Opinión experta calificada, abierta a todas las posturas
+### 10. Opinión experta calificada, abierta a todas las posturas
 
 La plataforma articula una red de expertos y organizaciones no
 gubernamentales homologadas que aportan opinión calificada y reconocida.
@@ -203,6 +238,21 @@ gubernamentales homologadas que aportan opinión calificada y reconocida.
   - Cada propuesta de corrección se publica con su autor, su acreditación y
     sus fuentes, y la ciudadanía puede opinar sobre ella como sobre cualquier
     otro asunto.
+- **Propuestas ciudadanas y paneles con plazos.**
+  - Cualquier persona puede proponer un cambio sobre un artículo concreto,
+    solo en los asuntos que puede votar por su domicilio. Las propuestas se
+    abren cuando el proyecto ingresa, porque en Tucumán una cuarta parte se
+    vota dentro de los 3 días del dictamen.
+  - Las que reúnen un mínimo de apoyos pasan a un panel plural sorteado
+    entre expertos acreditados del tema. El panel dictamina si la propuesta
+    es viable, no si es buena, y la redacta en lenguaje normativo. Si no hay
+    acuerdo, se publican los dos dictámenes.
+  - El panel tiene un plazo (72 horas en el piloto). Su cumplimiento se mide
+    con datos objetivos y es público, con el descargo del panel. Quien no
+    responde a tiempo queda marcado en su perfil y sale del sorteo por 6
+    meses.
+  - Las propuestas viables se votan como una opción más y se envían a la
+    comisión antes de que firme su dictamen.
 - **Datos de acreditación.** Se tratan según la Ley 25.326: consentimiento
   informado, finalidad declarada y minimización. Los antecedentes penales
   merecen un cuidado especial, porque el art. 7 de esa ley reserva su
@@ -324,3 +374,5 @@ de las fuentes nacionales.
 - Diseño completo (identidad, índice, voto, costos y riesgos):
   [Encuestas Libres: concepto y arquitectura](https://claude.ai/artifact/9J9zMqgEx2htN6HFo4c42t).
 - Ingesta de fuentes oficiales: [INGESTA.md](INGESTA.md).
+- Boceto clickeable de las pantallas (mobile, datos de ejemplo):
+  [Encuestas Libres: boceto de pantallas](https://claude.ai/artifact/NzxAVWx7STR9MYW7DzCqqP).
