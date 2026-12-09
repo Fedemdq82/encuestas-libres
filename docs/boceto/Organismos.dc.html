@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Transparencia presupuestaria</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1F4E8C}a:hover{color:#163A69}
+</style>
+</helmet>
+<div style="width: 100%; max-width: 480px; margin: 0 auto; min-height: 100vh; box-sizing: border-box; background: #F6F5F1; color: #1B1F24; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; display: flex; flex-direction: column">
+<header style="padding: 12px 16px; background: #FFFFFF; border-bottom: 1px solid #E2E0D8; display: flex; align-items: center">
+<a href="Ficha.dc.html" style="min-height: 44px; display: flex; align-items: center; font-size: 16px; text-decoration: none">← Volver a la ficha</a>
+</header>
+<main style="padding: 20px; display: flex; flex-direction: column; gap: 16px">
+<h1 style="margin: 0; font-size: 26px; line-height: 1.2">¿Publican su presupuesto?</h1>
+<p style="margin: 0; font-size: 15px; color: #3A4048; line-height: 1.45">Cada estado tiene su prueba. Nunca afirmamos algo sin un documento que lo respalde. <span style="color: #8A3B12; font-weight: 700">Datos de ejemplo.</span></p>
+<details style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 14px; padding: 14px">
+<summary style="font-size: 16px; font-weight: 700; cursor: pointer; min-height: 32px">Cómo verificamos</summary>
+<ol style="margin: 10px 0 0; padding-left: 20px; font-size: 15px; line-height: 1.55">
+<li><strong>Publica:</strong> encontramos el presupuesto en un sitio oficial. Mostramos el enlace.</li>
+<li><strong>No encontrado:</strong> lo buscamos y no apareció. Mostramos la fecha, los sitios revisados y las capturas.</li>
+<li><strong>Pedido en curso:</strong> pedimos el dato por la ley de acceso a la información (Ley 27.275 en Nación; la ley provincial o municipal que corresponda). Mostramos el pedido y el plazo.</li>
+<li><strong>No publica su presupuesto:</strong> solo si el organismo responde que no existe o si vence el plazo sin respuesta. El pedido y su fecha son la prueba. Si responde con el enlace, pasa a "Publica".</li>
+</ol>
+</details>
+<sc-for list="{{orgs}}" as="o" hint-placeholder-count="4">
+<section style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 13px; color: #555B63">{{o.nivel}}</div>
+<div style="font-size: 18px; font-weight: 700; line-height: 1.3">{{o.nombre}}</div>
+<div aria-hidden="true" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px">
+<sc-for list="{{o.pasos}}" as="p" hint-placeholder-count="4"><div style="{{p.style}}"></div></sc-for>
+</div>
+<div style="font-size: 17px; font-weight: 700">{{o.estado}}</div>
+<div style="font-size: 15px; line-height: 1.45; color: #3A4048">{{o.prueba}}</div>
+<a href="{{o.url}}" style="font-size: 15px; font-weight: 700">{{o.enlace}} ↗</a>
+</section>
+</sc-for>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1500}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const mk = (n) => [1, 2, 3, 4].map(k => ({ style: 'height: 8px; border-radius: 4px; background: ' + (k <= n ? '#1B1F24' : '#E2E0D8') }));
+    const done = () => [1, 2, 3, 4].map(k => ({ style: 'height: 8px; border-radius: 4px; background: ' + (k === 1 ? '#1B1F24' : '#E2E0D8') }));
+    return {
+      orgs: [
+        { nivel: 'Nación', nombre: 'Administración Pública Nacional', pasos: done(), estado: 'Publica', prueba: 'Presupuesto y ejecución por programa, actualizados a diario. Verificado el 08/12/2026.', enlace: 'Presupuesto Abierto', url: 'https://www.presupuestoabierto.gob.ar' },
+        { nivel: 'Provincia', nombre: 'Provincia de Tucumán', pasos: mk(2), estado: 'Publica el presupuesto · Ejecución: no encontrada', prueba: 'La Ley de Presupuesto está publicada. La ejecución por partida no apareció: búsqueda del 05/12/2026 en el sitio del Ministerio de Economía y en el Boletín Oficial, con capturas.', enlace: 'Ver la búsqueda y las capturas', url: 'Organismos.dc.html' },
+        { nivel: 'Municipio', nombre: 'San Miguel de Tucumán', pasos: mk(3), estado: 'Pedido de información en curso', prueba: 'Pedido presentado el 25/11/2026 [n.º de ejemplo]. Vence en 9 días hábiles. El presupuesto 2026 no apareció en la búsqueda del 20/11/2026.', enlace: 'Ver el pedido', url: 'Organismos.dc.html' },
+        { nivel: 'Comuna', nombre: 'Comuna de ejemplo', pasos: mk(4), estado: 'No publica su presupuesto', prueba: 'Pedido presentado el 10/10/2026. El plazo venció el 03/11/2026 sin respuesta. Si la comuna publica el dato, el estado cambia a "Publica".', enlace: 'Ver el pedido y su fecha', url: 'Organismos.dc.html' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
