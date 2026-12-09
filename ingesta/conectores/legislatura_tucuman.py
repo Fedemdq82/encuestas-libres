@@ -29,6 +29,7 @@ from .base import Conector, Descarga
 BASE = "https://legislaturadetucuman.gob.ar"
 SESIONES = BASE + "/carganoticiasback/module_noticias/sesiones?limit={n}&page=1&order=desc"
 PROVINCIA = "Tucumán"
+PREFIJO_DISCO = "/home/apps/FILES-CargaNoticias"
 NOMBRES_DOC = {"nomina": "Nómina de asuntos entrados", "ordendeldia": "Orden del día",
                "diariosesion": "Diario de sesión", "versiontaq": "Versión taquigráfica"}
 
@@ -43,7 +44,11 @@ def reparar(texto: str) -> str:
 
 
 def url_pdf(doc: dict) -> str:
-    ruta = reparar((doc.get("rutaBase") or "/pdfs") + (doc.get("url") or ""))
+    """Como arma el enlace la propia página: la ruta en disco sin el prefijo
+    del servidor. El nombre se usa tal cual viene (con su doble codificación),
+    porque así está guardado el archivo."""
+    ruta = (doc.get("ruta") or "").replace(PREFIJO_DISCO, "") \
+        or (doc.get("rutaBase") or "/pdfs") + (doc.get("url") or "")
     return BASE + quote(ruta, safe="/()-_.")
 
 

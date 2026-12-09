@@ -98,11 +98,14 @@ def test_boletin_tucuman_avisos_y_normas():
 def test_legislatura_tucuman_documentos():
     from ingesta.conectores import legislatura_tucuman as lt
     doc = {"id": 3579, "rutaBase": "/pdfs", "tipo": "nomina",
+           "ruta": "/home/apps/FILES-CargaNoticias/pdfs/sesiones/nominas/NÃ³mina 25-11-26  (1)-1795718802489.pdf",
            "url": "/sesiones/nominas/NÃ³mina 25-11-26  (1)-1795718802489.pdf"}
     assert lt.reparar("NÃ³mina") == "Nómina"
     assert lt.reparar("Nómina") == "Nómina"
     assert lt.url_pdf(doc) == ("https://legislaturadetucuman.gob.ar/pdfs/sesiones/nominas/"
-                               "N%C3%B3mina%2025-11-26%20%20(1)-1795718802489.pdf")
+                               "N%C3%83%C2%B3mina%2025-11-26%20%20(1)-1795718802489.pdf")
+    del doc["ruta"]
+    assert lt.url_pdf(doc).endswith("/pdfs/sesiones/nominas/N%C3%83%C2%B3mina%2025-11-26%20%20(1)-1795718802489.pdf")
     datos = {"data": {"data": [{"idsesion": 2252, "fechainicio": "2026-11-25"}]}}
     assert lt.sesiones(datos)[0]["idsesion"] == 2252
     assert lt.texto_html("<p><strong>ASUNTOS SANCIONADOS</strong></p><p>1.- Dict&aacute;menes</p>") \
