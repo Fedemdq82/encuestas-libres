@@ -1,6 +1,8 @@
 # encuestas-libres
 Plataforma ciudadana para informarse sobre leyes y decretos argentinos a partir de fuentes oficiales, evaluar el propio conocimiento y votar con identidad validada por biometría.
 
+Misión, visión y principios del proyecto: [docs/VISION.md](docs/VISION.md).
+
 ## Estado
 
 - **Paso 2, ingesta de fuentes oficiales:** en este repositorio. Descarga a diario normas y proyectos, los clasifica y genera borradores de ficha con cita textual al documento oficial. Ver [docs/INGESTA.md](docs/INGESTA.md).
