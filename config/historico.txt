@@ -1,2 +1,3 @@
-# Cambiar este archivo relanza el histórico desde una rama claude/**.
-# Relanzado con historial de trámites completo.
+# Argumentos extra para el workflow "Histórico para análisis". Cambiar este
+# archivo desde una rama claude/** relanza la descarga.
+--fuente hcdn_tramite
