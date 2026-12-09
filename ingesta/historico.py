@@ -36,7 +36,8 @@ JUS = "https://datos.jus.gob.ar"
 HCDN = "https://datos.hcdn.gob.ar"
 TUCUMAN_EXPEDIENTES = ("https://legislaturadetucuman.gob.ar/expedientedigital-back/expedientes/"
                        "expediente-legislativo?page={pagina}&limit={limite}")
-RE_TRAMITE = re.compile(r"giro|dictam|sancion|tramite|movimiento|votacion|sesion|ley|comision|orden",
+RE_TRAMITE = re.compile(r"giro|dictam|sancion|tramite|movimiento|votacion|sesion|ley|comision|orden|"
+                        r"expediente|resultado",
                         re.IGNORECASE)
 
 
@@ -110,19 +111,21 @@ def paquetes_hcdn(s) -> list[str]:
     return nombres
 
 
-def expedientes_tucuman(s, limite: int = 200, max_paginas: int = 400) -> Iterator[dict]:
-    for pagina in range(1, max_paginas + 1):
+def expedientes_tucuman(s, limite: int = 100) -> Iterator[dict]:
+    """El servicio devuelve como máximo 100 por página e informa totalPages."""
+    total_paginas = 1
+    pagina = 1
+    while pagina <= total_paginas:
         datos = http.get(s, TUCUMAN_EXPEDIENTES.format(pagina=pagina, limite=limite)).json()
         cuerpo = datos.get("data") or {}
         filas = cuerpo.get("data") if isinstance(cuerpo, dict) else cuerpo
-        if pagina == 1:
-            meta = {k: v for k, v in cuerpo.items() if k != "data"} if isinstance(cuerpo, dict) else {}
-            print(f"  paginación informada por el servicio: {meta}")
+        if pagina == 1 and isinstance(cuerpo, dict):
+            total_paginas = int(cuerpo.get("totalPages") or 1)
+            print(f"  {cuerpo.get('total')} expedientes en {total_paginas} páginas")
         if not filas:
             break
         yield from filas
-        if len(filas) < limite:
-            break
+        pagina += 1
 
 
 def main(desde: str, fuentes: list[str] | None = None) -> int:
@@ -140,7 +143,7 @@ def main(desde: str, fuentes: list[str] | None = None) -> int:
     if not fuentes or "hcdn_tramite" in fuentes:
         try:
             for p in paquetes_hcdn(s):
-                if p != "proyectos-parlamentarios" and RE_TRAMITE.search(p):
+                if p not in ("proyectos-parlamentarios", "votacionesnominales") and RE_TRAMITE.search(p):
                     tareas[f"hcdn--{p}"] = (lambda p=p: filas_ckan(s, HCDN, p))
         except http.SoloDesdeArgentina as e:
             print(f"  OMITIDO hcdn: {e}")

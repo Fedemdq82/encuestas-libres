@@ -72,4 +72,8 @@ def filas_csv(archivo: Path) -> Iterator[dict]:
             dialecto = csv.excel
         csv.field_size_limit(1 << 30)
         for fila in csv.DictReader(texto, dialect=dialecto):
-            yield {(k or "").strip().lower(): (v or "").strip() for k, v in fila.items()}
+            # Filas con más campos que el encabezado: DictReader junta el
+            # sobrante en una lista bajo la clave None.
+            yield {(k or "_sobrante").strip().lower():
+                   (" | ".join(v) if isinstance(v, list) else (v or "")).strip()
+                   for k, v in fila.items()}
