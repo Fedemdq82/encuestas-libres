@@ -94,6 +94,18 @@ construye con reglas que cualquiera puede revisar.
 - Antes de votar, cada persona completa una encuesta breve que mide si
   entiende lo que vota, si sabe lo que sabe y si conoce los argumentos de
   ambos lados (sesgo).
+- El cuestionario es el mismo para todos, sin excepciones, tampoco para los
+  expertos acreditados. Las preguntas tienen dificultad escalonada: las
+  primeras las puede responder cualquier ciudadano que leyó la ficha, y las
+  últimas exigen la minuciosidad necesaria para distinguir a quien domina el
+  tema y sus pormenores.
+- El cuestionario es adaptativo. Quien responde bien las primeras avanza
+  hacia las más minuciosas; quien falla las más fáciles no sigue a las
+  profundas, su cuestionario se acorta y su índice queda en la banda que le
+  corresponde. Así nadie se frustra con preguntas fuera de su alcance, y el
+  índice alto queda reservado para quien demostró dominar el tema.
+- En ningún caso un mal resultado impide votar: el voto se emite igual, vale
+  uno y lleva su índice.
 - El resultado es un índice de instrucción de 0 a 100 que acompaña a cada
   voto, calculado con una fórmula pública y versionada.
 - El voto sigue valiendo uno. Los resultados se muestran segmentados por
@@ -183,6 +195,11 @@ gubernamentales homologadas que aportan opinión calificada y reconocida.
   - Las declaraciones de conflictos de interés son públicas.
   - La opinión experta se muestra al lado de la ciudadana, nunca la pondera:
     el voto de un experto vale uno, igual que el de cualquier persona.
+  - El voto de un experto acreditado en el tema lleva la etiqueta "experto
+    acreditado", para que los resultados puedan mostrarse también separados
+    por esa marca. La etiqueta no lo exime del cuestionario: responde las
+    mismas preguntas que cualquier persona y su voto lleva, además, su
+    propio índice de instrucción.
   - Cada propuesta de corrección se publica con su autor, su acreditación y
     sus fuentes, y la ciudadanía puede opinar sobre ella como sobre cualquier
     otro asunto.
