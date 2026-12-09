@@ -80,7 +80,7 @@ class Component extends DCLogic {
     const { form, ap, tr } = this.state;
     const base = [
       { id: 'a', titulo: 'Incluir a estudiantes de terciarios públicos', autor: 'Ciudadana validada · San Miguel de Tucumán', n: 312, est: 'Juntando apoyos', color: '#3A4048' },
-      { id: 'b', titulo: 'Pagar a las empresas solo por viajes validados con la tarjeta', autor: 'ONG acreditada · transparencia', n: 641, est: 'En revisión del panel · vence en 31 h', color: '#8A3B12' },
+      { id: 'b', titulo: 'Pagar a las empresas solo por viajes validados con la tarjeta', autor: 'ONG acreditada · transparencia', n: 641, est: 'En revisión del panel · vence en 31 h', color: '#3A4048' },
       { id: 'c', titulo: 'Limitar el uso a días y horarios de clase', autor: 'Ciudadano validado · Yerba Buena', n: 588, est: 'Dictamen: viable con ajustes · se vota como opción', color: '#1F4E8C' }
     ];
     const props = base.map(p => {
@@ -97,8 +97,8 @@ class Component extends DCLogic {
       };
     });
     const panels = [
-      { nombre: 'Panel de Educación', pct: '90 % a tiempo', color: '#1F4E8C', detalle: 'Respondió 18 de 20 propuestas en plazo. 5 integrantes: 2 universidades, 1 colegio profesional, 2 ONG.' },
-      { nombre: 'Panel de Transporte', pct: '69 % a tiempo', color: '#8A3B12', detalle: 'Respondió 11 de 16 en plazo. 5 demoras publicadas, con descargo.' }
+      { nombre: 'Panel de Educación', pct: '90 % a tiempo', color: '#1B1F24', detalle: 'Respondió 18 de 20 propuestas en plazo. 5 integrantes: 2 universidades, 1 colegio profesional, 2 ONG.' },
+      { nombre: 'Panel de Transporte', pct: '69 % a tiempo', color: '#1B1F24', detalle: 'Respondió 11 de 16 en plazo. 5 demoras publicadas, con descargo.' }
     ];
     return {
       form, props, panels, tr,

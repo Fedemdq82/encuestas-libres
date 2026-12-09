@@ -25,13 +25,21 @@ a{color:#1F4E8C}a:hover{color:#163A69}
 </div>
 <h1 style="margin: 0; font-size: 26px; line-height: 1.2">Boleto estudiantil gratuito en colectivos</h1>
 <button onClick="{{leer}}" aria-label="Escuchar lo esencial y los argumentos en voz alta" style="align-self: flex-start; min-height: 48px; padding: 0 18px; border-radius: 999px; border: 2px solid #1B1F24; background: #FFFFFF; font: inherit; font-size: 16px; font-weight: 700; color: #1B1F24; cursor: pointer; display: flex; align-items: center; gap: 8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"></path><path d="M16.5 8.5a5 5 0 0 1 0 7"></path><path d="M19 6a8.5 8.5 0 0 1 0 12"></path></svg>Escuchar</button>
+<section role="note" aria-label="Requisito legal" style="background: #FFFFFF; border: 3px solid #1B1F24; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; gap: 10px; align-items: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1B1F24" stroke-width="2" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"></path><path d="M14 3v5h5"></path><path d="M12.5 11v4"></path><path d="M12.5 18v.5"></path></svg><h2 style="margin: 0; font-size: 20px; line-height: 1.2">No cumple un requisito legal</h2></div>
+<div style="font-size: 16px; line-height: 1.45"><strong>Qué falta:</strong> el proyecto suma un gasto de $18.000 millones por año y no indica de dónde saldrá la plata.</div>
+<div style="font-size: 16px; line-height: 1.45"><strong>Qué exige la ley:</strong> toda ley que autorice gastos no previstos debe indicar sus fuentes de financiamiento (art. 52, Ley 6970 de Tucumán; en Nación, art. 38, Ley 24.156).</div>
+<div style="font-size: 14px; color: #3A4048">Autores: Legisladora A y Legislador C [ejemplo] · <a href="https://www.legislaturadetucuman.gob.ar">ver el expediente ↗</a></div>
+<button onClick="{{exigir}}" aria-pressed="{{exig}}" style="{{exigStyle}}">{{exigLabel}}</button>
+<div style="font-size: 14px; color: #3A4048; line-height: 1.4">{{exigNota}}</div>
+</section>
 <section style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
 <h2 style="margin: 0; font-size: 15px; color: #555B63; text-transform: uppercase; letter-spacing: 0.04em">Lo esencial</h2>
 <div style="display: flex; flex-direction: column; gap: 4px"><div style="font-size: 14px; font-weight: 700; color: #555B63">Qué cambia</div><div style="font-size: 17px; line-height: 1.4">Los estudiantes de escuelas públicas viajarían gratis en las líneas de colectivo provinciales.</div></div>
 <div style="display: flex; flex-direction: column; gap: 4px"><div style="font-size: 14px; font-weight: 700; color: #555B63">A quién afecta</div><div style="font-size: 17px; line-height: 1.4">A alumnos de primaria y secundaria, a sus familias y a las empresas de transporte.</div></div>
 <div style="display: flex; flex-direction: column; gap: 4px"><div style="font-size: 14px; font-weight: 700; color: #555B63">Qué se vota</div><div style="font-size: 17px; line-height: 1.4">Si la Legislatura aprueba o no este proyecto de ley.</div></div>
-<div style="background: #FBEBDD; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
-<div style="font-size: 14px; font-weight: 700; color: #8A3B12">CUÁNTO CUESTA</div>
+<div style="background: #ECEAE3; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 14px; font-weight: 700; color: #3A4048">CUÁNTO CUESTA</div>
 <div style="font-size: 24px; font-weight: 700; line-height: 1.2">$18.000 millones por año</div>
 <div style="font-size: 16px; line-height: 1.45">Son unos <strong>$10.600 por cada habitante</strong> de Tucumán, todos los años. No es gratis: lo pagamos entre todos con impuestos.</div>
 <div style="font-size: 16px; font-weight: 700">De dónde sale la plata</div>
@@ -41,7 +49,7 @@ a{color:#1F4E8C}a:hover{color:#163A69}
 <li>Recortar o pasar plata de otra partida: <strong>no indica</strong></li>
 <li>Derogar otra ley o compensar con otra norma: <strong>no indica</strong></li>
 </ul>
-<div role="note" style="background: #FFFFFF; border: 2px solid #8A3B12; border-radius: 10px; padding: 12px; font-size: 15px; line-height: 1.45"><strong>Este proyecto no indica de dónde saldrá la plata.</strong> La ley provincial lo exige: toda ley que autorice gastos no previstos debe indicar sus fuentes de financiamiento (art. 52, Ley 6970 de Tucumán). En Nación rige lo mismo (art. 38, Ley 24.156).</div>
+<div style="font-size: 15px; font-weight: 700">Falta un requisito legal: ver el aviso de arriba.</div>
 <div style="background: #FFFFFF; border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.45">
 <div style="font-weight: 700">La partida que cita el proyecto</div>
 <div>“Subsidios al transporte público de pasajeros” [ejemplo]</div>
@@ -73,13 +81,13 @@ a{color:#1F4E8C}a:hover{color:#163A69}
 <h2 style="margin: 0; font-size: 20px">Qué dicen las dos partes</h2>
 <p style="margin: 0; font-size: 14px; color: #555B63; line-height: 1.4">Misma cantidad de argumentos y de palabras de cada lado. El orden cambia al azar.</p>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
-<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-top: 4px solid #1F4E8C; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-top: 4px solid #555B63; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
 <div style="font-size: 16px; font-weight: 700">A favor</div>
 <div style="font-size: 15px; line-height: 1.4">Ayuda a que los chicos no falten por no tener para el pasaje.</div>
 <div style="font-size: 15px; line-height: 1.4">Alivia el gasto mensual de las familias con varios hijos.</div>
 <div style="font-size: 12px; color: #555B63">Experta acreditada · Lic. en Educación</div>
 </div>
-<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-top: 4px solid #A34A14; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+<div style="background: #FFFFFF; border: 1px solid #E2E0D8; border-top: 4px solid #555B63; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
 <div style="font-size: 16px; font-weight: 700">En contra</div>
 <div style="font-size: 15px; line-height: 1.4">El costo sale del presupuesto y puede recortar otras áreas.</div>
 <div style="font-size: 15px; line-height: 1.4">Sin controles, la tarjeta podría usarse fuera del horario escolar.</div>
@@ -95,16 +103,20 @@ a{color:#1F4E8C}a:hover{color:#163A69}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1600}}'>
 class Component extends DCLogic {
-  constructor(p){ super(p); this.state = { det: false, of: false }; }
+  constructor(p){ super(p); this.state = { det: false, of: false, exig: false }; }
   renderVals() {
-    const { det, of } = this.state;
+    const { det, of, exig } = this.state;
     return {
-      det, of,
+      det, of, exig,
+      exigir: () => this.setState({ exig: !exig }),
+      exigLabel: exig ? 'Sumaste tu firma · 1.419 firmas' : 'Exigir que se cumpla',
+      exigNota: exig ? 'Tu firma se suma a una petición formal a los autores y a la comisión para que indiquen el financiamiento (art. 14, Constitución Nacional). Podés retirarla tocando de nuevo.' : 'Suma tu firma a una petición formal a los autores y a la comisión (art. 14, Constitución Nacional). 1.418 personas ya firmaron.',
+      exigStyle: 'min-height: 56px; border-radius: 14px; font: inherit; font-size: 18px; font-weight: 700; cursor: pointer; ' + (exig ? 'background: #FFFFFF; color: #1B1F24; border: 3px solid #1B1F24' : 'background: #1B1F24; color: #FFFFFF; border: 0'),
       detLabel: det ? 'Ocultar el detalle' : 'Ver más detalle',
       ofLabel: of ? 'Ocultar el texto oficial' : 'Ver el texto oficial',
       leer: () => {
         const s = window.speechSynthesis; if (!s) return; s.cancel();
-        const u = new SpeechSynthesisUtterance('Boleto estudiantil gratuito en colectivos. Provincia de Tucumán. Se vota en 9 días. Qué cambia: los estudiantes de escuelas públicas viajarían gratis en las líneas de colectivo provinciales. A quién afecta: a alumnos de primaria y secundaria, a sus familias y a las empresas de transporte. Qué se vota: si la Legislatura aprueba o no este proyecto de ley. Cuánto cuesta: 18 mil millones de pesos por año, unos 10 mil 600 pesos por cada habitante de Tucumán. Este proyecto no indica de dónde saldrá la plata: no prevé impuestos nuevos, deuda, recortes de otra partida ni compensación con otra ley. La ley provincial 6970, en su artículo 52, exige indicarlo. Argumentos a favor: ayuda a que los chicos no falten por no tener para el pasaje, y alivia el gasto de las familias con varios hijos. Argumentos en contra: el costo sale del presupuesto y puede recortar otras áreas, y sin controles la tarjeta podría usarse fuera del horario escolar.');
+        const u = new SpeechSynthesisUtterance('Boleto estudiantil gratuito en colectivos. Provincia de Tucumán. Se vota en 9 días. Aviso: no cumple un requisito legal. Suma un gasto de 18 mil millones de pesos por año y no indica de dónde saldrá la plata, como exige el artículo 52 de la ley provincial 6970. Qué cambia: los estudiantes de escuelas públicas viajarían gratis en las líneas de colectivo provinciales. A quién afecta: a alumnos de primaria y secundaria, a sus familias y a las empresas de transporte. Qué se vota: si la Legislatura aprueba o no este proyecto de ley. Cuánto cuesta: 18 mil millones de pesos por año, unos 10 mil 600 pesos por cada habitante de Tucumán.  Argumentos a favor: ayuda a que los chicos no falten por no tener para el pasaje, y alivia el gasto de las familias con varios hijos. Argumentos en contra: el costo sale del presupuesto y puede recortar otras áreas, y sin controles la tarjeta podría usarse fuera del horario escolar.');
         u.lang = 'es-AR'; u.rate = 0.95; s.speak(u);
       },
       toggleDet: () => this.setState({ det: !det }),
