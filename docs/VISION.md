@@ -100,18 +100,34 @@ construye con reglas que cualquiera puede revisar.
   nivel de instrucción, no ponderados, para que se vea la diferencia entre la
   opinión general y la opinión informada sin dejar a nadie afuera.
 
-### 6. Simple, accesible y sin abrumar
+### 6. Para todos por igual: simple, accesible y sin abrumar
 
-- La app tiene que poder usarla cualquier ciudadano, con conocimientos
-  informáticos mínimos: pocos pasos, lenguaje cotidiano, letra legible y
-  pensada primero para el celular.
-- La información se muestra por capas. Primero lo esencial en pocas líneas
-  (qué cambia, a quién afecta, qué se vota); el detalle, los argumentos y el
-  texto oficial completo quedan a un toque para quien quiera profundizar.
-- Las preguntas de la encuesta son concisas, pero lo bastante profundas para
-  evaluar si la persona conoce el tema y sus pormenores, no solo el titular.
-- Se respetan pautas de accesibilidad web (contraste, tamaño de letra,
-  lectores de pantalla) para que nadie quede afuera.
+La app tiene que poder usarla cualquier persona, sin sentirse abrumada. Da
+lo mismo que sepa poco o mucho de tecnología o de política, que viva en la
+calle o tenga una fortuna: todos tienen el mismo derecho y el mismo peso de
+voto.
+
+- **Una persona, un voto.** El índice de instrucción informa y segmenta los
+  resultados, pero nunca pondera: el voto de quien recién se informa vale lo
+  mismo que el de un especialista. Ningún aporte económico, cargo ni
+  antigüedad en la plataforma da ventajas al votar.
+- **Gratuita.** Informarse, opinar y votar no cuesta nada, ni ahora ni en el
+  futuro.
+- **Simple.** Pocos pasos, lenguaje cotidiano y lectura fácil: frases cortas,
+  sin tecnicismos y con un glosario a mano cuando un término legal es
+  inevitable.
+- **Por capas.** Primero lo esencial en pocas líneas (qué cambia, a quién
+  afecta, qué se vota); el detalle, los argumentos y el texto oficial completo
+  quedan a un toque para quien quiera profundizar.
+- **Preguntas concisas y profundas.** La encuesta es breve, pero lo bastante
+  exigente para evaluar si la persona conoce el tema y sus pormenores, no
+  solo el titular.
+- **Inclusión digital.** Funciona en celulares básicos y con poca
+  conectividad: páginas livianas, poco consumo de datos y lectura sin
+  conexión de las fichas ya descargadas.
+- **Accesible.** Se respetan pautas de accesibilidad web (contraste, tamaño
+  de letra, lectores de pantalla), para que nadie quede afuera por una
+  discapacidad.
 
 ### 7. La opinión tiene que llegar a tiempo
 
