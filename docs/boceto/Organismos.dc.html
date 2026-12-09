@@ -30,6 +30,25 @@ a{color:#1F4E8C}a:hover{color:#163A69}
 <li><strong>No publica su presupuesto:</strong> solo si el organismo responde que no existe o si vence el plazo sin respuesta. El pedido y su fecha son la prueba. Si responde con el enlace, pasa a "Publica".</li>
 </ol>
 </details>
+<section aria-label="Pedido de acceso a la información" style="background: #FFFFFF; border: 3px solid #1B1F24; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 13px; font-weight: 700; color: #3A4048">PARA EL EQUIPO DE LA ASOCIACIÓN</div>
+<h2 style="margin: 0; font-size: 20px; line-height: 1.25">{{pTitulo}}</h2>
+<div style="font-size: 14px; color: #3A4048; line-height: 1.45">El sistema lo armó solo porque la ejecución presupuestaria de Tucumán quedó como "no encontrada" en la búsqueda del 05/12/2026.</div>
+<dl style="margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; font-size: 15px; line-height: 1.4">
+<dt style="color: #555B63">Para</dt><dd style="margin: 0">Ministerio de Economía de Tucumán</dd>
+<dt style="color: #555B63">De</dt><dd style="margin: 0">Asociación civil Encuestas Libres [en formación]</dd>
+<dt style="color: #555B63">Canal</dt><dd style="margin: 0">Correo electrónico oficial del organismo</dd>
+<dt style="color: #555B63">Norma</dt><dd style="margin: 0">Ley provincial de acceso a la información [a confirmar]</dd>
+</dl>
+<div style="background: #F6F5F1; border-radius: 10px; padding: 12px; font-size: 14px; line-height: 1.5; white-space: pre-line">Solicitamos, en el marco del derecho de acceso a la información pública, la ejecución presupuestaria 2026 por partida (crédito vigente, comprometido y devengado) al último cierre disponible, en formato abierto (CSV o planilla). Si la información ya está publicada, pedimos que nos indiquen el enlace. [texto de ejemplo]</div>
+<sc-if value="{{borrador}}" hint-placeholder-val="{{ true }}">
+<button onClick="{{enviar}}" style="min-height: 56px; border-radius: 14px; border: 0; background: #1B1F24; color: #FFFFFF; font: inherit; font-size: 18px; font-weight: 700; cursor: pointer">Revisar y enviar</button>
+<div style="font-size: 13px; color: #555B63; line-height: 1.45">Nada sale sin la aprobación de una persona. En Nación el pedido se presenta por Trámites a Distancia con clave fiscal (Ley 27.275); ahí la app prepara el texto y guía la carga.</div>
+</sc-if>
+<sc-if value="{{enviado}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="background: #E3EDF8; border-radius: 10px; padding: 12px; font-size: 15px; line-height: 1.5"><strong>Enviado el 09/12/2026.</strong> El plazo empieza a correr. El estado de la Provincia de Tucumán pasa a "Pedido en curso". Si responde con el enlace, pasa a "Publica"; si el plazo vence sin respuesta, a "No publica su presupuesto", con este pedido como prueba.</div>
+</sc-if>
+</section>
 <sc-for list="{{orgs}}" as="o" hint-placeholder-count="4">
 <section style="background: #FFFFFF; border: 1px solid #E2E0D8; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
 <div style="font-size: 13px; color: #555B63">{{o.nivel}}</div>
@@ -47,10 +66,14 @@ a{color:#1F4E8C}a:hover{color:#163A69}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1500}}'>
 class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { env: false }; }
   renderVals() {
+    const env = this.state.env;
     const mk = (n) => [1, 2, 3, 4].map(k => ({ style: 'height: 8px; border-radius: 4px; background: ' + (k <= n ? '#1B1F24' : '#E2E0D8') }));
     const done = () => [1, 2, 3, 4].map(k => ({ style: 'height: 8px; border-radius: 4px; background: ' + (k === 1 ? '#1B1F24' : '#E2E0D8') }));
     return {
+      borrador: !env, enviado: env, enviar: () => this.setState({ env: true }),
+      pTitulo: env ? 'Pedido enviado' : 'Borrador de pedido de información',
       orgs: [
         { nivel: 'Nación', nombre: 'Administración Pública Nacional', pasos: done(), estado: 'Publica', prueba: 'Presupuesto y ejecución por programa, actualizados a diario. Verificado el 08/12/2026.', enlace: 'Presupuesto Abierto', url: 'https://www.presupuestoabierto.gob.ar' },
         { nivel: 'Provincia', nombre: 'Provincia de Tucumán', pasos: mk(2), estado: 'Publica el presupuesto · Ejecución: no encontrada', prueba: 'La Ley de Presupuesto está publicada. La ejecución por partida no apareció: búsqueda del 05/12/2026 en el sitio del Ministerio de Economía y en el Boletín Oficial, con capturas.', enlace: 'Ver la búsqueda y las capturas', url: 'Organismos.dc.html' },
