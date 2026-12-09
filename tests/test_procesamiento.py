@@ -86,3 +86,15 @@ def test_manejo_de_ficha_y_preguntas():
     md = fichas.ruta(r["id"], "md").read_text()
     assert "[^1]" in md and "«Elévase el mínimo no imponible»" in md
     assert almacen.buscar(r["id"])["estado"] == "ficha_borrador"
+
+
+def test_categorias_siguen_comisiones_y_organismos():
+    from ingesta import config
+    cats = config.categorias()
+    assert set(config.comisiones()["comisiones"].values()) <= set(cats)
+    assert config.categoria_por_comision("Legislacion del Trabajo") == "trabajo_seguridad_social"
+    assert config.categoria_por_organismo("ENTE NACIONAL REGULADOR DEL GAS") == "energia_mineria"
+    assert config.categoria_por_organismo("SECRETARIA DE TRABAJO") == "trabajo_seguridad_social"
+    assert config.categoria_por_organismo("PODER EJECUTIVO NACIONAL (P.E.N.)") is None
+    assert config.categoria_por_comision("Salud Pública") == "salud_desarrollo_social"
+    assert set(config.comisiones()["comisiones_tucuman"].values()) <= set(cats)

@@ -20,7 +20,7 @@ class ClienteFalso:
         return SimpleNamespace(processing_status="ended")
 
     def results(self, _id):
-        salida = {"categoria": "impuestos", "subtema": "ganancias", "importancia": 5,
+        salida = {"categoria": "economia_finanzas", "subtema": "ganancias", "importancia": 5,
                   "motivo_importancia": "Alcanza a todos los asalariados.", "afectados": ["asalariados"],
                   "ambito_territorial": "todo el país", "candidato_asunto": True}
         for cid in self.pedidos:

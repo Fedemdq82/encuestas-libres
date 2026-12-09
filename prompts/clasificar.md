@@ -11,7 +11,10 @@ Reglas:
 2. `categoria`: elegí una sola de la lista de categorías que viene en el
    mensaje. Si el documento es una designación, licitación o trámite interno,
    usá `administrativo_rutinario`. Si es una declaración de interés, un
-   beneplácito o un homenaje, usá `ceremonial`.
+   beneplácito o un homenaje, usá `ceremonial`. Las categorías siguen las
+   comisiones de la Cámara de Diputados. Si viene `categoria_sugerida` (por
+   la comisión a la que se giró el proyecto o por el organismo que dictó la
+   norma), usala salvo que el texto muestre claramente otro tema de fondo.
 3. `importancia` de 1 a 5, por alcance y efecto, nunca por afinidad política:
    - 5: cambia derechos u obligaciones de gran parte de la población, o tiene
      un impacto fiscal grande (por ejemplo, reformas de regímenes generales).
