@@ -23,6 +23,31 @@ def categorias() -> dict[str, str]:
 
 
 @cache
+def _reglas_organismos() -> list[tuple["re.Pattern", str]]:
+    import re
+    datos = yaml.safe_load((RAIZ_REPO / "config" / "organismos.yaml").read_text(encoding="utf-8"))
+    return [(re.compile(r["patron"], re.IGNORECASE), r["categoria"]) for r in datos["reglas"]]
+
+
+@cache
+def comisiones() -> dict:
+    return yaml.safe_load((RAIZ_REPO / "config" / "comisiones.yaml").read_text(encoding="utf-8"))
+
+
+def categoria_por_organismo(organismo: str | None) -> str | None:
+    """Primer criterio para normas sin comisión (config/organismos.yaml)."""
+    for patron, categoria in _reglas_organismos():
+        if organismo and patron.search(organismo):
+            return categoria
+    return None
+
+
+def categoria_por_comision(comision: str | None) -> str | None:
+    """Categoría de la comisión de primer giro (config/comisiones.yaml)."""
+    return comisiones()["comisiones"].get((comision or "").strip().upper())
+
+
+@cache
 def prompt(nombre: str) -> tuple[str, str]:
     """(texto, versión). La versión son los primeros 12 caracteres del SHA-256."""
     texto = (RAIZ_REPO / "prompts" / f"{nombre}.md").read_text(encoding="utf-8")

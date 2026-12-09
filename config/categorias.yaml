@@ -1,20 +1,24 @@
-# Categorías temáticas. Son descriptivas, no ideológicas: ninguna implica una
-# postura. Cambiarlas es un cambio de reglas públicas: queda en el historial.
+# Categorías temáticas. Siguen el criterio de la propia Cámara de Diputados:
+# cada categoría agrupa comisiones permanentes (ver config/comisiones.yaml),
+# así un proyecto queda en la categoría de la comisión a la que se gira en
+# primer lugar. Las normas sin comisión (decretos, resoluciones, normas
+# provinciales y municipales) se asignan a estas mismas categorías.
+# Son descriptivas, no ideológicas: ninguna implica una postura. Cambiarlas es
+# un cambio de reglas públicas: queda en el historial.
 categorias:
-  economia_finanzas: Presupuesto, deuda, moneda, sistema financiero y cambiario
-  impuestos: Tributos, aduana, regímenes de promoción fiscal
-  trabajo_seguridad_social: Empleo, salarios, sindicatos, jubilaciones, asignaciones
-  salud: Sistema de salud, medicamentos, obras sociales
-  educacion: Educación en todos los niveles, universidades
-  seguridad_justicia: Seguridad, fuerzas, código penal, sistema judicial
-  derechos_y_familia: Derechos civiles y humanos, familia, género, discapacidad, consumidores
-  ambiente: Ambiente, recursos naturales, clima
-  energia_mineria: Energía, hidrocarburos, minería
-  produccion_comercio: Agro, industria, comercio interior y exterior, pymes
-  infraestructura_transporte: Obras públicas, transporte, rutas
-  vivienda_servicios: Vivienda, tarifas y servicios públicos
-  ciencia_tecnologia_comunicaciones: Ciencia, tecnología, telecomunicaciones, medios
-  defensa_relaciones_exteriores: Defensa, tratados, relaciones internacionales
-  instituciones_estado: Organización del Estado, empleo público, elecciones, reforma del Estado
-  administrativo_rutinario: Designaciones, licitaciones, trámites internos sin efecto general
+  instituciones_estado: Constitución, organización del Estado y de los poderes, elecciones, municipios, control de DNU, juicio político
+  economia_finanzas: Presupuesto, impuestos, coparticipación, deuda, moneda, sistema financiero
+  trabajo_seguridad_social: Empleo, salarios, sindicatos, jubilaciones y pensiones
+  salud_desarrollo_social: Salud, adicciones, discapacidad, personas mayores, desarrollo humano y asistencia social
+  educacion_cultura_deporte: Educación, cultura, deporte
+  justicia_seguridad: Códigos civil, comercial y penal, sistema judicial, seguridad interior
+  derechos_familia_consumidores: Derechos humanos, género y diversidad, familias, niñez y juventudes, consumidores y usuarios
+  relaciones_exteriores_defensa: Relaciones exteriores, tratados, Mercosur, defensa nacional
+  produccion_comercio: Agro, industria, comercio, pymes, economías regionales, pesca y puertos, turismo, cooperativas
+  energia_mineria: Energía, combustibles, minería
+  ambiente: Recursos naturales y ambiente
+  infraestructura_transporte_vivienda: Obras públicas, transporte, vivienda y ordenamiento urbano
+  ciencia_tecnologia_comunicaciones: Ciencia, tecnología, telecomunicaciones, medios y libertad de expresión
+  # Dos categorías no temáticas, para separar lo que no se somete a consulta.
+  administrativo_rutinario: Designaciones, licitaciones, homologaciones, trámites internos sin efecto general
   ceremonial: Declaraciones de interés, beneplácitos, homenajes, días conmemorativos

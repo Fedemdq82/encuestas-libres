@@ -1,0 +1,99 @@
+# Comisión de la Cámara de Diputados -> categoría (config/categorias.yaml).
+# La categoría de un proyecto es la de la comisión a la que se gira primero.
+# Las comisiones "transversales" no definen tema: marcan una característica.
+# Presupuesto y Hacienda aparece en 7.235 giros posteriores al primero
+# (2021-2026): indica que el proyecto tiene impacto fiscal.
+transversales:
+  PRESUPUESTO Y HACIENDA: impacto_fiscal
+  LEGISLACION GENERAL: modifica_codigos
+  ASUNTOS CONSTITUCIONALES: materia_constitucional
+
+comisiones:
+  ASUNTOS CONSTITUCIONALES: instituciones_estado
+  PETICIONES, PODERES Y REGLAMENTO: instituciones_estado
+  JUICIO POLITICO: instituciones_estado
+  LABOR PARLAMENTARIA: instituciones_estado
+  SOBRE TABLAS: instituciones_estado
+  ASUNTOS MUNICIPALES: instituciones_estado
+  ASUNTOS ADMINISTRATIVOS Y MUNICIPALES: instituciones_estado
+  BICAMERAL PERMANENTE DE TRAMITE LEGISLATIVO - LEY 26122: instituciones_estado
+  A LA PRESIDENCIA: instituciones_estado
+  ESPECIAL MODERNIZACION DEL FUNCIONAMIENTO PARLAMENTARIO: instituciones_estado
+  PARLAMENTARIA MIXTA REVISORA DE CUENTAS: instituciones_estado
+  BICAMERAL PERMANENTE DEL DIGESTO JURIDICO ARGENTINO (LEY 26939): instituciones_estado
+  BICAMERAL DE REFORMA DEL ESTADO Y SEGUIMIENTO DE LAS PRIVATIZACIONES (LEY 23696): instituciones_estado
+
+  PRESUPUESTO Y HACIENDA: economia_finanzas
+  FINANZAS: economia_finanzas
+  ECONOMIA: economia_finanzas
+  ECONOMIA NACIONAL E INVERSION: economia_finanzas
+  COPARTICIPACION FEDERAL DE IMPUESTOS: economia_finanzas
+  BICAMERAL PERMANENTE DE SEGUIMIENTO Y CONTROL DEUDA EXTERIOR DE LA NACION (LEY 27249): economia_finanzas
+
+  LEGISLACION DEL TRABAJO: trabajo_seguridad_social
+  PREVISION Y SEGURIDAD SOCIAL: trabajo_seguridad_social
+  TRABAJO Y PREVISION SOCIAL: trabajo_seguridad_social
+
+  ACCION SOCIAL Y SALUD PUBLICA: salud_desarrollo_social
+  SALUD: salud_desarrollo_social
+  PREVENCION DE ADICCIONES Y CONTROL DEL NARCOTRAFICO: salud_desarrollo_social
+  DISCAPACIDAD: salud_desarrollo_social
+  DE LAS PERSONAS MAYORES: salud_desarrollo_social
+  POBLACION Y DESARROLLO HUMANO: salud_desarrollo_social
+
+  EDUCACION: educacion_cultura_deporte
+  CULTURA: educacion_cultura_deporte
+  EDUCACION Y CULTURA: educacion_cultura_deporte
+  DEPORTES: educacion_cultura_deporte
+  DEPORTE: educacion_cultura_deporte
+
+  LEGISLACION GENERAL: justicia_seguridad
+  LEGISLACION PENAL: justicia_seguridad
+  JUSTICIA: justicia_seguridad
+  JUSTICIA Y ASUNTOS PENALES: justicia_seguridad
+  SEGURIDAD INTERIOR: justicia_seguridad
+  SEGURIDAD INTERIOR Y NARCOTRAFICO: justicia_seguridad
+  BICAMERAL DE FISCALIZACION DE ORGANOS Y ACTIVIDADES DE SEGURIDAD INTERIOR - Ley 24.194: justicia_seguridad
+  BICAMERAL DE FISCALIZACION DE ORGANISMOS Y ACTIVIDADES DE INTELIGENCIA (LEY 25520): justicia_seguridad
+
+  DERECHOS HUMANOS Y GARANTIAS: derechos_familia_consumidores
+  DERECHOS Y GARANTIAS: derechos_familia_consumidores
+  MUJERES Y DIVERSIDAD: derechos_familia_consumidores
+  BANCA DE LA MUJER: derechos_familia_consumidores
+  FAMILIAS, NIÑEZ Y JUVENTUDES: derechos_familia_consumidores
+  BICAMERAL DEL DEFENSOR DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES - LEY 26061: derechos_familia_consumidores
+  DEFENSA DEL CONSUMIDOR, DEL USUARIO Y DE LA COMPETENCIA: derechos_familia_consumidores
+
+  RELACIONES EXTERIORES Y CULTO: relaciones_exteriores_defensa
+  DEFENSA NACIONAL: relaciones_exteriores_defensa
+  MERCOSUR: relaciones_exteriores_defensa
+
+  AGRICULTURA Y GANADERIA: produccion_comercio
+  AGRICULTURA, GANADERIA Y PESCA: produccion_comercio
+  INDUSTRIA: produccion_comercio
+  COMERCIO: produccion_comercio
+  INDUSTRIA Y COMERCIO: produccion_comercio
+  PEQUEÑAS Y MEDIANAS EMPRESAS: produccion_comercio
+  ECONOMIAS Y DESARROLLO REGIONAL: produccion_comercio
+  ECONOMIAS REGIONALES, ECONOMIA SOCIAL, MICRO, PEQUEÑA Y MEDIANA EMPRESA: produccion_comercio
+  INTERESES MARITIMOS, FLUVIALES, PESQUEROS Y PORTUARIOS: produccion_comercio
+  TURISMO: produccion_comercio
+  ASUNTOS COOPERATIVOS, MUTUALES Y ORGANIZACIONES NO GUBERNAMENTALES: produccion_comercio
+  ASUNTOS COOPERATIVOS, MUTUALES Y DE ORGANIZACIONES NO GUBERNAMENTALES: produccion_comercio
+
+  ENERGIA Y COMBUSTIBLES: energia_mineria
+  MINERIA: energia_mineria
+  MINERIA, ENERGIA Y COMBUSTIBLES: energia_mineria
+
+  RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO: ambiente
+  AMBIENTE Y DESARROLLO SUSTENTABLE: ambiente
+
+  OBRAS PUBLICAS: infraestructura_transporte_vivienda
+  TRANSPORTES: infraestructura_transporte_vivienda
+  VIVIENDA Y ORDENAMIENTO URBANO: infraestructura_transporte_vivienda
+  INFRAESTRUCTURA, VIVIENDA Y TRANSPORTE: infraestructura_transporte_vivienda
+
+  CIENCIA, TECNOLOGIA E INNOVACION PRODUCTIVA: ciencia_tecnologia_comunicaciones
+  CIENCIA Y TECNOLOGIA: ciencia_tecnologia_comunicaciones
+  COMUNICACIONES E INFORMATICA: ciencia_tecnologia_comunicaciones
+  LIBERTAD DE EXPRESION: ciencia_tecnologia_comunicaciones

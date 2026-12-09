@@ -61,6 +61,9 @@ def solicitud(r: dict) -> dict:
         "norma": r.get("norma"), "organismo": r.get("organismo"), "titulo": r.get("titulo"),
         "sumario_oficial": r.get("sumario_oficial"),
         "comienzo_del_texto": (r.get("texto") or "")[:LARGO_EXTRACTO] or None,
+        # Criterio oficial previo: comisión de primer giro u organismo que dicta.
+        "categoria_sugerida": (config.categoria_por_comision((r.get("extra") or {}).get("comision"))
+                               or config.categoria_por_organismo(r.get("organismo"))),
     }
     cfg = config.ingesta()
     return {
