@@ -18,13 +18,14 @@ cada proyecto.
 | Diputados, movimientos | 128.084 movimientos | Cada paso del trámite con fecha |
 | Legislatura de Tucumán, expedientes | 49.390 expedientes (6.202 ingresados desde 2021) | Estado, tipo, origen, historial de trámites con fechas |
 
-## Tres separadores
+## Cuatro separadores
 
-Cada publicación lleva tres etiquetas independientes:
+Cada publicación lleva cuatro etiquetas independientes:
 
-1. **Categoría temática.** Es una de 13 categorías, más 2 no temáticas.
+1. **Categoría temática.** Es una de 13 categorías, más 2 no temáticas. Cada categoría se abre en un segundo nivel: la comisión para los proyectos y el organismo para las normas.
 2. **Nivel de importancia.** Es la jerarquía del instrumento: ley, decreto o resolución.
 3. **Etapa.** Indica en qué punto del trámite está: ingreso, dictamen u orden del día, votación, publicación.
+4. **Acción ciudadana.** Indica qué puede hacer la persona con esa publicación: incidir en una decisión pendiente, dejar su opinión sobre algo ya decidido, o solo consultarla.
 
 A esas tres etiquetas se suman la jurisdicción, que se toma del domicilio del DNI para votar, y dos marcas transversales.
 
@@ -74,6 +75,27 @@ al mismo archivo.
 Las dos categorías no temáticas separan lo que no se somete a consulta:
 **administrativo y rutinario** (designaciones, homologaciones, licitaciones) y
 **ceremonial** (declaraciones de interés, homenajes, días conmemorativos).
+
+### Segundo nivel temático: comisión u organismo
+
+Para consultar, el volumen por categoría es chico. Los proyectos con orden
+del día van de unos 2 por año (Energía y minería) a unos 43 (Educación,
+cultura y deporte). Para seguir un tema en el archivo completo, en cambio,
+el volumen sí pesa. Solo en Educación, cultura y deporte entran unos 820
+proyectos por año, y Trabajo suma unas 3.400 normas por año, casi todas
+homologaciones de convenios.
+
+Por eso cada categoría se abre en un segundo nivel que ya viene en los
+datos oficiales. No hace falta inventar una taxonomía:
+
+- **Proyectos: la comisión de primer giro.** Por ejemplo, Educación, cultura y
+  deporte se abre en Educación, Cultura y Deportes. Hay entre 2 y 13
+  comisiones por categoría (`config/comisiones.yaml`).
+- **Normas: el organismo que las dicta.** Por ejemplo, Trabajo se abre en
+  Secretaría de Trabajo, Comisión Nacional de Trabajo Agrario y ANSES.
+
+El `subtema` que devuelve el clasificador queda para la búsqueda, no como
+nivel fijo.
 
 ### 2. Importancia: la jerarquía del instrumento
 
@@ -139,6 +161,41 @@ votaciones nominales de Diputados llega solo hasta el período 137 (2019). Las
 votaciones recientes se publican en el sitio de votaciones de la Cámara y
 en las actas del Senado. Leerlas necesita un conector propio, que queda como
 próximo paso junto con las plataformas electorales de cada partido.
+
+### 4. Acción ciudadana: dónde la opinión todavía puede incidir
+
+Lo que vale es la opinión que puede influir en una decisión antes de que se
+tome. Por eso cada publicación se marca según lo que la persona puede hacer
+con ella:
+
+| Acción | Cuándo | Qué hace la plataforma |
+|---|---|---|
+| **Consulta activa** | Proyecto con dictamen u orden del día (en Nación unos 200 por año) | Abre la consulta destacada el mismo día y muestra cuánto falta para la votación estimada |
+| **Consulta activa** | DNU publicado, que espera el tratamiento de la Comisión Bicameral y de las cámaras (Ley 26.122). Son unos 35 por año en Nación | Abre la consulta hasta que el Congreso lo trate |
+| **Consulta activa** | Consulta pública de un organismo (elaboración participativa de normas) | Abre la consulta y enlaza al canal oficial para que la persona presente su comentario |
+| **Consulta activa** | Ley sancionada sin promulgar. El Ejecutivo tiene 10 días hábiles para promulgar o vetar. En Tucumán hay 388 vetos totales o parciales en el histórico de expedientes | Abre la consulta durante esa ventana |
+| **Opinión registrada** | Proyecto recién ingresado, o norma ya vigente de importancia 3 o más | Explica qué cambia y a quién alcanza, y registra la opinión. Esa opinión se muestra al lado de cualquier proyecto posterior que modifique o derogue la norma |
+| **Solo consulta** | Administrativo y ceremonial (homologaciones, designaciones, declaraciones de interés) | Queda en el archivo, sin pedir opinión |
+
+Así, de las miles de normas y proyectos por año, la consulta activa queda en
+unas pocas centenas en Nación, y la opinión se concentra donde puede pesar.
+
+## Lo que ve la persona
+
+Los separadores son para ordenar por dentro, no para mostrar. La plataforma
+tiene que poder usarla cualquiera, sin importar estudios, edad o recursos, y
+el voto de cada persona vale lo mismo. Entonces:
+
+- La pantalla principal muestra pocas cosas: lo que se decide pronto en la
+  zona de la persona (consulta activa), ordenado por fecha de votación. Rara
+  vez son más de unas pocas por semana.
+- Cada ficha está en lenguaje simple: qué cambia, a quién alcanza y cuándo se
+  decide, con la fuente oficial a un toque para quien quiera leer más.
+- Votar es una sola acción. Las categorías, comisiones, organismos e
+  importancia quedan como filtros opcionales del archivo, para quien quiera
+  profundizar.
+- Nada exige saber cómo funciona el Congreso: la plataforma traduce la etapa
+  ("se vota en 9 días") en vez de nombrar el trámite ("orden del día").
 
 ## Qué cambia en el código
 
