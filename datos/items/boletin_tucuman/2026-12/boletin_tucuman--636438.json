@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "636438",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2900/3 (SH) del 18/11/2026",
+  "fecha": "2026-12-04",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636438/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2900/3",
+  "organismo": "SH",
+  "sumario_oficial": "DECRETO N° 2.900/3 (SH), del 18/11/2026.\r\nEXPEDIENTE N° 17008/400-S-2026\r\nVISTO las presentes actuaciones mediante las cuales el Ministerio de Salud Pública, solicita transferencia de fondos asignados por la Ley N° 9942 -Presupuesto General 2026, en la Jurisdicción 25 - SAF MSP DIR. ADM. D. MINISTERIO DE SALUD PÚBLICA, Programa 14 - CE. N° 710.3 - Pensiones No Contributivas, por la suma de $3.000.000.000.-; y\r\nCONSIDERANDO:\r\nQue lo solicitado será destinado a sostener las necesidades de salud de beneficiarios de pensiones no contributivas, correspondiente al mes de Noviembre de 2026. \r\nQue resulta necesario autorizar a Tesorería General de la Provincia a realizar la transferencia correspondiente, dictando la pertinente medida administrativa.\r\nPor ello, atento lo informado por Dirección General de Presupuesto a fs. 4, Contaduría General de la Provincia a fs. 5, la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a fs. 6 y al Dictamen Fiscal N° 1967 del 3 de Noviembr",
+  "texto": "DECRETO N° 2900/3 (SH) del 18/11/2026\nBoletin n°: 31.337 - Aviso n°: 276.307 - Fecha Boletín: 04/12/2026\nDECRETO N° 2.900/3 (SH), del 18/11/2026.\r\nEXPEDIENTE N° 17008/400-S-2026\r\nVISTO las presentes actuaciones mediante las cuales el Ministerio de Salud Pública, solicita transferencia de fondos asignados por la Ley N° 9942 -Presupuesto General 2026, en la Jurisdicción 25 - SAF MSP DIR. ADM. D. MINISTERIO DE SALUD PÚBLICA, Programa 14 - CE. N° 710.3 - Pensiones No Contributivas, por la suma de $3.000.000.000.-; y\r\nCONSIDERANDO:\r\nQue lo solicitado será destinado a sostener las necesidades de salud de beneficiarios de pensiones no contributivas, correspondiente al mes de Noviembre de 2026. \r\nQue resulta necesario autorizar a Tesorería General de la Provincia a realizar la transferencia correspondiente, dictando la pertinente medida administrativa.\r\nPor ello, atento lo informado por Dirección General de Presupuesto a fs. 4, Contaduría General de la Provincia a fs. 5, la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a fs. 6 y al Dictamen Fiscal N° 1967 del 3 de Noviembre de 2026, adjunto a fs. 8 de estos actuados,\r\n\r\nEL GOBERNADOR DE LA PROVINCIA\r\nDECRETA:\r\n\r\nARTICULO 1°.- Autorízase, a TESORERIA GENERAL DE LA PROVINCIA a transferir fondos, por la suma de PESOS TRES MIL MILLONES ($3.000.000.000.-), correspondiente al mes de Noviembre de 2026, a la Jurisdicción 25: SAF MSP DIR. ADM. D. MINISTERIO DE SALUD PÚBLICA, Programa 14: CE N° 710.3: Pensiones No Contributivas, Finalidad/Función 314, Subprograma 00, Proyecto 00, Actividad 25: CE N° 710.3: Pensiones No Contributivas, Financiamiento: Fuente 10 - Recursos Tesoro General de la Provincia, del Presupuesto General 2026.\r\nARTICULO 2°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción y firmado por el señor Secretario de Estado de Hacienda.\r\nARTICULO 3°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636438/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2900-2026",
+    "rubro": "DECRETO",
+    "numero_boletin": 31337,
+    "numero_aviso": 276307,
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--636438",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T00:36:48+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--636438.html.gz",
+    "sha256": "54576d500bde46a13d527f236788aa7a0aaf4684fc204cf3f578cac9a655abbe",
+    "bytes": 6486
+  },
+  "texto_sha256": "c39f7c944eeebaa98e46f609b8dbafea27fe836a255e1a5b6403c63b3934cd07",
+  "estado": "descargado"
+}

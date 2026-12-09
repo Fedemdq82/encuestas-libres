@@ -34,6 +34,9 @@ pudo obtener el texto o es demasiado largo).
 | InfoLEG (datos.jus.gob.ar) | Normas nacionales con texto actualizado y modificatorias | ZIP del dataset abierto | Semanal (lunes) |
 | SAIJ normativa provincial (datos.jus.gob.ar) | Leyes y decretos de las 24 jurisdicciones | CSV del dataset abierto | Semanal (lunes) |
 | Boletines provinciales, municipales y comunales | Normas locales | Molde sin código en `config/fuentes.yaml` | Diaria |
+| Boletín Oficial de Tucumán (piloto) | Leyes, decretos, acordadas y resoluciones provinciales, con texto | Servicio JSON de la portada (`/api/frontend/GetAvisosFromTodayBoletin/2`) y página de cada aviso | Diaria |
+| Legislatura de Tucumán (piloto) | Nóminas de asuntos entrados (proyectos nuevos), órdenes del día y asuntos sancionados de cada sesión | Servicio JSON de sesiones y PDFs | Diaria |
+| Concejo Deliberante de San Miguel de Tucumán (piloto) | Órdenes del día y temarios de sesión | API pública de WordPress (`/wp-json/wp/v2/media`, PDFs) | Diaria |
 
 La prueba de humo (`.github/workflows/pruebas.yml`, trabajo `humo`) consulta
 los sitios reales en cada PR sin guardar nada. `python -m ingesta diagnostico`
@@ -47,6 +50,15 @@ Resultado verificado el 8 de diciembre de 2026 desde los servidores de GitHub:
 | InfoLEG y SAIJ | Funcionan; los datasets llegaban hasta el 30 de noviembre (una semana de demora) |
 | Senado | Funciona: búsqueda por fecha de Mesa de Entradas, con el token del formulario |
 | Datos abiertos de Diputados | **Bloqueado fuera de Argentina**: el portal responde "Este sitio solo admite conexiones desde la República Argentina" |
+
+Resultado verificado el 9 de diciembre de 2026 desde el runner en Argentina:
+
+| Fuente | Resultado |
+|---|---|
+| Datos abiertos de Diputados | Funciona desde Argentina **sin VPN** (con VPN el portal también rechaza) |
+| Boletín Oficial de Tucumán | Funciona: 49 normas de la edición del 4 de diciembre |
+| Legislatura de Tucumán y Concejo de San Miguel de Tucumán | Responden; no hubo sesiones en la ventana probada. Los PDFs se verificaron a mano con `python -m ingesta relevar` |
+| Boletín Oficial municipal de San Miguel de Tucumán | **No cubierto**: se consulta en www.smt.gob.ar con usuario y clave, no hay acceso público para automatizar |
 
 ### Diputados y otras fuentes que solo aceptan conexiones desde Argentina
 
@@ -71,6 +83,18 @@ Set-ExecutionPolicy -Scope LocalMachine RemoteSigned
 ```
 
 Después reiniciar el servicio del runner.
+
+`setup-python` además necesita permisos de administrador que el servicio del
+runner no tiene, así que en Windows la corrida usa el Python instalado en la
+máquina (por el lanzador `py`) dentro de un entorno virtual. Instalarlo una
+vez, también como administrador:
+
+```powershell
+winget install -e --id Python.Python.3.12 --scope machine
+Get-Service actions.runner.* | Restart-Service
+```
+
+Si en esa máquina hay una VPN con salida fuera del país, Diputados la rechaza.
 
 Si una fuente diaria lleva más de 5 días sin traer nada, o da error, la Action
 falla y GitHub manda un correo. Lo descargado igual se guarda.
@@ -183,6 +207,13 @@ workflow.
   [`config/fuentes.yaml`](../config/fuentes.yaml) con la URL, el selector CSS de
   los enlaces y la jurisdicción, y probar con
   `python -m ingesta descargar --prueba --fuente <nombre>`.
+- Antes de elegir, relevar el sitio: `python -m ingesta relevar <url>` muestra
+  los enlaces, formularios y rutas de API que usan sus scripts. Desde GitHub se
+  puede correr con el workflow "Relevar sitios" (lee `config/relevar.txt`), útil
+  porque muchos `.gob.ar` no responden desde fuera de Argentina o de GitHub.
+- Si un sitio manda su certificado sin el intermedio de la cadena (pasa con
+  www.smt.gob.ar), agregar el intermedio público en `config/certificados/`. La
+  verificación TLS sigue activa.
 - Si el sitio es más complejo: escribir un conector en `ingesta/conectores/`
   siguiendo `boletin_oficial.py` y registrarlo en `conectores/__init__.py`.
 

@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "28-CD-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Comunica resolución por la cual se designa secretaria de coordinación operativa a la señora ana carolina gaillard, a partir del 10 de diciembre de 2026 hasta el 9 de diciembre de 2027.",
+  "fecha": "2026-12-02",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/28.26/CD/CD",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 28-CD-2026 (comunicación de diputados)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "PRESIDENCIA: COMUNICA RESOLUCIÓN POR LA CUAL SE DESIGNA SECRETARIA DE COORDINACIÓN OPERATIVA A LA SEÑORA ANA CAROLINA GAILLARD, A PARTIR DEL 10 DE DICIEMBRE DE 2026 HASTA EL 9 DE DICIEMBRE DE 2027.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "28-CD-2026",
+    "tipo_proyecto": "CD",
+    "autor": "PRESIDENCIA",
+    "exp_hcd": null
+  },
+  "id": "senado--28-cd-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-09T00:36:12+00:00",
+  "estado": "descargado"
+}

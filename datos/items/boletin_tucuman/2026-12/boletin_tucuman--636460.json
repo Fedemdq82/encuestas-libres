@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "636460",
+  "tipo": "norma_vigente",
+  "titulo": "LEY N° 10032 del 03/12/2026",
+  "fecha": "2026-12-04",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636460/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Ley 10032",
+  "organismo": null,
+  "sumario_oficial": "Ley Nº 10.032\r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de\r\n\r\nLEY:\r\n\r\nArtículo 1°.- Modificase la Ley N° 9868 (TC), en la forma que se indica a continuación:\r\n\r\nEn el Art. 8°, sustituir la expresión: \"hasta el 31 de Diciembre de 2026\", por la expresión \"hasta el 31 de Diciembre de 2027\".\r\n\r\nArt. 2°.- Comuníquese.\r\n\r\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los veinticinco días del mes de noviembre del año dos mil veintiséis. C.P.N. Miguel Angel Acevedo, Presidente H. Legislatura de Tucumán. Claudio Antonio Pérez, Secretario H. Legislatura de Tucumán. \r\n\r\nREGISTRADA BAJO EL Nº 10.032.\r\nSan Miguel de Tucumán, 3 de Diciembre de 2026.-\r\n\r\nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Articulo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.-\r\nC.P.N. Osvaldo Francisco Jaldo,  Gobernador de Tucumán\r\nC.P.",
+  "texto": "LEY N° 10032 del 03/12/2026\nBoletin n°: 31.337 - Aviso n°: 276.342 - Fecha Boletín: 04/12/2026\nLey Nº 10.032\r\n\r\nLa Legislatura de la Provincia de Tucumán, sanciona con fuerza de\r\n\r\nLEY:\r\n\r\nArtículo 1°.- Modificase la Ley N° 9868 (TC), en la forma que se indica a continuación:\r\n\r\nEn el Art. 8°, sustituir la expresión: \"hasta el 31 de Diciembre de 2026\", por la expresión \"hasta el 31 de Diciembre de 2027\".\r\n\r\nArt. 2°.- Comuníquese.\r\n\r\nDada en la Sala de Sesiones de la Honorable Legislatura de la Provincia de Tucumán, a los veinticinco días del mes de noviembre del año dos mil veintiséis. C.P.N. Miguel Angel Acevedo, Presidente H. Legislatura de Tucumán. Claudio Antonio Pérez, Secretario H. Legislatura de Tucumán. \r\n\r\nREGISTRADA BAJO EL Nº 10.032.\r\nSan Miguel de Tucumán, 3 de Diciembre de 2026.-\r\n\r\nPromúlguese como Ley de la Provincia, conforme a lo establecido por el Articulo 71 de la Constitución Provincial, cúmplase, comuníquese, publíquese en el Boletín Oficial y archívese en el Registro Oficial de Leyes y Decretos.-\r\nC.P.N. Osvaldo Francisco Jaldo,  Gobernador de Tucumán\r\nC.P. Daniel Victor Abad, Ministro de Economía y Producción",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636460/2",
+  "extra": {
+    "clave_norma": "tucuman/ley-10032-2026",
+    "rubro": "LEY",
+    "numero_boletin": 31337,
+    "numero_aviso": 276342,
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--636460",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T00:37:02+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--636460.html.gz",
+    "sha256": "1c808a6c2c6096a710d063f2d44e38b42036aef56a0251f10d2cbbf37debb369",
+    "bytes": 5708
+  },
+  "texto_sha256": "43d15130d8c60c2ec5313e23851adbdb2050c74c9954fd7646df80be19b700f3",
+  "estado": "descargado"
+}

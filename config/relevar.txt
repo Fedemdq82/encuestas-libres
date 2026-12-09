@@ -1,0 +1,10 @@
+# Sitios a relevar con `python -m ingesta relevar` desde GitHub Actions
+# (workflow "Relevar sitios"). Una URL por línea; las líneas que empiezan con
+# "--contexto" buscan ese texto en los scripts de las páginas.
+--contexto ruta.replace(
+--contexto sesiones_pdfs
+https://legislaturadetucuman.gob.ar/
+https://legislaturadetucuman.gob.ar/pdfs/sesiones/odeldia/Dcto.%20122-HL-2026-1795718802491.pdf
+https://legislaturadetucuman.gob.ar/pdfs/sesiones/nominas/N%C3%83%C2%B3mina%2025-11-26%20%20(1)-1795718802489.pdf
+https://legislaturadetucuman.gob.ar/carganoticiasback/sesiones/odeldia/Dcto.%20122-HL-2026-1795718802491.pdf
+https://legislaturadetucuman.gob.ar/FILES-CargaNoticias/pdfs/sesiones/odeldia/Dcto.%20122-HL-2026-1795718802491.pdf

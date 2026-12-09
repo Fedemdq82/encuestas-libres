@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "636455",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 4748 (DGC) del 02/12/2026",
+  "fecha": "2026-12-04",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636455/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 4748",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 4748 (DGC) del 02/12/2026\nBoletin n°: 31.337 - Aviso n°: 276.335 - Fecha Boletín: 04/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636455/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-4748-2026",
+    "rubro": "RESOLUCIONES",
+    "numero_boletin": 31337,
+    "numero_aviso": 276335,
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--636455",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T00:36:36+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--636455.html.gz",
+    "sha256": "6a742d9183f325619c15da5a681853b1d71ef6ad5e688e54146e4169af5c8eaa",
+    "bytes": 4657
+  },
+  "texto_sha256": "307554e1ae69f6b37600058c5ef10a5264d70b5aa9486bb99e583733fbd73d81",
+  "estado": "descargado"
+}

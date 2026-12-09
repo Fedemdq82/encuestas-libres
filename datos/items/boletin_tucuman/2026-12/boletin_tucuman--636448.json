@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "636448",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2817/14 (MGyJ) del 11/11/2026",
+  "fecha": "2026-12-04",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636448/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2817/14",
+  "organismo": "MGyJ",
+  "sumario_oficial": "DECRETO N° 2.817/14 (MGyJ), del 11/11/2026.  \r\nEXPEDIENTE N° 1.204/200-O-2021.- \r\nVISTO, la presentación efectuada por la organización social \"PAN, TRABAJO Y JUSTICIA\", mediante la cual solicitan se otorgue un subsidio a las 61 (sesenta y un) personas que indican en el listado adjunto a la misma, y \r\nCONSIDERANDO: \r\nQue intervienen la Dirección General de Presupuesto de la Provincia y la Asesoría Letrada del Ministerio de Gobierno y Justicia. \r\nQue el Gobierno de la Provincia considera procedente brindar la asistencia económica solicitada, en la medida que las posibilidades del Estado así lo permitan. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Otórgase a las 61 (sesenta y un) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerimiento de la organización social \"PAN, TRABAJO Y JUSTICIA\", un subsidio por los montos que en cada caso se indica, quedando facultada la Dirección de Administra",
+  "texto": "DECRETO N° 2817/14 (MGyJ) del 11/11/2026\nBoletin n°: 31.337 - Aviso n°: 276.327 - Fecha Boletín: 04/12/2026\nDECRETO N° 2.817/14 (MGyJ), del 11/11/2026.  \r\nEXPEDIENTE N° 1.204/200-O-2021.- \r\nVISTO, la presentación efectuada por la organización social \"PAN, TRABAJO Y JUSTICIA\", mediante la cual solicitan se otorgue un subsidio a las 61 (sesenta y un) personas que indican en el listado adjunto a la misma, y \r\nCONSIDERANDO: \r\nQue intervienen la Dirección General de Presupuesto de la Provincia y la Asesoría Letrada del Ministerio de Gobierno y Justicia. \r\nQue el Gobierno de la Provincia considera procedente brindar la asistencia económica solicitada, en la medida que las posibilidades del Estado así lo permitan. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Otórgase a las 61 (sesenta y un) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerimiento de la organización social \"PAN, TRABAJO Y JUSTICIA\", un subsidio por los montos que en cada caso se indica, quedando facultada la Dirección de Administración del Ministerio de Gobierno y Justicia, a emitir la correspondiente orden de pago, por la suma total de $ 5.500.000 (pesos cinco millones quinientos mil), con la finalidad señalada precedentemente. \r\nARTICULO 2°.- Impútase el gasto que demande lo dispuesto en el presente Decreto a la Jurisdicción 11 - SAF MGJ - DIR. ADM. MIN. GOB Y JUSTICIA - Programa 11 - Unidad de Organización N° 230 - Ministerio de Gobierno y Justicia - Finalidad/Función 131 Subprograma 00 - Proyecto 00 - Actividad 01 - Financiamiento 10 - Recursos del Tesoro General de la Provincia - Partida Subparcial 514 ($5.500.000) Ayudas Sociales a Personas- Presupuesto General Vigente. \r\nARTICULO 3°.- Establécese que el pago se hará efectivo a través del Banco Macro S.A.- Cta. Cte. Bancaria N° 360000200983734 - Subsidios del Banco Macro S.A, conforme a la Solicitud de Adhesión al Servicio de Pago suscripta con el Banco Macro S.A. en virtud del Decreto N° 106/14 de fecha 18 de Enero 2024, no implicando erogación alguna, en concepto de comisión del servicio para la provincia. \r\nARTICULO 4°.- El presente decreto será refrendado por el señor Ministro de Gobierno y Justicia. \r\nARTICULO 5º.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636448/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2817-2026",
+    "rubro": "DECRETO",
+    "numero_boletin": 31337,
+    "numero_aviso": 276327,
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--636448",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T00:36:54+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--636448.html.gz",
+    "sha256": "c9970398f03fa5945d304e38688690c82bcbdeef3323d628046342d4a80deb96",
+    "bytes": 7270
+  },
+  "texto_sha256": "fb5f58feb2b9dc13046db64738774b242c70cef84d1cc8a8da4fdc5924219f31",
+  "estado": "descargado"
+}

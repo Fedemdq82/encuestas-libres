@@ -1,0 +1,35 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "636409",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2866/14 (MGyJ) del 17/11/2026",
+  "fecha": "2026-12-04",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636409/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2866/14",
+  "organismo": "MGyJ",
+  "sumario_oficial": "DECRETO N° 2.866/14 (MGyJ), del 17/11/2026.- \r\nEXPEDIENTE N° 1218/200-O-2026.- \r\nVISTO, la presentación efectuada por la Organización Social \"BIENESTAR COMUNITARIO\", mediante la cual solicitan se otorgue un subsidio a las 60 (sesenta) personas que indican en el listado adjunto a la misma, y \r\nCONSIDERANDO: \r\nQue intervienen la Dirección General de Presupuesto de la Provincia y la Asesoría Letrada del Ministerio de Gobierno y Justicia. \r\nQue el Gobierno de la Provincia considera procedente brindar la asistencia económica solicitada, en la medida que las posibilidades del Estado así lo permitan. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- Otórgase a las 60 (sesenta) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerimiento de la Organización Social \"BIENESTAR COMUNITARIO\", un subsidio por los montos que en cada caso se indica, quedando facultada la Dirección de Administración del Minister",
+  "texto": "DECRETO N° 2866/14 (MGyJ) del 17/11/2026\nBoletin n°: 31.337 - Aviso n°: 276.320 - Fecha Boletín: 04/12/2026\nDECRETO N° 2.866/14 (MGyJ), del 17/11/2026.- \r\nEXPEDIENTE N° 1218/200-O-2026.- \r\nVISTO, la presentación efectuada por la Organización Social \"BIENESTAR COMUNITARIO\", mediante la cual solicitan se otorgue un subsidio a las 60 (sesenta) personas que indican en el listado adjunto a la misma, y \r\nCONSIDERANDO: \r\nQue intervienen la Dirección General de Presupuesto de la Provincia y la Asesoría Letrada del Ministerio de Gobierno y Justicia. \r\nQue el Gobierno de la Provincia considera procedente brindar la asistencia económica solicitada, en la medida que las posibilidades del Estado así lo permitan. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA DECRETA: \r\n\r\nARTICULO 1°.- Otórgase a las 60 (sesenta) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerimiento de la Organización Social \"BIENESTAR COMUNITARIO\", un subsidio por los montos que en cada caso se indica, quedando facultada la Dirección de Administración del Ministerio de Gobierno y Justicia, a emitir la correspondiente Orden de Pago, por la suma total de $ 12.000.000 (pesos doce millones), con la finalidad señalada precedentemente. \r\nARTICULO 2°.- Impútase el gasto que demande el presente Decreto a la Jurisdicción 11 - SAF MGJ - DIR. ADM. MIN. GOB Y JUSTICIA - Programa 11 - Unidad de Organización 230 - Ministerio de Gobierno y Justicia - Finalidad/Función 131 - Subprograma 00 - Proyecto 00 - Actividad 01 - Financiamiento 10- Recurso del Tesoro General de la Provincia - Subparcial 514 - Ayudas Sociales a Personas, la suma de $ 12.000.000 - Presupuesto General Vigente. \r\nARTICULO 3°.- Establécese que el pago se hará efectivo a través del Banco Macro S.A.- Cta. Cte. Bancaria N° 360000200983734 - Subsidios del Banco Macro S.A, conforme a la Solicitud de Adhesión al Servicio de Pago suscripta con el Banco Macro S.A. en virtud del Decreto N° 106/14 de fecha 18 de Enero 2024, no implicando erogación alguna, en concepto de comisión del servicio para la provincia. \r\nARTICULO 4°.- El presente decreto será refrendado por el señor Ministro de Gobierno y Justicia. \r\nARTICULO 5°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636409/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2866-2026",
+    "rubro": "DECRETO",
+    "numero_boletin": 31337,
+    "numero_aviso": 276320,
+    "edicion": "Número 31.337 del viernes, 4 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--636409",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-09T00:36:42+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--636409.html.gz",
+    "sha256": "4ee136e4c48a3835f3374fd81af26cbc0052e2dfb32e45001c3ea6ec0101ccd2",
+    "bytes": 7203
+  },
+  "texto_sha256": "ee862466867f3bb5392fd295ce019ca58cc65ca28f3a278c8cbe4787ede44107",
+  "estado": "descargado"
+}

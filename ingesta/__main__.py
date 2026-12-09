@@ -5,6 +5,7 @@
     python -m ingesta procesar --esperar 45   # clasifica, redacta y audita con IA
     python -m ingesta diaria               # las dos cosas, como corre en GitHub Actions
     python -m ingesta estado               # cuántos items hay en cada estado
+    python -m ingesta relevar URL          # enlaces de un sitio, para armar un conector
 """
 from __future__ import annotations
 
@@ -19,7 +20,8 @@ from datetime import date, timedelta
 from . import almacen, auditar, clasificar, config, fichas, http, lotes, motor_cli
 from .conectores import todos
 
-SOLAPAMIENTO = {"hcdn": 15, "senado": 7, "infoleg": 21, "saij_provincial": 30}
+SOLAPAMIENTO = {"hcdn": 15, "senado": 7, "infoleg": 21, "saij_provincial": 30,
+                "legislatura_tucuman": 14, "concejo_smt": 14}
 
 
 def ventana(conector, hoy: date) -> tuple[date, date]:
@@ -148,11 +150,21 @@ def main(argv=None) -> int:
     sp.add_argument("--esperar", type=float, default=45)
     sub.add_parser("estado")
     sub.add_parser("diagnostico", help="qué responde cada sitio oficial")
+    sp = sub.add_parser("relevar", help="enlaces y rutas de API de un sitio, para armar un conector")
+    sp.add_argument("urls", nargs="+")
+    sp.add_argument("--contexto", action="append", default=[],
+                    help="texto a buscar en los scripts de la página (repetible)")
     args = p.parse_args(argv)
 
     if args.cmd == "diagnostico":
         from . import diagnostico
         return diagnostico.main()
+    if args.cmd == "relevar":
+        from . import relevar
+        s = http.sesion()
+        for u in args.urls:
+            relevar.relevar(u, s, tuple(args.contexto))
+        return 0
     if args.cmd == "estado":
         estado(args)
         return 0
