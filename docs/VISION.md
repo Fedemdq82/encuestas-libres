@@ -17,10 +17,15 @@ persona, aunque tenga conocimientos informáticos mínimos.
 
 ## Visión
 
+Ser la voz del pueblo libre: que cada ciudadano pueda expresarse y controlar a
+sus servidores públicos, los legisladores, y juzgar su desempeño.
+
 Un país donde la opinión pública informada llega a tiempo a cada etapa del
 proceso legislativo y funciona como contrapeso de lo que discute la política,
 y donde cualquier persona puede ver cómo votó cada representante y compararlo
-con lo que prometió.
+con lo que prometió. El juicio sobre cada representante lo hace la
+ciudadanía; la app aporta los documentos oficiales y registra esa opinión, sin
+emitir un veredicto propio.
 
 ## Principios
 
