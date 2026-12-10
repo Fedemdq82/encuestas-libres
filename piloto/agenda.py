@@ -37,6 +37,9 @@ SALIDA = RAIZ / "docs" / "app" / "datos" / "agenda.json"
 
 # Los enlaces directos a cada expediente no abrieron al probarlos (10/12/2026),
 # así que la app manda al sitio oficial y muestra el número para buscarlo.
+# Enlace directo a un proyecto de Diputados: "pap-" + el número de proyecto_id
+# de los datos abiertos (HCDN295199 → pap-295199). Confirmado el 10/12/2026.
+URL_HCDN = "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-{num}"
 SITIOS = {
     "Nación": "https://www.hcdn.gob.ar/proyectos/",
     "Tucumán": "https://legislaturadetucuman.gob.ar/",
@@ -137,6 +140,7 @@ def proyectos_nacion(r: Reglas) -> list[dict]:
             "tema": r.tema(primera) or "sin_tema",
             "impacto_fiscal": any(r.es_fiscal(c) for _, c in lista),
             "a_quien": r.grupos(titulo),
+            "url": URL_HCDN.format(num=p["proyecto_id"].removeprefix("HCDN").lstrip("0") or "0"),
         })
     return salida
 
