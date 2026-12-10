@@ -17,7 +17,7 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-USER_AGENT = "encuestas-libres/0.1 (+https://github.com/fedemdq82/encuestas-libres)"
+USER_AGENT = "lupa-ciudadana/0.1 (+https://github.com/fedemdq82/lupa-ciudadana)"
 PAUSA_SEGUNDOS = 1.0
 TIMEOUT = 60
 

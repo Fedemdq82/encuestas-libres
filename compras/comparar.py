@@ -298,7 +298,7 @@ def armar(equivalencias: Path = EQUIVALENCIAS) -> dict:
     return {"version": 2, "jurisdiccion": "Provincia de Tucumán", "pareto": PARETO, "rubros": RUBROS,
             "organismos": organismos(resumen_compras, items), "compras": resumen_compras,
             "items": items, "cobertura": COBERTURA,
-            "metodologia": "https://github.com/fedemdq82/encuestas-libres/blob/main/docs/COMPRAS.md"}
+            "metodologia": "https://github.com/fedemdq82/lupa-ciudadana/blob/main/docs/COMPRAS.md"}
 
 
 def main() -> int:

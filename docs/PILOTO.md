@@ -3,7 +3,7 @@
 Primera versión de la app real (etapa E2 de [ROADMAP.md](ROADMAP.md)). Web
 pensada para el celular, sin instalar nada.
 
-- **Dirección (cuando se mergea a `main`):** https://fedemdq82.github.io/encuestas-libres/app/
+- **Dirección:** https://fedemdq82.github.io/lupa-ciudadana/app/
 - **Código:** `docs/app/` (lo que ve la gente), `piloto/` (fichas y servidor).
 
 ## Qué hace

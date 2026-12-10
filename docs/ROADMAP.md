@@ -177,7 +177,7 @@ inscripta y con PR 17 aprobado.
 - [ ] Completar el catálogo con la Constitución de Tucumán, la Carta Orgánica de San Miguel de Tucumán y los reglamentos de la Legislatura y el Concejo.
 - [ ] Elegir las 5 a 10 normas del piloto.
 - [ ] Buscar "Lupa Ciudadana" en el INPI, registrar lupaciudadana.org.ar en NIC Argentina y crear el mail del proyecto.
-- [ ] Decidir si se renombra el repositorio a `lupa-ciudadana`.
+- [x] Renombrar el repositorio a `lupa-ciudadana`.
 - [ ] Averiguar en la Dirección de Personas Jurídicas de Tucumán los requisitos y el modelo de estatuto.
 
 ### Compañero
