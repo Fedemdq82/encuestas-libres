@@ -1,0 +1,71 @@
+# Reglas públicas de la agenda ciudadana (docs/DECISIONES-ABIERTAS.md, temas 1 a 3).
+# Son PROVISORIAS: las aplica un script sobre el título oficial, sin IA y sin
+# revisión humana. La app lo dice en cada proyecto. Cambiarlas es un cambio de
+# reglas públicas: queda en el historial.
+
+# Desde qué fecha de ingreso se cargan proyectos de ley en la agenda.
+desde: "2026-06-01"
+
+# Proyectos de ley de rutina o ceremoniales: quedan afuera de la agenda (siguen
+# en las fuentes oficiales). Se buscan en el título, sin distinguir mayúsculas
+# ni acentos.
+ceremonial:
+  - capital nacional
+  - capital provincial
+  - dia nacional
+  - dia provincial
+  - semana nacional
+  - fiesta nacional
+  - fiesta provincial
+  - monumento historico
+  - lugar historico
+  - bien de interes historico
+  - patrimonio cultural
+  - declarase de interes
+  - declarar de interes
+  - homenaje
+  - beneplacito
+  - denominase
+  - denominar
+  - imponese el nombre
+  - imponer el nombre
+  - pension graciable
+  - ciudadano ilustre
+  - ciudadana ilustre
+  - personalidad destacada
+  - autorizando al p.e. a transferir
+  - autorizando al poder ejecutivo a transferir
+  - autorizando al p.e. a donar
+  - donacion de inmueble
+  - declarando de utilidad publica
+
+# "A quién afecta": grupos que se detectan por palabras del título. Es una
+# lectura automática; la ficha completa lo confirma con citas.
+a_quien:
+  Niñas, niños y adolescentes: [nino, nina, ninez, menores de edad, adolescen, infancia, infantil, primera infancia]
+  Jubilados y personas mayores: [jubilad, jubilacion, pension, adultos mayores, personas mayores, prevision]
+  Trabajadores: [trabajador, trabajo, laboral, empleo, salari, sindica, convenio colectivo, licencia]
+  Estudiantes y docentes: [estudiant, alumn, escuela, escolar, docente, educacion, educativ, universi]
+  Personas con discapacidad: [discapacidad]
+  Mujeres y diversidades: [mujer, genero, violencia de genero, diversidad, femicid, maternidad]
+  Pacientes y sistema de salud: [salud, paciente, hospital, enfermedad, medicament, sanitari, obra social]
+  Empresas y comercios: [empresa, pyme, comerci, industria, emprend, sociedad]
+  Productores rurales: [productor, agro, agricol, ganad, rural, campo]
+  Consumidores y usuarios: [consumidor, usuario, tarifa, servicio publico]
+  Contribuyentes: [impuesto, tribut, gravamen, contribuyente, tasa, exencion, ganancias, iva]
+  Inquilinos y vivienda: [vivienda, alquiler, inquilin, locacion, habitacional]
+  Fuerzas de seguridad y personal del Estado: [policia, fuerzas de seguridad, fuerzas armadas, agentes publicos, empleados publicos]
+  Víctimas y personas en conflicto con la ley: [victima, penal, delito, pena, carcel, penitenciari]
+
+# Comisiones que marcan que el proyecto tiene impacto fiscal (Nación y Tucumán).
+impacto_fiscal: [PRESUPUESTO Y HACIENDA, HACIENDA Y PRESUPUESTO]
+
+# Fuentes para "lo quiero y propongo pagarlo así" (VISION.md, principio 8).
+fuentes_pago:
+  impuesto: Un impuesto o tasa nueva
+  deuda: Deuda
+  recorte: Recortar o reasignar otra partida del presupuesto
+  compensar: Compensar con otra norma (derogar o reemplazar un gasto)
+
+# Prioridades por tema que tiene cada persona (DECISIONES-ABIERTAS.md, tema 2, opción C).
+prioridades_por_tema: 3

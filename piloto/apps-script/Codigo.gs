@@ -21,6 +21,7 @@ var BANDAS = ['alta', 'media', 'baja', 'sin_cuestionario'];
 function doGet(e) {
   var accion = (e && e.parameter && e.parameter.accion) || '';
   if (accion === 'resultados') return json_(resultados_());
+  if (accion === 'agenda') return json_(agenda_());
   return json_({ ok: true, servicio: 'encuestas-libres-piloto' });
 }
 
@@ -31,6 +32,7 @@ function doPost(e) {
   } catch (err) {
     return json_({ ok: false, error: 'JSON inválido' });
   }
+  if (datos && datos.accion === 'apoyo') return json_(apoyo_(datos));
   var error = validar_(datos);
   if (error) return json_({ ok: false, error: error });
 
@@ -127,4 +129,79 @@ function vacio_() {
 
 function json_(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
+}
+
+// ---------- agenda ciudadana (provisorio: docs/DECISIONES-ABIERTAS.md, temas 2 y 3) ----------
+// Una fila por celular y proyecto. Cada celular tiene como máximo PRIORIDADES
+// proyectos por tema. Tipo "quiero" o "pago" (lo quiero y propongo pagarlo así).
+var HOJA_APOYOS = 'apoyos';
+var COLUMNAS_APOYOS = ['recibido', 'actualizado', 'participante', 'proyecto', 'tema', 'tipo', 'fuente', 'version'];
+var PRIORIDADES = 3;
+var FUENTES = ['impuesto', 'deuda', 'recorte', 'compensar'];
+
+function hojaApoyos_() {
+  var libro = SpreadsheetApp.getActiveSpreadsheet();
+  var hoja = libro.getSheetByName(HOJA_APOYOS);
+  if (!hoja) {
+    hoja = libro.insertSheet(HOJA_APOYOS);
+    hoja.appendRow(COLUMNAS_APOYOS);
+    hoja.setFrozenRows(1);
+  }
+  return hoja;
+}
+
+function apoyo_(d) {
+  if (!/^[0-9a-f-]{36}$/.test(String(d.participante || ''))) return { ok: false, error: 'Participante inválido' };
+  if (!/^[a-z0-9.-]{3,40}$/.test(String(d.proyecto || ''))) return { ok: false, error: 'Proyecto inválido' };
+  if (!/^[a-z_]{3,40}$/.test(String(d.tema || ''))) return { ok: false, error: 'Tema inválido' };
+  if (['quiero', 'pago', 'quitar'].indexOf(d.tipo) < 0) return { ok: false, error: 'Tipo inválido' };
+  if (d.tipo === 'pago' && FUENTES.indexOf(d.fuente) < 0) return { ok: false, error: 'Falta de dónde sale la plata' };
+  var lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    var hoja = hojaApoyos_();
+    var n = hoja.getLastRow() - 1;
+    var filas = n > 0 ? hoja.getRange(2, 3, n, 3).getValues() : [];   // participante, proyecto, tema
+    var existente = 0, enTema = 0;
+    for (var i = 0; i < filas.length; i++) {
+      if (filas[i][0] !== d.participante) continue;
+      if (filas[i][1] === d.proyecto) existente = i + 2;
+      else if (filas[i][2] === d.tema) enTema++;
+    }
+    if (d.tipo === 'quitar') {
+      if (existente) hoja.deleteRow(existente);
+    } else {
+      if (!existente && enTema >= PRIORIDADES) return { ok: false, error: 'Ya tenés ' + PRIORIDADES + ' prioridades en este tema' };
+      var ahora = new Date();
+      var fila = [ahora, ahora, d.participante, d.proyecto, d.tema, d.tipo, d.tipo === 'pago' ? d.fuente : '', Number(d.version) || 1];
+      if (existente) {
+        fila[0] = hoja.getRange(existente, 1).getValue();
+        hoja.getRange(existente, 1, 1, COLUMNAS_APOYOS.length).setValues([fila]);
+      } else {
+        hoja.appendRow(fila);
+      }
+    }
+    CacheService.getScriptCache().remove('agenda');
+  } finally {
+    lock.releaseLock();
+  }
+  return { ok: true };
+}
+
+function agenda_() {
+  var cache = CacheService.getScriptCache();
+  var guardado = cache.get('agenda');
+  if (guardado) return JSON.parse(guardado);
+  var hoja = hojaApoyos_();
+  var n = hoja.getLastRow() - 1;
+  var filas = n > 0 ? hoja.getRange(2, 4, n, 4).getValues() : [];   // proyecto, tema, tipo, fuente
+  var proyectos = {};
+  filas.forEach(function (f) {
+    var c = proyectos[f[0]] || (proyectos[f[0]] = { quiero: 0, pago: 0, fuentes: {} });
+    if (f[2] === 'pago') { c.pago++; c.fuentes[f[3]] = (c.fuentes[f[3]] || 0) + 1; }
+    else if (f[2] === 'quiero') c.quiero++;
+  });
+  var salida = { ok: true, actualizado: new Date().toISOString(), proyectos: proyectos };
+  cache.put('agenda', JSON.stringify(salida), 60);
+  return salida;
 }

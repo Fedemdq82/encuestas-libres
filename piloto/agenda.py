@@ -1,0 +1,220 @@
+"""Agenda ciudadana: proyectos de ley presentados, para que la gente marque prioridades.
+
+Versión PROVISORIA de docs/DECISIONES-ABIERTAS.md (temas 1, 2, 3 y 5). Sale del
+histórico oficial que ya descarga la ingesta (`historico/`), sin IA:
+
+- Diputados (Nación): proyectos de ley desde `desde` (config/agenda.yaml). Tema
+  por la comisión del primer giro (config/comisiones.yaml); impacto fiscal si
+  algún giro va a Presupuesto y Hacienda.
+- Legislatura de Tucumán: proyectos de ley ingresados desde `desde` que siguen
+  en comisión o con dictamen. Tema por la primera comisión de su historial.
+
+Se descartan los proyectos ceremoniales o de rutina por palabras del título y
+se marca "a quién afecta" con la misma técnica. Todo lo que muestra la app es
+el título oficial tal cual, más datos del expediente.
+
+Uso:  python -m piloto.agenda   (escribe docs/app/datos/agenda.json)
+"""
+from __future__ import annotations
+
+import csv
+import html
+import gzip
+import json
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+import yaml
+
+RAIZ = Path(__file__).resolve().parent.parent
+HISTORICO = RAIZ / "historico"
+CONFIG = RAIZ / "config"
+SALIDA = RAIZ / "docs" / "app" / "datos" / "agenda.json"
+
+URL_HCDN = "https://www.hcdn.gob.ar/proyectos/proyecto.jsp?exp={exp}"
+URL_TUCUMAN = "https://legislaturadetucuman.gob.ar/expedientedigital-back/{ruta}"
+
+csv.field_size_limit(10**8)
+
+
+def sin_acentos(s: str) -> str:
+    s = unicodedata.normalize("NFD", s or "")
+    return "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
+
+
+def limpiar(s: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(s or "").replace("\r", " ")).strip().rstrip(".-").strip()
+
+
+def leer_csv(nombre: str):
+    with gzip.open(HISTORICO / nombre, "rt", encoding="utf-8", newline="") as f:
+        yield from csv.DictReader(f)
+
+
+class Reglas:
+    def __init__(self, cfg: dict, comisiones: dict, categorias: dict):
+        self.cfg = cfg
+        self.desde = cfg["desde"]
+        self.ceremonial = [sin_acentos(x) for x in cfg["ceremonial"]]
+        self.a_quien = {
+            grupo: re.compile(r"\b(" + "|".join(re.escape(sin_acentos(p)) for p in palabras) + ")")
+            for grupo, palabras in cfg["a_quien"].items()
+        }
+        self.fiscal = {sin_acentos(x) for x in cfg["impacto_fiscal"]}
+        self.comisiones = {sin_acentos(k): v for k, v in {**comisiones["comisiones"],
+                                                          **(comisiones.get("comisiones_tucuman") or {})}.items()}
+        self.categorias = categorias
+
+    def es_ceremonial(self, titulo: str) -> bool:
+        t = sin_acentos(titulo)
+        return any(p in t for p in self.ceremonial)
+
+    def grupos(self, titulo: str) -> list[str]:
+        t = sin_acentos(titulo)
+        return [g for g, rx in self.a_quien.items() if rx.search(t)]
+
+    def tema(self, comision: str | None) -> str | None:
+        return self.comisiones.get(sin_acentos(comision or "").strip())
+
+    def es_fiscal(self, comision: str | None) -> bool:
+        return sin_acentos(comision or "").strip() in self.fiscal
+
+
+def cargar_reglas() -> Reglas:
+    cfg = yaml.safe_load((CONFIG / "agenda.yaml").read_text(encoding="utf-8"))
+    comisiones = yaml.safe_load((CONFIG / "comisiones.yaml").read_text(encoding="utf-8"))
+    categorias = yaml.safe_load((CONFIG / "categorias.yaml").read_text(encoding="utf-8"))["categorias"]
+    return Reglas(cfg, comisiones, categorias)
+
+
+def proyectos_nacion(r: Reglas) -> list[dict]:
+    giros: dict[str, list[tuple[int, str]]] = {}
+    for g in leer_csv("hcdn--giro-a-comisiones.csv.gz"):
+        try:
+            orden = int(g["orden"])
+        except (TypeError, ValueError):
+            continue
+        giros.setdefault(g["proyecto_id"], []).append((orden, g["comision"]))
+    salida = []
+    for p in leer_csv("hcdn_proyectos.csv.gz"):
+        if p["tipo"] not in ("LEY", "MENSAJE Y PROYECTO DE LEY"):
+            continue
+        fecha = (p["publicacion_fecha"] or "")[:10]
+        if fecha < r.desde or p["camara_origen"] != "Diputados":
+            continue
+        titulo = limpiar(p["titulo"])
+        if not titulo or r.es_ceremonial(titulo):
+            continue
+        lista = sorted(giros.get(p["proyecto_id"], []))
+        primera = lista[0][1] if lista else None
+        exp = p["exp_diputados"]
+        salida.append({
+            "id": "hcdn-" + exp.lower(),
+            "jurisdiccion": "Nación",
+            "expediente": exp,
+            "titulo": titulo,
+            "autor": limpiar(p["autor"]).title(),
+            "ingreso": fecha,
+            "estado": "En comisión",
+            "comision": primera.title() if primera else None,
+            "tema": r.tema(primera) or "sin_tema",
+            "impacto_fiscal": any(r.es_fiscal(c) for _, c in lista),
+            "a_quien": r.grupos(titulo),
+        })
+    return salida
+
+
+def _json(s: str):
+    try:
+        return json.loads(s or "[]") or []
+    except json.JSONDecodeError:
+        return []
+
+
+def comisiones_tucuman(tramites: list[dict]) -> list[str]:
+    salida = []
+    for t in sorted(tramites, key=lambda x: x.get("fecha_tramite") or ""):
+        nombre = t.get("comision_nombre")
+        if not nombre:
+            viejo = t.get("descripcion_sistema_antiguo") or ""
+            m = re.match(r"\s*COMISI[OÓ]N\s+(?:DE\s+)?(.+?)(?:\s+C/.*)?$", viejo, re.IGNORECASE)
+            nombre = m.group(1) if m else None
+        if nombre:
+            salida.append(limpiar(nombre))
+    return salida
+
+
+def proyectos_tucuman(r: Reglas) -> list[dict]:
+    estados = {"EN ESTUDIO COMISION": "En comisión", "CON DICTAMEN": "Con dictamen",
+               "INGRESO MESA DE ENTRADAS": "Recién ingresado"}
+    salida = []
+    for p in leer_csv("tucuman_expedientes.csv.gz"):
+        if p.get("normalegislativa.descripcion") != "PROYECTO DE LEY" or p.get("visibilidad") != "PUBLICO":
+            continue
+        fecha = (p.get("fecha_ingreso") or "")[:10]
+        estado = estados.get(p.get("estadoactual.descripcion") or "")
+        if fecha < r.desde or not estado:
+            continue
+        resumen = limpiar(p.get("resumen"))
+        tema_oficial = limpiar(p.get("tema"))
+        titulo = resumen or tema_oficial
+        if not titulo or r.es_ceremonial(titulo) or r.es_ceremonial(tema_oficial):
+            continue
+        coms = comisiones_tucuman(_json(p.get("tramites")))
+        primera = next((c for c in coms if r.tema(c)), coms[0] if coms else None)
+        autores = [a.get("nombre_display") for a in sorted(_json(p.get("autores")), key=lambda a: a.get("orden_firma") or 0)]
+        autores = [limpiar(a).title() for a in autores if a]
+        archivo = next((a for a in _json(p.get("archivos")) if a.get("visibilidad") == "PUBLICO" and a.get("ruta_relativa")), None)
+        salida.append({
+            "id": "tuc-" + p["numero_expediente"].lower(),
+            "jurisdiccion": "Tucumán",
+            "expediente": p["numero_expediente"],
+            "titulo": titulo,
+            "autor": ", ".join(autores[:3]) + (" y otros" if len(autores) > 3 else ""),
+            "ingreso": fecha,
+            "estado": estado,
+            "comision": primera.title() if primera else None,
+            "tema": r.tema(primera) or "sin_tema",
+            "impacto_fiscal": any(r.es_fiscal(c) for c in coms),
+            "a_quien": r.grupos(titulo + " " + tema_oficial),
+            "url": URL_TUCUMAN.format(ruta=archivo["ruta_relativa"]) if archivo else None,
+        })
+    return salida
+
+
+def armar() -> dict:
+    r = cargar_reglas()
+    proyectos = proyectos_tucuman(r) + proyectos_nacion(r)
+    proyectos.sort(key=lambda p: p["ingreso"], reverse=True)
+    usados = {p["tema"] for p in proyectos}
+    temas = {k: v for k, v in r.categorias.items()
+             if k in usados and k not in ("administrativo_rutinario", "ceremonial")}
+    if "sin_tema" in usados:
+        temas["sin_tema"] = "Todavía sin comisión asignada"
+    return {
+        "version": 1,
+        "provisorio": True,
+        "desde": r.desde,
+        "prioridades_por_tema": r.cfg["prioridades_por_tema"],
+        "fuentes_pago": r.cfg["fuentes_pago"],
+        "url_hcdn": URL_HCDN,
+        "temas": temas,
+        "proyectos": proyectos,
+    }
+
+
+def main() -> int:
+    datos = armar()
+    SALIDA.parent.mkdir(parents=True, exist_ok=True)
+    SALIDA.write_text(json.dumps(datos, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    por = {}
+    for p in datos["proyectos"]:
+        por[p["jurisdiccion"]] = por.get(p["jurisdiccion"], 0) + 1
+    print(f"{len(datos['proyectos'])} proyectos {por} → {SALIDA.relative_to(RAIZ)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
