@@ -1,10 +1,10 @@
-# Hoja de ruta
+# Lupa Ciudadana: hoja de ruta
 
 Plan de trabajo del proyecto, armado como un plan de obra: etapas, hitos,
 responsables y criterio de terminado. Se actualiza cada vez que cerramos un
 hito. Las fechas son estimadas: hoy somos dos personas y no hay plazo fijo.
 
-Última actualización: 9 de diciembre de 2026.
+Última actualización: 10 de diciembre de 2026.
 
 ## Responsables
 
@@ -16,6 +16,7 @@ hito. Las fechas son estimadas: hoy somos dos personas y no hay plazo fijo.
 
 ## Dónde estamos
 
+- ✅ Nombre del proyecto: **Lupa Ciudadana** (antes Encuestas Libres). Neutral y abarca fichas de normas, encuestas, auditoría de compras y seguimiento de legisladores.
 - ✅ Misión, visión y principios ([VISION.md](VISION.md)).
 - ✅ Ingesta diaria de fuentes oficiales, nacionales y de Tucumán ([INGESTA.md](INGESTA.md)).
 - ✅ Separadores por categoría e importancia ([SEPARADORES.md](SEPARADORES.md)).
@@ -143,6 +144,7 @@ identidad, inscribir las bases de datos ante la AAIP y pagar los costos de IA.
 Trámite ante la Dirección de Personas Jurídicas de Tucumán, de 2 a 6 meses.
 No frena las etapas E1, E2 ni E3.
 
+- [ ] Registrar la marca "Lupa Ciudadana" en el INPI (clases 9, 35, 38, 41, 42 y 45) y los dominios lupaciudadana.org.ar y lupaciudadana.ar. **FED**
 - [ ] Definir el objeto social, neutral y apartidario (informar sobre la actividad pública y facilitar la participación ciudadana). **FED + IA**
 - [ ] Conseguir los miembros de la comisión directiva y el órgano de fiscalización que exige la ley. **FED**
 - [ ] Redactar el estatuto con el modelo de la Dirección de Personas Jurídicas. **FED + IA**
@@ -174,6 +176,8 @@ inscripta y con PR 17 aprobado.
 - [ ] Sábado 12: sesión del catálogo de requisitos legales.
 - [ ] Completar el catálogo con la Constitución de Tucumán, la Carta Orgánica de San Miguel de Tucumán y los reglamentos de la Legislatura y el Concejo.
 - [ ] Elegir las 5 a 10 normas del piloto.
+- [ ] Buscar "Lupa Ciudadana" en el INPI, registrar lupaciudadana.org.ar en NIC Argentina y crear el mail del proyecto.
+- [ ] Decidir si se renombra el repositorio a `lupa-ciudadana`.
 - [ ] Averiguar en la Dirección de Personas Jurídicas de Tucumán los requisitos y el modelo de estatuto.
 
 ### Compañero

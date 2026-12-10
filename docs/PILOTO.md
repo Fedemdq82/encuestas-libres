@@ -70,7 +70,7 @@ Sin esto la app anda en **modo prueba**: cada celular guarda solo lo suyo.
 Se hace una vez, en unos 10 minutos, con una cuenta de Google:
 
 1. Abrir https://sheets.new (crea una planilla nueva). Ponerle de nombre
-   "Encuestas Libres · respuestas del piloto".
+   "Lupa Ciudadana · respuestas del piloto".
 2. Menú **Extensiones → Apps Script**.
 3. Borrar lo que aparece y pegar todo el contenido de
    [`piloto/apps-script/Codigo.gs`](../piloto/apps-script/Codigo.gs). Guardar (ícono de disquete).
