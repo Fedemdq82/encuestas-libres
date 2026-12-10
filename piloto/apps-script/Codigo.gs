@@ -1,5 +1,5 @@
 /**
- * Encuestas Libres · servidor del piloto en Google Apps Script.
+ * Lupa Ciudadana · servidor del piloto en Google Apps Script.
  *
  * Guarda las respuestas de la app en la hoja "respuestas" de la planilla a la
  * que está pegado este script, y devuelve los resultados agregados.

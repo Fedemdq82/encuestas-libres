@@ -1,6 +1,6 @@
-# Misión, visión y principios
+# Lupa Ciudadana: misión, visión y principios
 
-Este documento reúne lo que define al proyecto. Las decisiones técnicas
+Este documento reúne lo que define a Lupa Ciudadana (antes Encuestas Libres). Las decisiones técnicas
 (ingesta, clasificación, prototipo) se toman a partir de acá. Si una decisión
 choca con un principio, gana el principio o se discute y se cambia este
 documento.
@@ -404,7 +404,7 @@ de las fuentes nacionales.
 ## Más detalle
 
 - Diseño completo (identidad, índice, voto, costos y riesgos):
-  [Encuestas Libres: concepto y arquitectura](https://claude.ai/artifact/9J9zMqgEx2htN6HFo4c42t).
+  [Concepto y arquitectura (documento hecho con el nombre anterior, Encuestas Libres)](https://claude.ai/artifact/9J9zMqgEx2htN6HFo4c42t).
 - Ingesta de fuentes oficiales: [INGESTA.md](INGESTA.md).
 - Boceto clickeable de las pantallas (mobile, datos de ejemplo):
-  [Encuestas Libres: boceto de pantallas](https://claude.ai/artifact/NzxAVWx7STR9MYW7DzCqqP).
+  [Boceto de pantallas (versión con el nombre anterior)](https://claude.ai/artifact/NzxAVWx7STR9MYW7DzCqqP).

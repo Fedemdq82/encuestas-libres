@@ -1,4 +1,4 @@
-/* Encuestas Libres · app del piloto de San Miguel de Tucumán.
+/* Lupa Ciudadana · app del piloto de San Miguel de Tucumán.
  *
  * Sin dependencias ni compilación: HTML + JS que GitHub Pages sirve tal cual.
  * Pantallas (por la dirección después del #):
@@ -18,6 +18,7 @@
 
   var SERVIDOR = ((window.EL_CONFIG || {}).servidor || '').trim();
   var MODO_PRUEBA = !SERVIDOR;
+  // Clave con el nombre anterior a propósito: así nadie pierde sus respuestas guardadas.
   var CLAVE = 'encuestas-libres:piloto:v1';
   var REPO = 'https://github.com/fedemdq82/encuestas-libres';
 
@@ -129,7 +130,7 @@
   function barra(opts) {
     opts = opts || {};
     var izq = opts.volver ? '<a class="volver" href="' + opts.volver + '">← ' + esc(opts.volverTexto || 'Volver') + '</a>'
-      : '<a class="marca" href="#/">Encuestas Libres</a>';
+      : '<a class="marca" href="#/">Lupa Ciudadana</a>';
     return '<header class="barra">' + izq + '<span class="espacio"></span><a class="ayuda" href="#/como-funciona">Cómo funciona</a></header>';
   }
   function avisoModo() {
@@ -139,7 +140,7 @@
   function pie(html) { return '<div class="pie-fijo"><div class="adentro">' + html + '</div></div>'; }
   function pintar(html, titulo) {
     app.innerHTML = html;
-    document.title = (titulo ? titulo + ' · ' : '') + 'Encuestas Libres';
+    document.title = (titulo ? titulo + ' · ' : '') + 'Lupa Ciudadana';
     window.scrollTo(0, 0);
     var h = app.querySelector('h1'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
   }

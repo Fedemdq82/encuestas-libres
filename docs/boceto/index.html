@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Encuestas Libres: boceto de pantallas</title>
+<title>Lupa Ciudadana: boceto de pantallas</title>
 <style>body{margin:0;background:#F6F5F1}</style>
 </head>
 <body>
@@ -62,7 +62,7 @@ async function load() {
   const res = await fetch(name + '.dc.html');
   if (!res.ok) { app.textContent = 'Pantalla no encontrada.'; return; }
   const doc = new DOMParser().parseFromString(await res.text(), 'text/html');
-  document.title = (doc.title || name) + ' · Encuestas Libres';
+  document.title = (doc.title || name) + ' · Lupa Ciudadana';
   doc.querySelectorAll('helmet link, helmet style').forEach(n => {
     const key = n.outerHTML; if (injected.has(key)) return; injected.add(key);
     document.head.appendChild(n.cloneNode(true));
