@@ -14,6 +14,8 @@ Etapas acordadas:
 - **C. Voto abierto con identidad.** Validación contra RENAPER y votos por
   jurisdicción.
 
+**Estado (diciembre 2026):** las etapas B y C quedan en pausa por el costo legal y administrativo. El proyecto sigue en la etapa A, sin cuentas ni datos personales. Este documento queda como referencia para cuando se retomen.
+
 La idea es que B ya use el mismo registro y los mismos tokens que C, y que
 entre B y C solo cambie la forma de validar a la persona.
 
