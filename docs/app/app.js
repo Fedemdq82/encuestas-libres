@@ -151,14 +151,63 @@
   }
 
   // ---------- pantallas ----------
+  // ---------- selector de jurisdicción (Nación · Provincia · Mi municipio) ----------
+  var MUNICIPIOS = ['San Miguel de Tucumán', 'Yerba Buena', 'Tafí Viejo', 'Las Talitas', 'Banda del Río Salí',
+    'Alderetes', 'Concepción', 'Aguilares', 'Monteros', 'Famaillá', 'Lules', 'Bella Vista',
+    'Juan Bautista Alberdi', 'La Cocha', 'Simoca', 'Tafí del Valle', 'Trancas', 'Graneros', 'Burruyacú'];
+  var NIVELES_UI = [
+    { v: '', label: 'Todas' },
+    { v: 'nacional', label: 'Nación' },
+    { v: 'provincial', label: 'Provincia' },
+    { v: 'municipal', label: 'Mi municipio' }
+  ];
+  function eleccion() {
+    var e = local().jurisdiccion || {};
+    return { nivel: e.nivel || '', municipio: e.municipio || '' };
+  }
+  function guardarEleccion(e) { var d = local(); d.jurisdiccion = e; guardarLocal(d); }
+  function nivelDe(n) {
+    var nv = n.fuente.nivel || 'provincial';
+    return nv === 'comunal' ? 'municipal' : nv;
+  }
+  function pasaFiltro(n, e) {
+    if (!e.nivel) return true;
+    if (nivelDe(n) !== e.nivel) return false;
+    return e.nivel !== 'municipal' || (e.municipio && n.fuente.municipio === e.municipio);
+  }
+  function selectorHTML(e) {
+    var botones = NIVELES_UI.map(function (x) {
+      return '<button class="chip-boton" data-nivel="' + x.v + '" aria-pressed="' + (e.nivel === x.v) + '">' + x.label + '</button>';
+    }).join('');
+    var muni = '';
+    if (e.nivel === 'municipal') {
+      muni = '<label class="chico" for="municipio" style="display:flex;flex-direction:column;gap:4px">¿En qué municipio vivís?' +
+        '<select id="municipio" class="campo"><option value="">Elegí tu municipio</option>' +
+        MUNICIPIOS.map(function (m) { return '<option' + (m === e.municipio ? ' selected' : '') + '>' + esc(m) + '</option>'; }).join('') +
+        '</select></label>';
+    }
+    return '<section class="tarjeta selector" aria-label="Elegí qué normas ver"><h2>¿Qué normas querés ver?</h2>' +
+      '<div class="chips" role="group">' + botones + '</div>' + muni +
+      '<p class="chico">Queda guardado en este celular. Cuando validemos identidad con el DNI, el municipio va a salir del domicilio del documento.</p></section>';
+  }
+  function vacioHTML(e) {
+    if (e.nivel === 'municipal' && !e.municipio) return '<div class="tarjeta"><p>Elegí tu municipio para ver sus normas.</p></div>';
+    var donde = e.nivel === 'nacional' ? 'nacionales' : e.nivel === 'provincial' ? 'de la Provincia' : 'de ' + esc(e.municipio);
+    return '<div class="tarjeta"><p>Todavía no hay fichas de normas ' + donde + '. ' +
+      (e.nivel === 'municipal' ? 'Las sumamos cuando el municipio publique decretos u ordenanzas en el Boletín Oficial.' : 'Las sumamos en las próximas semanas.') +
+      '</p><button class="boton texto" data-nivel="">Ver todas</button></div>';
+  }
+
   function inicio() {
     var d = local();
+    var e = eleccion();
+    var visibles = normas.filter(function (n) { return pasaFiltro(n, e); });
     var hechas = normas.filter(function (n) { return d.respuestas[n.id]; }).length;
-    var items = normas.map(function (n) {
+    var items = visibles.map(function (n) {
       var r = d.respuestas[n.id];
       var estado = r ? '<span class="chip ok">Ya opinaste ✓</span>' : '';
       return '<li><a class="norma-link" href="#/n/' + esc(n.id) + '">' +
-        '<div class="chips"><span class="chip">' + esc(n.tema) + '</span>' + estado + '</div>' +
+        '<div class="chips"><span class="chip">' + esc(n.fuente.jurisdiccion) + '</span><span class="chip">' + esc(n.tema) + '</span>' + estado + '</div>' +
         '<span class="t">' + esc(n.titulo) + '</span>' +
         '<span class="meta">' + esc(numeroNorma(n)) + ' · publicada el ' + esc(fecha(n.fuente.publicado)) + '</span></a></li>';
     }).join('');
@@ -166,10 +215,11 @@
       '<main>' +
       '<div class="chips"><span class="chip">Piloto · San Miguel de Tucumán</span><span class="chip aviso">Encuesta no validada</span></div>' +
       '<h1>¿Qué dicen las normas nuevas de Tucumán? ¿Qué opinás?</h1>' +
+      selectorHTML(e) +
       '<p>Elegí una. Te contamos qué dice en palabras simples, con el texto oficial a mano. Después respondés 3 preguntas cortas para ver si se entendió y das tu opinión.</p>' +
       avisoModo() +
       '<p class="chico">' + hechas + ' de ' + normas.length + ' respondidas en este celular.</p>' +
-      '<ul class="lista-normas">' + items + '</ul>' +
+      (visibles.length ? '<ul class="lista-normas">' + items + '</ul>' : vacioHTML(e)) +
       '<a class="norma-link" href="#/agenda"><div class="chips"><span class="chip">Agenda ciudadana</span><span class="chip aviso">Prueba</span></div>' +
         '<span class="t">¿Qué proyectos querés que se traten primero?</span><span class="meta">Proyectos de ley presentados en Tucumán y en Diputados que todavía no se votaron</span></a>' +
       '<a class="norma-link" href="#/compras"><div class="chips"><span class="chip">Auditoría ciudadana</span><span class="chip aviso">Prototipo</span></div>' +
@@ -179,9 +229,24 @@
       '<a href="#/como-funciona">Cómo armamos las fichas y qué guardamos →</a></div>' +
       '</main>', 'Piloto Tucumán');
 
-    cargarEstado().then(function (e) {
+    app.querySelectorAll('[data-nivel]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var nv = b.getAttribute('data-nivel');
+        guardarEleccion({ nivel: nv, municipio: nv === 'municipal' ? e.municipio : e.municipio });
+        // La Agenda usa el mismo criterio (Tucumán / Nación).
+        agendaFiltro.jur = nv === 'nacional' ? 'Nación' : nv === 'provincial' ? 'Tucumán' : '';
+        var y = window.scrollY; inicio(); window.scrollTo(0, y);
+      });
+    });
+    var sel = document.getElementById('municipio');
+    if (sel) sel.addEventListener('change', function () {
+      guardarEleccion({ nivel: 'municipal', municipio: sel.value });
+      var y = window.scrollY; inicio(); window.scrollTo(0, y);
+    });
+
+    cargarEstado().then(function (est) {
       var el = document.getElementById('estado-datos');
-      if (el) el.innerHTML = lineaEstado(e);
+      if (el) el.innerHTML = lineaEstado(est);
     });
   }
 
@@ -635,6 +700,10 @@
   var agendaPorId = {};
   var agendaConteos = null; // {proyectos: {id: {quiero, pago}}} desde la planilla
   var agendaFiltro = { jur: '', buscar: '', cuantos: 30 };
+  (function () {   // la Agenda arranca con la jurisdicción elegida en el inicio
+    var nv = eleccion().nivel;
+    agendaFiltro.jur = nv === 'nacional' ? 'Nación' : nv === 'provincial' ? 'Tucumán' : '';
+  })();
   var CNE = 'https://www.electoral.gob.ar/';
   function cargarAgenda() {
     if (agenda) return Promise.resolve(agenda);

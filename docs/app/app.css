@@ -155,3 +155,6 @@ h1:focus { outline: none; }
 .estado-datos.mal { background: var(--rojo-claro); color: var(--rojo); }
 .estado-datos .punto { flex: none; width: 10px; height: 10px; margin-top: 5px; border-radius: 50%; background: var(--verde); }
 .estado-datos.mal .punto { background: var(--rojo); }
+.selector .chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.selector .chip-boton { padding: 0 6px; font-size: 14px; min-height: 44px; }
+@media (max-width: 420px) { .selector .chips { grid-template-columns: 1fr 1fr; } .selector .chip-boton { font-size: 15px; } }
