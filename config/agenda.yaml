@@ -38,6 +38,17 @@ ceremonial:
   - autorizando al p.e. a donar
   - donacion de inmueble
   - declarando de utilidad publica
+  - utilidad publica y sujeto a expropiacion
+  - declara de interes
+  - transfiere a titulo gratuito
+  - heroe nacional
+  - capital arqueologica
+  - monumento natural
+  - sello postal
+  - patrimonio inmaterial
+  - kilometro 0
+  - como "ano del
+  - instituir a la
 
 # "A quién afecta": grupos que se detectan por palabras del título. Es una
 # lectura automática; la ficha completa lo confirma con citas.
@@ -61,19 +72,19 @@ a_quien:
 # (hoy, los del Senado: su buscador no informa el giro). Gana el primero que
 # coincide, en este orden.
 tema_por_palabras:
-  trabajo_seguridad_social: [jubila, pension, prevision, trabajador, laboral, empleo, salari, sindica, convenio colectivo]
-  salud_desarrollo_social: [salud, enfermedad, hospital, medicament, discapacidad, adiccion, sanitari, obra social, alimentari]
-  educacion_cultura_deporte: [educacion, educativ, escuela, escolar, docente, universi, cultura, deporte]
-  justicia_seguridad: [codigo penal, penal, delito, pena, carcel, judicial, justicia, seguridad, policia, codigo civil]
-  economia_finanzas: [impuesto, tribut, gravamen, presupuesto, deuda, coparticipacion, ganancias, financier, moneda, banco central]
-  derechos_familia_consumidores: [consumidor, usuario, mujer, genero, violencia, nino, nina, adolescen, familia, derechos humanos]
-  energia_mineria: [energia, electric, gas, combustible, hidrocarburo, mineria, minero, litio, petrole]
-  ambiente: [ambient, bosque, glaciar, residuo, clima, agua, humedal, fauna]
-  infraestructura_transporte_vivienda: [vivienda, transporte, ruta, ferrocarril, obra publica, alquiler, aeropuerto]
-  produccion_comercio: [produccion, productor, agro, agricol, ganad, industria, pyme, comercio, turismo, economias regionales]
-  ciencia_tecnologia_comunicaciones: [ciencia, tecnolog, internet, digital, telecomunicacion, medios, inteligencia artificial]
-  relaciones_exteriores_defensa: [tratado, convenio internacional, defensa nacional, fuerzas armadas, malvinas, mercosur]
-  instituciones_estado: [electoral, eleccion, constitucion, municipio, decreto de necesidad, ministerio, administracion publica]
+  relaciones_exteriores_defensa: [aprueba el acuerdo, aprueba el convenio, aprueba las enmiendas, convenio constitutivo, naciones unidas, tratado, estados unidos, base naval, soberania, defensa nacional, fuerzas armadas, malvinas, mercosur, espacios maritimos]
+  trabajo_seguridad_social: [jubila, pension, prevision, trabajador, trabajo, laboral, empleo, salari, sindica, convenio colectivo, convenciones o acuerdos colectivos, casas particulares, periodista, proteccion social]
+  salud_desarrollo_social: [salud, enfermedad, hospital, medicament, medicina, terapeut, discapacidad, adiccion, sanitari, obra social, alimentari, suicidio, patologia, puericultura, socioemocional, asistencia social, juego, apuestas]
+  educacion_cultura_deporte: [educacion, educativ, escuela, escolar, docente, universi, cultura, deport, clubes, cinematograf, audiovisual, mecenazgo]
+  justicia_seguridad: [codigo penal, penal, penitenciari, delito, pena, carcel, judicial, justicia, juzgado, camara federal, magistratura, procesos colectivos, seguridad, policia, codigo civil, anticorrupcion, etica publica, etica en el ejercicio]
+  economia_finanzas: [impuesto, tribut, gravamen, presupuesto, deuda, coparticipacion, ganancias, financi, moneda, banco central, fondo monetario, tarjetas de credito, contribuyentes, ejecucion fiscal, exteriorizacion de activos, grandes inversiones, rigi]
+  derechos_familia_consumidores: [consumidor, usuario, mujer, genero, violencia, nino, nina, menores, adolescen, familia, hogares, alimentantes, discrimina, igualdad, derechos humanos]
+  energia_mineria: [energia, biocombustible, electric, gas, combustible, bioetanol, nuclear, hidrocarburo, mineria, minero, minerales, litio, petrole]
+  ambiente: [ambient, bosque, glaciar, residuo, clima, humedal, fauna, animales, orcas, riesgo, proteccion civil, emergencia hidrica]
+  infraestructura_transporte_vivienda: [vivienda, transporte, ruta, vial, transito, ferrocarril, obra publica, alquiler, aeropuerto, aereo, aeronautic, cabotaje, marina mercante, via navegable, corredor, hidric, dominial, proyectos publicos estrategicos]
+  produccion_comercio: [produccion, productor, agro, agricol, agrario, ganad, industria, pyme, pequenas y medianas empresas, pequena y mediana empresa, comercio, turismo, economias regionales, pesca, acuicultura, cooperativa, mercados, fertilizante, sociedades]
+  ciencia_tecnologia_comunicaciones: [ciencia, tecnolog, internet, digital, telecomunicacion, medios, inteligencia artificial, alerta, celular]
+  instituciones_estado: [electoral, eleccion, constitucion, municipio, necesidad y urgencia, dnu, decreto, bicameral, jefatura de gabinete, ministerio, administracion, politicas publicas, ciudadania, meteorolog]
 
 # Comisiones que marcan que el proyecto tiene impacto fiscal (Nación y Tucumán).
 impacto_fiscal: [PRESUPUESTO Y HACIENDA, HACIENDA Y PRESUPUESTO]

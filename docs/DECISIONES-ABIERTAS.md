@@ -24,7 +24,7 @@ nada. La columna "En la app" del resumen dice qué entró.
 
 | # | Tema | Recomendación corta | Decisión | En la app |
 |---|---|---|---|---|
-| 1 | Base de proyectos presentados para marcar agenda | Cargar todos los proyectos, que el usuario elija temas y que el script descarte lo de trámite | Pendiente | Provisorio: proyectos de ley de Diputados y de la Legislatura de Tucumán, sin resumen de IA todavía |
+| 1 | Base de proyectos presentados para marcar agenda | Cargar todos los proyectos, que el usuario elija temas y que el script descarte lo de trámite | Pendiente | Provisorio: proyectos de ley de Diputados, el Senado y la Legislatura de Tucumán, sin resumen de IA todavía |
 | 2 | Cuántos apoyos tiene cada persona para la agenda | Puntos limitados por mes o 3 prioridades por tema | Pendiente | Provisorio: 3 prioridades por tema (opción C) |
 | 3 | Costo y financiamiento de lo que se pide | Separar "lo quiero" de "lo quiero y propongo pagarlo así" | Pendiente | Provisorio: los dos tipos de apoyo y el ranking por el segundo. Falta el costo por habitante |
 | 4 | Bien común sin tocar el voto | Costo de oportunidad antes de votar, resultados por grupo y premiar consensos | Pendiente | No: necesita datos de costo y grupos |
@@ -71,8 +71,8 @@ Mostrarlos todos sería tedioso para el usuario.
   ingesta. El Senado y el Concejo de San Miguel de Tucumán, después.
 
 **En la app (provisorio).** Pantalla "Agenda ciudadana" con los proyectos de
-ley presentados desde el 1 de junio de 2026 en Diputados y en la Legislatura
-de Tucumán que siguen sin votarse (773 al armarla). Salen del histórico
+ley presentados desde el 1 de junio de 2026 en Diputados, el Senado y la
+Legislatura de Tucumán que siguen sin votarse (1.025 al sumar el Senado). Salen del histórico
 oficial (`historico/`) con `python -m piloto.agenda`. El tema sale de la
 comisión, como en SEPARADORES.md. Los ceremoniales y de rutina se descartan
 con una lista pública de palabras (`config/agenda.yaml`). La persona elige de
