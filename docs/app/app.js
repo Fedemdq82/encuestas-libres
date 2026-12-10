@@ -122,7 +122,7 @@
   }
   function numeroNorma(n) {
     var t = n.fuente.titulo_oficial || '';
-    var m = /N[°º]\s*([\d.\/]+(?:\/\d+)?)/.exec(t);
+    var m = /N[°º]\s*([\d.\/]+(?:\/\d+)?)/.exec(t) || /^(?:Ley|Decreto|Resoluci[oó]n|Disposici[oó]n)\s+([\d.\/]+)/i.exec(t);
     var num = m ? m[1] : '';
     if (n.fuente.tipo === 'Ley' && /^\d{4,}$/.test(num)) num = num.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
     return n.fuente.tipo + (num ? ' ' + num : '');
@@ -198,36 +198,101 @@
       '</p><button class="boton texto" data-nivel="">Ver todas</button></div>';
   }
 
+  // ---------- "Ya decidido" vs "Todavía se puede cambiar" ----------
+  // Las normas del Boletín ya están aprobadas y publicadas: opinar no las cambia (sirve de termómetro).
+  // Lo que todavía se puede influir son los proyectos sin votar y los DNU, que el Congreso puede rechazar.
+  function esDNU(n) {
+    // Solo por el título oficial: los considerandos de otras normas suelen citar DNU viejos.
+    return /necesidad y urgencia|\bDNU\b/i.test(n.fuente.titulo_oficial || '');
+  }
+  function estadoNorma(n) {
+    if (esDNU(n)) return { chip: '<span class="chip vivo">Ya rige, pero el Congreso puede rechazarlo</span>',
+      titulo: 'Ya rige, pero todavía se puede cambiar',
+      texto: 'Es un decreto de necesidad y urgencia: el Presidente lo firmó y ya se aplica, pero el Congreso puede rechazarlo. Si las dos cámaras lo rechazan, deja de valer. Tu opinión llega a tiempo.' };
+    var quien = nivelDe(n) === 'nacional' ? 'el Gobierno nacional o el Congreso' : nivelDe(n) === 'provincial' ? 'el Gobierno de la Provincia o la Legislatura' : 'el municipio o el Concejo Deliberante';
+    return { chip: '<span class="chip">Ya decidida</span>',
+      titulo: 'Esto ya está decidido',
+      texto: 'Ya se aprobó y se publicó en el Boletín Oficial. Tu opinión no la cambia: sirve para que se sepa qué piensa la gente. Para cambiarla, ' + quien + ' tendría que sacar una norma nueva.' };
+  }
+  function jurAgenda(nivel) { return nivel === 'nacional' ? 'Nación' : nivel === 'provincial' ? 'Tucumán' : ''; }
+  var DNU_TXT = /necesidad y urgencia|\bDNU\b/i;
+  var ORDEN_ESTADO = { 'Con dictamen': 0, 'En comisión': 1, 'Presentado': 2 };
+  function proyectosVivos(e) {
+    // Los que están más cerca de votarse primero (con dictamen), después los más nuevos.
+    if (e.nivel === 'municipal') return [];
+    var j = jurAgenda(e.nivel);
+    return agenda.proyectos.filter(function (p) { return !j || p.jurisdiccion === j; })
+      .slice().sort(function (a, b) {
+        var oa = ORDEN_ESTADO[a.estado] == null ? 3 : ORDEN_ESTADO[a.estado], ob = ORDEN_ESTADO[b.estado] == null ? 3 : ORDEN_ESTADO[b.estado];
+        // Los que buscan anular o revisar un DNU van primero: el DNU ya rige y el Congreso puede tirarlo abajo.
+        var da = DNU_TXT.test(a.titulo) ? 0 : 1, db = DNU_TXT.test(b.titulo) ? 0 : 1;
+        return da - db || oa - ob || (b.ingreso || '').localeCompare(a.ingreso || '');
+      });
+  }
+  function vivosHTML(e) {
+    if (e.nivel === 'municipal') {
+      return '<div class="tarjeta"><p>Todavía no traemos los proyectos del Concejo Deliberante' + (e.municipio ? ' de ' + esc(e.municipio) : '') +
+        '. Los vamos a sumar: es donde más cerca estás de la decisión.</p></div>';
+    }
+    if (!agenda) return '<p class="cargando chico">Cargando proyectos…</p>';
+    var lista = proyectosVivos(e);
+    var filas = lista.slice(0, 3).map(function (p) {
+      return '<li><a class="norma-link" href="#/agenda/p/' + esc(p.id) + '"><div class="chips"><span class="chip vivo">Sin votar</span><span class="chip">' +
+        esc(p.jurisdiccion === 'Nación' ? 'Nación · ' + (p.camara === 'Senado' ? 'Senado' : 'Diputados') : 'Legislatura de Tucumán') + '</span><span class="chip">' + esc(p.estado) + '</span></div>' +
+        '<span class="t" style="font-size:16px">' + esc(corto(legible(p.titulo), 120)) + '</span>' +
+        '<span class="meta">Expte. ' + esc(p.expediente) + ' · ingresó el ' + esc(fecha(p.ingreso)) + '</span></a></li>';
+    }).join('');
+    return '<ul class="lista-normas">' + filas + '</ul>' +
+      '<a class="boton principal" href="#/agenda">Ver los ' + lista.length + ' proyectos sin votar y elegir prioridades</a>';
+  }
+
   function inicio() {
     var d = local();
     var e = eleccion();
     var visibles = normas.filter(function (n) { return pasaFiltro(n, e); });
+    var dnus = visibles.filter(esDNU), decididas = visibles.filter(function (n) { return !esDNU(n); });
     var hechas = normas.filter(function (n) { return d.respuestas[n.id]; }).length;
-    var items = visibles.map(function (n) {
+    function fila(n) {
       var r = d.respuestas[n.id];
       var estado = r ? '<span class="chip ok">Ya opinaste ✓</span>' : '';
       return '<li><a class="norma-link" href="#/n/' + esc(n.id) + '">' +
-        '<div class="chips"><span class="chip">' + esc(n.fuente.jurisdiccion) + '</span><span class="chip">' + esc(n.tema) + '</span>' + estado + '</div>' +
+        '<div class="chips">' + estadoNorma(n).chip + '<span class="chip">' + esc(n.fuente.jurisdiccion) + '</span><span class="chip">' + esc(n.tema) + '</span>' + estado + '</div>' +
         '<span class="t">' + esc(n.titulo) + '</span>' +
         '<span class="meta">' + esc(numeroNorma(n)) + ' · publicada el ' + esc(fecha(n.fuente.publicado)) + '</span></a></li>';
-    }).join('');
+    }
     pintar(barra() +
       '<main>' +
-      '<div class="chips"><span class="chip">Piloto · San Miguel de Tucumán</span><span class="chip aviso">Encuesta no validada</span></div>' +
-      '<h1>¿Qué dicen las normas nuevas de Tucumán? ¿Qué opinás?</h1>' +
+      '<div class="chips"><span class="chip">Piloto · Tucumán</span><span class="chip aviso">Encuesta no validada</span></div>' +
+      '<h1>¿Qué se decide en Tucumán y en el país? ¿Qué opinás?</h1>' +
       selectorHTML(e) +
-      '<p>Elegí una. Te contamos qué dice en palabras simples, con el texto oficial a mano. Después respondés 3 preguntas cortas para ver si se entendió y das tu opinión.</p>' +
-      avisoModo() +
-      '<p class="chico">' + hechas + ' de ' + normas.length + ' respondidas en este celular.</p>' +
-      (visibles.length ? '<ul class="lista-normas">' + items + '</ul>' : vacioHTML(e)) +
-      '<a class="norma-link" href="#/agenda"><div class="chips"><span class="chip">Agenda ciudadana</span><span class="chip aviso">Prueba</span></div>' +
-        '<span class="t">¿Qué proyectos querés que se traten primero?</span><span class="meta">Proyectos de ley presentados en Tucumán y en Diputados que todavía no se votaron</span></a>' +
+      '<div class="tarjeta dos-tipos">' +
+        '<p><span class="chip vivo">Todavía se puede cambiar</span> Proyectos que todavía no se votaron. Tu opinión llega <strong>antes</strong> de que decidan.</p>' +
+        '<p><span class="chip">Ya decidida</span> Normas que ya se aprobaron y se publicaron. Ya rigen. Tu opinión no las cambia, pero muestra qué piensa la gente.</p>' +
+      '</div>' +
+      '<section class="bloque-inicio"><h2 class="titulo-seccion vivo">Todavía se puede cambiar</h2>' +
+        (dnus.length ? '<ul class="lista-normas">' + dnus.map(fila).join('') + '</ul>' : '') +
+        '<div id="vivos">' + vivosHTML(e) + '</div>' +
+      '</section>' +
+      '<section class="bloque-inicio"><h2 class="titulo-seccion">Ya decidido: opiná igual</h2>' +
+        '<p class="chico">Te contamos qué dice cada norma en palabras simples, con el texto oficial a mano. Respondés 3 preguntas cortas y das tu opinión.</p>' +
+        avisoModo() +
+        '<p class="chico">' + hechas + ' de ' + normas.length + ' respondidas en este celular.</p>' +
+        (decididas.length ? '<ul class="lista-normas">' + decididas.map(fila).join('') + '</ul>' : vacioHTML(e)) +
+      '</section>' +
       '<a class="norma-link" href="#/compras"><div class="chips"><span class="chip">Auditoría ciudadana</span><span class="chip aviso">Prototipo</span></div>' +
         '<span class="t">¿Qué está comprando el Estado y a cuánto?</span><span class="meta">Adjudicaciones 2026 de Tucumán publicadas en el Boletín Oficial, con la cita de cada monto</span></a>' +
       '<div id="estado-datos"></div>' +
       '<div class="tarjeta nota"><p class="chico">No pedimos tu nombre ni tu DNI. Por eso esta encuesta <strong>no es representativa</strong>: muestra lo que opinan quienes la respondieron. La validación de identidad llega en una etapa siguiente.</p>' +
       '<a href="#/como-funciona">Cómo armamos las fichas y qué guardamos →</a></div>' +
-      '</main>', 'Piloto Tucumán');
+      '</main>', 'Lupa Ciudadana');
+
+    if (!agenda && e.nivel !== 'municipal') cargarAgenda().then(function () {
+      var el = document.getElementById('vivos');
+      if (el && location.hash.replace(/^#\/?/, '') === '') el.innerHTML = vivosHTML(eleccion());
+    }).catch(function () {
+      var el = document.getElementById('vivos');
+      if (el) el.innerHTML = '<a class="boton principal" href="#/agenda">Ver los proyectos sin votar</a>';
+    });
 
     app.querySelectorAll('[data-nivel]').forEach(function (b) {
       b.addEventListener('click', function () {
@@ -270,8 +335,9 @@
         '<a class="boton texto" href="#/n/' + esc(n.id) + '/opinar">Opinar sin las preguntas</a>';
     pintar(barra({ volver: '#/', volverTexto: 'Todas las normas' }) +
       '<main>' +
-      '<div class="chips"><span class="chip">' + esc(n.fuente.jurisdiccion) + '</span><span class="chip">' + esc(numeroNorma(n)) + '</span>' + revision + '</div>' +
+      '<div class="chips">' + estadoNorma(n).chip + '<span class="chip">' + esc(n.fuente.jurisdiccion) + '</span><span class="chip">' + esc(numeroNorma(n)) + '</span>' + revision + '</div>' +
       '<h1>' + esc(n.titulo) + '</h1>' +
+      (function () { var st = estadoNorma(n); return '<div class="tarjeta estado-norma' + (esDNU(n) ? ' vivo' : '') + '"><strong>' + st.titulo + '</strong><p>' + st.texto + '</p></div>'; })() +
       '<section class="tarjeta"><h2>Lo esencial</h2><p style="font-size:18px">' + esc(n.resumen.texto) + '</p>' + citaHTML(n.resumen.cita, n) + '</section>' +
       '<section class="tarjeta"><h2>Qué dice</h2><ul class="puntos">' + puntos + '</ul></section>' +
       '<section class="tarjeta">' +
@@ -439,7 +505,8 @@
     pintar(barra({ volver: '#/', volverTexto: 'Inicio' }) +
       '<main><h1>Cómo funciona</h1>' +
       '<section class="tarjeta"><h2>De dónde salen las fichas</h2>' +
-        '<p>Un programa descarga todos los días el Boletín Oficial de Tucumán y guarda cada documento con su huella digital. Las fichas las redacta una inteligencia artificial (Claude) con reglas públicas: cada afirmación lleva una cita del texto oficial, sin adjetivos que opinen, y si el documento no dice algo, la ficha lo aclara.</p>' +
+        '<p><strong>Ya decidida o todavía se puede cambiar.</strong> Las normas publicadas en el Boletín Oficial ya se aprobaron y rigen: opinar sobre ellas sirve para saber qué piensa la gente, pero no las cambia. Lo que todavía se puede influir son los proyectos que no se votaron (en el Congreso, la Legislatura o el Concejo Deliberante) y los decretos de necesidad y urgencia, que ya rigen pero el Congreso puede rechazar. Por eso esos van primero.</p>' +
+        '<p>Un programa descarga todos los días el Boletín Oficial de Tucumán y el de la Nación y guarda cada documento con su huella digital. Las fichas las redacta una inteligencia artificial (Claude) con reglas públicas: cada afirmación lleva una cita del texto oficial, sin adjetivos que opinen, y si el documento no dice algo, la ficha lo aclara.</p>' +
         '<p>Antes de publicar, un control automático comprueba que <strong>cada cita aparezca tal cual</strong> en el documento oficial. Si una no aparece, la ficha no se publica. Después una persona revisa cada ficha; mientras no la revisó, la ficha lo dice.</p>' +
         '<p class="chico">Normas de este piloto:</p><ul class="chico" style="margin:0;padding-left:20px">' + lista + '</ul>' +
       '</section>' +
@@ -731,7 +798,7 @@
   }
   function chipsProyecto(p) {
     var d = apoyos(), a = d.apoyos[p.id];
-    return '<div class="chips"><span class="chip">' + esc(p.jurisdiccion) + (p.camara === 'Senado' ? ' · Senado' : '') + '</span><span class="chip">' + esc(p.estado) + '</span>' +
+    return '<div class="chips"><span class="chip vivo">Sin votar</span><span class="chip">' + esc(p.jurisdiccion) + (p.camara === 'Senado' ? ' · Senado' : '') + '</span><span class="chip">' + esc(p.estado) + '</span>' +
       (p.impacto_fiscal ? '<span class="chip aviso">Pasa por Presupuesto</span>' : '') +
       (a ? '<span class="chip ok">' + (a.tipo === 'pago' ? 'Tu prioridad, con propuesta de pago ✓' : 'Tu prioridad ✓') + '</span>' : '') + '</div>';
   }
@@ -772,7 +839,7 @@
       var visibles = lista.slice(0, agendaFiltro.cuantos);
       pintar(barra({ volver: '#/', volverTexto: 'Inicio' }) +
         '<main>' +
-        '<div class="chips"><span class="chip">Agenda ciudadana</span><span class="chip aviso">Prueba</span></div>' +
+        '<div class="chips"><span class="chip vivo">Todavía se puede cambiar</span><span class="chip">Agenda ciudadana</span><span class="chip aviso">Prueba</span></div>' +
         '<h1>¿Qué proyectos querés que se traten primero?</h1>' +
         '<p>Son proyectos de ley que ya presentaron legisladores de Tucumán, diputados y senadores nacionales, y que todavía no se votaron. Elegí hasta ' + cupo + ' prioridades por tema. Tener pocas obliga a elegir, y eso hace que la lista diga algo.</p>' +
         '<div class="tarjeta"><h2>Tus prioridades</h2><ul class="lista-simple">' + resumen + '</ul>' +

@@ -158,3 +158,15 @@ h1:focus { outline: none; }
 .selector .chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
 .selector .chip-boton { padding: 0 6px; font-size: 14px; min-height: 44px; }
 @media (max-width: 420px) { .selector .chips { grid-template-columns: 1fr 1fr; } .selector .chip-boton { font-size: 15px; } }
+
+/* "Todavía se puede cambiar" (verde) vs "Ya decidida" (gris) */
+.chip.vivo { color: var(--verde); background: var(--verde-claro); border: 1px solid var(--verde); }
+.dos-tipos { display: flex; flex-direction: column; gap: 10px; }
+.dos-tipos p { margin: 0; }
+.dos-tipos .chip { display: inline-block; margin-right: 4px; }
+.bloque-inicio { display: flex; flex-direction: column; gap: 12px; }
+.titulo-seccion { font-size: 20px; color: var(--texto); text-transform: none; letter-spacing: 0; padding-left: 10px; border-left: 5px solid var(--borde-2); }
+.titulo-seccion.vivo { border-left-color: var(--verde); }
+.estado-norma { border-left: 5px solid var(--borde-2); }
+.estado-norma.vivo { border-left-color: var(--verde); }
+.estado-norma p { margin: 4px 0 0; }
