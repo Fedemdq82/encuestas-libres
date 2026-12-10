@@ -149,3 +149,9 @@ h1:focus { outline: none; }
 .chip-boton { font: inherit; font-size: 15px; font-weight: 700; min-height: 40px; padding: 0 14px; border-radius: 20px; border: 1px solid var(--borde-2); background: var(--tarjeta); color: var(--texto-2); cursor: pointer; }
 .chip-boton[aria-pressed="true"] { background: var(--azul); border-color: var(--azul); color: #fff; }
 .campo { font: inherit; font-size: 17px; min-height: 48px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--borde-2); background: var(--tarjeta); }
+
+/* Estado de la actualización automática */
+.estado-datos { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 12px; font-size: 14px; text-decoration: none; color: var(--texto-2); background: var(--verde-claro); margin: 0 0 12px; }
+.estado-datos.mal { background: var(--rojo-claro); color: var(--rojo); }
+.estado-datos .punto { flex: none; width: 10px; height: 10px; margin-top: 5px; border-radius: 50%; background: var(--verde); }
+.estado-datos.mal .punto { background: var(--rojo); }
