@@ -31,6 +31,7 @@ nada. La columna "En la app" del resumen dice qué entró.
 | 5 | Franjas de edad | Guardar solo la franja, usarla solo para mostrar, voto desde los 16 | Pendiente | Solo "a quién afecta". La franja espera la validación con DNI (E5) |
 | 6 | Iniciativa popular | La app como antesala para marcar agenda, sin juntar firmas por ahora | Pendiente | Provisorio: pantalla explicativa con enlace a la Cámara Nacional Electoral |
 | 7 | Exposición personal | Nada a título personal: redactar y guardar hasta tener la asociación civil | Pendiente | No aplica a la app: es una regla de trabajo |
+| 8 | Que se haga la voluntad de la mayoría | Combinar costo político visible, compromiso público de representantes y canales legales, sin que la app se declare vinculante | Pendiente | No: es una regla de diseño; el costo político visible ya está previsto |
 
 ---
 
@@ -356,5 +357,62 @@ organización que lo respalde.
 **Cómo encaja.** El principio 9 de VISION.md y la etapa E4 del ROADMAP ya
 ponen a la asociación civil como quien asume costos y trámites. Esto suma los
 pedidos de acceso a la información a esa lista.
+
+**Decisión:** pendiente.
+
+---
+
+## 8. Que se haga la voluntad de la mayoría
+
+**Problema.** El compañero planteó que no alcanza con opinar: la idea es
+decidir, que se haga lo que quiere la mayoría. Hoy la app informa y junta
+opiniones, pero los que deciden siguen siendo los representantes. La pregunta
+es cómo hacer que la opinión de la mayoría pese de verdad, sin salirse de la
+ley ni perder la imparcialidad que le da credibilidad a la app.
+
+Dos límites que hay que tener presentes:
+
+- **La app no es la mayoría del pueblo.** Mientras no haya validación con DNI
+  y una participación grande, lo que muestra es la opinión de quienes la usan.
+  VISION.md ("Alcance, no hace") dice que no se presenta como encuesta
+  representativa y que no tiene valor vinculante.
+- **La mayoría tiene límites constitucionales.** Los derechos de las minorías
+  y las garantías de la Constitución no se votan. Una regla que dijera "lo que
+  diga la mayoría se hace siempre" chocaría con eso.
+
+**Opciones.** No se excluyen entre sí: se pueden combinar.
+
+| Opción | A favor | En contra |
+|---|---|---|
+| A. Declarar que el resultado de la app es obligatorio para los representantes | Es lo que pide el planteo, dicho de la forma más directa | No tiene base legal; la app perdería credibilidad y quedaría como un actor político. Choca con VISION.md. **Descartada** |
+| B. Costo político visible: mostrar lado a lado cómo votó cada representante y qué quería la gente de su distrito | No necesita permiso de nadie; ya está previsto en VISION.md (etapa "después de la votación"); el votante decide qué hacer con eso en la próxima elección | Solo funciona si mucha gente usa la app y si la prensa lo levanta. La app no puede calificar al representante: solo muestra los datos |
+| C. Compromiso público de los representantes: invitar a legisladores y concejales a firmar que van a considerar y responder los resultados de su distrito | Pasa de "opinar" a "pedir cuentas"; quien firma y quien no queda a la vista | Es voluntario; hay que invitar a todos los bloques por igual para no parecer partidario; un compromiso sin control no sirve |
+| D. Escalar por canales legales: iniciativa popular con la plataforma oficial de la CNE, pedido de consulta popular (art. 40, Ley 25.432), audiencias públicas, banca del vecino | Son los únicos caminos con efecto legal real; la ley obliga al Congreso a tratar una iniciativa con firmas suficientes | Requisitos altos (1,5 % del padrón en 6 distritos); la consulta popular solo la convocan el Congreso o el Ejecutivo; temas excluidos |
+
+**Recomendación: combinar B, C y D por etapas, y descartar A.**
+
+- **Ahora (etapa 1):** B en su forma básica. Cuando un proyecto se vota, la
+  app muestra el voto de cada representante al lado del resultado de su
+  distrito, con la fecha y el tamaño de la muestra. Sin adjetivos ni
+  rankings de "traidores" o "cumplidores".
+- **Etapa 2:** C. Una página pública de compromiso, abierta a todos los
+  bloques con el mismo texto. Por cada representante: si firmó, si respondió
+  los resultados de su distrito y cómo votó. Un compromiso concreto y
+  verificable, por ejemplo "respondo por escrito antes de votar cuando un
+  asunto de mi distrito supera X opiniones validadas".
+- **Etapa 3:** D. Cuando un tema junta apoyo amplio en muchas provincias,
+  la app ayuda a redactarlo con el panel de expertos y manda a firmar a la
+  plataforma de la CNE. Para lo provincial y municipal, usar la iniciativa
+  popular y la banca del vecino donde existan.
+- **Siempre:** la app no dice "se tiene que hacer esto". Dice "esto es lo que
+  opinan X personas validadas de tu distrito, y esto es lo que votó tu
+  representante". El juicio es de la gente.
+
+**Cómo encaja.** B ya está en VISION.md (principio 7, etapa "después de la
+votación", y "quién votó qué"). D es la Etapa 3 de VISION.md. C es nuevo y
+encaja en la Etapa 2 ("hacer llegar la opinión"). A choca con "No reemplaza
+elecciones ni tiene valor vinculante" y con el principio de que la app no
+decide por la gente; por eso queda descartada. Si el equipo quiere cambiar
+eso, hay que discutirlo como un cambio de VISION.md.
 
 **Decisión:** pendiente.
