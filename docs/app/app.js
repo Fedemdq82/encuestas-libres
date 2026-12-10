@@ -645,7 +645,7 @@
     return t.toLowerCase().replace(/(^|[.!?]\s+)([a-záéíóúñ])/g, function (_, a, b) { return a + b.toUpperCase(); });
   }
   function corto(t, n) { return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '') + '…' : t; }
-  function urlProyecto(p) { return p.url || (p.jurisdiccion === 'Nación' ? agenda.url_hcdn.replace('{exp}', p.expediente) : ''); }
+  function urlProyecto(p) { return (agenda.sitios || {})[p.jurisdiccion] || ''; }
   function enMiTema(tema) {
     var d = apoyos();
     return Object.keys(d.apoyos).filter(function (id) { return d.apoyos[id].tema === tema; });
@@ -800,7 +800,8 @@
             '<div class="bloque"><div class="rotulo">Costo</div><p>' + (p.impacto_fiscal
               ? 'Pasa por la comisión de Presupuesto, señal de que puede costar plata. Todavía no tenemos una estimación oficial de cuánto ni sabemos si el proyecto dice de dónde sale.'
               : 'Todavía no leímos el texto completo: no sabemos si cuesta plata ni si dice de dónde sale.') + '</p></div>' +
-            (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">Ver el proyecto en el sitio oficial ↗</a>' : '<p class="chico">El sitio oficial no publica el texto de este expediente.</p>') +
+            '<div class="bloque"><div class="rotulo">Texto completo</div><p>Buscalo en el sitio oficial con el expediente <strong>' + esc(p.expediente) + '</strong>.</p>' +
+              (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">Ir al sitio de la ' + esc(p.jurisdiccion === 'Nación' ? 'Cámara de Diputados' : 'Legislatura de Tucumán') + ' ↗</a>' : '') + '</div>' +
           '</section>' +
           '<section class="tarjeta"><h2>¿Querés que se trate primero?</h2>' +
             '<p class="chico">Tenés ' + cupo + ' prioridades por tema. En ' + esc(agenda.temas[p.tema] || 'este tema') + ' usaste ' + (otros.length + (previo ? 1 : 0)) + '.</p>' +

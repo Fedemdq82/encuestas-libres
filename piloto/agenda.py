@@ -33,8 +33,12 @@ HISTORICO = RAIZ / "historico"
 CONFIG = RAIZ / "config"
 SALIDA = RAIZ / "docs" / "app" / "datos" / "agenda.json"
 
-URL_HCDN = "https://www.hcdn.gob.ar/proyectos/proyecto.jsp?exp={exp}"
-URL_TUCUMAN = "https://legislaturadetucuman.gob.ar/expedientedigital-back/{ruta}"
+# Los enlaces directos a cada expediente no abrieron al probarlos (10/12/2026),
+# así que la app manda al sitio oficial y muestra el número para buscarlo.
+SITIOS = {
+    "Nación": "https://www.hcdn.gob.ar/proyectos/",
+    "Tucumán": "https://legislaturadetucuman.gob.ar/",
+}
 
 csv.field_size_limit(10**8)
 
@@ -166,7 +170,6 @@ def proyectos_tucuman(r: Reglas) -> list[dict]:
         primera = next((c for c in coms if r.tema(c)), coms[0] if coms else None)
         autores = [a.get("nombre_display") for a in sorted(_json(p.get("autores")), key=lambda a: a.get("orden_firma") or 0)]
         autores = [limpiar(a).title() for a in autores if a]
-        archivo = next((a for a in _json(p.get("archivos")) if a.get("visibilidad") == "PUBLICO" and a.get("ruta_relativa")), None)
         salida.append({
             "id": "tuc-" + p["numero_expediente"].lower(),
             "jurisdiccion": "Tucumán",
@@ -179,7 +182,6 @@ def proyectos_tucuman(r: Reglas) -> list[dict]:
             "tema": r.tema(primera) or "sin_tema",
             "impacto_fiscal": any(r.es_fiscal(c) for c in coms),
             "a_quien": r.grupos(titulo + " " + tema_oficial),
-            "url": URL_TUCUMAN.format(ruta=archivo["ruta_relativa"]) if archivo else None,
         })
     return salida
 
@@ -199,7 +201,7 @@ def armar() -> dict:
         "desde": r.desde,
         "prioridades_por_tema": r.cfg["prioridades_por_tema"],
         "fuentes_pago": r.cfg["fuentes_pago"],
-        "url_hcdn": URL_HCDN,
+        "sitios": SITIOS,
         "temas": temas,
         "proyectos": proyectos,
     }
