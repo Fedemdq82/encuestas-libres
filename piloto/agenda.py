@@ -42,7 +42,7 @@ SALIDA = RAIZ / "docs" / "app" / "datos" / "agenda.json"
 URL_HCDN = "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-{num}"
 SITIOS = {
     "Nación": "https://www.hcdn.gob.ar/proyectos/",
-    "Tucumán": "https://legislaturadetucuman.gob.ar/",
+    "Tucumán": "https://app2.legislaturadetucuman.gob.ar/consultaexpedientes/",
     "Nación (Senado)": "https://www.senado.gob.ar/parlamentario/parlamentaria/",
 }
 

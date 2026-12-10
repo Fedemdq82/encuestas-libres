@@ -803,7 +803,7 @@
               : 'Todavía no leímos el texto completo: no sabemos si cuesta plata ni si dice de dónde sale.') + '</p></div>' +
             '<div class="bloque"><div class="rotulo">Texto completo</div>' +
               (p.url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">Ver el proyecto en el sitio oficial ↗</a>'
-                : '<p>Buscalo en el sitio oficial con el expediente <strong>' + esc(p.expediente) + '</strong>.</p>' +
+                : '<p>Buscalo en el sitio oficial con el expediente <strong>' + esc(p.expediente) + '</strong>. <button class="boton texto" style="display:inline;min-height:0" id="copiar">Copiar número</button></p>' +
                   (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">Ir al sitio oficial: ' + esc(camara(p)) + ' ↗</a>' : '')) + '</div>' +
           '</section>' +
           '<section class="tarjeta"><h2>¿Querés que se trate primero?</h2>' +
@@ -839,6 +839,10 @@
           g.disabled = true; g.textContent = 'Guardando…';
           enviarApoyo(p, a).then(function () { location.hash = '#/agenda'; })
             .catch(function () { previo = a; dibujar('No pudimos mandarlo (¿sin señal?). Quedó guardado en este celular; probá de nuevo en un rato.'); });
+        });
+        var cp = document.getElementById('copiar');
+        if (cp) cp.addEventListener('click', function () {
+          if (navigator.clipboard) navigator.clipboard.writeText(p.expediente).then(function () { cp.textContent = 'Copiado ✓'; }, function () {});
         });
         var s = document.getElementById('sacar');
         if (s) s.addEventListener('click', function () {
