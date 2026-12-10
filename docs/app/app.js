@@ -259,7 +259,9 @@
       return '<div class="bloque"><div class="rotulo">' + esc(rot) + '</div><p>' + esc(b.texto) + '</p>' + citaHTML(b.cita, n) + '</div>';
     }
     var revision = n.revisada ? '<span class="chip ok">Revisada por una persona</span>'
+      : n.origen === 'automatica' ? '<span class="chip aviso">Ficha automática (IA): falta revisión humana</span>'
       : '<span class="chip aviso">Borrador: falta revisión humana</span>';
+    if (n.alertas) revision += '<span class="chip aviso">El auditor automático marcó ' + n.alertas + (n.alertas === 1 ? ' punto' : ' puntos') + ' a revisar</span>';
     var expertos = (n.revision_experta || []).map(function (q) { return '<li>' + esc(q) + '</li>'; }).join('');
     var acciones = r
       ? '<a class="boton principal" href="#/n/' + esc(n.id) + '/resultados">Ver resultados</a>' +
