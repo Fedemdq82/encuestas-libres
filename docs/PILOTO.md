@@ -19,6 +19,13 @@ pensada para el celular, sin instalar nada.
 5. **Resultados:** se ven recién después de opinar, en total y según cuántas
    preguntas acertó cada grupo.
 6. **Cómo funciona:** fuentes, qué se guarda, por qué es "no validada", código.
+7. **Agenda ciudadana (provisoria):** proyectos de ley presentados en
+   Diputados y en la Legislatura de Tucumán que todavía no se votaron. La
+   persona elige sus temas y marca hasta 3 prioridades por tema, con "Lo
+   quiero" o "Lo quiero y propongo cómo pagarlo". Incluye la lista de
+   prioridades y una pantalla sobre la iniciativa popular con enlace a la
+   Cámara Nacional Electoral. Las reglas son las de
+   [DECISIONES-ABIERTAS.md](DECISIONES-ABIERTAS.md), temas 1, 2, 3 y 6.
 
 ## Qué se guarda
 
@@ -26,6 +33,19 @@ Por respuesta: fecha, norma, opinión, aciertos, cantidad de preguntas y un
 número al azar que genera cada celular (sirve para no contar dos veces y para
 poder cambiar la opinión). No se guarda nombre, DNI, teléfono, mail, ubicación
 ni IP.
+
+Por cada prioridad de la agenda: fecha, proyecto, tema, tipo de apoyo, de
+dónde saldría la plata (si se eligió) y el mismo número al azar del celular.
+
+### Datos de la agenda
+
+`docs/app/datos/agenda.json` se arma sin IA con `python -m piloto.agenda`, a
+partir del histórico oficial (`historico/hcdn_proyectos.csv.gz`, los giros a
+comisión de Diputados y `historico/tucuman_expedientes.csv.gz`). Las reglas
+(desde qué fecha, qué se descarta por ceremonial, "a quién afecta" y las
+fuentes de pago) están en `config/agenda.yaml`. Cuando se actualiza el
+histórico, hay que volver a correr el comando; la prueba
+`tests/test_agenda.py` avisa si quedó desactualizado.
 
 ## Las fichas
 
@@ -85,7 +105,7 @@ Se hace una vez, en unos 10 minutos, con una cuenta de Google:
    [`docs/app/config.js`](app/config.js), en `servidor: ''`. O pasársela a
    Claude para que la cargue.
 
-Las respuestas aparecen en la pestaña `respuestas` de la planilla. Si se
+Las respuestas aparecen en la pestaña `respuestas` de la planilla, y las prioridades de la agenda en la pestaña `apoyos`. Si se
 cambia el código del script, hay que hacer *Implementar → Gestionar
 implementaciones → editar → Versión nueva*, así la URL no cambia.
 

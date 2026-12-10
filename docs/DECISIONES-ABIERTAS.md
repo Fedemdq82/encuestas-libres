@@ -13,17 +13,24 @@ Regla de siempre: si una decisión choca con un principio de VISION.md, gana
 el principio o se discute y se cambia VISION.md. Por eso cada tema dice cómo
 encaja con lo que ya está escrito.
 
+## Qué ya está en la app como provisorio
+
+El 10 de diciembre Federico pidió llevar las recomendaciones a la app del
+piloto mientras se confirman con el compañero. Lo provisorio se marca en la
+app con el aviso "Versión de prueba" y se puede cambiar o sacar sin perder
+nada. La columna "En la app" del resumen dice qué entró.
+
 ## Resumen
 
-| # | Tema | Recomendación corta | Decisión |
-|---|---|---|---|
-| 1 | Base de proyectos presentados para marcar agenda | Cargar todos los proyectos, que el usuario elija temas y que el script descarte lo de trámite | Pendiente |
-| 2 | Cuántos apoyos tiene cada persona para la agenda | Puntos limitados por mes o 3 prioridades por tema | Pendiente |
-| 3 | Costo y financiamiento de lo que se pide | Separar "lo quiero" de "lo quiero y propongo pagarlo así" | Pendiente |
-| 4 | Bien común sin tocar el voto | Costo de oportunidad antes de votar, resultados por grupo y premiar consensos | Pendiente |
-| 5 | Franjas de edad | Guardar solo la franja, usarla solo para mostrar, voto desde los 16 | Pendiente |
-| 6 | Iniciativa popular | La app como antesala para marcar agenda, sin juntar firmas por ahora | Pendiente |
-| 7 | Exposición personal | Nada a título personal: redactar y guardar hasta tener la asociación civil | Pendiente |
+| # | Tema | Recomendación corta | Decisión | En la app |
+|---|---|---|---|---|
+| 1 | Base de proyectos presentados para marcar agenda | Cargar todos los proyectos, que el usuario elija temas y que el script descarte lo de trámite | Pendiente | Provisorio: proyectos de ley de Diputados y de la Legislatura de Tucumán, sin resumen de IA todavía |
+| 2 | Cuántos apoyos tiene cada persona para la agenda | Puntos limitados por mes o 3 prioridades por tema | Pendiente | Provisorio: 3 prioridades por tema (opción C) |
+| 3 | Costo y financiamiento de lo que se pide | Separar "lo quiero" de "lo quiero y propongo pagarlo así" | Pendiente | Provisorio: los dos tipos de apoyo y el ranking por el segundo. Falta el costo por habitante |
+| 4 | Bien común sin tocar el voto | Costo de oportunidad antes de votar, resultados por grupo y premiar consensos | Pendiente | No: necesita datos de costo y grupos |
+| 5 | Franjas de edad | Guardar solo la franja, usarla solo para mostrar, voto desde los 16 | Pendiente | Solo "a quién afecta". La franja espera la validación con DNI (E5) |
+| 6 | Iniciativa popular | La app como antesala para marcar agenda, sin juntar firmas por ahora | Pendiente | Provisorio: pantalla explicativa con enlace a la Cámara Nacional Electoral |
+| 7 | Exposición personal | Nada a título personal: redactar y guardar hasta tener la asociación civil | Pendiente | No aplica a la app: es una regla de trabajo |
 
 ---
 
@@ -63,6 +70,16 @@ Mostrarlos todos sería tedioso para el usuario.
 - Empezar por Diputados y la Legislatura de Tucumán, que ya están en la
   ingesta. El Senado y el Concejo de San Miguel de Tucumán, después.
 
+**En la app (provisorio).** Pantalla "Agenda ciudadana" con los proyectos de
+ley presentados desde el 1 de junio de 2026 en Diputados y en la Legislatura
+de Tucumán que siguen sin votarse (773 al armarla). Salen del histórico
+oficial (`historico/`) con `python -m piloto.agenda`. El tema sale de la
+comisión, como en SEPARADORES.md. Los ceremoniales y de rutina se descartan
+con una lista pública de palabras (`config/agenda.yaml`). La persona elige de
+1 a 5 temas y puede filtrar por Tucumán o Nación y buscar. Todavía no hay
+resumen hecho por IA: se muestra el título oficial y los datos del
+expediente.
+
 **Cómo encaja.** El principio 3 de VISION.md ya dice que se puede votar sobre
 "temas de agenda sin proyecto todavía y propuestas ciudadanas". Esto lo
 amplía a proyectos presentados que nadie trata. No contradice nada.
@@ -101,6 +118,10 @@ Condiciones para cualquiera de las dos:
 - Los apoyos se pueden mover mientras el proyecto no se trató.
 - Los apoyos a la agenda son anónimos, como el voto.
 
+**En la app (provisorio).** Opción C: 3 prioridades por tema, iguales para
+todos. Si alguien ya tiene 3, la app le pide sacar una antes de sumar otra.
+La planilla del piloto (`Codigo.gs`) controla el mismo límite.
+
 **Cómo encaja.** No toca "una persona, un voto": el voto sobre cada asunto
 sigue igual. Los apoyos de agenda son una herramienta aparte y con las
 mismas reglas para todos.
@@ -138,6 +159,14 @@ la vista.
   diga cómo pagarlo.
 - En los proyectos sin costo (por ejemplo, cambios de procedimiento), los dos
   tipos de apoyo cuentan igual.
+
+**En la app (provisorio).** Al marcar una prioridad se elige "Lo quiero" o
+"Lo quiero y propongo cómo pagarlo", con la lista de cuatro fuentes. La lista
+de prioridades se ordena por el segundo y muestra el primero al lado. Del
+costo, por ahora solo se dice si el proyecto pasa por la comisión de
+Presupuesto; el costo por año y por habitante necesita leer cada texto y
+queda para la ficha completa. Mientras no se sepa si un proyecto cuesta, el
+ranking cuenta solo los apoyos con propuesta de pago, para todos por igual.
 
 **Cómo encaja.** El principio 8 de VISION.md ya pide mostrar el costo y la
 fuente, y la opción "Apoyo, pero exijo que aclare de dónde sale la plata".
@@ -222,6 +251,11 @@ sea. La pregunta es si se usa, cómo y desde qué edad se puede votar.
   empresas, etc. Así los temas de los que no votan (por ejemplo, los chicos)
   quedan a la vista aunque no voten.
 
+**En la app.** Solo "a quién afecta": cada proyecto muestra los grupos que
+se detectan por palabras del título (lista pública en `config/agenda.yaml`),
+rotulado como lectura automática sin revisar. La franja de edad no se puede
+usar todavía porque el piloto no valida DNI.
+
 **Cómo encaja y qué hay que cuidar.**
 
 - "Alcance, no hace" de VISION.md dice que la app no presenta sus resultados
@@ -280,6 +314,11 @@ desde cuándo funciona.
   junta firmas.
 - Pendiente averiguar si Tucumán y San Miguel de Tucumán tienen su propia
   iniciativa popular y con qué requisitos.
+
+**En la app (provisorio).** Pantalla "Iniciativa popular" con los
+requisitos, los temas excluidos y el enlace al sitio de la Cámara Nacional
+Electoral. Dice claramente que la app no junta firmas. Falta el enlace
+directo a la plataforma de firmas, cuando la CNE lo publique.
 
 **Cómo encaja.** Es la Etapa 3 de VISION.md ("usar los canales formales que
 ya existen"), un poco más concreta. Conviene actualizar en VISION.md la línea

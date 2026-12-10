@@ -25,7 +25,7 @@ hito. Las fechas son estimadas: hoy somos dos personas y no hay plazo fijo.
   acceso a la información y panel de auditoría ([boceto/](boceto/index.html)).
   PR 19 y PR 20 ya están mergeados.
 - ⏳ Bases de identidad, registro de votos y datos personales: PR 17, en revisión.
-- ⏳ Decisiones abiertas para cerrar entre Federico y el compañero: agenda, apoyos, costos, bien común, edad, iniciativa popular y exposición personal ([DECISIONES-ABIERTAS.md](DECISIONES-ABIERTAS.md)).
+- ⏳ Decisiones abiertas para cerrar entre Federico y el compañero: agenda, apoyos, costos, bien común, edad, iniciativa popular y exposición personal ([DECISIONES-ABIERTAS.md](DECISIONES-ABIERTAS.md)). Las recomendaciones de agenda, prioridades, "cómo pagarlo" e iniciativa popular ya están en la app como provisorias.
 
 ## Cronograma resumido
 

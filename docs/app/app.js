@@ -8,6 +8,10 @@
  *   #/n/<id>/opinar        encuesta de opinión (no validada)
  *   #/n/<id>/resultados    resultados agregados (solo después de opinar)
  *   #/como-funciona        transparencia: fuentes, qué se guarda, código
+ *   #/agenda               agenda ciudadana: proyectos presentados y prioridades (provisorio)
+ *   #/agenda/p/<id>        un proyecto: datos del expediente, costo y "lo quiero / propongo pagarlo así"
+ *   #/agenda/ranking       lista de prioridades por tema
+ *   #/agenda/iniciativa    iniciativa popular y enlace a la Cámara Nacional Electoral
  *
  * Datos personales: ninguno. Cada celular genera un número al azar
  * ("participante") que solo sirve para que una misma persona no cuente dos
@@ -165,6 +169,8 @@
       avisoModo() +
       '<p class="chico">' + hechas + ' de ' + normas.length + ' respondidas en este celular.</p>' +
       '<ul class="lista-normas">' + items + '</ul>' +
+      '<a class="norma-link" href="#/agenda"><div class="chips"><span class="chip">Agenda ciudadana</span><span class="chip aviso">Prueba</span></div>' +
+        '<span class="t">¿Qué proyectos querés que se traten primero?</span><span class="meta">Proyectos de ley presentados en Tucumán y en Diputados que todavía no se votaron</span></a>' +
       '<a class="norma-link" href="#/compras"><div class="chips"><span class="chip">Auditoría ciudadana</span><span class="chip aviso">Prototipo</span></div>' +
         '<span class="t">¿Qué está comprando el Estado y a cuánto?</span><span class="meta">Adjudicaciones 2026 de Tucumán publicadas en el Boletín Oficial, con la cita de cada monto</span></a>' +
       '<div class="tarjeta nota"><p class="chico">No pedimos tu nombre ni tu DNI. Por eso esta encuesta <strong>no es representativa</strong>: muestra lo que opinan quienes la respondieron. La validación de identidad llega en una etapa siguiente.</p>' +
@@ -617,6 +623,284 @@
       '</main>', 'Cómo comparamos');
   }
 
+  // ---------- agenda ciudadana (PROVISORIO: docs/DECISIONES-ABIERTAS.md, temas 1, 2, 3 y 6) ----------
+  var agenda = null;       // datos/agenda.json
+  var agendaPorId = {};
+  var agendaConteos = null; // {proyectos: {id: {quiero, pago}}} desde la planilla
+  var agendaFiltro = { jur: '', buscar: '', cuantos: 30 };
+  var CNE = 'https://www.electoral.gob.ar/';
+  function cargarAgenda() {
+    if (agenda) return Promise.resolve(agenda);
+    return fetch('datos/agenda.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { agenda = j; j.proyectos.forEach(function (p) { agendaPorId[p.id] = p; }); return j; });
+  }
+  function apoyos() { var d = local(); d.apoyos = d.apoyos || {}; return d; }
+  function misTemas() { return (local().temas_agenda || []).filter(function (t) { return agenda.temas[t]; }); }
+  function legible(t) {
+    // Los títulos de Diputados y Tucumán vienen en mayúsculas: se pasan a oración para leerlos mejor.
+    var letras = t.replace(/[^A-Za-zÁÉÍÓÚÑáéíóúñ]/g, '');
+    var mayus = letras.replace(/[^A-ZÁÉÍÓÚÑ]/g, '').length;
+    if (!letras || mayus / letras.length < 0.6) return t;
+    return t.toLowerCase().replace(/(^|[.!?]\s+)([a-záéíóúñ])/g, function (_, a, b) { return a + b.toUpperCase(); });
+  }
+  function corto(t, n) { return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '') + '…' : t; }
+  function urlProyecto(p) { return (agenda.sitios || {})[p.jurisdiccion] || ''; }
+  function enMiTema(tema) {
+    var d = apoyos();
+    return Object.keys(d.apoyos).filter(function (id) { return d.apoyos[id].tema === tema; });
+  }
+  function chipsProyecto(p) {
+    var d = apoyos(), a = d.apoyos[p.id];
+    return '<div class="chips"><span class="chip">' + esc(p.jurisdiccion) + '</span><span class="chip">' + esc(p.estado) + '</span>' +
+      (p.impacto_fiscal ? '<span class="chip aviso">Pasa por Presupuesto</span>' : '') +
+      (a ? '<span class="chip ok">' + (a.tipo === 'pago' ? 'Tu prioridad, con propuesta de pago ✓' : 'Tu prioridad ✓') + '</span>' : '') + '</div>';
+  }
+  function filaProyecto(p, extra) {
+    return '<li><a class="norma-link" href="#/agenda/p/' + esc(p.id) + '">' + chipsProyecto(p) +
+      '<span class="t" style="font-size:16px">' + esc(legible(p.titulo)) + '</span>' +
+      '<span class="meta">' + esc(agenda.temas[p.tema] || '') + ' · Expte. ' + esc(p.expediente) + ' · ingresó el ' + esc(fecha(p.ingreso)) + '</span>' +
+      (p.a_quien.length ? '<span class="meta">A quién afecta: ' + esc(p.a_quien.join(', ')) + '</span>' : '') + (extra || '') + '</a></li>';
+  }
+  function avisoProvisorio() {
+    return '<div class="tarjeta alerta"><p class="chico"><strong>Versión de prueba.</strong> Estas reglas son provisorias hasta que el equipo las confirme. ' +
+      'El tema y "a quién afecta" los asigna un programa por la comisión y las palabras del título, sin revisión humana. ' +
+      '<a href="' + REPO + '/blob/main/docs/DECISIONES-ABIERTAS.md" target="_blank" rel="noopener">Ver las decisiones abiertas</a></p></div>';
+  }
+
+  function sinAcentos(t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+  function agendaInicio(despues) {
+    if (!agenda) pintar(barra({ volver: '#/', volverTexto: 'Inicio' }) + '<main><p class="cargando">Cargando proyectos…</p></main>', 'Agenda');
+    cargarAgenda().then(function () {
+      var temas = misTemas();
+      if (!temas.length) return agendaTemas();
+      var lista = agenda.proyectos.filter(function (p) {
+        if (temas.indexOf(p.tema) < 0) return false;
+        if (agendaFiltro.jur && p.jurisdiccion !== agendaFiltro.jur) return false;
+        if (agendaFiltro.buscar) {
+          var q = sinAcentos(agendaFiltro.buscar);
+          if (sinAcentos(p.titulo + ' ' + p.expediente + ' ' + p.autor).indexOf(q) < 0) return false;
+        }
+        return true;
+      });
+      var cupo = agenda.prioridades_por_tema;
+      var resumen = temas.map(function (t) {
+        return '<li>' + esc(agenda.temas[t]) + ': <strong>' + enMiTema(t).length + ' de ' + cupo + '</strong></li>';
+      }).join('');
+      var jurs = ['', 'Tucumán', 'Nación'].map(function (j) {
+        return '<button class="chip-boton" data-jur="' + j + '" aria-pressed="' + (agendaFiltro.jur === j) + '">' + (j || 'Todos') + '</button>';
+      }).join('');
+      var visibles = lista.slice(0, agendaFiltro.cuantos);
+      pintar(barra({ volver: '#/', volverTexto: 'Inicio' }) +
+        '<main>' +
+        '<div class="chips"><span class="chip">Agenda ciudadana</span><span class="chip aviso">Prueba</span></div>' +
+        '<h1>¿Qué proyectos querés que se traten primero?</h1>' +
+        '<p>Son proyectos de ley que ya presentaron legisladores de Tucumán y diputados nacionales, y que todavía no se votaron. Elegí hasta ' + cupo + ' prioridades por tema. Tener pocas obliga a elegir, y eso hace que la lista diga algo.</p>' +
+        '<div class="tarjeta"><h2>Tus prioridades</h2><ul class="lista-simple">' + resumen + '</ul>' +
+          '<a href="#/agenda/temas">Cambiar mis temas</a> · <a href="#/agenda/ranking">Ver la lista de prioridades</a></div>' +
+        '<div class="chips" role="group" aria-label="Dónde">' + jurs + '</div>' +
+        '<label class="chico" for="buscar">Buscar por palabra, expediente o autor</label>' +
+        '<input id="buscar" class="campo" type="search" value="' + esc(agendaFiltro.buscar) + '" placeholder="Por ejemplo: jubilación">' +
+        '<p class="chico">' + lista.length + ' proyectos en tus temas, del más nuevo al más viejo.</p>' +
+        '<ul class="lista-normas">' + visibles.map(function (p) { return filaProyecto(p); }).join('') + '</ul>' +
+        (lista.length > visibles.length ? '<button class="boton secundario" id="mas">Ver más</button>' : '') +
+        '<a class="norma-link" href="#/agenda/iniciativa"><span class="t" style="font-size:16px">¿Y si el proyecto que querés no existe?</span><span class="meta">Cómo funciona la iniciativa popular y dónde se firma</span></a>' +
+        avisoProvisorio() + avisoModo() +
+        '</main>', 'Agenda');
+      app.querySelectorAll('[data-jur]').forEach(function (b) {
+        b.addEventListener('click', function () { agendaFiltro.jur = b.getAttribute('data-jur'); agendaFiltro.cuantos = 30; agendaInicio(); });
+      });
+      var buscar = document.getElementById('buscar'), espera;
+      buscar.addEventListener('input', function () {
+        clearTimeout(espera);
+        espera = setTimeout(function () {
+          agendaFiltro.buscar = buscar.value.trim(); agendaFiltro.cuantos = 30;
+          agendaInicio(function () { var b2 = document.getElementById('buscar'); b2.focus(); b2.setSelectionRange(b2.value.length, b2.value.length); });
+        }, 400);
+      });
+      var mas = document.getElementById('mas');
+      if (mas) mas.addEventListener('click', function () { var y = window.scrollY; agendaFiltro.cuantos += 30; agendaInicio(function () { window.scrollTo(0, y); }); });
+      if (despues) despues();
+    }).catch(function () { pintar(barra({ volver: '#/', volverTexto: 'Inicio' }) + '<main><p class="cargando">No se pudieron cargar los proyectos.</p></main>'); });
+  }
+
+  function agendaTemas() {
+    cargarAgenda().then(function () {
+      var elegidos = misTemas();
+      var cuenta = {};
+      agenda.proyectos.forEach(function (p) { cuenta[p.tema] = (cuenta[p.tema] || 0) + 1; });
+      function dibujar() {
+        var ops = Object.keys(agenda.temas).map(function (t) {
+          return '<button class="opcion" data-t="' + esc(t) + '" aria-pressed="' + (elegidos.indexOf(t) >= 0) + '">' + esc(agenda.temas[t]) +
+            ' <span class="chico">(' + (cuenta[t] || 0) + ')</span></button>';
+        }).join('');
+        pintar(barra({ volver: '#/', volverTexto: 'Inicio' }) +
+          '<main><div class="chips"><span class="chip">Agenda ciudadana</span><span class="chip aviso">Prueba</span></div>' +
+          '<h1>¿Qué temas te interesan?</h1>' +
+          '<p>Elegí de 1 a 5. Te mostramos primero los proyectos de esos temas, para que no tengas que leer cientos. Lo podés cambiar cuando quieras.</p>' +
+          '<div class="opciones" role="group" aria-label="Temas">' + ops + '</div>' +
+          '<p class="chico">El tema sale de la comisión que estudia cada proyecto, con la misma lista que usa la Cámara de Diputados. Se guarda solo en este celular.</p>' +
+          '</main>' + pie('<button class="boton principal" id="listo"' + (elegidos.length ? '' : ' disabled') + '>Ver los proyectos (' + elegidos.length + ' temas)</button>'), 'Temas');
+        app.querySelectorAll('[data-t]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var t = b.getAttribute('data-t'), i = elegidos.indexOf(t);
+            if (i >= 0) elegidos.splice(i, 1); else if (elegidos.length < 5) elegidos.push(t);
+            var y = window.scrollY; dibujar(); window.scrollTo(0, y);
+          });
+        });
+        document.getElementById('listo').addEventListener('click', function () {
+          var d = local(); d.temas_agenda = elegidos.slice(); guardarLocal(d);
+          if (location.hash === '#/agenda') agendaInicio(); else location.hash = '#/agenda';
+        });
+      }
+      dibujar();
+    });
+  }
+
+  function enviarApoyo(p, a) {
+    if (MODO_PRUEBA) return Promise.resolve(null);
+    var cuerpo = { accion: 'apoyo', participante: local().participante, proyecto: p.id, tema: p.tema,
+      tipo: a ? a.tipo : 'quitar', fuente: a ? (a.fuente || '') : '', version: 1 };
+    return fetch(SERVIDOR, { method: 'POST', body: JSON.stringify(cuerpo), headers: { 'Content-Type': 'text/plain;charset=utf-8' } })
+      .then(function (res) { return res.json(); })
+      .then(function (j) {
+        if (!j || !j.ok) throw new Error((j && j.error) || 'El servidor no aceptó el apoyo');
+        var d = apoyos(); if (d.apoyos[p.id]) { d.apoyos[p.id].enviada = true; guardarLocal(d); }
+        agendaConteos = null; return j;
+      });
+  }
+
+  function agendaProyecto(id) {
+    cargarAgenda().then(function () {
+      var p = agendaPorId[id]; if (!p) return noEncontrada();
+      var d = apoyos(), previo = d.apoyos[p.id];
+      var tipo = previo ? previo.tipo : null, fuente = previo ? previo.fuente : '';
+      var cupo = agenda.prioridades_por_tema;
+      var otros = enMiTema(p.tema).filter(function (x) { return x !== p.id; });
+      var lleno = otros.length >= cupo;
+      var url = urlProyecto(p);
+      function dibujar(estado) {
+        var fuentes = Object.keys(agenda.fuentes_pago).map(function (k) {
+          return '<button class="opcion" data-f="' + k + '" aria-pressed="' + (fuente === k) + '">' + esc(agenda.fuentes_pago[k]) + '</button>';
+        }).join('');
+        var reemplazo = lleno && !previo ? '<div class="tarjeta alerta"><p>Ya tenés ' + cupo + ' prioridades en ' + esc(agenda.temas[p.tema]) + '. Para sumar esta, sacá una:</p><ul class="lista-simple">' +
+          otros.map(function (x) { var o = agendaPorId[x]; return '<li>' + esc(o ? corto(legible(o.titulo), 90) : x) + ' <button class="boton texto" style="display:inline;min-height:0" data-quitar="' + esc(x) + '">Sacar</button></li>'; }).join('') +
+          '</ul></div>' : '';
+        var puede = !lleno || previo;
+        var botonOk = tipo && (tipo === 'quiero' || fuente);
+        pintar(barra({ volver: '#/agenda', volverTexto: 'Agenda' }) +
+          '<main>' + chipsProyecto(p) +
+          '<h1 style="font-size:21px">' + esc(legible(p.titulo)) + '</h1>' +
+          '<section class="tarjeta">' +
+            '<div class="bloque"><div class="rotulo">Título oficial</div><p class="chico">«' + esc(p.titulo) + '»</p></div>' +
+            '<div class="bloque"><div class="rotulo">Quién lo presentó</div><p>' + esc(p.autor || 'No figura') + '</p></div>' +
+            '<div class="bloque"><div class="rotulo">Dónde está</div><p>' + esc(p.estado) + (p.comision ? ', comisión de ' + esc(p.comision) : '') + '. ' + esc(p.jurisdiccion === 'Nación' ? 'Cámara de Diputados de la Nación' : 'Legislatura de Tucumán') + ', expediente ' + esc(p.expediente) + ', ingresó el ' + esc(fecha(p.ingreso)) + '.</p></div>' +
+            '<div class="bloque"><div class="rotulo">Tema</div><p>' + esc(agenda.temas[p.tema] || '') + '</p></div>' +
+            '<div class="bloque"><div class="rotulo">A quién afecta</div><p>' + (p.a_quien.length ? esc(p.a_quien.join(', ')) : 'No lo pudimos saber por el título.') + '</p><p class="chico">Lectura automática de las palabras del título, sin revisar.</p></div>' +
+            '<div class="bloque"><div class="rotulo">Costo</div><p>' + (p.impacto_fiscal
+              ? 'Pasa por la comisión de Presupuesto, señal de que puede costar plata. Todavía no tenemos una estimación oficial de cuánto ni sabemos si el proyecto dice de dónde sale.'
+              : 'Todavía no leímos el texto completo: no sabemos si cuesta plata ni si dice de dónde sale.') + '</p></div>' +
+            '<div class="bloque"><div class="rotulo">Texto completo</div><p>Buscalo en el sitio oficial con el expediente <strong>' + esc(p.expediente) + '</strong>.</p>' +
+              (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">Ir al sitio de la ' + esc(p.jurisdiccion === 'Nación' ? 'Cámara de Diputados' : 'Legislatura de Tucumán') + ' ↗</a>' : '') + '</div>' +
+          '</section>' +
+          '<section class="tarjeta"><h2>¿Querés que se trate primero?</h2>' +
+            '<p class="chico">Tenés ' + cupo + ' prioridades por tema. En ' + esc(agenda.temas[p.tema] || 'este tema') + ' usaste ' + (otros.length + (previo ? 1 : 0)) + '.</p>' +
+            reemplazo +
+            (puede ? '<div class="opciones" role="group" aria-label="Tu apoyo">' +
+              '<button class="opcion" data-tipo="quiero" aria-pressed="' + (tipo === 'quiero') + '">Lo quiero</button>' +
+              '<button class="opcion" data-tipo="pago" aria-pressed="' + (tipo === 'pago') + '">Lo quiero y propongo cómo pagarlo</button></div>' +
+              (tipo === 'pago' ? '<p><strong>¿De dónde saldría la plata?</strong></p><div class="opciones" role="group" aria-label="Cómo pagarlo">' + fuentes + '</div>' : '') +
+              '<p class="chico">Las dos cuentan y se muestran. La lista de prioridades se ordena por la segunda, porque todo lo que se pide tiene un costo. Si no sabés de presupuesto, "Lo quiero" está bien.</p>' : '') +
+            (estado ? '<div class="tarjeta alerta" role="alert"><p>' + esc(estado) + '</p></div>' : '') +
+          '</section>' + avisoProvisorio() + avisoModo() +
+          '</main>' + pie(
+            (puede ? '<button class="boton principal" id="guardar"' + (botonOk ? '' : ' disabled') + '>' + (previo ? 'Guardar cambios' : 'Marcar como prioridad') + '</button>' : '') +
+            (previo ? '<button class="boton texto" id="sacar">Sacar de mis prioridades</button>' : '')), 'Proyecto');
+        app.querySelectorAll('[data-tipo]').forEach(function (b) {
+          b.addEventListener('click', function () { tipo = b.getAttribute('data-tipo'); if (tipo === 'quiero') fuente = ''; var y = window.scrollY; dibujar(); window.scrollTo(0, y); });
+        });
+        app.querySelectorAll('[data-f]').forEach(function (b) {
+          b.addEventListener('click', function () { fuente = b.getAttribute('data-f'); var y = window.scrollY; dibujar(); window.scrollTo(0, y); });
+        });
+        app.querySelectorAll('[data-quitar]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var x = b.getAttribute('data-quitar'), dd = apoyos(); delete dd.apoyos[x]; guardarLocal(dd);
+            if (agendaPorId[x]) enviarApoyo(agendaPorId[x], null).catch(function () {});
+            agendaProyecto(id);
+          });
+        });
+        var g = document.getElementById('guardar');
+        if (g) g.addEventListener('click', function () {
+          var a = { tema: p.tema, tipo: tipo, fuente: tipo === 'pago' ? fuente : '', fecha: new Date().toISOString(), enviada: MODO_PRUEBA };
+          var dd = apoyos(); dd.apoyos[p.id] = a; guardarLocal(dd);
+          g.disabled = true; g.textContent = 'Guardando…';
+          enviarApoyo(p, a).then(function () { location.hash = '#/agenda'; })
+            .catch(function () { previo = a; dibujar('No pudimos mandarlo (¿sin señal?). Quedó guardado en este celular; probá de nuevo en un rato.'); });
+        });
+        var s = document.getElementById('sacar');
+        if (s) s.addEventListener('click', function () {
+          var dd = apoyos(); delete dd.apoyos[p.id]; guardarLocal(dd);
+          enviarApoyo(p, null).catch(function () {});
+          location.hash = '#/agenda';
+        });
+      }
+      dibujar();
+    });
+  }
+
+  function agendaRanking() {
+    pintar(barra({ volver: '#/agenda', volverTexto: 'Agenda' }) + '<main><p class="cargando">Cargando…</p></main>', 'Prioridades');
+    Promise.all([cargarAgenda(), MODO_PRUEBA ? Promise.resolve(null) : fetch(SERVIDOR + (SERVIDOR.indexOf('?') < 0 ? '?' : '&') + 'accion=agenda')
+      .then(function (r) { return r.json(); }).catch(function () { return null; })]).then(function (res) {
+      var j = res[1];
+      var conteos = (j && j.ok && j.proyectos) || {};
+      if (MODO_PRUEBA) {
+        var d = apoyos();
+        Object.keys(d.apoyos).forEach(function (id) { conteos[id] = { quiero: d.apoyos[id].tipo === 'quiero' ? 1 : 0, pago: d.apoyos[id].tipo === 'pago' ? 1 : 0 }; });
+      }
+      var porTema = {};
+      Object.keys(conteos).forEach(function (id) {
+        var p = agendaPorId[id]; if (!p) return;
+        (porTema[p.tema] = porTema[p.tema] || []).push(p);
+      });
+      var bloques = Object.keys(porTema).map(function (t) {
+        var lista = porTema[t].sort(function (a, b) {
+          var ca = conteos[a.id], cb = conteos[b.id];
+          return (cb.pago - ca.pago) || (cb.quiero - ca.quiero);
+        }).slice(0, 10);
+        return '<section class="tarjeta"><h2>' + esc(agenda.temas[t]) + '</h2><ol class="lista-simple">' + lista.map(function (p) {
+          var c = conteos[p.id];
+          return '<li><a href="#/agenda/p/' + esc(p.id) + '">' + esc(corto(legible(p.titulo), 110)) + '</a><br><span class="chico">' +
+            c.pago + ' con propuesta de pago · ' + c.quiero + ' "lo quiero"</span></li>';
+        }).join('') + '</ol></section>';
+      }).join('');
+      pintar(barra({ volver: '#/agenda', volverTexto: 'Agenda' }) +
+        '<main><div class="chips"><span class="chip">Agenda ciudadana</span><span class="chip aviso">Encuesta no validada</span></div>' +
+        '<h1>Lo que la gente quiere que se trate</h1>' +
+        '<p>Por tema, ordenado por cuántas personas lo marcaron como prioridad <strong>y propusieron cómo pagarlo</strong>. Al lado se ve cuántas lo quieren sin decir cómo pagarlo.</p>' +
+        (MODO_PRUEBA ? avisoModo() + '<p class="chico">Por ahora ves solo tus prioridades. Cuando se conecte la planilla, acá van a aparecer las de todos.</p>' : '') +
+        (bloques || '<div class="tarjeta"><p>Todavía no hay prioridades marcadas.</p></div>') +
+        '<div class="tarjeta"><p class="chico">Esto muestra lo que eligieron quienes usan la app, no lo que opina todo Tucumán ni todo el país. Cada persona tiene las mismas ' + agenda.prioridades_por_tema + ' prioridades por tema.</p></div>' +
+        avisoProvisorio() + '</main>', 'Prioridades');
+    });
+  }
+
+  function agendaIniciativa() {
+    pintar(barra({ volver: '#/agenda', volverTexto: 'Agenda' }) +
+      '<main><div class="chips"><span class="chip">Agenda ciudadana</span></div>' +
+      '<h1>Iniciativa popular: cuando el proyecto lo propone la gente</h1>' +
+      '<section class="tarjeta"><h2>Qué es</h2><p>La Constitución Nacional (artículo 39) y la Ley 24.747 permiten que la ciudadanía presente un proyecto de ley al Congreso. Si junta las firmas necesarias, el Congreso está obligado a tratarlo dentro de los 12 meses.</p></section>' +
+      '<section class="tarjeta"><h2>Qué hace falta</h2><ul class="lista-simple">' +
+        '<li>Firmas del 1,5 % del padrón electoral nacional.</li>' +
+        '<li>Repartidas en al menos 6 provincias o distritos.</li>' +
+        '<li>No puede tratar sobre reforma de la Constitución, tratados internacionales, impuestos, presupuesto ni temas penales.</li></ul></section>' +
+      '<section class="tarjeta"><h2>Dónde se firma</h2><p>La Cámara Nacional Electoral aprobó en octubre de 2026 una plataforma oficial para firmar de forma electrónica, además del papel. La administra la propia Cámara.</p>' +
+        '<p><strong>Lupa Ciudadana no junta firmas.</strong> Cuando una propuesta tenga apoyo amplio en varias provincias, te vamos a mandar a firmar a la plataforma oficial.</p>' +
+        '<a class="boton secundario" href="' + CNE + '" target="_blank" rel="noopener">Ir al sitio de la Cámara Nacional Electoral ↗</a></section>' +
+      '<section class="tarjeta"><h2>Qué hace esta app</h2><p>Muestra qué temas quiere la gente que se traten. Eso sirve como antesala: si un tema junta prioridades en muchas provincias, se puede redactar el proyecto con especialistas y llevarlo a la firma oficial.</p></section>' +
+      avisoProvisorio() + '</main>', 'Iniciativa popular');
+  }
+
   function noEncontrada() {
     pintar(barra() + '<main><h1>No encontramos esa página</h1><a class="boton secundario" href="#/">Ir al inicio</a></main>');
   }
@@ -627,6 +911,7 @@
     var p = h.split('/');
     if (!h) return inicio();
     if (p[0] === 'como-funciona') return comoFunciona();
+    if (p[0] === 'agenda') { if (!p[1]) return agendaInicio(); if (p[1] === 'temas') return agendaTemas(); if (p[1] === 'ranking') return agendaRanking(); if (p[1] === 'iniciativa') return agendaIniciativa(); if (p[1] === 'p' && p[2]) return agendaProyecto(decodeURIComponent(p[2])); }
     if (p[0] === 'compras') { if (!p[1]) return comprasInicio(); if (p[1] === 'metodo') return comprasMetodo(); if (p[1] === 'anteriores') return comprasAnteriores(); if (p[1] === 'o' && p[2]) return comprasOrganismo(p[2]); return compraItem(p[1]); }
     if (p[0] === 'n' && porId[p[1]]) {
       var n = porId[p[1]];
