@@ -72,6 +72,15 @@ def tipo_de(item: dict) -> str:
     return "Norma"
 
 
+def nombre_jurisdiccion(item: dict) -> str:
+    j = item.get("jurisdiccion") or {}
+    if j.get("nivel") == "nacional":
+        return "Nación"
+    if j.get("nivel") in ("municipal", "comunal") and j.get("municipio"):
+        return j["municipio"] if j.get("nivel") == "comunal" else f"Municipio de {j['municipio']}"
+    return f"Provincia de {j.get('provincia') or 'Tucumán'}"
+
+
 def armar(fichas_path: Path = FICHAS) -> tuple[list[dict], list[str]]:
     datos = yaml.safe_load(fichas_path.read_text(encoding="utf-8"))
     normas, errores = [], []
@@ -94,7 +103,9 @@ def armar(fichas_path: Path = FICHAS) -> tuple[list[dict], list[str]]:
                 "titulo_oficial": item.get("titulo"),
                 "tipo": tipo_de(item),
                 "organismo": item.get("organismo"),
-                "jurisdiccion": "Provincia de Tucumán",
+                "jurisdiccion": nombre_jurisdiccion(item),
+                "nivel": (item.get("jurisdiccion") or {}).get("nivel") or "provincial",
+                "municipio": (item.get("jurisdiccion") or {}).get("municipio"),
                 "publicado": item.get("fecha"),
                 "edicion": extra.get("edicion"),
                 "url": item.get("url"),
