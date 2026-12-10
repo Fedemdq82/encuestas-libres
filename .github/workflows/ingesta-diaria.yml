@@ -76,6 +76,11 @@ jobs:
           # encuentra en el PATH (por ejemplo C:/Users/<vos>/.local/bin/claude.exe).
           CLAUDE_BIN: ${{ vars.CLAUDE_BIN }}
         run: |
+          # Con la suscripción de Claude hace falta el programa Claude Code en
+          # el runner. En los servidores de GitHub se instala acá.
+          if [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ] && ! command -v claude >/dev/null && command -v npm >/dev/null; then
+            npm install -g @anthropic-ai/claude-code
+          fi
           ARGS="--esperar 45"
           if [ "${{ inputs.forzar_semanales }}" = "true" ]; then ARGS="$ARGS --forzar-semanales"; fi
           python -m ingesta diaria $ARGS
@@ -86,7 +91,9 @@ jobs:
         run: |
           git config user.name "lupa-ciudadana-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add datos/
+          # Fichas nuevas a la app: verifica citas y arma docs/app/datos/normas.json.
+          python -m piloto || echo "Fichas de la app sin actualizar: ver el error de arriba"
+          git add datos/ docs/app/datos/
           if git diff --cached --quiet; then
             echo "Sin novedades"
           else

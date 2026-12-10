@@ -58,7 +58,10 @@ def errores_de(ficha: dict, item: dict) -> list[str]:
             errores.append(f"preguntas[{i}]: nivel tiene que ser uno de {NIVELES}")
         if not 0 <= q.get("correcta", -1) < len(q.get("opciones", [])):
             errores.append(f"preguntas[{i}]: 'correcta' fuera de rango")
-    for clave in ("id", "titulo", "pregunta", "resumen", "puntos", "a_quien", "costo", "preguntas"):
+    requeridas = ("id", "titulo", "pregunta", "resumen", "puntos", "costo", "preguntas")
+    if ficha.get("origen") != "automatica":
+        requeridas += ("a_quien",)
+    for clave in requeridas:
         if not ficha.get(clave):
             errores.append(f"falta '{clave}'")
     return errores
@@ -81,8 +84,12 @@ def nombre_jurisdiccion(item: dict) -> str:
     return f"Provincia de {j.get('provincia') or 'Tucumán'}"
 
 
-def armar(fichas_path: Path = FICHAS) -> tuple[list[dict], list[str]]:
+def armar(fichas_path: Path = FICHAS, automaticas: bool = True) -> tuple[list[dict], list[str]]:
     datos = yaml.safe_load(fichas_path.read_text(encoding="utf-8"))
+    if automaticas:
+        from .automaticas import recolectar
+        manuales = {f["item"] for f in datos["fichas"]}
+        datos["fichas"] = datos["fichas"] + recolectar(manuales)
     normas, errores = [], []
     ids = set()
     for ficha in datos["fichas"]:
