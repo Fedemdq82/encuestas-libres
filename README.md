@@ -4,7 +4,7 @@
 
 Plataforma ciudadana para informarse sobre leyes y decretos argentinos a partir de fuentes oficiales, evaluar el propio conocimiento y votar con identidad validada por biometría.
 
-Misión, visión y principios del proyecto: [docs/VISION.md](docs/VISION.md).
+Misión, visión y principios del proyecto: [docs/VISION.md](docs/VISION.md). Bases de identidad, votos y datos personales: [docs/BASES.md](docs/BASES.md).
 
 Hoja de ruta (etapas, hitos y responsables): [docs/ROADMAP.md](docs/ROADMAP.md).
 
