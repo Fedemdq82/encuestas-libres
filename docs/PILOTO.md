@@ -20,7 +20,7 @@ pensada para el celular, sin instalar nada.
    preguntas acertó cada grupo.
 6. **Cómo funciona:** fuentes, qué se guarda, por qué es "no validada", código.
 7. **Agenda ciudadana (provisoria):** proyectos de ley presentados en
-   Diputados y en la Legislatura de Tucumán que todavía no se votaron. La
+   Diputados, el Senado y la Legislatura de Tucumán que todavía no se votaron. La
    persona elige sus temas y marca hasta 3 prioridades por tema, con "Lo
    quiero" o "Lo quiero y propongo cómo pagarlo". Incluye la lista de
    prioridades y una pantalla sobre la iniciativa popular con enlace a la
@@ -41,7 +41,10 @@ dónde saldría la plata (si se eligió) y el mismo número al azar del celular.
 
 `docs/app/datos/agenda.json` se arma sin IA con `python -m piloto.agenda`, a
 partir del histórico oficial (`historico/hcdn_proyectos.csv.gz`, los giros a
-comisión de Diputados y `historico/tucuman_expedientes.csv.gz`). Las reglas
+comisión de Diputados, `historico/senado_proyectos.csv.gz` y
+`historico/tucuman_expedientes.csv.gz`). El buscador del Senado no informa a
+qué comisión va cada proyecto: para esos, el tema sale de palabras del título
+(`tema_por_palabras` en `config/agenda.yaml`) y la app lo aclara. Las reglas
 (desde qué fecha, qué se descarta por ceremonial, "a quién afecta" y las
 fuentes de pago) están en `config/agenda.yaml`. Cuando se actualiza el
 histórico, hay que volver a correr el comando; la prueba

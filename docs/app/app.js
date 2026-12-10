@@ -645,14 +645,15 @@
     return t.toLowerCase().replace(/(^|[.!?]\s+)([a-záéíóúñ])/g, function (_, a, b) { return a + b.toUpperCase(); });
   }
   function corto(t, n) { return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '') + '…' : t; }
-  function urlProyecto(p) { return (agenda.sitios || {})[p.jurisdiccion] || ''; }
+  function camara(p) { return p.camara === 'Senado' ? 'Senado de la Nación' : p.jurisdiccion === 'Nación' ? 'Cámara de Diputados' : 'Legislatura de Tucumán'; }
+  function urlProyecto(p) { return p.url || (agenda.sitios || {})[p.camara === 'Senado' ? 'Nación (Senado)' : p.jurisdiccion] || ''; }
   function enMiTema(tema) {
     var d = apoyos();
     return Object.keys(d.apoyos).filter(function (id) { return d.apoyos[id].tema === tema; });
   }
   function chipsProyecto(p) {
     var d = apoyos(), a = d.apoyos[p.id];
-    return '<div class="chips"><span class="chip">' + esc(p.jurisdiccion) + '</span><span class="chip">' + esc(p.estado) + '</span>' +
+    return '<div class="chips"><span class="chip">' + esc(p.jurisdiccion) + (p.camara === 'Senado' ? ' · Senado' : '') + '</span><span class="chip">' + esc(p.estado) + '</span>' +
       (p.impacto_fiscal ? '<span class="chip aviso">Pasa por Presupuesto</span>' : '') +
       (a ? '<span class="chip ok">' + (a.tipo === 'pago' ? 'Tu prioridad, con propuesta de pago ✓' : 'Tu prioridad ✓') + '</span>' : '') + '</div>';
   }
@@ -695,7 +696,7 @@
         '<main>' +
         '<div class="chips"><span class="chip">Agenda ciudadana</span><span class="chip aviso">Prueba</span></div>' +
         '<h1>¿Qué proyectos querés que se traten primero?</h1>' +
-        '<p>Son proyectos de ley que ya presentaron legisladores de Tucumán y diputados nacionales, y que todavía no se votaron. Elegí hasta ' + cupo + ' prioridades por tema. Tener pocas obliga a elegir, y eso hace que la lista diga algo.</p>' +
+        '<p>Son proyectos de ley que ya presentaron legisladores de Tucumán, diputados y senadores nacionales, y que todavía no se votaron. Elegí hasta ' + cupo + ' prioridades por tema. Tener pocas obliga a elegir, y eso hace que la lista diga algo.</p>' +
         '<div class="tarjeta"><h2>Tus prioridades</h2><ul class="lista-simple">' + resumen + '</ul>' +
           '<a href="#/agenda/temas">Cambiar mis temas</a> · <a href="#/agenda/ranking">Ver la lista de prioridades</a></div>' +
         '<div class="chips" role="group" aria-label="Dónde">' + jurs + '</div>' +
@@ -794,14 +795,16 @@
           '<section class="tarjeta">' +
             '<div class="bloque"><div class="rotulo">Título oficial</div><p class="chico">«' + esc(p.titulo) + '»</p></div>' +
             '<div class="bloque"><div class="rotulo">Quién lo presentó</div><p>' + esc(p.autor || 'No figura') + '</p></div>' +
-            '<div class="bloque"><div class="rotulo">Dónde está</div><p>' + esc(p.estado) + (p.comision ? ', comisión de ' + esc(p.comision) : '') + '. ' + esc(p.jurisdiccion === 'Nación' ? 'Cámara de Diputados de la Nación' : 'Legislatura de Tucumán') + ', expediente ' + esc(p.expediente) + ', ingresó el ' + esc(fecha(p.ingreso)) + '.</p></div>' +
-            '<div class="bloque"><div class="rotulo">Tema</div><p>' + esc(agenda.temas[p.tema] || '') + '</p></div>' +
+            '<div class="bloque"><div class="rotulo">Dónde está</div><p>' + esc(p.estado) + (p.comision ? ', comisión de ' + esc(p.comision) : '') + '. ' + esc(camara(p) + (p.jurisdiccion === 'Nación' && p.camara !== 'Senado' ? ' de la Nación' : '')) + ', expediente ' + esc(p.expediente) + ', ingresó el ' + esc(fecha(p.ingreso)) + '.</p></div>' +
+            '<div class="bloque"><div class="rotulo">Tema</div><p>' + esc(agenda.temas[p.tema] || '') + '</p>' + (p.tema_por_titulo ? '<p class="chico">El Senado no informa a qué comisión fue: el tema sale de palabras del título.</p>' : '') + '</div>' +
             '<div class="bloque"><div class="rotulo">A quién afecta</div><p>' + (p.a_quien.length ? esc(p.a_quien.join(', ')) : 'No lo pudimos saber por el título.') + '</p><p class="chico">Lectura automática de las palabras del título, sin revisar.</p></div>' +
             '<div class="bloque"><div class="rotulo">Costo</div><p>' + (p.impacto_fiscal
               ? 'Pasa por la comisión de Presupuesto, señal de que puede costar plata. Todavía no tenemos una estimación oficial de cuánto ni sabemos si el proyecto dice de dónde sale.'
               : 'Todavía no leímos el texto completo: no sabemos si cuesta plata ni si dice de dónde sale.') + '</p></div>' +
-            '<div class="bloque"><div class="rotulo">Texto completo</div><p>Buscalo en el sitio oficial con el expediente <strong>' + esc(p.expediente) + '</strong>.</p>' +
-              (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">Ir al sitio de la ' + esc(p.jurisdiccion === 'Nación' ? 'Cámara de Diputados' : 'Legislatura de Tucumán') + ' ↗</a>' : '') + '</div>' +
+            '<div class="bloque"><div class="rotulo">Texto completo</div>' +
+              (p.url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">Ver el proyecto en el sitio oficial ↗</a>'
+                : '<p>Buscalo en el sitio oficial con el expediente <strong>' + esc(p.expediente) + '</strong>. <button class="boton texto" style="display:inline;min-height:0" id="copiar">Copiar número</button></p>' +
+                  (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">Ir al sitio oficial: ' + esc(camara(p)) + ' ↗</a>' : '')) + '</div>' +
           '</section>' +
           '<section class="tarjeta"><h2>¿Querés que se trate primero?</h2>' +
             '<p class="chico">Tenés ' + cupo + ' prioridades por tema. En ' + esc(agenda.temas[p.tema] || 'este tema') + ' usaste ' + (otros.length + (previo ? 1 : 0)) + '.</p>' +
@@ -836,6 +839,10 @@
           g.disabled = true; g.textContent = 'Guardando…';
           enviarApoyo(p, a).then(function () { location.hash = '#/agenda'; })
             .catch(function () { previo = a; dibujar('No pudimos mandarlo (¿sin señal?). Quedó guardado en este celular; probá de nuevo en un rato.'); });
+        });
+        var cp = document.getElementById('copiar');
+        if (cp) cp.addEventListener('click', function () {
+          if (navigator.clipboard) navigator.clipboard.writeText(p.expediente).then(function () { cp.textContent = 'Copiado ✓'; }, function () {});
         });
         var s = document.getElementById('sacar');
         if (s) s.addEventListener('click', function () {
