@@ -7,10 +7,12 @@ documento.
 
 ## Misión
 
-Poner al alcance de cualquier ciudadano la discusión política que lo afecta,
-en el nivel nacional, provincial, municipal o comunal, para que pueda
-entenderla, formarse una opinión propia y hacerla llegar a quienes deciden
-mientras todavía están decidiendo.
+Acercar al pueblo toda la discusión política, para democratizar las
+decisiones. Cada norma y cada proyecto, de cualquier nivel de gobierno
+(nacional, provincial, municipal o comunal), se presenta de forma clara,
+imparcial y verificable contra la fuente oficial. Cada ciudadano puede
+informarse, opinar y ejercer control ciudadano, transformando esa opinión en
+peso real sobre lo que se decide.
 
 Para lograrlo, la plataforma traduce los documentos oficiales a un lenguaje
 claro e imparcial, siempre verificable contra la fuente. Lo hace desde una
