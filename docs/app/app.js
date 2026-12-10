@@ -20,7 +20,7 @@
   var MODO_PRUEBA = !SERVIDOR;
   // Clave con el nombre anterior a propósito: así nadie pierde sus respuestas guardadas.
   var CLAVE = 'encuestas-libres:piloto:v1';
-  var REPO = 'https://github.com/fedemdq82/encuestas-libres';
+  var REPO = 'https://github.com/fedemdq82/lupa-ciudadana';
 
   var OPINIONES = [
     { v: 'a_favor', label: 'Estoy de acuerdo', corto: 'De acuerdo', color: '#1F4E8C', cls: 'c1' },
@@ -373,7 +373,7 @@
         '<p>Para que una encuesta represente a la gente hay que comprobar que cada persona vota una sola vez. Eso se hace validando la identidad con el DNI, que llega en una etapa siguiente. Mientras tanto, los resultados muestran solo lo que opinan quienes respondieron.</p>' +
       '</section>' +
       '<section class="tarjeta"><h2>Código abierto y costos</h2>' +
-        '<p>Todo el código es público y cualquiera puede revisarlo: <a href="' + REPO + '" target="_blank" rel="noopener">github.com/fedemdq82/encuestas-libres</a>. Licencia AGPL-3.0; textos y datos, CC BY-SA 4.0.</p>' +
+        '<p>Todo el código es público y cualquiera puede revisarlo: <a href="' + REPO + '" target="_blank" rel="noopener">github.com/fedemdq82/lupa-ciudadana</a>. Licencia AGPL-3.0; textos y datos, CC BY-SA 4.0.</p>' +
         '<p>La app se publica gratis en GitHub Pages y las respuestas se guardan en una planilla de Google, también gratis.</p>' +
       '</section>' +
       '</main>', 'Cómo funciona');

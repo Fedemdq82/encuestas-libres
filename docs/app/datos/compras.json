@@ -2282,5 +2282,5 @@
   },
   "nota": "Compras con montos por renglón publicados en la sección 'Compras adjudicadas'. Un año con 0 no quiere decir que no hubo compras: quiere decir que no las encontramos publicadas con montos en este portal."
  },
- "metodologia": "https://github.com/fedemdq82/encuestas-libres/blob/main/docs/COMPRAS.md"
+ "metodologia": "https://github.com/fedemdq82/lupa-ciudadana/blob/main/docs/COMPRAS.md"
 }

@@ -1,6 +1,6 @@
 # Lupa Ciudadana
 
-> Antes se llamaba **Encuestas Libres**. El repositorio todavía conserva el nombre `encuestas-libres`.
+> Antes se llamaba **Encuestas Libres**.
 
 Plataforma ciudadana para informarse sobre leyes y decretos argentinos a partir de fuentes oficiales, evaluar el propio conocimiento y votar con identidad validada por biometría.
 

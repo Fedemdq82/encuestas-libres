@@ -1,6 +1,6 @@
 # Comparativa de plataformas similares
 
-Objetivo: decidir qué se puede reusar para encuestas-libres (opinión y voto
+Objetivo: decidir qué se puede reusar para Lupa Ciudadana (opinión y voto
 ciudadano sobre normas de Nación y Tucumán, independiente del Estado, identidad
 validada, voto anónimo con firma ciega, registro público sellado, verificación
 de requisitos legales y perfil de desempeño de legisladores). Se apoya en
