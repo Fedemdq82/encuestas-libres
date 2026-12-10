@@ -57,6 +57,24 @@ a_quien:
   Fuerzas de seguridad y personal del Estado: [policia, fuerzas de seguridad, fuerzas armadas, agentes publicos, empleados publicos]
   Víctimas y personas en conflicto con la ley: [victima, penal, delito, pena, carcel, penitenciari]
 
+# Tema por palabras del título, solo para proyectos sin comisión conocida
+# (hoy, los del Senado: su buscador no informa el giro). Gana el primero que
+# coincide, en este orden.
+tema_por_palabras:
+  trabajo_seguridad_social: [jubilac, jubilad, pension, prevision, trabajador, laboral, empleo, salari, sindica, convenio colectivo]
+  salud_desarrollo_social: [salud, enfermedad, hospital, medicament, discapacidad, adiccion, sanitari, obra social, alimentari]
+  educacion_cultura_deporte: [educacion, educativ, escuela, escolar, docente, universi, cultura, deporte]
+  justicia_seguridad: [codigo penal, penal, delito, pena, carcel, judicial, justicia, seguridad, policia, codigo civil]
+  economia_finanzas: [impuesto, tribut, gravamen, presupuesto, deuda, coparticipacion, ganancias, financier, moneda, banco central]
+  derechos_familia_consumidores: [consumidor, usuario, mujer, genero, violencia, nino, nina, adolescen, familia, derechos humanos]
+  energia_mineria: [energia, electric, gas, combustible, hidrocarburo, mineria, minero, litio, petrole]
+  ambiente: [ambient, bosque, glaciar, residuo, clima, agua, humedal, fauna]
+  infraestructura_transporte_vivienda: [vivienda, transporte, ruta, ferrocarril, obra publica, alquiler, aeropuerto]
+  produccion_comercio: [produccion, productor, agro, agricol, ganad, industria, pyme, comercio, turismo, economias regionales]
+  ciencia_tecnologia_comunicaciones: [ciencia, tecnolog, internet, digital, telecomunicacion, medios, inteligencia artificial]
+  relaciones_exteriores_defensa: [tratado, convenio internacional, defensa nacional, fuerzas armadas, malvinas, mercosur]
+  instituciones_estado: [electoral, eleccion, constitucion, municipio, decreto de necesidad, ministerio, administracion publica]
+
 # Comisiones que marcan que el proyecto tiene impacto fiscal (Nación y Tucumán).
 impacto_fiscal: [PRESUPUESTO Y HACIENDA, HACIENDA Y PRESUPUESTO]
 

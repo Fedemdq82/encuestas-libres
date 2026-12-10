@@ -22,12 +22,12 @@ import gzip
 import json
 import re
 import traceback
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from typing import Iterable, Iterator
 
 from . import http
-from .conectores import ckan
+from .conectores import ckan, senado
 from .modelo import fecha_iso
 
 SALIDA = Path("historico")
@@ -146,6 +146,26 @@ def expedientes_tucuman(s, limite: int = 100) -> Iterator[dict]:
         pagina += 1
 
 
+def proyectos_senado(desde: str, hasta: date | None = None) -> Iterator[dict]:
+    """Proyectos ingresados por Mesa de Entradas del Senado, consultados de a un
+    mes (el buscador pagina dentro de una sesión y tiene un tope de páginas)."""
+    inicio = date.fromisoformat(desde).replace(day=1)
+    hasta = hasta or date.today()
+    con = senado.Senado()
+    while inicio <= hasta:
+        fin = min((inicio.replace(day=28) + timedelta(days=4)).replace(day=1) - timedelta(days=1), hasta)
+        n = 0
+        for d in con.descargar(inicio, fin):
+            it = d.item
+            n += 1
+            yield {"expediente": it.extra.get("expediente") or it.id_externo,
+                   "tipo_proyecto": it.extra.get("tipo_proyecto"), "autor": it.extra.get("autor"),
+                   "exp_hcd": it.extra.get("exp_hcd"), "titulo": it.titulo,
+                   "extracto": it.sumario_oficial, "fecha": it.fecha, "url": it.url}
+        print(f"    {inicio:%Y-%m}: {n} proyectos")
+        inicio = fin + timedelta(days=1)
+
+
 def main(desde: str, fuentes: list[str] | None = None) -> int:
     s = http.sesion()
     tareas = {
@@ -154,6 +174,7 @@ def main(desde: str, fuentes: list[str] | None = None) -> int:
                                               "normativa-provincial"),
         "hcdn_proyectos": lambda: filas_ckan(s, HCDN, "proyectos-parlamentarios"),
         "tucuman_expedientes": lambda: expedientes_tucuman(s),
+        "senado_proyectos": lambda: proyectos_senado(max(desde, "2026-01-01")),
     }
     resumen_path = SALIDA / "resumen.json"
     resumen = json.loads(resumen_path.read_text(encoding="utf-8")) if resumen_path.exists() else {}

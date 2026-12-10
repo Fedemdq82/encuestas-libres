@@ -6,6 +6,8 @@ histórico oficial que ya descarga la ingesta (`historico/`), sin IA:
 - Diputados (Nación): proyectos de ley desde `desde` (config/agenda.yaml). Tema
   por la comisión del primer giro (config/comisiones.yaml); impacto fiscal si
   algún giro va a Presupuesto y Hacienda.
+- Senado: proyectos de ley ingresados por Mesa de Entradas desde `desde`;
+  tema por palabras del título, porque el buscador no informa el giro.
 - Legislatura de Tucumán: proyectos de ley ingresados desde `desde` que siguen
   en comisión o con dictamen. Tema por la primera comisión de su historial.
 
@@ -38,6 +40,7 @@ SALIDA = RAIZ / "docs" / "app" / "datos" / "agenda.json"
 SITIOS = {
     "Nación": "https://www.hcdn.gob.ar/proyectos/",
     "Tucumán": "https://legislaturadetucuman.gob.ar/",
+    "Nación (Senado)": "https://www.senado.gob.ar/parlamentario/parlamentaria/",
 }
 
 csv.field_size_limit(10**8)
@@ -70,6 +73,14 @@ class Reglas:
         self.comisiones = {sin_acentos(k): v for k, v in {**comisiones["comisiones"],
                                                           **(comisiones.get("comisiones_tucuman") or {})}.items()}
         self.categorias = categorias
+        self.tema_palabras = [
+            (tema, re.compile(r"\b(" + "|".join(re.escape(sin_acentos(p)) for p in palabras) + ")"))
+            for tema, palabras in (cfg.get("tema_por_palabras") or {}).items()
+        ]
+
+    def tema_por_titulo(self, titulo: str) -> str:
+        t = sin_acentos(titulo)
+        return next((tema for tema, rx in self.tema_palabras if rx.search(t)), "sin_tema")
 
     def es_ceremonial(self, titulo: str) -> bool:
         t = sin_acentos(titulo)
@@ -125,6 +136,38 @@ def proyectos_nacion(r: Reglas) -> list[dict]:
             "comision": primera.title() if primera else None,
             "tema": r.tema(primera) or "sin_tema",
             "impacto_fiscal": any(r.es_fiscal(c) for _, c in lista),
+            "a_quien": r.grupos(titulo),
+        })
+    return salida
+
+
+def proyectos_senado(r: Reglas) -> list[dict]:
+    """Proyectos de ley ingresados por el Senado (historico/senado_proyectos.csv.gz).
+    El buscador del Senado no informa el giro a comisión: el tema sale de
+    palabras del título (config/agenda.yaml, tema_por_palabras)."""
+    if not (HISTORICO / "senado_proyectos.csv.gz").exists():
+        return []
+    salida = []
+    for p in leer_csv("senado_proyectos.csv.gz"):
+        if (p.get("tipo_proyecto") or "").upper() != "PL":
+            continue
+        fecha = (p.get("fecha") or "")[:10]
+        titulo = limpiar(p.get("titulo") or p.get("extracto"))
+        if fecha < r.desde or not titulo or r.es_ceremonial(titulo):
+            continue
+        salida.append({
+            "id": "senado-" + p["expediente"].lower(),
+            "jurisdiccion": "Nación",
+            "camara": "Senado",
+            "expediente": p["expediente"],
+            "titulo": titulo,
+            "autor": limpiar(p.get("autor")).title(),
+            "ingreso": fecha,
+            "estado": "Presentado",
+            "comision": None,
+            "tema": r.tema_por_titulo(titulo),
+            "tema_por_titulo": True,
+            "impacto_fiscal": False,
             "a_quien": r.grupos(titulo),
         })
     return salida
@@ -188,7 +231,7 @@ def proyectos_tucuman(r: Reglas) -> list[dict]:
 
 def armar() -> dict:
     r = cargar_reglas()
-    proyectos = proyectos_tucuman(r) + proyectos_nacion(r)
+    proyectos = proyectos_tucuman(r) + proyectos_nacion(r) + proyectos_senado(r)
     proyectos.sort(key=lambda p: p["ingreso"], reverse=True)
     usados = {p["tema"] for p in proyectos}
     temas = {k: v for k, v in r.categorias.items()
@@ -213,7 +256,8 @@ def main() -> int:
     SALIDA.write_text(json.dumps(datos, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     por = {}
     for p in datos["proyectos"]:
-        por[p["jurisdiccion"]] = por.get(p["jurisdiccion"], 0) + 1
+        k = p["jurisdiccion"] + (" (Senado)" if p.get("camara") == "Senado" else "")
+        por[k] = por.get(k, 0) + 1
     print(f"{len(datos['proyectos'])} proyectos {por} → {SALIDA.relative_to(RAIZ)}")
     return 0
 
