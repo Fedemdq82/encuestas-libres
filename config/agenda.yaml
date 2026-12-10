@@ -61,7 +61,7 @@ a_quien:
 # (hoy, los del Senado: su buscador no informa el giro). Gana el primero que
 # coincide, en este orden.
 tema_por_palabras:
-  trabajo_seguridad_social: [jubilac, jubilad, pension, prevision, trabajador, laboral, empleo, salari, sindica, convenio colectivo]
+  trabajo_seguridad_social: [jubila, pension, prevision, trabajador, laboral, empleo, salari, sindica, convenio colectivo]
   salud_desarrollo_social: [salud, enfermedad, hospital, medicament, discapacidad, adiccion, sanitari, obra social, alimentari]
   educacion_cultura_deporte: [educacion, educativ, escuela, escolar, docente, universi, cultura, deporte]
   justicia_seguridad: [codigo penal, penal, delito, pena, carcel, judicial, justicia, seguridad, policia, codigo civil]
