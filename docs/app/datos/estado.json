@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "estado": "aviso",
+  "fecha_datos": "2026-12-09",
+  "ultima_ingesta": "2026-12-10T01:13:00+00:00",
+  "proxima_programada": "2026-12-11T11:17:00+00:00",
+  "problemas": [
+    {
+      "nivel": "aviso",
+      "texto": "La corrida programada del 10/12 08:17 no arrancó: GitHub la lleva atrasada 5 h. El guardián la dispara a mano."
+    },
+    {
+      "nivel": "aviso",
+      "texto": "concejo_smt: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
+    },
+    {
+      "nivel": "aviso",
+      "texto": "hcdn: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
+    },
+    {
+      "nivel": "aviso",
+      "texto": "Enlace roto en la app (404): https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
+    }
+  ],
+  "issue": null,
+  "generado": "2026-12-10T16:53:18+00:00"
+}
