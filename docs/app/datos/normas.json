@@ -684,6 +684,303 @@
     "sha256": "7b2a19519777956e2af6c4e03d646e0680c965a32c4207b98d35c177b0b32543",
     "texto": "DECRETO N° 2898/3 (SH) del 18/11/2026\nBoletin n°: 31.337 - Aviso n°: 276.318 - Fecha Boletín: 04/12/2026\nDECRETO N° 2.898/3 (SH), del 18/11/2026.- \nEXPEDIENTE N° 184/861-S-2026.- \nVISTO las presentes actuaciones mediante las cuales la Secretaría de Estado de Transporte y Seguridad Vial solicita incremento de crédito presupuestario de la Partida Principal 500 - Transferencias -, para ser aplicado a los subsidios con los que el Estado Provincial asiste al sector del transporte público automotor de pasajeros a fin de garantizar la continuidad del servicio, y \nCONSIDERANDO: \nQue teniendo en cuenta las disposiciones del Artículo 10 del Decreto N° 2751/3(S.H.)-2026, corresponde dictar la pertinente medida administrativa tendiente a realizar una adecuación presupuestaria para dotar de crédito a la Partida Subparcial 519. \nQue, asimismo, se debe exceptuar la presente medida de la disposiciones establecidas en el Artículo 1° del Decreto N° 1/3 (S.H.)-2026, por el que se establecen normas y excepciones relativas a la administración de los créditos presupuestarios, así como de las previsiones contenidas en el Artículo 21° del citado instrumento legal y sus normas complementarias y concordantes, en lo atinente al procedimiento aplicable a la administración de las cuotas financieras de gastos de los Servicios Administrativos Financieros (SAF). \nPor ello, atento a lo informado por la Dirección General de Presupuesto a foja 2, Contaduría General de la Provincia a foja 3, la Dirección d Asuntos Jurídicos de la Secretaría de Estado de Hacienda a foja 4, y al Dictamen Fiscal N° 2061 del 16 de noviembre de 2026, adjunto a fs. 617, de estos actuados, \n\nEL GOBERNADOR DE LA PROVINCIA DECRETA \n\nARTICULO 1°.- EXTRAÉSE de la Jurisdicción 50 - SAF OBLIGACIONES A CARGO DEL TESORO, Programa 93 - Erogaciones Varias, Finalidad/Función 199 -  Subprograma 00, Proyecto 00, Actividad/Obra 03 - Créditos Adicionales Financiamiento 10 - Recursos Tesoro General de la Provincia, Partida Subparcial 517 - Transferencias a otras inst. culturales y sociales sin fines de lucro, la suma de PESOS OCHO MIL TRESCIENTOS MILLONES ($ 8.300.000.000.-), del Presupuesto General 2026. \nARTICULO 2°.- INCREMÉNTASE en la Jurisdicción 17 - SAF MOITP - D. ADM. Y DES. S. E. DE TRANSPORTE Y SEG. VIAL, Programa 11 - U.O. N° 255 - Secretaría de Estado de Transporte y Seguridad Vial, Finalidad/Función 439, Subprograma 00 - Proyecto 00, Actividad/Obra 02 - Subsidio al Transporte, Financiamiento 10 - Recursos Tesoro General de la Provincia, la Partida Subparcial 519 - Transferencias a empresas privadas, por la suma de PESOS OCHO MIL TRESCIENTOS MILLONES ($ 8.300.000.000.-), Presupuesto General 2026. \nAsimismo, exceptúase la suma de PESOS OCHO MIL TRESCIENTOS MILLONES ($ 8.300.000.000.-) del alcance de lo dispuesto tanto en el Artículo 1° como en el Artículo 21° del Decreto N° 1/3(SH)-2026, incluida sus normas complementarias y concordantes. \nARTICULO 3°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción y firmado por el señor Secretario de Estado de Hacienda. \nARTICULO 4°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-"
    }
+  },
+  {
+   "id": "ley-banco-central",
+   "titulo": "Se reforma la Carta Orgánica del Banco Central",
+   "tema": "Economía y moneda",
+   "revisada": false,
+   "pregunta": "¿Estás de acuerdo con esta ley?",
+   "resumen": {
+    "texto": "El Congreso cambió las reglas del Banco Central. La ley fija como misión principal cuidar el valor de la moneda, le prohíbe prestarle plata al Gobierno y a las provincias y municipios, y le prohíbe comprar bonos nuevos del Estado.",
+    "cita": "Es misión primaria y fundamental del Banco Central de la República Argentina preservar el valor de la moneda."
+   },
+   "puntos": [
+    {
+     "texto": "Préstamos al Estado: el Banco Central no puede prestarle al Gobierno nacional, a las provincias, a la Ciudad de Buenos Aires ni a los municipios. La ley lo pone en la lista de prohibiciones del artículo 19.",
+     "cita": "a) Conceder préstamos al Gobierno nacional, a las provincias, a la Ciudad Autónoma de Buenos Aires y a las municipalidades."
+    },
+    {
+     "texto": "Bonos del Estado: suma una nueva prohibición, la de comprar títulos públicos nacionales cuando se emiten (mercado primario).",
+     "cita": "i) Comprar títulos públicos del Estado nacional en el mercado primario."
+    },
+    {
+     "texto": "Ganancias del Banco: las que se pasen al Gobierno solo se pueden usar para pagar deuda pública.",
+     "cita": "previa manifestación en cuanto a que se destinarán exclusivamente a la cancelación de deuda pública"
+    },
+    {
+     "texto": "Directorio: presidente, vicepresidente y directores duran seis años y pueden ser designados de nuevo. Pueden ser removidos, entre otras causas, si violan esas prohibiciones.",
+     "cita": "Durarán seis (6) años en sus funciones y podrán ser designados nuevamente."
+    },
+    {
+     "texto": "Auditoría externa: la misma firma no puede auditar al Banco más de cuatro ejercicios seguidos.",
+     "cita": "no podrán prestar el servicio por más de cuatro (4) ejercicios contables consecutivos"
+    },
+    {
+     "texto": "Lo que ya se prestó: los adelantos transitorios que el Banco ya le dio al Estado se extienden automáticamente hasta que se terminen de pagar.",
+     "cita": "Los plazos de vencimiento de los adelantos transitorios se prorrogan de pleno derecho hasta su cancelación total."
+    }
+   ],
+   "a_quien": {
+    "texto": "Al Banco Central y su Directorio, al Gobierno nacional, a las provincias, a la Ciudad de Buenos Aires y a los municipios, que ya no pueden pedirle préstamos.",
+    "cita": "a) Conceder préstamos al Gobierno nacional, a las provincias, a la Ciudad Autónoma de Buenos Aires y a las municipalidades."
+   },
+   "costo": {
+    "texto": "La ley no trae un monto. Su efecto es sobre cómo se puede financiar el Estado, porque le cierra la puerta a pedirle plata al Banco Central."
+   },
+   "fechas": {
+    "texto": "Sancionada por el Congreso el 26 de noviembre de 2026 y publicada en el Boletín Oficial el 9 de diciembre de 2026.",
+    "cita": "A LOS VEINTISÉIS DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTISÉIS"
+   },
+   "revision_experta": [
+    "¿Qué decían antes los artículos que se reemplazan? El texto publicado muestra solo la versión nueva.",
+    "¿Cuánto suman hoy los adelantos transitorios y letras intransferibles que quedan sin fecha de vencimiento?",
+    "¿Qué cambia para las provincias y municipios que antes podían pedir financiamiento al Banco Central?"
+   ],
+   "preguntas": [
+    {
+     "texto": "Según la ley, ¿cuál es la misión principal del Banco Central?",
+     "nivel": "Fácil",
+     "opciones": [
+      "Bajar el desempleo",
+      "Preservar el valor de la moneda",
+      "Financiar obras públicas"
+     ],
+     "correcta": 1,
+     "cita": "Es misión primaria y fundamental del Banco Central de la República Argentina preservar el valor de la moneda."
+    },
+    {
+     "texto": "¿Cuántos años dura en su cargo el Directorio del Banco Central?",
+     "nivel": "Media",
+     "opciones": [
+      "Cuatro años",
+      "Seis años",
+      "Ocho años"
+     ],
+     "correcta": 1,
+     "cita": "Durarán seis (6) años en sus funciones y podrán ser designados nuevamente."
+    },
+    {
+     "texto": "Si el Banco Central le pasa ganancias al Gobierno, ¿para qué se pueden usar?",
+     "nivel": "Difícil",
+     "opciones": [
+      "Solo para pagar deuda pública",
+      "Para pagar sueldos estatales",
+      "Para cualquier gasto del presupuesto"
+     ],
+     "correcta": 0,
+     "cita": "previa manifestación en cuanto a que se destinarán exclusivamente a la cancelación de deuda pública"
+    }
+   ],
+   "fuente": {
+    "item": "boletin_oficial--351465",
+    "titulo_oficial": "Ley 27833 - REFORMA DE LA CARTA ORGÁNICA DEL BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+    "tipo": "Ley",
+    "organismo": "REFORMA DE LA CARTA ORGÁNICA DEL BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+    "jurisdiccion": "Nación",
+    "nivel": "nacional",
+    "municipio": null,
+    "publicado": "2026-12-09",
+    "edicion": null,
+    "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351465/20261209",
+    "sha256": "db675bd6cc258be3d7883f6e26967ba2b2515dfbf25bedb1ecdc06f979921758",
+    "texto": "El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley:\nREFORMA DE LA CARTA ORGÁNICA DEL BANCO CENTRAL DE LA REPÚBLICA ARGENTINA\nTÍTULO I\nModificaciones a la Carta Orgánica del Banco Central de la República Argentina\nArtículo 1°- Sustitúyese el artículo 3° de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\nArtículo 3°: Es misión primaria y fundamental del Banco Central de la República Argentina preservar el valor de la moneda.\nArtículo 2°- Sustitúyese el inciso g) del artículo 4° de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\ng) Regular los sistemas de pago, las cámaras liquidadoras y compensadoras y toda otra actividad que guarde relación con la actividad financiera y cambiaria, pudiendo para ello aplicar el régimen sancionatorio previsto en la Ley de Entidades Financieras.\nArtículo 3°- Sustitúyese el artículo 7° de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\nArtículo 7°: En ejercicio de la atribución conferida al Honorable Congreso de la Nación por el artículo 75, inciso 6), de la Constitución Nacional, el presidente, el vicepresidente y los directores serán designados por el Poder Ejecutivo nacional con acuerdo del Honorable Senado de la Nación, otorgado por el voto de la mayoría absoluta de sus miembros.\nDurarán seis (6) años en sus funciones y podrán ser designados nuevamente.\nEl Poder Ejecutivo nacional podrá realizar nombramientos en comisión durante el tiempo que insuma el otorgamiento del acuerdo del Honorable Senado de la Nación.\nLas retribuciones del presidente, del vicepresidente y de los directores serán las que fije el presupuesto del Banco.\nArtículo 4°- Sustitúyese el artículo 9° de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\nArtículo 9°: Los integrantes del Directorio podrán ser removidos de sus cargos por las siguientes causales:\na) Violación de alguna de las prohibiciones establecidas en el artículo 19 de esta Carta Orgánica;\nb) Incapacidad sobreviniente;\nc) Encuadramiento sobreviniente en alguna de las causales previstas en el artículo 8° de esta Carta Orgánica; o\nd) Falta grave y manifiesta en el ejercicio de sus funciones, derivada de hechos precisos e inequívocos, contrarios a las disposiciones de esta Carta Orgánica.\nEn ejercicio de la atribución conferida al Honorable Congreso de la Nación por el artículo 75, inciso 6), de la Constitución Nacional, en los casos previstos en el párrafo anterior, la remoción de los miembros del Directorio será decretada por el Poder Ejecutivo nacional, debiéndose contar para ello con la previa aprobación del Honorable Senado de la Nación, otorgada por el voto de la mayoría absoluta de sus miembros.\nArtículo 5°- Sustitúyese el inciso r) del artículo 14 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\nr) Regular las condiciones del crédito en términos de riesgo, plazos, tasas de interés, comisiones y cargos de cualquier naturaleza.\nArtículo 6°- Sustitúyese el inciso d) del artículo 17 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1º de la ley 24.144 y sus modificaciones, por el siguiente:\nd) Las derivadas de convenios internacionales en materia de pagos, y la toma de préstamos de organismos multilaterales u oficiales extranjeros, bancos centrales, bancos internacionales o entes de los cuales solo el Banco pueda ser prestatario, por sí o por cuenta del Tesoro nacional como Agente Financiero de la República.\nArtículo 7°- Sustitúyese el inciso a) del artículo 18 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\na) Realizar operaciones con títulos públicos, divisas y otros activos financieros, con fines de regulación monetaria, cambiaria, financiera y crediticia. En estas operaciones se deben utilizar precios de mercado y, cuando no se cuente con esa referencia, mecanismos técnicos que permitan una valuación equivalente.\nArtículo 8°- Sustitúyese el inciso a) del artículo 19 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\na) Conceder préstamos al Gobierno nacional, a las provincias, a la Ciudad Autónoma de Buenos Aires y a las municipalidades.\nArtículo 9°- Sustitúyese el inciso d) del artículo 19 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\nd) Efectuar redescuentos, adelantos u otras operaciones de crédito, excepto en los casos previstos en los incisos b) y c) del artículo 17 o los que eventualmente pudieran originarse en las operaciones de mercado previstas por el inciso a) del artículo 18.\nArtículo 10.- Incorpórase como inciso i) del artículo 19 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, el siguiente:\ni) Comprar títulos públicos del Estado nacional en el mercado primario.\nArtículo 11.- Sustitúyese el primer párrafo del artículo 21 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\nEl Banco, directamente o por medio de las entidades financieras, se encargará de realizar las remesas y transacciones bancarias del Gobierno nacional, tanto en el interior del país como en el extranjero, recibirá en depósito los fondos del Gobierno nacional y de todas las reparticiones autárquicas y efectuará pagos por cuenta de ellos.\nArtículo 12.- Sustitúyese el artículo 24 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\nArtículo 24: El Banco cargará a la cuenta del Gobierno nacional el importe de los servicios de la deuda pública interna y externa atendida por su cuenta y orden, así como los gastos que dichos servicios irroguen. El Gobierno nacional pondrá a disposición del Banco los fondos necesarios para la atención de dichos gastos.\nArtículo 13.- Sustitúyese el artículo 28 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\nArtículo 28: El Banco Central de la República Argentina puede exigir que las entidades financieras mantengan disponibles determinadas proporciones de los diferentes depósitos y otros pasivos, expresados en moneda nacional o extranjera. La integración de los requisitos de reservas se constituirá de conformidad con las reglamentaciones que emita el Banco Central.\nAtendiendo a circunstancias generales, el Banco Central de la República Argentina podrá disponer que la integración de los requisitos de reserva se realice parcialmente con títulos públicos valuados a precios de mercado.\nArtículo 14.- Sustitúyese el artículo 33 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\nArtículo 33: Los bienes que integran las reservas son inembargables. El Banco podrá mantener una parte de sus activos externos en depósitos u otras operaciones a interés, en instituciones bancarias del exterior, en oro, en activos financieros líquidos, o en papeles de reconocida solvencia y liquidez pagaderos en oro o en moneda extranjera, pudiendo utilizarlos como garantía en operaciones propias de banca central.\nArtículo 15.- Sustitúyese el artículo 34 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\nArtículo 34: El ejercicio financiero del Banco durará un (1) año y se cerrará el 31 de diciembre. Los estados contables del Banco deberán ser elaborados de acuerdo con normas generalmente aceptadas.\nArtículo 16.- Sustitúyese el artículo 38 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\nArtículo 38: Solo se considerarán distribuibles las utilidades realizadas y líquidas, no originadas por variaciones en el tipo de cambio o en el valor del oro, calculadas a partir del resultado determinado en estados contables aprobados por el Directorio y auditados.\nLa parte del resultado del ejercicio originada como consecuencia de las variaciones del tipo de cambio sobre la valuación en moneda nacional de los activos y pasivos en moneda extranjera así como la originada en variaciones en la valuación del oro se imputará a una cuenta de capital del Banco.\nLa parte del resultado del ejercicio no realizada y que no esté alcanzada por el párrafo anterior se destinará a una reserva especial de resultados no realizados. Esta reserva no podrá ser distribuida ni transferida al Gobierno nacional y solo se incorporará a las utilidades distribuibles en la medida en que esos resultados se realicen.\nLas utilidades distribuibles se destinarán a la reserva general y otras reservas de resultados hasta que alcancen al menos el cincuenta por ciento (50%) del capital del Banco.\nLas utilidades distribuibles no capitalizadas ni destinadas a reservas de resultados podrán ser transferidas al Gobierno nacional, previa manifestación en cuanto a que se destinarán exclusivamente a la cancelación de deuda pública.\nLas pérdidas realizadas no originadas por variaciones en el tipo de cambio o en el valor del oro que experimente el Banco en un ejercicio determinado se imputarán a las reservas de resultados constituidas en ejercicios anteriores y, si ello no fuera suficiente, afectarán al capital de la institución. En este caso, se destinarán las utilidades distribuibles que se generen en ejercicios siguientes a la recomposición del capital afectado por aquellas pérdidas, con carácter previo a cualquier transferencia al Gobierno nacional.\nArtículo 17.- Sustitúyese el artículo 39 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\nArtículo 39: Los estados contables del Banco deberán contar con la opinión de auditores externos, designados por el Directorio entre aquellos que se encuentren inscriptos en un registro especial, el cual ha de ser creado y reglamentado por el Directorio. Las firmas que efectúen las tareas de auditoría no podrán prestar el servicio por más de cuatro (4) ejercicios contables consecutivos, no pudiendo reanudar su prestación hasta que hayan transcurrido por lo menos otros cuatro (4) ejercicios.\nLas informaciones que obtiene la auditoría externa del Banco con respecto a las entidades financieras en particular tienen carácter secreto y no podrán darlas a conocer sin autorización expresa del Banco.\nEl informe de los auditores externos será enviado al Poder Ejecutivo nacional y al Honorable Congreso de la Nación, junto con los estados contables correspondientes.\nArtículo 18.- Sustitúyese el artículo 41 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, por el siguiente:\nArtículo 41: Las utilidades del Banco Central de la República Argentina no están sujetas al impuesto a las ganancias. Los bienes y las operaciones del Banco reciben el mismo tratamiento impositivo que los bienes y actos del Gobierno nacional.\nEl artículo 5° de la ley 22.016 no resulta aplicable a los contratos financieros internacionales que celebre el Banco.\nArtículo 19.- Deróganse el párrafo segundo del artículo 12, los incisos o), q) y w) del artículo 14, el inciso f) del artículo 17 y los artículos 20, 22 y 25 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones.\nTÍTULO II\nDisposiciones complementarias\nArtículo 20.- Hasta la cancelación total de los adelantos transitorios otorgados al Estado nacional y las letras intransferibles, las partes del resultado del ejercicio mencionadas en el segundo y tercer párrafo del artículo 38 de la Carta Orgánica del Banco Central de la República Argentina, aprobada por el artículo 1° de la ley 24.144 y sus modificaciones, se pondrán a disposición del Gobierno nacional exclusivamente para la cancelación de esas obligaciones.\nLos plazos de vencimiento de los adelantos transitorios se prorrogan de pleno derecho hasta su cancelación total.\nMientras subsistan las letras intransferibles se regirán de acuerdo con sus condiciones de emisión y con lo que se disponga en la ley de presupuesto nacional correspondiente.\nArtículo 21.- Deróganse los artículos 3° y 6° de la ley 23.928 y sus modificaciones, y el artículo 51 de la ley 11.672 (Complementaria Permanente de Presupuesto) -t.o. 2014- y sus modificaciones.\nArtículo 22.- Derógase el artículo 61 de la ley 24.156 y sus modificaciones.\nArtículo 23.- Sustitúyese el artículo 62 de la ley 24.156 y sus modificaciones por el siguiente:\nArtículo 62: Cumplidos los requisitos fijados en el artículo 59 de esta ley, las empresas y sociedades del Estado podrán realizar operaciones de crédito público dentro de los límites que fije su responsabilidad patrimonial y de acuerdo con los indicadores que al respecto establezca la reglamentación. Cuando estas operaciones requieran de avales, fianzas o garantías de cualquier naturaleza de la administración central, la autorización para su otorgamiento debe estar prevista en la ley de presupuesto general o en una ley específica.\nArtículo 24.- Comuníquese al Poder Ejecutivo nacional.\nDADA EN LA SALA DE SESIONES DEL CONGRESO ARGENTINO, EN BUENOS AIRES, A LOS VEINTISÉIS DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTISÉIS.\nREGISTRADO BAJO EL N° 27833\nBARTOLOMÉ ESTEBAN ABDALA - MARTIN ALEXIS MENEM - Agustín Wenceslao Giustinian - Adrián Francisco Pagán\ne. 09/12/2026 N° 92203/26 v. 09/12/2026"
+   }
+  },
+  {
+   "id": "emergencia-fuego-patagonia",
+   "titulo": "Prohíben hacer fuego en los Parques Nacionales de la Patagonia hasta abril",
+   "tema": "Ambiente y parques nacionales",
+   "revisada": false,
+   "pregunta": "¿Estás de acuerdo con esta resolución?",
+   "resumen": {
+    "texto": "Parques Nacionales declaró la emergencia por incendios en todas sus áreas protegidas de la Patagonia, incluido Lihué Calel, y prohibió usar fuego ahí hasta el 30 de abril de 2027.",
+    "cita": "Declárase la emergencia ígnea en las Áreas Protegidas de toda la región patagónica, incluido el Parque Nacional Lihué Calel, desde el dictado de la presente medida y hasta el 30 de abril de 2027"
+   },
+   "puntos": [
+    {
+     "texto": "Queda prohibido usar fuego en los Parques y Reservas Nacionales de la Patagonia.",
+     "cita": "Prohíbase el uso del fuego en los Parques y Reservas Nacionales de toda la Región Patagónica"
+    },
+    {
+     "texto": "Excepción: las instalaciones habilitadas para cocinar en campamentos organizados de prestadores turísticos autorizados.",
+     "cita": "quedando exceptuadas exclusivamente las instalaciones habilitadas para la cocción de alimentos en campamentos organizados administrados por prestadores turísticos autorizados"
+    },
+    {
+     "texto": "En el resto de los parques nacionales del país, usar fuego necesita el visto bueno de la Dirección de Lucha contra Incendios Forestales.",
+     "cita": "quedará sujeto a la intervención favorable de la Dirección de Lucha contra Incendios Forestales y Emergencias"
+    },
+    {
+     "texto": "Sanciones: quien infrinja la prohibición tiene denuncia penal y las sanciones más altas que permita la normativa.",
+     "cita": "además de la denuncia penal pertinente, se aplicarán las sanciones máximas establecidas por la normativa vigente en la materia"
+    },
+    {
+     "texto": "Los parques tienen que avisar a la gente con carteles, web, redes y medios locales.",
+     "cita": "cartelería, sitios web institucionales, redes sociales, medios de comunicación locales"
+    }
+   ],
+   "a_quien": {
+    "texto": "A residentes, visitantes y prestadores turísticos de las áreas protegidas de la Patagonia.",
+    "cita": "por parte de residentes, visitantes y prestadores"
+   },
+   "costo": {
+    "texto": "La resolución no informa costo ni presupuesto."
+   },
+   "fundamentos": {
+    "texto": "Según el documento, el Servicio Meteorológico Nacional confirma un fenómeno de El Niño fuerte que puede durar todo el verano.",
+    "cita": "el Servicio Meteorológico Nacional confirma la presencia de un evento denominado “El Niño” de intensidad fuerte"
+   },
+   "fechas": {
+    "texto": "Firmada el 4 de diciembre de 2026, publicada el 9 de diciembre de 2026. Rige hasta el 30 de abril de 2027. Deja sin efecto la resolución de emergencia del año pasado.",
+    "cita": "Déjase sin efecto la Resolución del Directorio RESFC-2025-390-APN-D#APNAC"
+   },
+   "revision_experta": [
+    "¿Cuántos incendios hubo en parques patagónicos la temporada pasada y cuántos fueron por fogones?",
+    "¿Cuáles son las \"sanciones máximas\" concretas que prevé la normativa?",
+    "¿Hay personal suficiente para controlar la prohibición en todos los parques?"
+   ],
+   "preguntas": [
+    {
+     "texto": "¿Hasta cuándo rige la prohibición de hacer fuego?",
+     "nivel": "Fácil",
+     "opciones": [
+      "Hasta el 31 de enero de 2027",
+      "Hasta el 30 de abril de 2027",
+      "Sin fecha de fin"
+     ],
+     "correcta": 1,
+     "cita": "hasta el 30 de abril de 2027"
+    },
+    {
+     "texto": "¿Quiénes quedan exceptuados de la prohibición?",
+     "nivel": "Media",
+     "opciones": [
+      "Nadie",
+      "Cualquier visitante con permiso de camping",
+      "Las instalaciones para cocinar en campamentos de prestadores turísticos autorizados"
+     ],
+     "correcta": 2,
+     "cita": "quedando exceptuadas exclusivamente las instalaciones habilitadas para la cocción de alimentos en campamentos organizados administrados por prestadores turísticos autorizados"
+    },
+    {
+     "texto": "¿Qué motivo da el documento para la emergencia?",
+     "nivel": "Difícil",
+     "opciones": [
+      "Un fenómeno de El Niño de intensidad fuerte",
+      "Falta de lluvias en el invierno pasado",
+      "Un pedido de las provincias patagónicas"
+     ],
+     "correcta": 0,
+     "cita": "el Servicio Meteorológico Nacional confirma la presencia de un evento denominado “El Niño” de intensidad fuerte"
+    }
+   ],
+   "fuente": {
+    "item": "boletin_oficial--351469",
+    "titulo_oficial": "Resolución 510/2026 - ADMINISTRACIÓN DE PARQUES NACIONALES",
+    "tipo": "Resolución",
+    "organismo": "ADMINISTRACIÓN DE PARQUES NACIONALES",
+    "jurisdiccion": "Nación",
+    "nivel": "nacional",
+    "municipio": null,
+    "publicado": "2026-12-09",
+    "edicion": null,
+    "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351469/20261209",
+    "sha256": "b0b22a613c578989ec69d4f73ff6ff99186c752d9fc9327db8648809ec8ed4da",
+    "texto": "Ciudad de Buenos Aires, 04/12/2026\nVISTO el Expediente EX-2025-131535374-APN-DGA#APNAC del registro de esta ADMINISTRACIÓN DE PARQUES NACIONALES, la Ley Nº 22.351, el Decreto N° 300 de fecha 11 de abril de 2022, y las Resoluciones del Directorio Nº 210 de fecha 22 de agosto de 2006, y RESFC-2025-390-APN-D#APNAC de fecha 5 de diciembre de 2025, y\nCONSIDERANDO:\nQue conforme surge del Informe IF-2026-116260690-APN-DLIFYE#APNAC, elaborado por la Dirección de Lucha contra Incendios Forestales y Emergencias, durante la primavera de 2026 se verificaron condiciones ambientales y meteorológicas que incrementan el peligro de ocurrencia y propagación de incendios forestales en la Región Patagónica, particularmente en los sectores australes, donde se registran niveles de sequedad de combustibles superiores a los valores habituales para la época del año.\nQue el citado Informe indica que el Servicio Meteorológico Nacional confirma la presencia de un evento denominado “El Niño” de intensidad fuerte, con alta probabilidad de persistencia durante el verano 2026-2027 e incluso de alcanzar intensidades muy fuertes, escenario que, combinado con precipitaciones inferiores a las normales en amplios sectores de la región y temperaturas superiores a los valores históricos, podría favorecer el secado de los combustibles vegetales e incrementar la peligrosidad y ocurrencia de incendios forestales.\nQue asimismo se advierte que en localidades de referencia para el monitoreo del comportamiento del fuego, tales como El Calafate y Ushuaia, se registran índices de peligro de incendios y disponibilidad de combustibles superiores a los promedios históricos, circunstancia que, sumada a la posibilidad de tormentas eléctricas con capacidad de generar focos de incendio en sectores remotos y de difícil acceso, configura un escenario que requiere reforzar las acciones de prevención, vigilancia, detección temprana y preparación operativa.\nQue la Dirección de Lucha contra Incendios Forestales y Emergencias mediante la Nota NO-2026-116437228-APN-DLIFYE#APNAC, recomienda mantener y fortalecer las acciones de prevención y respuesta ante incendios forestales, prestando especial atención a las Áreas Protegidas de la Patagonia Austral y a los sectores cordilleranos de la Patagonia Norte, en virtud de las condiciones de riesgo observadas y previstas para el período estival.\nQue, en función de las condiciones descriptas y de la necesidad de adoptar medidas preventivas excepcionales orientadas a reducir la probabilidad de ocurrencia de incendios forestales y sus eventuales consecuencias sobre las personas, los bienes y los recursos naturales protegidos, la citada Dirección propone declarar la Emergencia Ígnea en las Áreas Protegidas de la Región Patagónica bajo jurisdicción de esta Administración, incluido el Parque Nacional Lihué Calel, considerando además el contexto de simultaneidad de eventos que se registra dentro y fuera de la jurisdicción del Organismo y la consecuente necesidad de optimizar la asignación de recursos y fortalecer la coordinación interinstitucional.\nQue la medida previamente indicada también fue adoptada por algunas provincias, en virtud de la información meteorólogica disponible y evaluada anteriormente, como el caso de la provincia del Chubut, mediante el Decreto N° 1.729 de fecha 30 de octubre del corriente año, donde se prorroga el estado de emergencia ígnea, ambiental, forestal y territorial en la citada provincia hasta el día 31 de marzo de 2027 (IF-2026-116474382-APN-DNO#APNAC); y la provincia del Neuquén mediante el Decreto N° 526 de fecha 21 de abril de 2026 (IF-2026-116484400-APN-DNO#APNAC).\nQue la adopción de restricciones temporarias al uso del fuego constituye una medida preventiva razonable, necesaria y proporcionada frente al escenario de peligro descripto, orientada a minimizar la ocurrencia de incendios de origen antrópico durante el período de mayor riesgo.\nQue, en consecuencia, corresponde prohibir el uso del fuego en las Áreas Protegidas de toda la Región Patagónica, incluido el Parque Nacional Lihué Calel, desde el dictado de la presente medida y hasta el día 30 de abril de 2027, quedando exceptuadas exclusivamente las instalaciones habilitadas para la cocción de alimentos en campamentos organizados administrados por prestadores turísticos autorizados (concesionarios o permisionarios), pobladores, propiedades privadas y otros emprendimientos turísticos.\nQue asimismo corresponde disponer que el uso del fuego en el resto de las Áreas Protegidas bajo la órbita de esta ADMINISTRACIÓN DE PARQUES NACIONALES quede sujeto a la intervención favorable de la Dirección de Lucha contra Incendios Forestales y Emergencias, conforme lo establecido en la Resolución del Directorio Nº 210 de fecha 22 de agosto de 2006, con excepción de las instalaciones habilitadas para la cocción de alimentos en campamentos organizados administrados por prestadores turísticos autorizados (concesionarios o permisionarios), pobladores, propiedades privadas y otros emprendimientos turísticos, mientras dure la declaración de emergencia ígnea antes señalada.\nQue resulta necesario determinar que las Áreas afectadas por la presente medida deberán comunicar a la población, por los medios que resulten adecuados en función de las características y alcance de la prohibición dispuesta, las medidas vigentes respecto del uso del fuego, empleando los medios que resulten convenientes.\nQue también debe destacarse que si bien la Resolución del Directorio RESFC-2025-390-APN-D#APNAC de fecha 5 de diciembre de 2025 mediante su artículo segundo prohíbe el uso del fuego en los Parques Nacionales Lanín, Nahuel Huapi, Los Arrayanes, Lago Puelo y Los Alerces, a partir de su dictado y hasta el 30 de abril de 2026, en el resto de su articulado no preveía una duración temporal para las restantes medidas, como la aplicación de las sanciones máximas establecidas por la normativa vigente en la materia, o la instrucción a las Intendencias de los Parques Nacionales Lanín, Nahuel Huapi, Lago Puelo y Los Alerces a comunicar a los prestadores turísticos habilitados la situación meteorológica e instarlos a maximizar los controles correspondientes.\nQue tomando en consideración lo previamente analizado, debe entonces primeramente dejarse sin efecto la Resolución del Directorio RESFC-2025-390-APN-D#APNAC de fecha 5 de diciembre de 2025.\nQue la Dirección Nacional de Operaciones, la Dirección General de Asuntos Jurídicos y la Dirección de Lucha contra Incendios Forestales y Emergencias han tomado las intervenciones de sus competencias.\nQue la presente medida se dicta en virtud de las facultades conferidas por el Artículo 23, incisos f) y w), de la Ley Nº 22.351.\nPor ello,\nEL DIRECTORIO DE LA ADMINISTRACIÓN DE PARQUES NACIONALES\nRESUELVE:\nARTÍCULO 1°.- Déjase sin efecto la Resolución del Directorio RESFC-2025-390-APN-D#APNAC de fecha 5 de diciembre de 2025, de acuerdo a lo expuesto en los Considerandos de la presente.\nARTÍCULO 2º.- Declárase la emergencia ígnea en las Áreas Protegidas de toda la región patagónica, incluido el Parque Nacional Lihué Calel, desde el dictado de la presente medida y hasta el 30 de abril de 2027, de acuerdo a lo expuesto en los Considerandos de la presente.\nARTÍCULO 3º.- Prohíbase el uso del fuego en los Parques y Reservas Nacionales de toda la Región Patagónica, incluido el Parque Nacional Lihué Calel, desde el dictado de la presente medida y hasta el 30 de abril de 2027, quedando exceptuadas exclusivamente las instalaciones habilitadas para la cocción de alimentos en campamentos organizados administrados por prestadores turísticos autorizados (concesionarios o permisionarios), pobladores, propiedades privadas y otros emprendimientos turísticos.\nARTÍCULO 4º.- Dispóngase que el uso del fuego en el resto de las Áreas Protegidas bajo la órbita de esta ADMINISTRACIÓN DE PARQUES NACIONALES quedará sujeto a la intervención favorable de la Dirección de Lucha contra Incendios Forestales y Emergencias, conforme lo establecido en la Resolución del Directorio Nº 210 de fecha 22 de agosto de 2006, con excepción de las instalaciones habilitadas para la cocción de alimentos en campamentos organizados administrados por prestadores turísticos autorizados (concesionarios o permisionarios), pobladores, propiedades privadas y otros emprendimientos turísticos, mientras dure la emergencia ígnea establecida el Artículo segundo.\nARTÍCULO 5º.- Determínase que las Áreas afectadas por la presente medida deberán comunicar a la población, por los medios que resulten adecuados en función de las características y alcance de la prohibición dispuesta, las medidas vigentes respecto del uso del fuego, mientras dure la emergencia ígnea establecida el Artículo segundo. A tal efecto, deberán emplear distintos canales de difusión, incluyendo, entre otros, cartelería, sitios web institucionales, redes sociales, medios de comunicación locales y cualquier otro mecanismo que contribuya a garantizar el acceso oportuno a la información por parte de residentes, visitantes y prestadores. La comunicación deberá realizarse de manera clara, suficiente y oportuna, procurando favorecer el conocimiento y cumplimiento de las restricciones establecidas, así como la prevención de incidentes que puedan derivar en incendios u otras emergencias asociadas al uso del fuego.\nARTÍCULO 6º.- Establécese que, ante la constatación de infracciones vinculadas al uso del fuego en cualquiera de las Áreas Protegidas del sistema, además de la denuncia penal pertinente, se aplicarán las sanciones máximas establecidas por la normativa vigente en la materia, mientras dure la emergencia ígnea establecida el Artículo segundo.\nARTÍCULO 7º.- Instrúyase a las Intendencias de los Parques y Reservas Nacionales afectados en la presente medida, y a la Dirección Regional Sur de la Dirección Nacional de Operaciones, a los efectos de que comuniquen a los prestadores turísticos habilitados, a los pobladores, propiedades privadas y a otros emprendimientos turísticos la situación meteorológica y los insten a maximizar los controles correspondientes, mientras dure la emergencia ígnea establecida el Artículo segundo.\nARTÍCULO 8º.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DE REGISTRO OFICIAL y archívese.\nFabio Augusto Francardi - José Manuel Salgado - Carolina Villarreal Calo - Maria Del Pilar Gonzalez - Lucas Horacio Portela Lacanette - Sergio Martin Alvarez\ne. 09/12/2026 N° 92182/26 v. 09/12/2026"
+   }
+  },
+  {
+   "id": "control-pasajeros-micros-internacionales",
+   "titulo": "Control de identidad de pasajeros en micros internacionales",
+   "tema": "Transporte",
+   "revisada": false,
+   "pregunta": "¿Estás de acuerdo con esta resolución?",
+   "resumen": {
+    "texto": "El Ministerio de Economía suma los micros internacionales de empresas argentinas al régimen de control de identificación de pasajeros que ya rige para los micros de larga distancia entre provincias.",
+    "cita": "a los servicios regulares internacionales de transporte automotor de pasajeros prestados por transportistas de bandera argentina"
+   },
+   "puntos": [
+    {
+     "texto": "Alcanza a los servicios regulares internacionales de empresas argentinas dentro del acuerdo de transporte terrestre con países vecinos (ATIT).",
+     "cita": "comprendidos en el Acuerdo de Transporte Internacional Terrestre (ATIT)"
+    },
+    {
+     "texto": "Las empresas tienen 60 días corridos para adaptar sus sistemas y procedimientos.",
+     "cita": "deberán adecuar sus sistemas y procedimientos dentro del plazo de sesenta (60) días corridos"
+    },
+    {
+     "texto": "La CNRT tiene que adaptar sus normas y sistemas para aplicarlo.",
+     "cita": "deberá instrumentar, en el marco de sus competencias, la adecuación normativa y de sus sistemas"
+    },
+    {
+     "texto": "Se avisa a los organismos de Chile, Perú, Brasil, Uruguay, Paraguay y Bolivia.",
+     "cita": "Comuníquese a los Organismos Nacionales competentes de la República de Chile"
+    }
+   ],
+   "a_quien": {
+    "texto": "A las empresas argentinas de micros internacionales y a sus pasajeros.",
+    "cita": "prestados por transportistas de bandera argentina"
+   },
+   "costo": {
+    "texto": "La resolución no informa costo. Las empresas deben adaptar sus sistemas a su cargo; el documento no dice cuánto cuesta."
+   },
+   "fechas": {
+    "texto": "Firmada el 3 de diciembre de 2026. Rige desde su publicación en el Boletín Oficial (9 de diciembre de 2026); las empresas tienen 60 días para adaptarse.",
+    "cita": "La presente resolución entrará en vigencia a partir de su publicación en el Boletín Oficial de la República Argentina."
+   },
+   "revision_experta": [
+    "¿Qué datos del pasajero se controlan y quién los guarda? El régimen está en la resolución 76/2016, que no se reproduce acá.",
+    "¿Cambia algo en el precio del pasaje o en los tiempos de embarque?"
+   ],
+   "preguntas": [
+    {
+     "texto": "¿A qué micros se suma el control de identidad?",
+     "nivel": "Fácil",
+     "opciones": [
+      "A los urbanos de cada ciudad",
+      "A los internacionales de empresas argentinas",
+      "A los micros escolares"
+     ],
+     "correcta": 1,
+     "cita": "a los servicios regulares internacionales de transporte automotor de pasajeros prestados por transportistas de bandera argentina"
+    },
+    {
+     "texto": "¿Cuánto tiempo tienen las empresas para adaptarse?",
+     "nivel": "Media",
+     "opciones": [
+      "30 días corridos",
+      "60 días corridos",
+      "Un año"
+     ],
+     "correcta": 1,
+     "cita": "dentro del plazo de sesenta (60) días corridos"
+    },
+    {
+     "texto": "¿Qué organismo tiene que adaptar sus sistemas para aplicarlo?",
+     "nivel": "Difícil",
+     "opciones": [
+      "La CNRT",
+      "La AFIP",
+      "Migraciones"
+     ],
+     "correcta": 0,
+     "cita": "La Comisión Nacional de Regulación del Transporte (CNRT)"
+    }
+   ],
+   "fuente": {
+    "item": "boletin_oficial--351483",
+    "titulo_oficial": "Resolución 2121/2026 - MINISTERIO DE ECONOMÍA",
+    "tipo": "Resolución",
+    "organismo": "MINISTERIO DE ECONOMÍA",
+    "jurisdiccion": "Nación",
+    "nivel": "nacional",
+    "municipio": null,
+    "publicado": "2026-12-09",
+    "edicion": null,
+    "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351483/20261209",
+    "sha256": "94551833756c0bf123bc78e333a18e6b0e3c37c35a229cae3e97aacdb5d3920c",
+    "texto": "Ciudad de Buenos Aires, 03/12/2026\nVisto el expediente EX-2026-58715533- -APN-DGDA#MEC, el Acuerdo de Transporte Internacional Terrestre (ATIT), inscripto como Acuerdo de Alcance Parcial en el marco de la Asociación Latinoamericana de Integración (ALADI), conforme con los mecanismos del Tratado de Montevideo de 1980, puesto en vigencia mediante la resolución 263 del 16 de noviembre de 1990 de la ex Subsecretaría de Transporte del entonces Ministerio de Obras y Servicios Públicos, la Ley de Ministerios -t.o. 1992- y sus modificaciones, la ley 25.326 de Protección de los Datos Personales y su normativa complementaria, el decreto 883 del 4 de octubre de 2024, las resoluciones 76 del 3 de noviembre de 2016 de la ex Secretaría de Gestión de Transporte del entonces Ministerio de Transporte y 57 del 9 de diciembre de 2024 de la Secretaría de Transporte del Ministerio de Economía (RESOL-2024-57-APN-ST#MEC), 1334 del 5 de diciembre de 2016 y la disposición 610 del 22 de diciembre de 2025 (DI-2025-610-APN-CNRT#MEC) ambas de la Comisión Nacional de Regulación del Transporte (CNRT), organismo descentralizado actualmente actuante en el ámbito de la Secretaría de Transporte del Ministerio de Economía, y\nCONSIDERANDO:\nQue el Acuerdo de Transporte Internacional Terrestre (ATIT), inscripto como Acuerdo de Alcance Parcial en el marco de la Asociación Latinoamericana de Integración (ALADI) conforme los mecanismos del Tratado de Montevideo de 1980, puesto en vigencia por el artículo 1° de la resolución 263 del 16 de noviembre de 1990 de la ex Subsecretaría de Transporte del entonces Ministerio de Obras y Servicios Públicos, es el marco normativo para la prestación de servicios de transporte automotor de pasajeros de carácter internacional.\nQue, en el marco de dicho Acuerdo, corresponde a cada Estado establecer las disposiciones aplicables dentro de su territorio, en ejercicio de las competencias que le son propias.\nQue mediante el decreto 883 del 4 de octubre de 2024 se aprobó el régimen jurídico aplicable a los servicios de transporte interjurisdiccional de pasajeros por automotor que se desarrolla en el ámbito de la jurisdicción nacional y se creó el “Registro Nacional del Transporte Interjurisdiccional de Pasajeros por Automotor”.\nQue en el artículo 1° del decreto 883/2024 se estableció la exclusión de la aplicación de dicho régimen a los servicios públicos de transporte por automotor de pasajeros que se desarrollaran exclusivamente en el Área Metropolitana de Buenos Aires, a los servicios públicos de transporte por automotor de pasajeros de carácter urbano y suburbano de Jurisdicción Nacional que operaran en las diversas Unidades Administrativas y a los servicios públicos de transporte por automotor de pasajeros por carretera de carácter internacional.\nQue mediante la resolución 57 del 9 de diciembre de 2024 de la Secretaría de Transporte del Ministerio de Economía (RESOL-2024-57-APN-ST#MEC), se unificó el “Registro Nacional del Transporte Interjurisdiccional de Pasajeros por Automotor” y el “Registro Nacional del Transporte de Pasajeros por Automotor de Carácter Urbano y Suburbano” en el “Registro Nacional de Transporte Automotor de Pasajeros”.\nQue asimismo, a través de la citada resolución 57/2024 de la Secretaría de Transporte se dispuso la incorporación al “Registro Nacional de Transporte Automotor de Pasajeros”, al solo efecto registral, de los transportistas de bandera argentina y extranjera que, en el marco del Acuerdo de Transporte Internacional Terrestre (ATIT) inscripto como acuerdo de alcance parcial en el marco de la Asociación Latinoamericana de Integracion (ALADI) conforme los mecanismos del Tratado de Montevideo de 1980, realizaran servicios regulares de carácter internacional, quedando expresamente excluidos de las disposiciones de fondo contenidas en el citado régimen, estableciéndose además, que las normas reglamentarias internas correspondientes a dichos servicios mantendrían su vigencia.\nQue mediante la resolución 76 del 3 de noviembre de 2016 de la ex Secretaría de Gestión de Transporte del entonces Ministerio de Transporte se aprobó el Régimen de Control de Identificación de Pasajeros aplicable a los servicios de transporte automotor de pasajeros de carácter interjurisdiccional, con el objeto de fortalecer los mecanismos de identificación y control de las personas transportadas.\nQue dicho régimen se encuentra vigente en los términos establecidos por la resolución 57/2024 de la Secretaría de Transporte, por lo que resulta procedente incorporar al ámbito de aplicación de dicho régimen a los servicios regulares internacionales de transporte automotor de pasajeros prestados por transportistas de bandera argentina en el marco del Acuerdo de Transporte Internacional Terrestre (ATIT), con el fin de reforzar los mecanismos de identificación y control existentes.\nQue a través de la resolución 1334 del 5 de diciembre de 2016 de la Comisión Nacional de Regulación del Transporte (CNRT), organismo descentralizado actualmente actuante en el ámbito de la Secretaría de Transporte del Ministerio de Economía, se creó el Sistema Único de Datos de Lista de Pasajeros, destinado a posibilitar la declaración y recepción de la información relativa a las personas transportadas, con el fin de que los transportistas alcanzados por la resolución 76/2016 de la ex Secretaría de Gestión de Transporte, con las modificaciones introducidas por la resolución 57/2024 de la Secretaría de Transporte, pudieran cumplir con la declaración de la información requerida en el artículo 2° de la resolución mencionada en primer término.\nQue, asimismo, mediante la disposición 610 del 22 de diciembre de 2025 de la CNRT se estableció que las empresas de transporte automotor de pasajeros que prestaran servicios regulares internacionales en el marco del Acuerdo de Transporte Internacional Terrestre (ATIT) podrían efectuar la declaración de la Lista de Pasajeros a través del Sistema Único de Datos de Lista de Pasajeros, con carácter voluntario.\nQue conforme surge de los considerandos de la citada disposición, el Sistema Único de Datos de Lista de Pasajeros permite la carga y gestión de la información relativa a las personas transportadas, contando con mecanismos destinados a garantizar la autenticidad, integridad y trazabilidad de los datos, así como con condiciones de seguridad informática y confidencialidad acordes con las disposiciones de la ley 25.326 de Protección de los Datos Personales y su normativa complementaria.\nQue, en el mismo sentido, mediante el artículo 3° de la referida disposición se estableció que la información declarada a través del referido sistema reviste carácter confidencial y debe ser utilizada exclusivamente por los organismos competentes en el marco de las funciones que les son propias, particularmente en materia de control, fiscalización y seguridad, de conformidad con el régimen aplicable a la protección de los datos personales.\nQue la Dirección Nacional de Transporte Automotor de Pasajeros ha señalado la utilidad de contar con información anticipada de los pasajeros como herramienta para la adecuada gestión de los servicios y la coordinación entre los organismos competentes; y que, en consecuencia, se considera conveniente extender la obligación de confeccionar y remitir la Lista de Pasajeros a los servicios regulares de transporte automotor de pasajeros de jurisdicción nacional de carácter internacional prestados por empresas habilitadas por la República Argentina, con excepción de aquellos de carácter urbano o de corta distancia que, por sus características operativas, se desarrollan en zonas de frontera y vinculan centros urbanos de distintos países (cf., IF-2026-78595279-APN-DNTAP#MTR).\nQue, en el mismo sentido, la Gerencia de Fiscalización de Permisos del Transporte Automotor de la CNRT consideró conveniente “(...) incorporar al Sistema los servicios internacionales prestados por empresas de bandera argentina, no comprendidos en el Decreto Nº 883/2024, y circunscribir su aplicación nacional a los servicios interjurisdiccionales, respecto de los cuales la normativa vigente exige Lista de Pasajeros (Artículos 20 y 29 del Anexo de la Resolución Nº 57/2024)”. (cf., NO-2026-73578411-APN-GFPTA#CNRT).\nQue a fin de garantizar la aplicación efectiva de lo dispuesto en el artículo 1° de la presente medida, corresponde establecer las pautas, procedimientos y demás aspectos operativos que permitan instrumentar su cumplimiento de manera uniforme y eficiente, instruyendo a la Secretaría de Transporte del Ministerio de Economía a adecuar y actualizar el Régimen de Control de Identificación de Pasajeros y los procedimientos establecidos en la resolución 76/2016 de la ex Secretaría de Gestión de Transporte.\nQue la CNRT administra el Sistema Único de Datos de Lista de Pasajeros, por lo que resulta conveniente que dicho organismo efectúe las adecuaciones necesarias para su implementación, de conformidad con las instrucciones que le imparta la Secretaría de Transporte.\nQue la CNRT ha tomado la intervención de su competencia.\nQue la Dirección Nacional de Transporte Automotor de Pasajeros, la Dirección Nacional de Regulación Normativa de Transporte y la Subsecretaría de Transporte Automotor, todas ellas de la Secretaría de Transporte del Ministerio de Economía, han tomado la intervención de su competencia.\nQue la Secretaría de Transporte del Ministerio de Economía ha tomado la intervención de su competencia.\nQue el servicio jurídico permanente del Ministerio de Economía ha tomado la intervención que le compete.\nQue la presente medida se dicta en ejercicio de las facultades previstas por el Acuerdo de Transporte Internacional Terrestre (ATIT), inscripto como Acuerdo de Alcance Parcial en el marco de la Asociación Latinoamericana de Integración (ALADI), puesto en vigencia mediante la resolución 263 del 16 de noviembre de 1990 de la ex Subsecretaría de Transporte del entonces Ministerio de Obras y Servicios Públicos, y por la Ley de Ministerios -t.o. 1992- y sus modificaciones.\nPor ello,\nEL MINISTRO DE ECONOMÍA\nRESUELVE:\nARTÍCULO 1°.- Incorpóranse al Régimen de Control de Identificación de Pasajeros de los servicios de transporte por automotor de pasajeros de carácter interjurisdiccional aprobado por el artículo 1° de la resolución 76 del 3 de noviembre de 2016 de la ex Secretaría de Gestión de Transporte del entonces Ministerio de Transporte, a los servicios regulares internacionales de transporte automotor de pasajeros prestados por transportistas de bandera argentina comprendidos en el Acuerdo de Transporte Internacional Terrestre (ATIT), inscripto como Acuerdo de Alcance Parcial en el marco de la Asociación Latinoamericana de Integración (ALADI) conforme con los mecanismos del Tratado de Montevideo de 1980, puesto en vigencia por la resolución 263 del 16 de noviembre de 1990 de la ex Subsecretaría de Transporte del entonces Ministerio de Obras y Servicios Públicos.\nARTÍCULO 2°.- Instrúyese a la Secretaría de Transporte del Ministerio de Economía a adecuar y actualizar el Régimen de Control de Identificación de Pasajeros y los procedimientos establecidos en la resolución 76/2016 de la ex Secretaría de Gestión de Transporte, a efectos de la incorporación de los servicios comprendidos en el artículo 1° de la presente medida.\nARTÍCULO 3°.- La Comisión Nacional de Regulación del Transporte (CNRT), organismo descentralizado actuante en el ámbito de la Secretaría de Transporte del Ministerio de Economía, deberá instrumentar, en el marco de sus competencias, la adecuación normativa y de sus sistemas, de conformidad con los lineamientos que oportunamente le imparta la Secretaría de Transporte para la adecuada implementación de la presente medida.\nARTÍCULO 4°.- Los transportistas alcanzados por lo dispuesto en la presente resolución deberán adecuar sus sistemas y procedimientos dentro del plazo de sesenta (60) días corridos contados a partir de su entrada en vigencia.\nARTÍCULO 5°.- La presente resolución entrará en vigencia a partir de su publicación en el Boletín Oficial de la República Argentina.\nARTÍCULO 6°.- Comuníquese a los Organismos Nacionales competentes de la República de Chile, la República del Perú, de la República Federativa de Brasil, de la República Oriental del Uruguay, de la República del Paraguay y del Estado Plurinacional de Bolivia en el marco del Acuerdo de Transporte Internacional Terrestre (ATIT); al Ministerio de Relaciones Exteriores, Comercio Internacional y Culto; al Ministerio de Seguridad Nacional; a la Comisión Nacional de Regulación del Transporte (CNRT), y a las cámaras empresarias representativas del sector.\nARTÍCULO 7°.- Comuníquese, publíquese, dese a la Dirección Nacional del Registro Oficial y archívese.\nLuis Andres Caputo\ne. 09/12/2026 N° 91801/26 v. 09/12/2026"
+   }
   }
  ]
 }

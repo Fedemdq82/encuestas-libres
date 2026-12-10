@@ -424,3 +424,181 @@ fichas:
           - De transferencias a instituciones culturales y sociales sin fines de lucro
         correcta: 2
         cita: 'Transferencias a otras inst. culturales y sociales sin fines de lucro'
+
+  # --- Primer lote nacional (Boletín Oficial de la Nación, 9/12/2026), redactado a mano ---
+
+  - id: ley-banco-central
+    item: boletin_oficial--351465
+    titulo: Se reforma la Carta Orgánica del Banco Central
+    tema: Economía y moneda
+    revisada: false
+    pregunta: ¿Estás de acuerdo con esta ley?
+    resumen:
+      texto: El Congreso cambió las reglas del Banco Central. La ley fija como misión principal cuidar el valor de la moneda, le prohíbe prestarle plata al Gobierno y a las provincias y municipios, y le prohíbe comprar bonos nuevos del Estado.
+      cita: 'Es misión primaria y fundamental del Banco Central de la República Argentina preservar el valor de la moneda.'
+    puntos:
+      - texto: 'Préstamos al Estado: el Banco Central no puede prestarle al Gobierno nacional, a las provincias, a la Ciudad de Buenos Aires ni a los municipios. La ley lo pone en la lista de prohibiciones del artículo 19.'
+        cita: 'a) Conceder préstamos al Gobierno nacional, a las provincias, a la Ciudad Autónoma de Buenos Aires y a las municipalidades.'
+      - texto: 'Bonos del Estado: suma una nueva prohibición, la de comprar títulos públicos nacionales cuando se emiten (mercado primario).'
+        cita: 'i) Comprar títulos públicos del Estado nacional en el mercado primario.'
+      - texto: 'Ganancias del Banco: las que se pasen al Gobierno solo se pueden usar para pagar deuda pública.'
+        cita: 'previa manifestación en cuanto a que se destinarán exclusivamente a la cancelación de deuda pública'
+      - texto: 'Directorio: presidente, vicepresidente y directores duran seis años y pueden ser designados de nuevo. Pueden ser removidos, entre otras causas, si violan esas prohibiciones.'
+        cita: 'Durarán seis (6) años en sus funciones y podrán ser designados nuevamente.'
+      - texto: 'Auditoría externa: la misma firma no puede auditar al Banco más de cuatro ejercicios seguidos.'
+        cita: 'no podrán prestar el servicio por más de cuatro (4) ejercicios contables consecutivos'
+      - texto: 'Lo que ya se prestó: los adelantos transitorios que el Banco ya le dio al Estado se extienden automáticamente hasta que se terminen de pagar.'
+        cita: 'Los plazos de vencimiento de los adelantos transitorios se prorrogan de pleno derecho hasta su cancelación total.'
+    a_quien:
+      texto: Al Banco Central y su Directorio, al Gobierno nacional, a las provincias, a la Ciudad de Buenos Aires y a los municipios, que ya no pueden pedirle préstamos.
+      cita: 'a) Conceder préstamos al Gobierno nacional, a las provincias, a la Ciudad Autónoma de Buenos Aires y a las municipalidades.'
+    costo:
+      texto: La ley no trae un monto. Su efecto es sobre cómo se puede financiar el Estado, porque le cierra la puerta a pedirle plata al Banco Central.
+    fechas:
+      texto: Sancionada por el Congreso el 26 de noviembre de 2026 y publicada en el Boletín Oficial el 9 de diciembre de 2026.
+      cita: 'A LOS VEINTISÉIS DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTISÉIS'
+    revision_experta:
+      - ¿Qué decían antes los artículos que se reemplazan? El texto publicado muestra solo la versión nueva.
+      - ¿Cuánto suman hoy los adelantos transitorios y letras intransferibles que quedan sin fecha de vencimiento?
+      - ¿Qué cambia para las provincias y municipios que antes podían pedir financiamiento al Banco Central?
+    preguntas:
+      - texto: Según la ley, ¿cuál es la misión principal del Banco Central?
+        nivel: Fácil
+        opciones:
+          - Bajar el desempleo
+          - Preservar el valor de la moneda
+          - Financiar obras públicas
+        correcta: 1
+        cita: 'Es misión primaria y fundamental del Banco Central de la República Argentina preservar el valor de la moneda.'
+      - texto: ¿Cuántos años dura en su cargo el Directorio del Banco Central?
+        nivel: Media
+        opciones:
+          - Cuatro años
+          - Seis años
+          - Ocho años
+        correcta: 1
+        cita: 'Durarán seis (6) años en sus funciones y podrán ser designados nuevamente.'
+      - texto: Si el Banco Central le pasa ganancias al Gobierno, ¿para qué se pueden usar?
+        nivel: Difícil
+        opciones:
+          - Solo para pagar deuda pública
+          - Para pagar sueldos estatales
+          - Para cualquier gasto del presupuesto
+        correcta: 0
+        cita: 'previa manifestación en cuanto a que se destinarán exclusivamente a la cancelación de deuda pública'
+
+  - id: emergencia-fuego-patagonia
+    item: boletin_oficial--351469
+    titulo: Prohíben hacer fuego en los Parques Nacionales de la Patagonia hasta abril
+    tema: Ambiente y parques nacionales
+    revisada: false
+    pregunta: ¿Estás de acuerdo con esta resolución?
+    resumen:
+      texto: Parques Nacionales declaró la emergencia por incendios en todas sus áreas protegidas de la Patagonia, incluido Lihué Calel, y prohibió usar fuego ahí hasta el 30 de abril de 2027.
+      cita: 'Declárase la emergencia ígnea en las Áreas Protegidas de toda la región patagónica, incluido el Parque Nacional Lihué Calel, desde el dictado de la presente medida y hasta el 30 de abril de 2027'
+    puntos:
+      - texto: Queda prohibido usar fuego en los Parques y Reservas Nacionales de la Patagonia.
+        cita: 'Prohíbase el uso del fuego en los Parques y Reservas Nacionales de toda la Región Patagónica'
+      - texto: 'Excepción: las instalaciones habilitadas para cocinar en campamentos organizados de prestadores turísticos autorizados.'
+        cita: 'quedando exceptuadas exclusivamente las instalaciones habilitadas para la cocción de alimentos en campamentos organizados administrados por prestadores turísticos autorizados'
+      - texto: 'En el resto de los parques nacionales del país, usar fuego necesita el visto bueno de la Dirección de Lucha contra Incendios Forestales.'
+        cita: 'quedará sujeto a la intervención favorable de la Dirección de Lucha contra Incendios Forestales y Emergencias'
+      - texto: 'Sanciones: quien infrinja la prohibición tiene denuncia penal y las sanciones más altas que permita la normativa.'
+        cita: 'además de la denuncia penal pertinente, se aplicarán las sanciones máximas establecidas por la normativa vigente en la materia'
+      - texto: 'Los parques tienen que avisar a la gente con carteles, web, redes y medios locales.'
+        cita: 'cartelería, sitios web institucionales, redes sociales, medios de comunicación locales'
+    a_quien:
+      texto: A residentes, visitantes y prestadores turísticos de las áreas protegidas de la Patagonia.
+      cita: 'por parte de residentes, visitantes y prestadores'
+    costo:
+      texto: La resolución no informa costo ni presupuesto.
+    fundamentos:
+      texto: Según el documento, el Servicio Meteorológico Nacional confirma un fenómeno de El Niño fuerte que puede durar todo el verano.
+      cita: 'el Servicio Meteorológico Nacional confirma la presencia de un evento denominado “El Niño” de intensidad fuerte'
+    fechas:
+      texto: Firmada el 4 de diciembre de 2026, publicada el 9 de diciembre de 2026. Rige hasta el 30 de abril de 2027. Deja sin efecto la resolución de emergencia del año pasado.
+      cita: 'Déjase sin efecto la Resolución del Directorio RESFC-2025-390-APN-D#APNAC'
+    revision_experta:
+      - ¿Cuántos incendios hubo en parques patagónicos la temporada pasada y cuántos fueron por fogones?
+      - ¿Cuáles son las "sanciones máximas" concretas que prevé la normativa?
+      - ¿Hay personal suficiente para controlar la prohibición en todos los parques?
+    preguntas:
+      - texto: ¿Hasta cuándo rige la prohibición de hacer fuego?
+        nivel: Fácil
+        opciones:
+          - Hasta el 31 de enero de 2027
+          - Hasta el 30 de abril de 2027
+          - Sin fecha de fin
+        correcta: 1
+        cita: 'hasta el 30 de abril de 2027'
+      - texto: ¿Quiénes quedan exceptuados de la prohibición?
+        nivel: Media
+        opciones:
+          - Nadie
+          - Cualquier visitante con permiso de camping
+          - Las instalaciones para cocinar en campamentos de prestadores turísticos autorizados
+        correcta: 2
+        cita: 'quedando exceptuadas exclusivamente las instalaciones habilitadas para la cocción de alimentos en campamentos organizados administrados por prestadores turísticos autorizados'
+      - texto: ¿Qué motivo da el documento para la emergencia?
+        nivel: Difícil
+        opciones:
+          - Un fenómeno de El Niño de intensidad fuerte
+          - Falta de lluvias en el invierno pasado
+          - Un pedido de las provincias patagónicas
+        correcta: 0
+        cita: 'el Servicio Meteorológico Nacional confirma la presencia de un evento denominado “El Niño” de intensidad fuerte'
+
+  - id: control-pasajeros-micros-internacionales
+    item: boletin_oficial--351483
+    titulo: Control de identidad de pasajeros en micros internacionales
+    tema: Transporte
+    revisada: false
+    pregunta: ¿Estás de acuerdo con esta resolución?
+    resumen:
+      texto: El Ministerio de Economía suma los micros internacionales de empresas argentinas al régimen de control de identificación de pasajeros que ya rige para los micros de larga distancia entre provincias.
+      cita: 'a los servicios regulares internacionales de transporte automotor de pasajeros prestados por transportistas de bandera argentina'
+    puntos:
+      - texto: Alcanza a los servicios regulares internacionales de empresas argentinas dentro del acuerdo de transporte terrestre con países vecinos (ATIT).
+        cita: 'comprendidos en el Acuerdo de Transporte Internacional Terrestre (ATIT)'
+      - texto: Las empresas tienen 60 días corridos para adaptar sus sistemas y procedimientos.
+        cita: 'deberán adecuar sus sistemas y procedimientos dentro del plazo de sesenta (60) días corridos'
+      - texto: La CNRT tiene que adaptar sus normas y sistemas para aplicarlo.
+        cita: 'deberá instrumentar, en el marco de sus competencias, la adecuación normativa y de sus sistemas'
+      - texto: Se avisa a los organismos de Chile, Perú, Brasil, Uruguay, Paraguay y Bolivia.
+        cita: 'Comuníquese a los Organismos Nacionales competentes de la República de Chile'
+    a_quien:
+      texto: A las empresas argentinas de micros internacionales y a sus pasajeros.
+      cita: 'prestados por transportistas de bandera argentina'
+    costo:
+      texto: La resolución no informa costo. Las empresas deben adaptar sus sistemas a su cargo; el documento no dice cuánto cuesta.
+    fechas:
+      texto: Firmada el 3 de diciembre de 2026. Rige desde su publicación en el Boletín Oficial (9 de diciembre de 2026); las empresas tienen 60 días para adaptarse.
+      cita: 'La presente resolución entrará en vigencia a partir de su publicación en el Boletín Oficial de la República Argentina.'
+    revision_experta:
+      - ¿Qué datos del pasajero se controlan y quién los guarda? El régimen está en la resolución 76/2016, que no se reproduce acá.
+      - ¿Cambia algo en el precio del pasaje o en los tiempos de embarque?
+    preguntas:
+      - texto: ¿A qué micros se suma el control de identidad?
+        nivel: Fácil
+        opciones:
+          - A los urbanos de cada ciudad
+          - A los internacionales de empresas argentinas
+          - A los micros escolares
+        correcta: 1
+        cita: 'a los servicios regulares internacionales de transporte automotor de pasajeros prestados por transportistas de bandera argentina'
+      - texto: ¿Cuánto tiempo tienen las empresas para adaptarse?
+        nivel: Media
+        opciones:
+          - 30 días corridos
+          - 60 días corridos
+          - Un año
+        correcta: 1
+        cita: 'dentro del plazo de sesenta (60) días corridos'
+      - texto: ¿Qué organismo tiene que adaptar sus sistemas para aplicarlo?
+        nivel: Difícil
+        opciones:
+          - La CNRT
+          - La AFIP
+          - Migraciones
+        correcta: 0
+        cita: 'La Comisión Nacional de Regulación del Transporte (CNRT)'
