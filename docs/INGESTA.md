@@ -218,6 +218,39 @@ workflow.
 - Si el sitio es más complejo: escribir un conector en `ingesta/conectores/`
   siguiendo `boletin_oficial.py` y registrarlo en `conectores/__init__.py`.
 
+## Guardián: avisos automáticos
+
+`.github/workflows/guardian.yml` corre cada 2 horas en los servidores de GitHub
+(no en la PC de la ingesta, así avisa aunque esté apagada) y apenas termina
+cada ingesta. Revisa:
+
+| Qué | Cómo lo detecta | Qué hace |
+|---|---|---|
+| La corrida programada no arrancó | No hay corrida desde el horario del `cron` + 2 h | La dispara a mano (`workflow_dispatch`) |
+| La PC de la ingesta está apagada | Una corrida lleva más de 1 h en la cola | Problema |
+| La ingesta falló | La última corrida terminó en rojo | Problema, con enlace al log |
+| Datos viejos | La última corrida guardada tiene más de 1 día hábil | Problema |
+| Una fuente falló o cambió de formato | `error` o `alerta` en `datos/corridas/` | Problema |
+| Una fuente dejó de traer publicaciones | Días hábiles desde `ultimo_con_datos`, con tolerancia por fuente | Problema o aviso |
+| La app no abre o sus datos están rotos | Pide la app y sus JSON en GitHub Pages | Problema |
+| Enlaces rotos | Prueba algunos enlaces por sitio cada vez; solo cuenta 404/410 | Aviso |
+
+**Dónde se ve:**
+
+- Un issue «Guardián: problemas en la actualización diaria» que se abre solo,
+  se actualiza, comenta cuando aparece un problema nuevo (llega por mail a quien
+  esté en `avisar_a`, por defecto el dueño del repositorio) y se cierra solo
+  cuando todo vuelve a estar bien. Los avisos se listan pero no abren issue.
+- `docs/app/datos/estado.json`, que la app muestra en el inicio («Datos
+  oficiales revisados el…») y en la pantalla `#/estado`. Solo se hace commit
+  cuando el estado cambia.
+
+Las tolerancias se ajustan en `config/guardian.yaml`. Para probar a mano:
+`python -m guardian --solo-leer` (no dispara, no toca issues ni archivos).
+
+Para recibir los mails: en GitHub, Settings → Notifications → «Email» activado
+para «Participating» y repositorio en «Watching» o «Participating and @mentions».
+
 ## Limitaciones conocidas
 
 - Los datos y los originales se guardan en el repositorio (comprimidos). Con el

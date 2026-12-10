@@ -1,0 +1,43 @@
+# Parámetros del guardián (.github/workflows/guardian.yml, código en guardian/).
+# Cambiarlos no requiere tocar código.
+
+# Workflow que se vigila. La hora programada se lee de su línea "cron".
+workflow_ingesta: ingesta-diaria.yml
+
+# Horas de atraso toleradas antes de avisar que la corrida programada no arrancó.
+tolerancia_atraso_horas: 2
+
+# Si la corrida programada no arrancó pasada la tolerancia, el guardián la
+# dispara a mano (workflow_dispatch). GitHub suele atrasar o saltear las
+# corridas programadas cuando está cargado; esto lo compensa.
+disparar_si_atrasa: true
+
+# Una corrida que espera más que esto en la cola casi siempre significa que la
+# máquina del runner propio (la PC en Argentina) está apagada o sin conexión.
+horas_en_cola: 1
+
+# Días hábiles sin publicaciones antes de avisar, por fuente. Las fuentes que
+# publican todos los días hábiles tienen tolerancia corta. "nivel" puede ser
+# problema (abre issue) o aviso (se muestra pero no abre issue).
+fuentes:
+  boletin_oficial: {dias_habiles: 2, nivel: problema}
+  boletin_tucuman: {dias_habiles: 2, nivel: problema}
+  senado: {dias_habiles: 15, nivel: aviso}
+  hcdn: {dias_habiles: 15, nivel: aviso}
+  legislatura_tucuman: {dias_habiles: 15, nivel: aviso}
+  concejo_smt: {dias_habiles: 20, nivel: aviso}
+# Para fuentes que no están en la lista.
+fuente_por_defecto: {dias_habiles: 15, nivel: aviso}
+
+# La app publicada. Se comprueba que abra y que sus datos sean JSON válido.
+app_url: https://fedemdq82.github.io/lupa-ciudadana/app/
+datos_app: [normas.json, agenda.json, compras.json, compras_actuales.json]
+
+# Enlaces a sitios oficiales dentro de los datos de la app: se prueban algunos
+# por sitio. Solo cuenta como roto un 404 o 410; un bloqueo o un tiempo de
+# espera no (varios sitios .gob.ar rechazan conexiones desde fuera del país).
+enlaces_por_sitio: 3
+
+# Usuario de GitHub al que se menciona en el issue, para que llegue el mail.
+# Vacío: el dueño del repositorio.
+avisar_a: ""

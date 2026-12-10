@@ -8,6 +8,7 @@
  *   #/n/<id>/opinar        encuesta de opinión (no validada)
  *   #/n/<id>/resultados    resultados agregados (solo después de opinar)
  *   #/como-funciona        transparencia: fuentes, qué se guarda, código
+ *   #/estado               última actualización de los datos y problemas que detectó el guardián
  *   #/agenda               agenda ciudadana: proyectos presentados y prioridades (provisorio)
  *   #/agenda/p/<id>        un proyecto: datos del expediente, costo y "lo quiero / propongo pagarlo así"
  *   #/agenda/ranking       lista de prioridades por tema
@@ -173,9 +174,15 @@
         '<span class="t">¿Qué proyectos querés que se traten primero?</span><span class="meta">Proyectos de ley presentados en Tucumán y en Diputados que todavía no se votaron</span></a>' +
       '<a class="norma-link" href="#/compras"><div class="chips"><span class="chip">Auditoría ciudadana</span><span class="chip aviso">Prototipo</span></div>' +
         '<span class="t">¿Qué está comprando el Estado y a cuánto?</span><span class="meta">Adjudicaciones 2026 de Tucumán publicadas en el Boletín Oficial, con la cita de cada monto</span></a>' +
+      '<div id="estado-datos"></div>' +
       '<div class="tarjeta nota"><p class="chico">No pedimos tu nombre ni tu DNI. Por eso esta encuesta <strong>no es representativa</strong>: muestra lo que opinan quienes la respondieron. La validación de identidad llega en una etapa siguiente.</p>' +
       '<a href="#/como-funciona">Cómo armamos las fichas y qué guardamos →</a></div>' +
       '</main>', 'Piloto Tucumán');
+
+    cargarEstado().then(function (e) {
+      var el = document.getElementById('estado-datos');
+      if (el) el.innerHTML = lineaEstado(e);
+    });
   }
 
   function ficha(n) {
@@ -908,6 +915,51 @@
       avisoProvisorio() + '</main>', 'Iniciativa popular');
   }
 
+  // ---------- estado de la actualización automática (lo escribe el guardián) ----------
+  var estadoDatos;  // datos/estado.json; undefined: sin pedir, null: no hay
+  function cargarEstado() {
+    if (estadoDatos !== undefined) return Promise.resolve(estadoDatos);
+    return fetch('datos/estado.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; })
+      .then(function (j) { estadoDatos = j; return j; });
+  }
+  function horaAr(iso) {
+    if (!iso) return '';
+    try {
+      return new Date(iso).toLocaleString('es-AR', { timeZone: 'America/Argentina/Tucuman', day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }).replace(',', ' a las');
+    } catch (e) { return fecha(iso); }
+  }
+  function lineaEstado(e) {
+    if (!e) return '';
+    var mal = e.estado === 'problema';
+    return '<a class="estado-datos ' + (mal ? 'mal' : 'bien') + '" href="#/estado"><span class="punto" aria-hidden="true"></span><span>' +
+      (e.ultima_ingesta ? 'Datos oficiales revisados el ' + esc(horaAr(e.ultima_ingesta)) : 'Todavía no hay una revisión de datos') + '. ' +
+      (mal ? '<strong>Hay demoras o fallas en la actualización.</strong>' : 'La actualización automática funciona.') + '</span></a>';
+  }
+  function pantallaEstado() {
+    cargarEstado().then(function (e) {
+      var cuerpo;
+      if (!e) {
+        cuerpo = '<div class="tarjeta"><p>Todavía no hay información del control automático.</p></div>';
+      } else {
+        var lista = function (nivel) {
+          return (e.problemas || []).filter(function (p) { return p.nivel === nivel; })
+            .map(function (p) { return '<li>' + esc(p.texto) + '</li>'; }).join('');
+        };
+        var prob = lista('problema'), avisos = lista('aviso');
+        cuerpo = lineaEstado(e).replace('<a ', '<div ').replace('</a>', '</div>').replace(/ href="[^"]*"/, '') +
+          '<section class="tarjeta"><h2>Problemas</h2>' + (prob ? '<ul class="lista-simple">' + prob + '</ul>' : '<p>Ninguno.</p>') +
+          (e.issue ? '<p class="chico"><a href="' + esc(e.issue) + '" target="_blank" rel="noopener">Seguimiento público del problema ↗</a></p>' : '') + '</section>' +
+          (avisos ? '<section class="tarjeta"><h2>Avisos</h2><p class="chico">Cosas a mirar que no frenan la actualización.</p><ul class="lista-simple chico">' + avisos + '</ul></section>' : '') +
+          '<section class="tarjeta"><h2>Cómo funciona</h2><p>Todos los días hábiles a la mañana un programa descarga los boletines y los sitios oficiales. Un segundo programa, el guardián, revisa cada dos horas que esa descarga haya corrido, que no haya fallado y que cada fuente siga trayendo publicaciones. Si algo anda mal, lo avisa acá y abre un aviso público en el repositorio.</p>' +
+          (e.proxima_programada ? '<p class="chico">Próxima descarga programada: ' + esc(horaAr(e.proxima_programada)) + '.</p>' : '') +
+          (e.generado ? '<p class="chico">Este estado cambió por última vez el ' + esc(horaAr(e.generado)) + '.</p>' : '') + '</section>';
+      }
+      pintar(barra({ volver: '#/', volverTexto: 'Inicio' }) + '<main><h1>Estado de los datos</h1>' + cuerpo + '</main>', 'Estado de los datos');
+    });
+  }
+
   function noEncontrada() {
     pintar(barra() + '<main><h1>No encontramos esa página</h1><a class="boton secundario" href="#/">Ir al inicio</a></main>');
   }
@@ -918,6 +970,7 @@
     var p = h.split('/');
     if (!h) return inicio();
     if (p[0] === 'como-funciona') return comoFunciona();
+    if (p[0] === 'estado') return pantallaEstado();
     if (p[0] === 'agenda') { if (!p[1]) return agendaInicio(); if (p[1] === 'temas') return agendaTemas(); if (p[1] === 'ranking') return agendaRanking(); if (p[1] === 'iniciativa') return agendaIniciativa(); if (p[1] === 'p' && p[2]) return agendaProyecto(decodeURIComponent(p[2])); }
     if (p[0] === 'compras') { if (!p[1]) return comprasInicio(); if (p[1] === 'metodo') return comprasMetodo(); if (p[1] === 'anteriores') return comprasAnteriores(); if (p[1] === 'o' && p[2]) return comprasOrganismo(p[2]); return compraItem(p[1]); }
     if (p[0] === 'n' && porId[p[1]]) {

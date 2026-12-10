@@ -4,7 +4,9 @@ on:
   schedule:
     # 11:00 UTC = 8:00 en Argentina, de lunes a viernes, después de que sale
     # el Boletín Oficial.
-    - cron: "0 11 * * 1-5"
+    # Minuto 17 y no en punto: a la hora en punto GitHub está más cargado y
+    # atrasa o saltea más corridas. Si igual se atrasa, el guardián la dispara.
+    - cron: "17 11 * * 1-5"
   workflow_dispatch:
     inputs:
       forzar_semanales:
