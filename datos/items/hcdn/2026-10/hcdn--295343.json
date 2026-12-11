@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295343",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARASE LA EMERGENCIA ECONOMICA, FISCAL PRODUCTIVA Y SOCIAL POR EL TERMINO DE 180 DIAS, PRORROGABLES POR IGUAL PLAZO, A DIVERSOS DEPARTAMENTOS DE LA PROVINCIA DE ENTRE RIOS, AFECTADOS POR EL FENOMENO CLIMATICO DENOMINADO \"EL NIÑO\".",
+  "fecha": "2026-10-13",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295343",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5442-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARASE LA EMERGENCIA ECONOMICA, FISCAL PRODUCTIVA Y SOCIAL POR EL TERMINO DE 180 DIAS, PRORROGABLES POR IGUAL PLAZO, A DIVERSOS DEPARTAMENTOS DE LA PROVINCIA DE ENTRE RIOS, AFECTADOS POR EL FENOMENO CLIMATICO DENOMINADO \"EL NIÑO\".",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5442-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "MICHEL, GUILLERMO",
+    "autor_distrito": "ENTRE RIOS",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA",
+      "ECONOMIAS Y DESARROLLO REGIONAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 154",
+    "texto_pdf": "6ace2070baf0d.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295343",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:48+00:00",
+  "estado": "descargado"
+}

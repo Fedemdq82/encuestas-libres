@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295409",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "INVIOLABILIDAD, TUTELA REFORZADA Y PROTECCION SUSTANTIVA DE LA PROPIEDAD PUBLICA ESTRATEGICA DE LA NACION. MODIFICACION DE LA LEY 19550, DE SOCIEDADES COMERCIALES.",
+  "fecha": "2026-10-14",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295409",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5539-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "INVIOLABILIDAD, TUTELA REFORZADA Y PROTECCION SUSTANTIVA DE LA PROPIEDAD PUBLICA ESTRATEGICA DE LA NACION. MODIFICACION DE LA LEY 19550, DE SOCIEDADES COMERCIALES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5539-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "GRABOIS, JUAN",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 10,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "LEGISLACION GENERAL",
+      "JUSTICIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 155",
+    "texto_pdf": "6acffca89f00c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295409",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:48+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296061",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN DE GARANTIA DE ACCESO, CONTINUIDAD Y SEGURIDAD ENERGETICA EN LA REGION PATAGONICA.",
+  "fecha": "2026-11-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296061",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6338-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN DE GARANTIA DE ACCESO, CONTINUIDAD Y SEGURIDAD ENERGETICA EN LA REGION PATAGONICA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6338-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "MOLINA, JUAN CARLOS",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ENERGIA Y COMBUSTIBLES",
+      "DEFENSA DEL CONSUMIDOR, DEL USUARIO Y DE LA COMPETENCIA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 179",
+    "texto_pdf": "6b00761886149.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296061",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:10+00:00",
+  "estado": "descargado"
+}

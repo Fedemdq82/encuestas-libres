@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295569",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR QUE VERIA CON AGRADO QUE EL PODER EJECUTIVO ARBITRE LAS MEDIDAS NECESARIAS PARA RESTABLECER LA SEGUNDA FRECUENCIA DIARIA DE VUELOS EN LA RUTA QUE CONECTA SAN FERNANDO DEL VALLE DE CATAMARCA CON LA CIUDAD AUTONOMA DE BUENOS AIRES.",
+  "fecha": "2026-10-22",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295569",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 5676-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR QUE VERIA CON AGRADO QUE EL PODER EJECUTIVO ARBITRE LAS MEDIDAS NECESARIAS PARA RESTABLECER LA SEGUNDA FRECUENCIA DIARIA DE VUELOS EN LA RUTA QUE CONECTA SAN FERNANDO DEL VALLE DE CATAMARCA CON LA CIUDAD AUTONOMA DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5676-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "NOBLEGA, SEBASTIAN",
+    "autor_distrito": "CATAMARCA",
+    "autor_bloque": "ELIJO CATAMARCA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 161",
+    "texto_pdf": "6ada699e5be75.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295569",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:38+00:00",
+  "estado": "descargado"
+}

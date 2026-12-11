@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296177",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SOLICITAR INFORME SOBRE EL ESTADO DE LA OBRA EN LA RUTA NACIONAL 3, SOBRE EL PUENTE DEL RIO SANTA CRUZ, EN LA LOCALIDAD DE PIEDRA BUENA, PROVINCIA DE SANTA CRUZ.",
+  "fecha": "2026-11-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296177",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de comunicacion 1951-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SOLICITAR INFORME SOBRE EL ESTADO DE LA OBRA EN LA RUTA NACIONAL 3, SOBRE EL PUENTE DEL RIO SANTA CRUZ, EN LA LOCALIDAD DE PIEDRA BUENA, PROVINCIA DE SANTA CRUZ.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1951-S-2026",
+    "tipo_proyecto": "COMUNICACION",
+    "autor": "KIRCHNER, ALICIA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "INFRAESTRUCTURA, VIVIENDA Y TRANSPORTE"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 88",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296177",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:25+00:00",
+  "estado": "descargado"
+}

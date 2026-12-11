@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295610",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA OBTENCION DE LA MEDALLA DE ORO POR PARTE DE LA PALISTA PAMPEANA PAULINA BARREIRO HUS Y SU EQUIPO EN LA ESPECIALIDAD DE K4 500M DEL CANOTAJE DE VELOCIDAD EN LOS JUEGOS SURAMERICANOS SANTE FE 2026.",
+  "fecha": "2026-10-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295610",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1808-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA OBTENCION DE LA MEDALLA DE ORO POR PARTE DE LA PALISTA PAMPEANA PAULINA BARREIRO HUS Y SU EQUIPO EN LA ESPECIALIDAD DE K4 500M DEL CANOTAJE DE VELOCIDAD EN LOS JUEGOS SURAMERICANOS SANTE FE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1808-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "HUALA, MARIA VICTORIA",
+    "autor_distrito": "LA PAMPA",
+    "autor_bloque": "FRENTE PRO",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "DEPORTE"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 81",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295610",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:41+00:00",
+  "estado": "descargado"
+}

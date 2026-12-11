@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295917",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL \"IV CONGRESO DE DERECHO PENAL Y JUVENIL\", REALIZADO EL 1 Y 2 DE OCTUBRE DE 2026 EN LA PROVINCIA DE SALTA.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295917",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6153-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL \"IV CONGRESO DE DERECHO PENAL Y JUVENIL\", REALIZADO EL 1 Y 2 DE OCTUBRE DE 2026 EN LA PROVINCIA DE SALTA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6153-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FLORES, MARIA GABRIELA",
+    "autor_distrito": "SALTA",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 12,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION PENAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 173",
+    "texto_pdf": "6af5f3e3828d7.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295917",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:17+00:00",
+  "estado": "descargado"
+}

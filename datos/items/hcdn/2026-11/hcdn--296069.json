@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296069",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA \"II JORNADA DE ACTUALIZACION EN DERECHO ADMINISTRATIVO DEL NOA\", A REALIZARSE EL 19 Y 20 DE NOVIEMBRE DE 2026 EN LA PROVINCIA DE SALTA.",
+  "fecha": "2026-11-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296069",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6344-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA \"II JORNADA DE ACTUALIZACION EN DERECHO ADMINISTRATIVO DEL NOA\", A REALIZARSE EL 19 Y 20 DE NOVIEMBRE DE 2026 EN LA PROVINCIA DE SALTA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6344-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FLORES, MARIA GABRIELA",
+    "autor_distrito": "SALTA",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 15,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 179",
+    "texto_pdf": "6b00a72d71e45.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296069",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:10+00:00",
+  "estado": "descargado"
+}

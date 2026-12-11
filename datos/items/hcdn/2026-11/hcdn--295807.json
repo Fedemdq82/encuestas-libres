@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295807",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LAS AGRESIONES FISICAS Y VERBALES PERPETRADAS CONTRA UN GRUPO DE MUJERES TRANS EN LOS LAGOS DE PALERMO, CIUDAD AUTONOMA DE BUENOS AIRES, EL 2 DE NOVIEMBRE DE 2026 Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-11-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295807",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6028-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LAS AGRESIONES FISICAS Y VERBALES PERPETRADAS CONTRA UN GRUPO DE MUJERES TRANS EN LOS LAGOS DE PALERMO, CIUDAD AUTONOMA DE BUENOS AIRES, EL 2 DE NOVIEMBRE DE 2026 Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6028-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "MUJERES Y DIVERSIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 169",
+    "texto_pdf": "6aea396f846f1.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295807",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:24+00:00",
+  "estado": "descargado"
+}

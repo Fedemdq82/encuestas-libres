@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295942",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR SOLIDARIDAD CON LOS TRABAJADORES DE GENTEC/PLANTIUM, DE VILLA CONSTITUCION, PROVINCIA DE SANTA FE, EN VIRTUD DE LOS DESPIDOS MASIVOS DISPUESTOS POR LA EMPRESA.",
+  "fecha": "2026-11-13",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295942",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6185-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR SOLIDARIDAD CON LOS TRABAJADORES DE GENTEC/PLANTIUM, DE VILLA CONSTITUCION, PROVINCIA DE SANTA FE, EN VIRTUD DE LOS DESPIDOS MASIVOS DISPUESTOS POR LA EMPRESA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6185-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "DEL CAÑO, NICOLAS",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD",
+    "cantidad_firmantes": 4,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION DEL TRABAJO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 174",
+    "texto_pdf": "6af728df4b6b3.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295942",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:16+00:00",
+  "estado": "descargado"
+}

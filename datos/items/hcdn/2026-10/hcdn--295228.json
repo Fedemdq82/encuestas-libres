@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295228",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA REALIZACION DE LOS JUEGOS SURAMERICANOS SANTA FE 2026, CELEBRADOS ENTRE EL 12 Y EL 26 DE SEPTIEMBRE.",
+  "fecha": "2026-10-07",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295228",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5373-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA REALIZACION DE LOS JUEGOS SURAMERICANOS SANTA FE 2026, CELEBRADOS ENTRE EL 12 Y EL 26 DE SEPTIEMBRE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5373-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FARIAS, PABLO",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 5,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 151",
+    "texto_pdf": "6ac6bf88cedad.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295228",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:53+00:00",
+  "estado": "descargado"
+}

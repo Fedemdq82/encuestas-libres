@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296000",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CREASE EL PROGRAMA NACIONAL DE GINECOLOGIA ACCESIBLE E INCLUSIVA PARA ADOLESCENTES Y MUJERES CON DISCAPACIDAD, EN EL AMBITO DEL MINISTERIO DE SALUD DE LA NACION.",
+  "fecha": "2026-11-17",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296000",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6271-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CREASE EL PROGRAMA NACIONAL DE GINECOLOGIA ACCESIBLE E INCLUSIVA PARA ADOLESCENTES Y MUJERES CON DISCAPACIDAD, EN EL AMBITO DEL MINISTERIO DE SALUD DE LA NACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6271-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "SELVA, SABRINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 17,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA",
+      "DISCAPACIDAD",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 176",
+    "texto_pdf": "6afc9c40f08a6.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296000",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:15+00:00",
+  "estado": "descargado"
+}

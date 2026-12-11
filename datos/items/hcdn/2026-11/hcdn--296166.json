@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296166",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "ESTABLECER UN REGIMEN DE FORTALECIMIENTO DEL ACCESO A LA JUSTICIA DE LA SEGURIDAD SOCIAL",
+  "fecha": "2026-11-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296166",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1949-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: REDUCIR LA LITIGIOSIDAD MASIVA DEL FUERO PREVISIONAL, DONDE EL ORGANISMO ES EL PRINCIPAL LITIGANTE, Y ACELERAR EL COBRO DE REAJUSTES DE JUBILADOS Y PENSIONADOS MEDIANTE LA SUJECION AUTOMATICA DE LA ANSES A LA DOCTRINA DE LA CORTE SUPREMA Y A LOS PLENARIOS DE LA CAMARA FEDERAL DE LA SEGURIDAD SOCIAL; PRECEDENTE ADMINISTRATIVO OBLIGATORIO; REVISION DE OFICIO DE EXPEDIENTES; PRESUNCION DE ILEGITIMIDAD MANIFIESTA; CREACION DEL PROCEDIMIENTO ADMINISTRATIVO SUMARISIMO DE RESOLUCION DE CONTROVERSIAS (PARC) EN LA ANSES; HABILITACION DE LA VIA JUDICIAL; FUNDAMENTACION DE RESOLUCIONES; PROCESO JUDICIAL SUMARISIMO; PRUEBA Y PLAZO DE SENTENCIA; PERICIAS INFORMATICAS; RECARGO POR LITIGIOSIDAD DILATORIA; BENEFICIO DE GRATUIDAD; PLAZO DE PAGO DE SENTENCIAS; DEROGACION Y ADECUACION REGLAMENTARIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1949-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "SORIA, MARTIN",
+    "autor_distrito": "RIO NEGRO",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 9,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "JUSTICIA Y ASUNTOS PENALES",
+      "TRABAJO Y PREVISION SOCIAL",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 88",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296166",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:25+00:00",
+  "estado": "descargado"
+}

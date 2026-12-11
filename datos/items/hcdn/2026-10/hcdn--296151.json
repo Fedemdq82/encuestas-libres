@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296151",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "MODIFICAR DIVERSOS ARTICULOS DEL REGLAMENTO DE LA CAMARA DE SENADORES DE LA NACION, RESPECTO DE INCORPORAR EL REGIMEN DE FIRMA DIGITAL.",
+  "fecha": "2026-10-29",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296151",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 1922-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "MODIFICAR DIVERSOS ARTICULOS DEL REGLAMENTO DE LA CAMARA DE SENADORES DE LA NACION, RESPECTO DE INCORPORAR EL REGIMEN DE FIRMA DIGITAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1922-S-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "COTO, AGUSTIN PEDRO",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 87",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296151",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:28+00:00",
+  "estado": "descargado"
+}

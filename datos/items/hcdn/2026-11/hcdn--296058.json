@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296058",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL ESTADO DE IMPLEMENTACION DE LA LEY 27118, DE REPARACION HISTORICA DE LA AGRICULTURA FAMILIAR PARA LA CONSTRUCCION DE UNA NUEVA RURALIDAD EN LA ARGENTINA.",
+  "fecha": "2026-11-19",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296058",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6325-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL ESTADO DE IMPLEMENTACION DE LA LEY 27118, DE REPARACION HISTORICA DE LA AGRICULTURA FAMILIAR PARA LA CONSTRUCCION DE UNA NUEVA RURALIDAD EN LA ARGENTINA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6325-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "BASTERRA, LUIS EUGENIO",
+    "autor_distrito": "FORMOSA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "AGRICULTURA Y GANADERIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 178",
+    "texto_pdf": "6aff4cecef591.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296058",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:11+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296257",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SOLICITAR ACUERDO PARA PROMOVER A LA CATEGORIA \"A\" EMBAJADOR EXTRAORDINARIO Y PLENIPOTENCIARIO A FUNCIONARIOS DE LA CATEGORIA \"B\" MINISTRO PLENIPOTENCIARIO DE PRIMERA CLASE DEL MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO.",
+  "fecha": "2026-10-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296257",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de mensaje 320-PE-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "JUAN MANUEL NAVARRO, MARIANA EDITH PLAZA, FRANCISCO FABIAN TROPEPI, LUIS FERNANDO DEL SOLAR DORREGO, SAMUEL ORTIZ BASUALDO, MARIA GABRIELA QUINTEROS, MARIANO SIMON PADROS, ALEJANDRO MIGUEL FRANCISCO HERRERO, ANA DE LA PAZ TITO, GERARDO ABEL DIAZ BARTOLOME, SANDRA ROSANA PITTA",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "320-PE-2026",
+    "tipo_proyecto": "MENSAJE",
+    "autor": "MILEI, JAVIER GERARDO",
+    "autor_distrito": null,
+    "autor_bloque": "PODER EJECUTIVO",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "ACUERDOS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE S.A. 32",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296257",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:40+00:00",
+  "estado": "descargado"
+}

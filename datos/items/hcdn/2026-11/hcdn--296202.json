@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296202",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DISPONER EL 2027 COMO AÑO DEL CENTENARIO DEL NACIMIENTO DEL PRESIDENTE DOCTOR RAUL RICARDO ALFONSIN.",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296202",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 1973-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "DISPONER EL 2027 COMO AÑO DEL CENTENARIO DEL NACIMIENTO DEL PRESIDENTE DOCTOR RAUL RICARDO ALFONSIN.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1973-S-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "VISCHI, EDUARDO ALEJANDRO",
+    "autor_distrito": "CORRIENTES",
+    "autor_bloque": "UCR",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "EDUCACION Y CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 89",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296202",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:20+00:00",
+  "estado": "descargado"
+}

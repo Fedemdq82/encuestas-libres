@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296215",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES LA REALIZACION DEL PRIMER FORO DE MUJERES RURALES MISIONERAS, EN EL AUDITORIUM \"TIERRA SIN MAL\", EN LA CIUDAD DE POSADAS, PROVINCIA DE MISIONES, EL 27 DE NOVIEMBRE DE 2026.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296215",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1991-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES LA REALIZACION DEL PRIMER FORO DE MUJERES RURALES MISIONERAS, EN EL AUDITORIUM \"TIERRA SIN MAL\", EN LA CIUDAD DE POSADAS, PROVINCIA DE MISIONES, EL 27 DE NOVIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1991-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "ARCE, CARLOS OMAR",
+    "autor_distrito": "MISIONES",
+    "autor_bloque": "MOVIMIENTO POR MISIONES",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "BANCA DE LA MUJER"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 90",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296215",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:16+00:00",
+  "estado": "descargado"
+}

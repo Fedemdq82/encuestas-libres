@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295229",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA FISCALIZACION Y CONTROL DE LAS DECLARACIONES JURADAS PARA LA ADHESION AL REGIMEN DE INCENTIVO A LAS GRANDES INVERSIONES (RIGI).",
+  "fecha": "2026-10-07",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295229",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5351-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA FISCALIZACION Y CONTROL DE LAS DECLARACIONES JURADAS PARA LA ADHESION AL REGIMEN DE INCENTIVO A LAS GRANDES INVERSIONES (RIGI).",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5351-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "LOUSTEAU, MARTIN",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 151",
+    "texto_pdf": "6ac6489765e36.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295229",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:52+00:00",
+  "estado": "descargado"
+}

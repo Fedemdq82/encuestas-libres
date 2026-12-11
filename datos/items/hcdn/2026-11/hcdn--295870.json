@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295870",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CONTRATO DE TRABAJO - LEY 20744 -. INCORPORASE EL INCISO F) AL ARTICULO 158, AMPLIANDO EL REGIMEN DE LICENCIAS ESPECIALES.",
+  "fecha": "2026-11-06",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295870",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6097-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CONTRATO DE TRABAJO - LEY 20744 -. INCORPORASE EL INCISO F) AL ARTICULO 158, AMPLIANDO EL REGIMEN DE LICENCIAS ESPECIALES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6097-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "YASKY, HUGO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 13,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION DEL TRABAJO",
+      "FAMILIAS, NIÑEZ Y JUVENTUDES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 172",
+    "texto_pdf": "6aeddcf957147.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295870",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:19+00:00",
+  "estado": "descargado"
+}

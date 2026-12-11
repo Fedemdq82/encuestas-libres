@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295579",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DEROGUENSE DIVERSOS ARTICULOS DEL DECRETO DE NECESIDAD Y URGENCIA Nº 70/2023 POR EL CUAL SE MODIFICA EL REGIMEN DEL INSTITUTO NACIONAL DE LA YERBA MATE.",
+  "fecha": "2026-10-23",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295579",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5683-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DEROGUENSE DIVERSOS ARTICULOS DEL DECRETO DE NECESIDAD Y URGENCIA Nº 70/2023 POR EL CUAL SE MODIFICA EL REGIMEN DEL INSTITUTO NACIONAL DE LA YERBA MATE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5683-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "RUIZ, YAMILA",
+    "autor_distrito": "MISIONES",
+    "autor_bloque": "ARGENTINA FEDERAL",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "AGRICULTURA Y GANADERIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 162",
+    "texto_pdf": "6adb6ca48484c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295579",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:36+00:00",
+  "estado": "descargado"
+}

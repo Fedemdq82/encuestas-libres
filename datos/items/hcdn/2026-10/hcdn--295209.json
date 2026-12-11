@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295209",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECONOCIMIENTO A LAS Y LOS DEPORTISTAS ARGENTINOS QUE PARTICIPARON EN LOS XIII JUEGOS SURAMERICANOS 2026, REALIZADOS DEL 12 AL 26 DE SEPTIEMBRE, EN LA CIUDAD DE ROSARIO, PROVINCIA DE SANTA FE.",
+  "fecha": "2026-10-06",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295209",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5348-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECONOCIMIENTO A LAS Y LOS DEPORTISTAS ARGENTINOS QUE PARTICIPARON EN LOS XIII JUEGOS SURAMERICANOS 2026, REALIZADOS DEL 12 AL 26 DE SEPTIEMBRE, EN LA CIUDAD DE ROSARIO, PROVINCIA DE SANTA FE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5348-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ROSSI, AGUSTIN OSCAR",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 150",
+    "texto_pdf": "6ac57c3badd75.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295209",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:54+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295207",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL VIGESIMO ANIVERSARIO DE LA SANCION DE LA LEY 26150, DE EDUCACION SEXUAL INTEGRAL, Y EXHORTAR AL PODER EJECUTIVO NACIONAL A GARANTIZAR SU EFECTIVO CUMPLIMIENTO.",
+  "fecha": "2026-10-06",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295207",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5342-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL VIGESIMO ANIVERSARIO DE LA SANCION DE LA LEY 26150, DE EDUCACION SEXUAL INTEGRAL, Y EXHORTAR AL PODER EJECUTIVO NACIONAL A GARANTIZAR SU EFECTIVO CUMPLIMIENTO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5342-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "OSUNA, BLANCA INES",
+    "autor_distrito": "ENTRE RIOS",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 19,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "EDUCACION",
+      "FAMILIAS, NIÑEZ Y JUVENTUDES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 150",
+    "texto_pdf": "6ac54b72547a0.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295207",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:54+00:00",
+  "estado": "descargado"
+}

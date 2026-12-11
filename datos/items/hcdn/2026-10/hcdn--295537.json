@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295537",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL TRAMITE DE CESE DE LA AUTORIZACION PARA LA EXPLOTACION DE LAS TRAZAS IDENTIFICADAS COMO LINEAS N° 136, SOLICITADO POR LA EMPRESA SARGENTO CABRAL S.A. DE TRANSPORTE.",
+  "fecha": "2026-10-21",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295537",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5639-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL TRAMITE DE CESE DE LA AUTORIZACION PARA LA EXPLOTACION DE LAS TRAZAS IDENTIFICADAS COMO LINEAS N° 136, SOLICITADO POR LA EMPRESA SARGENTO CABRAL S.A. DE TRANSPORTE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5639-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "SALZMANN, MARINA DOROTEA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 6,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 160",
+    "texto_pdf": "6ad91d4d1a3ac.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295537",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:39+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296200",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA NOMINACION DE LA LOCALIDAD DE VILLA ELISA, PROVINCIA DE ENTRE RIOS, AL PROGRAMA BEST TOURISM VILLAGES 2025, IMPULSADO POR LA ONU TURISMO.",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296200",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1969-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA NOMINACION DE LA LOCALIDAD DE VILLA ELISA, PROVINCIA DE ENTRE RIOS, AL PROGRAMA BEST TOURISM VILLAGES 2025, IMPULSADO POR LA ONU TURISMO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1969-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "ALMEIDA, ROMINA",
+    "autor_distrito": "ENTRE RIOS",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "TURISMO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 89",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296200",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:20+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295374",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL III CONGRESO NACIONAL DE FISCALIAS AMBIENTALES, A REALIZARSE EL 12 Y 13 DE NOVIEMBRE DE 2026 EN LA CIUDAD DE MAR DEL PLATA, PROVINCIA DE BUENOS AIRES.",
+  "fecha": "2026-10-13",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295374",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5488-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL III CONGRESO NACIONAL DE FISCALIAS AMBIENTALES, A REALIZARSE EL 12 Y 13 DE NOVIEMBRE DE 2026 EN LA CIUDAD DE MAR DEL PLATA, PROVINCIA DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5488-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ZIGARAN, MARIA INES",
+    "autor_distrito": "JUJUY",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "JUSTICIA",
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 154",
+    "texto_pdf": "6ace5b106f78a.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295374",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:49+00:00",
+  "estado": "descargado"
+}

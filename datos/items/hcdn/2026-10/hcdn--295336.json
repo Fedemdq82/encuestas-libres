@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295336",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA ACTUACION DE LOS SELECCIONADOS DE LA ASOCIACION SANTACRUCEÑA DE HOCKEY PISTA Y CESPED Y DE LA ASOCIACION SANTA CRUZ NORTE EN EL CAMPEONATO ARGENTINO DESARROLLADO EN LA CIUDAD DE SAN CARLOS DE BARILOCHE, PROVINCIA DE RIO NEGRO.",
+  "fecha": "2026-10-09",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295336",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5435-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA ACTUACION DE LOS SELECCIONADOS DE LA ASOCIACION SANTACRUCEÑA DE HOCKEY PISTA Y CESPED Y DE LA ASOCIACION SANTA CRUZ NORTE EN EL CAMPEONATO ARGENTINO DESARROLLADO EN LA CIUDAD DE SAN CARLOS DE BARILOCHE, PROVINCIA DE RIO NEGRO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5435-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "IANNI, ANA MARIA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 5,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 153",
+    "texto_pdf": "6ac95d699fefa.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295336",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:51+00:00",
+  "estado": "descargado"
+}

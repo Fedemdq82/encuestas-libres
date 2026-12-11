@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295543",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA PARTICIPACION DE LA SELECCION ARGENTINA EN LA COPA DEL MUNDO DE POWERCHAIR FOOTBALL 2026, QUE SE DESARROLLA DEL 17 AL 23 DE OCTUBRE EN LA CIUDAD AUTONOMA DE BUENOS AIRES.",
+  "fecha": "2026-10-21",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295543",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5643-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA PARTICIPACION DE LA SELECCION ARGENTINA EN LA COPA DEL MUNDO DE POWERCHAIR FOOTBALL 2026, QUE SE DESARROLLA DEL 17 AL 23 DE OCTUBRE EN LA CIUDAD AUTONOMA DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5643-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES",
+      "DISCAPACIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 160",
+    "texto_pdf": "6ad927dde849d.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295543",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:39+00:00",
+  "estado": "descargado"
+}

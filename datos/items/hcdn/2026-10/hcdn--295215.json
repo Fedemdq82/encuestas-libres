@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295215",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LOS 50 AÑOS DE LA CREACION DE LA ORGANIZACION FAMILIARES DE DESAPARECIDOS Y DETENIDOS POR RAZONES POLITICAS.",
+  "fecha": "2026-10-06",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295215",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 5344-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LOS 50 AÑOS DE LA CREACION DE LA ORGANIZACION FAMILIARES DE DESAPARECIDOS Y DETENIDOS POR RAZONES POLITICAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5344-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "PIETRAGALLA CORTI, HORACIO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 9,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DERECHOS HUMANOS Y GARANTIAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 150",
+    "texto_pdf": "6ac5681f69641.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295215",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:54+00:00",
+  "estado": "descargado"
+}

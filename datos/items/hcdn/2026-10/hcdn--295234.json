@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295234",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SOLICITAR AL PODER EJECUTIVO DISPONGA LAS PARTIDAS PRESUPUESTARIAS NECESARIAS PARA LA EJECUCION DE LAS OBRAS DEL PUENTE GENERAL MANUEL BELGRANO, QUE UNE LAS PROVINCIAS DEL CHACO Y DE CORRIENTES SOBRE EL RIO PARANA.",
+  "fecha": "2026-10-07",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295234",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5357-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "SOLICITAR AL PODER EJECUTIVO DISPONGA LAS PARTIDAS PRESUPUESTARIAS NECESARIAS PARA LA EJECUCION DE LAS OBRAS DEL PUENTE GENERAL MANUEL BELGRANO, QUE UNE LAS PROVINCIAS DEL CHACO Y DE CORRIENTES SOBRE EL RIO PARANA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5357-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "GONZALEZ, DIOGENES IGNACIO",
+    "autor_distrito": "CORRIENTES",
+    "autor_bloque": "UCR - UNIÓN CÍVICA RADICAL",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 151",
+    "texto_pdf": "6ac6678d8e5a6.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295234",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:53+00:00",
+  "estado": "descargado"
+}

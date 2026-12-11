@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295618",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CREASE LA UNIDAD DE VALOR PENAL COMO UNIDAD DE CUENTA DESTINADA A DETERMINAR LAS SANCIONES PECUNIARIAS PREVISTAS EN EL CODIGO PENAL DE LA NACION.",
+  "fecha": "2026-10-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295618",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5746-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CREASE LA UNIDAD DE VALOR PENAL COMO UNIDAD DE CUENTA DESTINADA A DETERMINAR LAS SANCIONES PECUNIARIAS PREVISTAS EN EL CODIGO PENAL DE LA NACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5746-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "COLETTA, MARIELA",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION PENAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 163",
+    "texto_pdf": "6adf7f54392e2.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295618",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:35+00:00",
+  "estado": "descargado"
+}

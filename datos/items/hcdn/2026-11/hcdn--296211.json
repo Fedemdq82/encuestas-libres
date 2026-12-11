@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296211",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "RECONOCER AL DOCTOR JOSE BENJAMIN PEREZ MATOS, PRESIDENTE FUNDADOR DEL CENTRO DEL REINO DE PAZ Y JUSTICIA, AL CUMPLIRSE MAS DE 25 AÑOS DE SU LABOR SOSTENIDA EN LA REPUBLICA ARGENTINA.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296211",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1985-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "RECONOCER AL DOCTOR JOSE BENJAMIN PEREZ MATOS, PRESIDENTE FUNDADOR DEL CENTRO DEL REINO DE PAZ Y JUSTICIA, AL CUMPLIRSE MAS DE 25 AÑOS DE SU LABOR SOSTENIDA EN LA REPUBLICA ARGENTINA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1985-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "SCHNEIDER, SILVANA LORENA",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "UCR",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 90",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296211",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:16+00:00",
+  "estado": "descargado"
+}

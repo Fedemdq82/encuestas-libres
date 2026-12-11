@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295237",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR PESAR POR LOS BRUTALES ATAQUES DE LA ORGANIZACION TERRORISTA HAMAS CONTRA EL ESTADO DE ISRAEL, PERPETRADOS EL 7 DE OCTUBRE DE 2023.",
+  "fecha": "2026-10-07",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295237",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 5363-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR PESAR POR LOS BRUTALES ATAQUES DE LA ORGANIZACION TERRORISTA HAMAS CONTRA EL ESTADO DE ISRAEL, PERPETRADOS EL 7 DE OCTUBRE DE 2023.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5363-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "AJMECHET, SABRINA",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 15,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 151",
+    "texto_pdf": "6ac6926a2141c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295237",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:53+00:00",
+  "estado": "descargado"
+}

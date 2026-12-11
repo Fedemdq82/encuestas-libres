@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296250",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO Y RECONOCER LA DESTACADA LABOR E INVALORABLE TRAYECTORIA DE LA INSTITUCION \"ABUELOS DEL CORAZON\", EN EL DEPARTAMENTO CHILECITO, PROVINCIA DE LA RIOJA.",
+  "fecha": "2026-11-19",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296250",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 2032-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO Y RECONOCER LA DESTACADA LABOR E INVALORABLE TRAYECTORIA DE LA INSTITUCION \"ABUELOS DEL CORAZON\", EN EL DEPARTAMENTO CHILECITO, PROVINCIA DE LA RIOJA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2032-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "REJAL, JESUS FERNANDO",
+    "autor_distrito": "LA RIOJA",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "POBLACION Y DESARROLLO HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 92",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296250",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:11+00:00",
+  "estado": "descargado"
+}

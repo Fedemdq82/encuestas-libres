@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295884",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA PRESENTACION DEL DOSSIER \"CUBA NO ESTA SOLA - 100 AÑOS FIDEL\", REALIZADA EL 4 DE NOVIEMBRE DE 2026 EN ESTA H. CAMARA.",
+  "fecha": "2026-11-06",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295884",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6120-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA PRESENTACION DEL DOSSIER \"CUBA NO ESTA SOLA - 100 AÑOS FIDEL\", REALIZADA EL 4 DE NOVIEMBRE DE 2026 EN ESTA H. CAMARA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6120-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "OSUNA, BLANCA INES",
+    "autor_distrito": "ENTRE RIOS",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 8,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 172",
+    "texto_pdf": "6aee2047f3e8a.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295884",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:19+00:00",
+  "estado": "descargado"
+}

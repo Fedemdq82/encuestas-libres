@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295369",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN DE RESGUARDO DE LOS RECURSOS NATURALES DEL ATLANTICO SUR Y DE LAS ACTIVIDADES DESARROLLADAS EN LAS ISLAS MALVINAS, GEORGIAS DEL SUR, SANDWICH DEL SUR Y LOS ESPACIOS MARITIMOS E INSULARES. DEJASE SIN EFECTO EL ACUERDO MONDINO - LAMMY, FIRMADO EL 24 DE SEPTIEMBRE DE 2024.",
+  "fecha": "2026-10-13",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295369",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5513-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN DE RESGUARDO DE LOS RECURSOS NATURALES DEL ATLANTICO SUR Y DE LAS ACTIVIDADES DESARROLLADAS EN LAS ISLAS MALVINAS, GEORGIAS DEL SUR, SANDWICH DEL SUR Y LOS ESPACIOS MARITIMOS E INSULARES. DEJASE SIN EFECTO EL ACUERDO MONDINO - LAMMY, FIRMADO EL 24 DE SEPTIEMBRE DE 2024.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5513-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "LEIVA, ALDO",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEFENSA NACIONAL",
+      "RELACIONES EXTERIORES Y CULTO",
+      "LEGISLACION PENAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 154",
+    "texto_pdf": "6acea58b812be.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295369",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:49+00:00",
+  "estado": "descargado"
+}

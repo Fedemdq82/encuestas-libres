@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295577",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARASE LA EMERGENCIA HIDROMETEOROLOGICA, AMBIENTAL, SOCIAL, HABITACIONAL Y PRODUCTIVA POR EL TERMINO DE CIENTO OCHENTA (180) DIAS, PRORROGABLES EN LA PROVINCIA DE CORRIENTES.",
+  "fecha": "2026-10-23",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295577",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5693-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARASE LA EMERGENCIA HIDROMETEOROLOGICA, AMBIENTAL, SOCIAL, HABITACIONAL Y PRODUCTIVA POR EL TERMINO DE CIENTO OCHENTA (180) DIAS, PRORROGABLES EN LA PROVINCIA DE CORRIENTES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5693-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ZULLI, CHRISTIAN ALEJANDRO",
+    "autor_distrito": "CORRIENTES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 17,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "SEGURIDAD INTERIOR",
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 162",
+    "texto_pdf": "6adb90071fcd0.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295577",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:36+00:00",
+  "estado": "descargado"
+}

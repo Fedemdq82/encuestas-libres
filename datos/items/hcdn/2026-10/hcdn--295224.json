@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295224",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL LIBRO \"PREMIOS Y CASTIGOS. DOCENTES, ENTRE LA CRUELDAD DEL AJUSTE Y EL OFICIO DE REPARAR\", DE MARTIN LUCERO Y MICAELA RAMOS.",
+  "fecha": "2026-10-07",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295224",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5362-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL LIBRO \"PREMIOS Y CASTIGOS. DOCENTES, ENTRE LA CRUELDAD DEL AJUSTE Y EL OFICIO DE REPARAR\", DE MARTIN LUCERO Y MICAELA RAMOS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5362-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MARTINEZ, GERMAN PEDRO",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 4,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 151",
+    "texto_pdf": "6ac691af45fcb.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295224",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:53+00:00",
+  "estado": "descargado"
+}

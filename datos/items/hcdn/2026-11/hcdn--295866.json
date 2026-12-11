@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295866",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECONOCIMIENTO AL INGENIERO INDUSTRIAL FRANCO IVAN MEREP, DISTINGUIDO CON EL PRESTIGIOSO PREMIO 'INGENIERO ISIDORO MARIN', OTORGADO POR LA ACADEMIA NACIONAL DE INGENIERIA.",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295866",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6094-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECONOCIMIENTO AL INGENIERO INDUSTRIAL FRANCO IVAN MEREP, DISTINGUIDO CON EL PRESTIGIOSO PREMIO 'INGENIERO ISIDORO MARIN', OTORGADO POR LA ACADEMIA NACIONAL DE INGENIERIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6094-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "LANESAN SANCHO, MOIRA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 6,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "EDUCACION"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 171",
+    "texto_pdf": "6aed1424570cd.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295866",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:22+00:00",
+  "estado": "descargado"
+}

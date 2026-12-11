@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295819",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL LIBRO \"TARRAGO ROS, EL REY DEL CHAMAME\", DE GONZALO PEREYRA.",
+  "fecha": "2026-11-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295819",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6034-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL LIBRO \"TARRAGO ROS, EL REY DEL CHAMAME\", DE GONZALO PEREYRA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6034-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 170",
+    "texto_pdf": "6aeb327b990d5.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295819",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:22+00:00",
+  "estado": "descargado"
+}

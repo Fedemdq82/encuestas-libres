@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295735",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA PLANIFICACION, AUTORIZACION Y EJECUCION DEL EJERCICIO TACTICO MILITAR \"PEGASO 6\", DESARROLLADO ENTRE EL 23 Y EL 29 DE OCTUBRE DE 2026 EN LAS PROVINCIAS DE LA RIOJA Y CATAMARCA.",
+  "fecha": "2026-10-29",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295735",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5910-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA PLANIFICACION, AUTORIZACION Y EJECUCION DEL EJERCICIO TACTICO MILITAR \"PEGASO 6\", DESARROLLADO ENTRE EL 23 Y EL 29 DE OCTUBRE DE 2026 EN LAS PROVINCIAS DE LA RIOJA Y CATAMARCA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5910-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "BREGMAN, MYRIAM",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD",
+    "cantidad_firmantes": 4,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEFENSA NACIONAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 166",
+    "texto_pdf": "6ae3974d285db.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295735",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:30+00:00",
+  "estado": "descargado"
+}

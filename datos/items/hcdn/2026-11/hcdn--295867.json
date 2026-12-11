@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295867",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SOLICITAR AL PODER EJECUTIVO GARANTICE EL EFECTIVO CUMPLIMIENTO DE LA LEY 26509, DE SISTEMA NACIONAL PARA LA PREVENCION Y MITIGACION DE EMERGENCIAS Y DESASTRES AGROPECUARIOS, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295867",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6073-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "SOLICITAR AL PODER EJECUTIVO GARANTICE EL EFECTIVO CUMPLIMIENTO DE LA LEY 26509, DE SISTEMA NACIONAL PARA LA PREVENCION Y MITIGACION DE EMERGENCIAS Y DESASTRES AGROPECUARIOS, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6073-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "RUIZ, YAMILA",
+    "autor_distrito": "MISIONES",
+    "autor_bloque": "ARGENTINA FEDERAL",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "AGRICULTURA Y GANADERIA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 171",
+    "texto_pdf": "6aec9ff22f3b7.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295867",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:21+00:00",
+  "estado": "descargado"
+}

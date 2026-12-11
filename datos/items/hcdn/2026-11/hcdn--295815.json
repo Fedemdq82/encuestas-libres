@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295815",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "MODIFICACION DE LA LEY 21499, DE EXPROPIACIONES, ARTICULO 64, SOBRE LA AMPLIACION DEL PLAZO DE OCUPACION TEMPORANEA DE BIENES AFECTADOS A INFRAESTRUCTURAS CRITICAS Y OBJETIVOS DE VALOR ESTRATEGICO.",
+  "fecha": "2026-11-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295815",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6044-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "MODIFICACION DE LA LEY 21499, DE EXPROPIACIONES, ARTICULO 64, SOBRE LA AMPLIACION DEL PLAZO DE OCUPACION TEMPORANEA DE BIENES AFECTADOS A INFRAESTRUCTURAS CRITICAS Y OBJETIVOS DE VALOR ESTRATEGICO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6044-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PROPATO, AGUSTINA LUCRECIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "LEGISLACION GENERAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 170",
+    "texto_pdf": "6aeb4cc1b9118.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295815",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:23+00:00",
+  "estado": "descargado"
+}

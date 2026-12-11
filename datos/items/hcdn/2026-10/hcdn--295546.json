@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295546",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECHAZO POR LAS DECLARACIONES DEL PRESIDENTE DE LA NACION, JAVIER MILEI, CONTRA EL PRESIDENTE DEL GOBIERNO DE ESPAÑA, PEDRO SANCHEZ.",
+  "fecha": "2026-10-21",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295546",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5624-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECHAZO POR LAS DECLARACIONES DEL PRESIDENTE DE LA NACION, JAVIER MILEI, CONTRA EL PRESIDENTE DEL GOBIERNO DE ESPAÑA, PEDRO SANCHEZ.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5624-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MOREAU, CECILIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 19,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 160",
+    "texto_pdf": "6ad8e21466ccd.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295546",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:39+00:00",
+  "estado": "descargado"
+}

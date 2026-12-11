@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295323",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "OTORGAR POR PARTE DE ESTA H. CAMARA UN RECONOCIMIENTO PUBLICO AL GENDARME CABO PRIMERO NAHUEL AGUSTIN GALLO, DETENIDO EN VENEZUELA ENTRE EL 8 DE DICIEMBRE DEL 2024 Y EL 1 DE MARZO DEL 2026.",
+  "fecha": "2026-10-08",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295323",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5394-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "OTORGAR POR PARTE DE ESTA H. CAMARA UN RECONOCIMIENTO PUBLICO AL GENDARME CABO PRIMERO NAHUEL AGUSTIN GALLO, DETENIDO EN VENEZUELA ENTRE EL 8 DE DICIEMBRE DEL 2024 Y EL 1 DE MARZO DEL 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5394-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ARABIA, DAMIAN",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 15,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PETICIONES, PODERES Y REGLAMENTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 152",
+    "texto_pdf": "6ac7e8d7a964a.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295323",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:52+00:00",
+  "estado": "descargado"
+}

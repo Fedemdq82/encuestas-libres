@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296176",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "MODIFICAR EL ARTICULO 60 DEL REGLAMENTO DE LA CAMARA DE SENADORES DE LA NACION, RESPECTO DE CREAR LA COMISION PERMANENTE DE LA CUESTION MALVINAS Y EL ATLANTICO SUR.",
+  "fecha": "2026-11-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296176",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 1948-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "MODIFICAR EL ARTICULO 60 DEL REGLAMENTO DE LA CAMARA DE SENADORES DE LA NACION, RESPECTO DE CREAR LA COMISION PERMANENTE DE LA CUESTION MALVINAS Y EL ATLANTICO SUR.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1948-S-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MOISES, MARIA CAROLINA",
+    "autor_distrito": "JUJUY",
+    "autor_bloque": "CONVICCION FEDERAL",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 88",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296176",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:25+00:00",
+  "estado": "descargado"
+}

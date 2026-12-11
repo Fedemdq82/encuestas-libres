@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295944",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "RENDIR HOMENAJE AL COMODORO (R) VGM CARLOS ALFREDO RINKE, PILOTO DE A-4B SKYHAWK DEL GRUPO 5 DE CAZA DE LA FUERZA AEREA ARGENTINA, FALLECIDO EL 28 DE OCTUBRE DE 2026.",
+  "fecha": "2026-11-13",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295944",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6193-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "RENDIR HOMENAJE AL COMODORO (R) VGM CARLOS ALFREDO RINKE, PILOTO DE A-4B SKYHAWK DEL GRUPO 5 DE CAZA DE LA FUERZA AEREA ARGENTINA, FALLECIDO EL 28 DE OCTUBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6193-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MAYORAZ, NICOLAS",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 44,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LABOR PARLAMENTARIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 174",
+    "texto_pdf": "6af76d2532caf.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295944",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:16+00:00",
+  "estado": "descargado"
+}

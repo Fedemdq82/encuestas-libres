@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296012",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA SELECCION DE LA STARTUP ARGENTINA SATELLITES ON FIRE COMO UNA DE LAS QUINCE FINALISTAS GLOBALES DE LOS PREMIOS EARTHSHOT 2026, EN LA CATEGORIA \"LIMPIAR NUESTRO AIRE.",
+  "fecha": "2026-11-17",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296012",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6263-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA SELECCION DE LA STARTUP ARGENTINA SATELLITES ON FIRE COMO UNA DE LAS QUINCE FINALISTAS GLOBALES DE LOS PREMIOS EARTHSHOT 2026, EN LA CATEGORIA \"LIMPIAR NUESTRO AIRE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6263-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 176",
+    "texto_pdf": "6afc75ae3f82f.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296012",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:13+00:00",
+  "estado": "descargado"
+}

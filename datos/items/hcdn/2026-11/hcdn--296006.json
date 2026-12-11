@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296006",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA CONEXION MARITIMA COMERCIAL ENTRE LA CIUDAD DE PUNTA ARENAS, REPUBLICA DE CHILE, Y PUERTO ARGENTINO, ISLAS MALVINAS, PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR, PROMOVIDA POR LA EMPRESA EASTER ISLAND NAVIERA Y FALKLAND ISLANDS DEVELOPMENT CORPORATION (FIDC).",
+  "fecha": "2026-11-17",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296006",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6259-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA CONEXION MARITIMA COMERCIAL ENTRE LA CIUDAD DE PUNTA ARENAS, REPUBLICA DE CHILE, Y PUERTO ARGENTINO, ISLAS MALVINAS, PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR, PROMOVIDA POR LA EMPRESA EASTER ISLAND NAVIERA Y FALKLAND ISLANDS DEVELOPMENT CORPORATION (FIDC).",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6259-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FREITES, ANDREA",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO",
+      "INTERESES MARITIMOS, FLUVIALES, PESQUEROS Y PORTUARIOS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 176",
+    "texto_pdf": "6afc524c57510.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296006",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:13+00:00",
+  "estado": "descargado"
+}

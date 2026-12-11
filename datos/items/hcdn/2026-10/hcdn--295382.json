@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295382",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA OBRA DE TEATRO MUSICAL ROMEO X JULIETA REALIZADA EN LA CIUDAD DE RESISTENCIA, PROVINCIA DEL CHACO.",
+  "fecha": "2026-10-13",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295382",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5464-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA OBRA DE TEATRO MUSICAL ROMEO X JULIETA REALIZADA EN LA CIUDAD DE RESISTENCIA, PROVINCIA DEL CHACO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5464-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "CAMPO, JULIETA MARISOL",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 154",
+    "texto_pdf": "6ace40f1cff7d.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295382",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:48+00:00",
+  "estado": "descargado"
+}

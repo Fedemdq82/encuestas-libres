@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296019",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR ZONA DE DESASTRE Y DE EMERGENCIA HIDRICA, METEOROLOGICA, AMBIENTAL, ECONOMICA Y SOCIAL, POR EL PLAZO DE CIENTO OCHENTA (180) DIAS, A LAS PROVINCIAS DEL CHACO, CORRIENTES, ENTRE RIOS, MISIONES Y SANTA FE.",
+  "fecha": "2026-10-27",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296019",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1901-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: ASISTIR A LOS DAMNIFICADOS POR EL DESBORDE DE LOS RIOS PARANA Y URUGUAY ASOCIADO AL FENOMENO CLIMATICO EL NIÑO, DOTANDO AL PODER EJECUTIVO DE HERRAMIENTAS FINANCIERAS, FISCALES Y LOGISTICAS PARA LA RECONSTRUCCION; CREACION DE UN FONDO ESPECIAL DE CREDITOS A TASA CERO PARA DAMNIFICADOS; REGIMENES ESPECIALES DE PAGO; INSTRUMENTACION COORDINADA CON LAS PROVINCIAS; VIGENCIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1901-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "LINARES, CARLOS ALBERTO",
+    "autor_distrito": "CHUBUT",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA",
+      "AMBIENTE Y DESARROLLO SUSTENTABLE"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 86",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296019",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:32+00:00",
+  "estado": "descargado"
+}

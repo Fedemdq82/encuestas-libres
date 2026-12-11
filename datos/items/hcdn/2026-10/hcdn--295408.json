@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295408",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARESE LA EMERGENCIA ECONOMICA, PRODUCTIVA, FINANCIERA Y SOCIAL DEL SECTOR YERBATERO EN TODO EL TERRITORIO NACIONAL POR EL PLAZO DE UN AÑO PRORROGABLE.",
+  "fecha": "2026-10-14",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295408",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5534-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARESE LA EMERGENCIA ECONOMICA, PRODUCTIVA, FINANCIERA Y SOCIAL DEL SECTOR YERBATERO EN TODO EL TERRITORIO NACIONAL POR EL PLAZO DE UN AÑO PRORROGABLE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5534-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "RUIZ, YAMILA",
+    "autor_distrito": "MISIONES",
+    "autor_bloque": "ARGENTINA FEDERAL",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "AGRICULTURA Y GANADERIA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 155",
+    "texto_pdf": "6acfeb3a74415.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295408",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:47+00:00",
+  "estado": "descargado"
+}

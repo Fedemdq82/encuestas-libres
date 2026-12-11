@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295529",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PROTECCION DE LOS ANIMALES - LEY 14346 - . MODIFICACIONES SOBRE PENAS CONTRA LOS MALOS TRATOS Y ACTOS DE CRUELDAD.",
+  "fecha": "2026-10-21",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295529",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5635-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PROTECCION DE LOS ANIMALES - LEY 14346 - . MODIFICACIONES SOBRE PENAS CONTRA LOS MALOS TRATOS Y ACTOS DE CRUELDAD.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5635-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "DIAZ, FERNANDA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 9,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION PENAL",
+      "LEGISLACION GENERAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 160",
+    "texto_pdf": "6ad8fbf954ba7.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295529",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:39+00:00",
+  "estado": "descargado"
+}

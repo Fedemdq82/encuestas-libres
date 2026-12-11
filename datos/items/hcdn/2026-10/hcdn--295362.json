@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295362",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "ESTABLECESE LA POLITICA DEMOGRAFICA FEDERAL (POLDEMFED).",
+  "fecha": "2026-10-13",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295362",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5444-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "ESTABLECESE LA POLITICA DEMOGRAFICA FEDERAL (POLDEMFED).",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5444-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PAGANO, MARCELA MARINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "COHERENCIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "POBLACION Y DESARROLLO HUMANO",
+      "LEGISLACION GENERAL",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 154",
+    "texto_pdf": "6ace2a5f29fc3.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295362",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:48+00:00",
+  "estado": "descargado"
+}

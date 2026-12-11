@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295473",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA REALIZACION DE LA II CUMBRE INTERNACIONAL DE AGRICULTURA SOSTENIBLE, REALIZADA EL 17 Y 18 DE SEPTIEMBRE DE 2026, EN LA PROVINCIA DE MISIONES.",
+  "fecha": "2026-10-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295473",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 5554-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA REALIZACION DE LA II CUMBRE INTERNACIONAL DE AGRICULTURA SOSTENIBLE, REALIZADA EL 17 Y 18 DE SEPTIEMBRE DE 2026, EN LA PROVINCIA DE MISIONES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5554-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "ZIGARAN, MARIA INES",
+    "autor_distrito": "JUJUY",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "AGRICULTURA Y GANADERIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 157",
+    "texto_pdf": "6ad2105fed389.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295473",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:44+00:00",
+  "estado": "descargado"
+}

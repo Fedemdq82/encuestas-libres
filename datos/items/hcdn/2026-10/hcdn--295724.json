@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295724",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LA PERSECUCION POLITICA Y ESTATAL CONTRA EL SENADOR FLAVIO BOLSONARO, CANDIDATO PRESIDENCIAL EN LAS ELECCIONES DE LA REPUBLICA FEDERATIVA DEL BRASIL CELEBRADAS EL 25 DE OCTUBRE DE 2026.",
+  "fecha": "2026-10-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295724",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 5868-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LA PERSECUCION POLITICA Y ESTATAL CONTRA EL SENADOR FLAVIO BOLSONARO, CANDIDATO PRESIDENCIAL EN LAS ELECCIONES DE LA REPUBLICA FEDERATIVA DEL BRASIL CELEBRADAS EL 25 DE OCTUBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5868-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "PONCE, MARIA CELESTE",
+    "autor_distrito": "CORDOBA",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 165",
+    "texto_pdf": "6ae246f630196.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295724",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:31+00:00",
+  "estado": "descargado"
+}

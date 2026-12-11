@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295598",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA LABOR DEL CONSEJO NACIONAL DE INVESTIGACIONES CIENTIFICAS Y TECNICAS (CONICET) EN EL MARCO DE LA CAMPAÑA OCEANOGRAFICA TALUD CONTINENTAL IV, EN LA CIUDAD DE MAR DEL PLATA.",
+  "fecha": "2026-10-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295598",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1790-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA LABOR DEL CONSEJO NACIONAL DE INVESTIGACIONES CIENTIFICAS Y TECNICAS (CONICET) EN EL MARCO DE LA CAMPAÑA OCEANOGRAFICA TALUD CONTINENTAL IV, EN LA CIUDAD DE MAR DEL PLATA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1790-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "GIMENEZ NAVARRO, MARIA CELESTE",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "CIENCIA Y TECNOLOGIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 81",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295598",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:40+00:00",
+  "estado": "descargado"
+}

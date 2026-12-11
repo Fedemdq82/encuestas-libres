@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296018",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SUSTITUIR EL ARTICULO 2 DE LA LEY 24467 - MARCO REGULATORIO DE LA PEQUEÑA Y MEDIANA EMPRESA -, RESPECTO A LA INCLUSION DE LAS COOPERATIVAS EN EL REGIMEN MIPYME.",
+  "fecha": "2026-10-27",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296018",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1902-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: REMOVER LOS OBSTACULOS REGLAMENTARIOS QUE IMPIDEN A LAS COOPERATIVAS OBTENER O CONSERVAR EL CERTIFICADO MIPYME AL SUPEDITARLO A LA CONDICION DE SUS ASOCIADOS; LEY 24467: SUSTITUCION DEL ARTICULO 2 (DEFINICION DE MIPYME).",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1902-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "CAPITANICH, JORGE",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "ECONOMIAS REGIONALES, ECONOMIA SOCIAL, MICRO, PEQUEÑA Y MEDIANA EMPRESA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 86",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296018",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:32+00:00",
+  "estado": "descargado"
+}

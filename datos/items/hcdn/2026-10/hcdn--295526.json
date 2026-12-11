@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295526",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN JURIDICO BASICO E INTEGRAL PARA LA PROTECCION, EL CUMPLIMIENTO DE DERECHOS Y GARANTIAS DE LOS ANIMALES DE COMPAÑIA.",
+  "fecha": "2026-10-21",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295526",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5634-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN JURIDICO BASICO E INTEGRAL PARA LA PROTECCION, EL CUMPLIMIENTO DE DERECHOS Y GARANTIAS DE LOS ANIMALES DE COMPAÑIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5634-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "DIAZ, FERNANDA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 10,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 160",
+    "texto_pdf": "6ad8fb453eb8e.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295526",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:39+00:00",
+  "estado": "descargado"
+}

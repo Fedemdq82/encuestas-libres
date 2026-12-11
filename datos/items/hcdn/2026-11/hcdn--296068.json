@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296068",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL 93° ANIVERSARIO DE LA FUNDACION DEL MUNICIPIO DE GOBERNADOR ROCA, PROVINCIA DE MISIONES, A CONMEMORARSE EL 22 DE NOVIEMBRE DE 2026.",
+  "fecha": "2026-11-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296068",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6337-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL 93° ANIVERSARIO DE LA FUNDACION DEL MUNICIPIO DE GOBERNADOR ROCA, PROVINCIA DE MISIONES, A CONMEMORARSE EL 22 DE NOVIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6337-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "RUIZ, YAMILA",
+    "autor_distrito": "MISIONES",
+    "autor_bloque": "ARGENTINA FEDERAL",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS MUNICIPALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 179",
+    "texto_pdf": "6b0031272e019.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296068",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:10+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296032",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN DE GARANTIAS ECONOMICAS MINIMAS PARA ASOCIADOS DE TRABAJO EN ACTIVIDADES SUJETAS A HABILITACION ESTATAL PERSONAL.",
+  "fecha": "2026-11-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296032",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6299-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN DE GARANTIAS ECONOMICAS MINIMAS PARA ASOCIADOS DE TRABAJO EN ACTIVIDADES SUJETAS A HABILITACION ESTATAL PERSONAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6299-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "LEIVA, ALDO",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION DEL TRABAJO",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 177",
+    "texto_pdf": "6afdf628ce6c3.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296032",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:13+00:00",
+  "estado": "descargado"
+}

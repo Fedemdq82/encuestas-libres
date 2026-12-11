@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296013",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR LA EMERGENCIA HIDRICA, AMBIENTAL, SOCIAL Y ECONOMICA, Y ZONA DE DESASTRE A LAS AREAS DE LA PROVINCIA DEL CHACO AFECTADAS POR LLUVIAS INTENSAS, INUNDACIONES Y CRECIDAS DE LOS RIOS, POR EL TERMINO DE 180 DIAS.",
+  "fecha": "2026-10-27",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296013",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1886-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: ATENDER LAS CONSECUENCIAS DE LAS INUNDACIONES EN COMUNIDADES RIBEREÑAS DE LOS RIOS PARANA Y PARAGUAY MEDIANTE ASISTENCIA INMEDIATA, RECUPERACION ECONOMICA Y RECONSTRUCCION DE INFRAESTRUCTURA, CON ALCANCE PRIORITARIO EN BARRANQUERAS, PUERTO VILELAS, COLONIA BENITEZ E ISLA DEL CERRITO; CREACION DEL FONDO ESPECIAL DE ASISTENCIA Y RECONSTRUCCION CON RECURSOS DEL TESORO NACIONAL; FACILIDADES TRIBUTARIAS Y PREVISIONALES; ASISTENCIA HUMANITARIA Y SANITARIA; PROGRAMA DE RECUPERACION DE LA INFRAESTRUCTURA VIAL E HIDRICA; ASISTENCIA A SECTORES PRODUCTIVOS; COORDINACION E INFORMES MENSUALES; CARACTER COMPLEMENTARIO; FINANCIAMIENTO; VIGENCIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1886-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "CAPITANICH, JORGE",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA",
+      "AMBIENTE Y DESARROLLO SUSTENTABLE"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 86",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296013",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:31+00:00",
+  "estado": "descargado"
+}

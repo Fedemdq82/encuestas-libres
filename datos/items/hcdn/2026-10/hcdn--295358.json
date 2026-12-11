@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295358",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "GARANTIZASE LA CONTINUIDAD LABORAL, LA ESTABILIDAD Y LOS DERECHOS ADQUIRIDOS DEL PERSONAL DE LA JUSTICIA NACIONAL EN LO CRIMINAL Y CORRECCIONAL DE MENORES EN EL MARCO DE LA EVENTUAL TRANSFERENCIA DE COMPETENCIAS DEL AMBITO NACIONAL A LA CIUDAD AUTONOMA DE BUENOS AIRES.",
+  "fecha": "2026-10-13",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295358",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5501-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "GARANTIZASE LA CONTINUIDAD LABORAL, LA ESTABILIDAD Y LOS DERECHOS ADQUIRIDOS DEL PERSONAL DE LA JUSTICIA NACIONAL EN LO CRIMINAL Y CORRECCIONAL DE MENORES EN EL MARCO DE LA EVENTUAL TRANSFERENCIA DE COMPETENCIAS DEL AMBITO NACIONAL A LA CIUDAD AUTONOMA DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5501-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "DEL PLA, ROMINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "PARTIDO OBRERO EN EL FRENTE DE IZQUIERDA Y DE TRABAJADORES-U",
+    "cantidad_firmantes": 11,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "JUSTICIA",
+      "LEGISLACION DEL TRABAJO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 154",
+    "texto_pdf": "6ace7d1cb278b.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295358",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:49+00:00",
+  "estado": "descargado"
+}

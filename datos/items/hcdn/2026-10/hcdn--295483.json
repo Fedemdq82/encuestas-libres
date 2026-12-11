@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295483",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LA ABSTENCION DE LA CANCILLERIA ARGENTINA, EN LA VOTACION DE LA RESOLUCION SOBRE \"ERRADICACION DE LAS FORMAS CONTEMPORANEAS DE COLONIALISMO\", EN LA CUARTA COMISION DE LA ASAMBLEA GENERAL DE NACIONES UNIDAS.",
+  "fecha": "2026-10-19",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295483",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5602-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LA ABSTENCION DE LA CANCILLERIA ARGENTINA, EN LA VOTACION DE LA RESOLUCION SOBRE \"ERRADICACION DE LAS FORMAS CONTEMPORANEAS DE COLONIALISMO\", EN LA CUARTA COMISION DE LA ASAMBLEA GENERAL DE NACIONES UNIDAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5602-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PROPATO, AGUSTINA LUCRECIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 19,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 158",
+    "texto_pdf": "6ad69240b5b24.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295483",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:43+00:00",
+  "estado": "descargado"
+}

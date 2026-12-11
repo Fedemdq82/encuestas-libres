@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295498",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE LA ASIGNACION Y EJECUCION DE PARTIDAS PRESUPUESTARIAS DEL SECTOR HIDRICO Y EL PLAN DE MITIGACION Y CONTINGENCIA DEL FENOMENO DENOMINADO \"EL NIÑO\".",
+  "fecha": "2026-10-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295498",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5614-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE LA ASIGNACION Y EJECUCION DE PARTIDAS PRESUPUESTARIAS DEL SECTOR HIDRICO Y EL PLAN DE MITIGACION Y CONTINGENCIA DEL FENOMENO DENOMINADO \"EL NIÑO\".",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5614-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "SELVA, SABRINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 14,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA",
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 159",
+    "texto_pdf": "6ad7b368581a0.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295498",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:42+00:00",
+  "estado": "descargado"
+}

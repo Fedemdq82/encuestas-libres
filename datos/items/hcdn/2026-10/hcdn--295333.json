@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295333",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE LAS OPERACIONES REALIZADAS CON INSTRUMENTOS FINANCIEROS DERIVADOS CUYO ACTIVO SUBYACENTE FUE EL ORO DE LAS RESERVAS INTERNACIONALES DEL BANCO CENTRAL DE LA REPUBLICA ARGENTINA DURANTE 2025 Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-10-09",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295333",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5423-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE LAS OPERACIONES REALIZADAS CON INSTRUMENTOS FINANCIEROS DERIVADOS CUYO ACTIVO SUBYACENTE FUE EL ORO DE LAS RESERVAS INTERNACIONALES DEL BANCO CENTRAL DE LA REPUBLICA ARGENTINA DURANTE 2025 Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5423-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "SELVA, SABRINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 17,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "FINANZAS",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 153",
+    "texto_pdf": "6ac941e8af38c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295333",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:51+00:00",
+  "estado": "descargado"
+}

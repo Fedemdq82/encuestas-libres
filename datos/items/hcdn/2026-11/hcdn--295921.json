@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295921",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL \"ENCUENTRO NACIONAL DE JUVENTUDES (ENJU) 2026\" Y LA \"CUMBRE NACIONAL DE JUVENTUDES\", A REALIZARSE DEL 26 AL 29 DE NOVIEMBRE EN LA PROVINCIA DE TUCUMAN.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295921",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6179-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL \"ENCUENTRO NACIONAL DE JUVENTUDES (ENJU) 2026\" Y LA \"CUMBRE NACIONAL DE JUVENTUDES\", A REALIZARSE DEL 26 AL 29 DE NOVIEMBRE EN LA PROVINCIA DE TUCUMAN.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6179-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "YEDLIN, PABLO RAUL",
+    "autor_distrito": "TUCUMAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "FAMILIAS, NIÑEZ Y JUVENTUDES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 173",
+    "texto_pdf": "6af6117459ddb.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295921",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:19+00:00",
+  "estado": "descargado"
+}

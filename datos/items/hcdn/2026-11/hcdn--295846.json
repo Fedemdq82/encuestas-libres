@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295846",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN PERMANENTE DE REGULARIZACION INSTITUCIONAL Y CONTINUIDAD DE LOS CLUBES DE BARRIO Y DE PUEBLO. MODIFICACION DE LA LEY 27098 Y DEL CODIGO CIVIL Y COMERCIAL DE LA NACION.",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295846",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6084-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN PERMANENTE DE REGULARIZACION INSTITUCIONAL Y CONTINUIDAD DE LOS CLUBES DE BARRIO Y DE PUEBLO. MODIFICACION DE LA LEY 27098 Y DEL CODIGO CIVIL Y COMERCIAL DE LA NACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6084-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PAGANO, MARCELA MARINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "COHERENCIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES",
+      "LEGISLACION GENERAL",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 171",
+    "texto_pdf": "6aecb871a9c16.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295846",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:22+00:00",
+  "estado": "descargado"
+}

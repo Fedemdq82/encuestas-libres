@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295644",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA RESOLUCION POR LA CUAL SE DECLARA DE INTERES PUBLICO LA INICIATIVA DE LA FIRMA HUTTOPIA ARGENTINA S.R.L. PARA EL DESARROLLO Y EXPLOTACION COMERCIAL DE CAMPAMENTOS ECOTURISTICOS E INFRAESTRUCTURA EN DIVERSOS PARQUES NACIONALES.",
+  "fecha": "2026-10-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295644",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5784-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA RESOLUCION POR LA CUAL SE DECLARA DE INTERES PUBLICO LA INICIATIVA DE LA FIRMA HUTTOPIA ARGENTINA S.R.L. PARA EL DESARROLLO Y EXPLOTACION COMERCIAL DE CAMPAMENTOS ECOTURISTICOS E INFRAESTRUCTURA EN DIVERSOS PARQUES NACIONALES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5784-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "SELVA, SABRINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 15,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 163",
+    "texto_pdf": "6adfb05c59b3b.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295644",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:35+00:00",
+  "estado": "descargado"
+}

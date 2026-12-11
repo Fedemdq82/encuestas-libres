@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295734",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA UTILIZACION Y EJECUCION DE LOS RECURSOS ADMINISTRADOS POR EL INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMIA SOCIAL.",
+  "fecha": "2026-10-29",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295734",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5894-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA UTILIZACION Y EJECUCION DE LOS RECURSOS ADMINISTRADOS POR EL INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMIA SOCIAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5894-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PALLADINO, CLAUDIA MARIA",
+    "autor_distrito": "CATAMARCA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 9,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS COOPERATIVOS, MUTUALES Y DE ORGANIZACIONES NO GUBERNAMENTALES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 166",
+    "texto_pdf": "6ae35fd207e1b.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295734",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:29+00:00",
+  "estado": "descargado"
+}

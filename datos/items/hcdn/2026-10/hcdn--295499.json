@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295499",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECONOCIMIENTO A LA TRAYECTORIA CIENTIFICA Y FORMATIVA DEL DOCTOR JORGE ABEL CESPEDEZ, POR SU APORTE A LA CONSERVACION DE LA BIODIVERSIDAD DE LA PROVINCIA DE CORRIENTES Y DEL NORDESTE ARGENTINO.",
+  "fecha": "2026-10-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295499",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5605-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECONOCIMIENTO A LA TRAYECTORIA CIENTIFICA Y FORMATIVA DEL DOCTOR JORGE ABEL CESPEDEZ, POR SU APORTE A LA CONSERVACION DE LA BIODIVERSIDAD DE LA PROVINCIA DE CORRIENTES Y DEL NORDESTE ARGENTINO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5605-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "GONZALEZ, DIOGENES IGNACIO",
+    "autor_distrito": "CORRIENTES",
+    "autor_bloque": "UCR - UNIÓN CÍVICA RADICAL",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CIENCIA, TECNOLOGIA E INNOVACION PRODUCTIVA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 159",
+    "texto_pdf": "6ad78159f13b0.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295499",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:42+00:00",
+  "estado": "descargado"
+}

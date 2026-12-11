@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295398",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CREACION DE LA COMISION INVESTIGADORA SOBRE LA GESTION DEL INSTITUTO DE INVESTIGACIONES CIENTIFICAS Y TECNICAS PARA LA DEFENSA (CITEDEF) EN EL AMBITO DE ESTA H. CAMARA.",
+  "fecha": "2026-10-14",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295398",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5536-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CREACION DE LA COMISION INVESTIGADORA SOBRE LA GESTION DEL INSTITUTO DE INVESTIGACIONES CIENTIFICAS Y TECNICAS PARA LA DEFENSA (CITEDEF) EN EL AMBITO DE ESTA H. CAMARA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5536-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ARRIETA, LOURDES MICAELA",
+    "autor_distrito": "MENDOZA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PETICIONES, PODERES Y REGLAMENTO",
+      "DEFENSA NACIONAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 155",
+    "texto_pdf": "6acfee009340c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295398",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:47+00:00",
+  "estado": "descargado"
+}

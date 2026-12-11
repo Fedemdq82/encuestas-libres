@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295646",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL FINANCIAMIENTO DEL CONSEJO NACIONAL DE INVESTIGACIONES CIENTIFICAS Y TECNICAS PREVISTAS EN EL PROYECTO DE LEY DE PRESUPUESTO PARA EL EJERCICIO 2027.",
+  "fecha": "2026-10-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295646",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5737-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL FINANCIAMIENTO DEL CONSEJO NACIONAL DE INVESTIGACIONES CIENTIFICAS Y TECNICAS PREVISTAS EN EL PROYECTO DE LEY DE PRESUPUESTO PARA EL EJERCICIO 2027.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5737-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "BASUALDO, CAROLINA",
+    "autor_distrito": "CORDOBA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CIENCIA, TECNOLOGIA E INNOVACION PRODUCTIVA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 163",
+    "texto_pdf": "6adf7145063f2.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295646",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:34+00:00",
+  "estado": "descargado"
+}

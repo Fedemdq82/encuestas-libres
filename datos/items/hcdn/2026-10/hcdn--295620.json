@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295620",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CODIGO ADUANERO - LEY 22415 - . MODIFICACIONES DESTINADAS A IMPEDIR EL USO DISCRECIONAL DE PROHIBICIONES, RESTRICCIONES O CUPOS A LAS EXPORTACIONES O IMPORTACIONES POR MOTIVOS ECONOMICOS.",
+  "fecha": "2026-10-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295620",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5750-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CODIGO ADUANERO - LEY 22415 - . MODIFICACIONES DESTINADAS A IMPEDIR EL USO DISCRECIONAL DE PROHIBICIONES, RESTRICCIONES O CUPOS A LAS EXPORTACIONES O IMPORTACIONES POR MOTIVOS ECONOMICOS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5750-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "FERNANDEZ MOLERO, DAIANA",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "PRO",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ECONOMIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 163",
+    "texto_pdf": "6adf942b5846e.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295620",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:35+00:00",
+  "estado": "descargado"
+}

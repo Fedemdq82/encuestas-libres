@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295619",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "INSTITUYESE EL 3 DE AGOSTO DE CADA AÑO COMO DIA NACIONAL DE LA RESILIENCIA, EN CONMEMORACION DE LA HAZAÑA ALCANZAR EL PASO DE KHARDUNG POR PARTE DEL CICLISTA ARGENTINO DISCAPACITADO JEAN MAGGI.",
+  "fecha": "2026-10-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295619",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5792-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "INSTITUYESE EL 3 DE AGOSTO DE CADA AÑO COMO DIA NACIONAL DE LA RESILIENCIA, EN CONMEMORACION DE LA HAZAÑA ALCANZAR EL PASO DE KHARDUNG POR PARTE DEL CICLISTA ARGENTINO DISCAPACITADO JEAN MAGGI.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5792-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "BASUALDO, CAROLINA",
+    "autor_distrito": "CORDOBA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL",
+      "DEPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 163",
+    "texto_pdf": "6adfc29f51605.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295619",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:35+00:00",
+  "estado": "descargado"
+}

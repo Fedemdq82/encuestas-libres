@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295655",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR LA EMERGENCIA ECONOMICA, FISCAL, PRODUCTIVA Y SOCIAL PARA ENTRE RIOS Y OTRAS PROVINCIAS AFECTADAS POR LAS INUNDACIONES PRODUCTO DEL FENOMENO CLIMATICO \"EL NIÑO\".",
+  "fecha": "2026-10-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295655",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1816-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: MITIGAR EL IMPACTO DE LAS CRECIDAS DE LOS RIOS PARANA Y URUGUAY SOBRE COMERCIANTES, PRESTADORES TURISTICOS Y PEQUEÑAS Y MEDIANAS EMPRESAS ENTRERRIANAS Y PRESERVAR LAS FUENTES DE TRABAJO; ALCANCE DE LA EMERGENCIA; MEDIDAS FINANCIERAS E IMPOSITIVAS; REASIGNACION PRESUPUESTARIA Y REGLAMENTACION; VIGENCIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1816-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "BAHL, ADAN HUMBERTO",
+    "autor_distrito": "ENTRE RIOS",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA",
+      "AMBIENTE Y DESARROLLO SUSTENTABLE"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 82",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295655",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:43+00:00",
+  "estado": "descargado"
+}

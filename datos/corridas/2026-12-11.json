@@ -1,44 +1,15 @@
 {
   "fecha": "2026-12-11",
-  "inicio": "2026-12-11T14:45:50+00:00",
+  "inicio": "2026-12-11T16:20:05+00:00",
   "fuentes": {
-    "boletin_oficial": {
-      "desde": "2026-12-09",
-      "hasta": "2026-12-11",
-      "nuevos": 53,
-      "vistos": 53
-    },
     "hcdn": {
-      "desde": "2026-11-24",
+      "desde": "2026-10-06",
       "hasta": "2026-12-11",
-      "nuevos": 112,
-      "vistos": 112,
+      "nuevos": 884,
+      "vistos": 996,
+      "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://www.hcdn.gob.ar/proyectos/buscador/api/v1/proyectos?pagina=51&fecha_desde=2026-10-06&fecha_hasta=2026-12-11",
       "ultima_en_fuente": "2026-12-03"
-    },
-    "senado": {
-      "desde": "2026-12-03",
-      "hasta": "2026-12-11",
-      "nuevos": 0,
-      "vistos": 4
-    },
-    "boletin_tucuman": {
-      "desde": "2026-12-09",
-      "hasta": "2026-12-11",
-      "nuevos": 22,
-      "vistos": 22
-    },
-    "legislatura_tucuman": {
-      "desde": "2026-11-26",
-      "hasta": "2026-12-11",
-      "nuevos": 1,
-      "vistos": 1
-    },
-    "concejo_smt": {
-      "desde": "2026-11-25",
-      "hasta": "2026-12-11",
-      "nuevos": 0,
-      "vistos": 0
     }
   },
-  "fin": "2026-12-11T14:47:26+00:00"
+  "fin": "2026-12-11T16:20:55+00:00"
 }

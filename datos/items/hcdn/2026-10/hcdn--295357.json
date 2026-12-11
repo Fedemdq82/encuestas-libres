@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295357",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "GARANTICESE EL ACCESO A LA ENERGIA PARA LA SALUD Y LA HABITABILIDAD EN LA REGION PATAGONICA.",
+  "fecha": "2026-10-13",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295357",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5472-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "GARANTICESE EL ACCESO A LA ENERGIA PARA LA SALUD Y LA HABITABILIDAD EN LA REGION PATAGONICA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5472-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "FREITES, ANDREA",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ENERGIA Y COMBUSTIBLES",
+      "DEFENSA DEL CONSUMIDOR, DEL USUARIO Y DE LA COMPETENCIA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 154",
+    "texto_pdf": "6ace59e7d1c79.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295357",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:49+00:00",
+  "estado": "descargado"
+}

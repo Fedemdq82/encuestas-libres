@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296047",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PROMOVER Y GARANTIZAR EL PRINCIPIO DE NO DISCRIMINACION Y PREVENIR, SANCIONAR Y ELIMINAR TODAS LAS FORMAS DE DISCRIMINACION. REGIMEN. MODIFICACION DE LAS LEYES 23184 Y DEL CODIGO PENAL DE LA NACION. DEROGACION DE LA LEY 23592.",
+  "fecha": "2026-11-19",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296047",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6327-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PROMOVER Y GARANTIZAR EL PRINCIPIO DE NO DISCRIMINACION Y PREVENIR, SANCIONAR Y ELIMINAR TODAS LAS FORMAS DE DISCRIMINACION. REGIMEN. MODIFICACION DE LAS LEYES 23184 Y DEL CODIGO PENAL DE LA NACION. DEROGACION DE LA LEY 23592.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6327-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "FERRARO, MAXIMILIANO",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "COALICION CIVICA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DERECHOS HUMANOS Y GARANTIAS",
+      "LEGISLACION PENAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 178",
+    "texto_pdf": "6aff4e6fe094a.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296047",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:11+00:00",
+  "estado": "descargado"
+}

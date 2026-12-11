@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295808",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE LA LIQUIDACION DEL INSTITUTO DE OBRA SOCIAL DE LAS FUERZAS ARMADAS Y DE SEGURIDAD (IOSFA) Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-11-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295808",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6032-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE LA LIQUIDACION DEL INSTITUTO DE OBRA SOCIAL DE LAS FUERZAS ARMADAS Y DE SEGURIDAD (IOSFA) Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6032-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PROPATO, AGUSTINA LUCRECIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEFENSA NACIONAL",
+      "LEGISLACION DEL TRABAJO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 169",
+    "texto_pdf": "6aea6524da1b4.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295808",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:24+00:00",
+  "estado": "descargado"
+}

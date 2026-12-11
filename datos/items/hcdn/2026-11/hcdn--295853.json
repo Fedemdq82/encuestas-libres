@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295853",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CODIGO PENAL DE LA NACION. DELITO DE ABIGEATO. MODIFICACIONES ACTUALIZANDO EL TRATAMIENTO PENAL DEL DELITO DE ABIGEATO.",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295853",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6090-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CODIGO PENAL DE LA NACION. DELITO DE ABIGEATO. MODIFICACIONES ACTUALIZANDO EL TRATAMIENTO PENAL DEL DELITO DE ABIGEATO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6090-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "MORCHIO, FRANCISCO",
+    "autor_distrito": "ENTRE RIOS",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION PENAL",
+      "AGRICULTURA Y GANADERIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 171",
+    "texto_pdf": "6aecdc3960e31.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295853",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:22+00:00",
+  "estado": "descargado"
+}

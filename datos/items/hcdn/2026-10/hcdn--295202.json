@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295202",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL 9º ANIVERSARIO DE LA FUNDACION DEL MUNICIPIO MISIONERO DE POZO AZUL, A CONMEMORARSE EL 12 DE OCTUBRE DE 2026.",
+  "fecha": "2026-10-06",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295202",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5333-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL 9º ANIVERSARIO DE LA FUNDACION DEL MUNICIPIO MISIONERO DE POZO AZUL, A CONMEMORARSE EL 12 DE OCTUBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5333-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "RUIZ, YAMILA",
+    "autor_distrito": "MISIONES",
+    "autor_bloque": "ARGENTINA FEDERAL",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS MUNICIPALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 150",
+    "texto_pdf": "6ac504a2c000e.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295202",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:53+00:00",
+  "estado": "descargado"
+}

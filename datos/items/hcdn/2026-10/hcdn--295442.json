@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295442",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CONTRATO DE TRABAJO - LEY 20744 - . MODIFICACIONES SOBRE EXTINCION DEL CONTRATO POR CAUSA JUSTA E INDEMNIZACION POR DESPIDO DISCRIMINATORIO. DEROGACION DE LAS RESOLUCIONES 893/2024 Y 901/2024, DEL MINISTERIO DE SEGURIDAD, SOBRE PROTOCOLOS DE ACTUACION FRENTE A SUPUESTOS BLOQUEOS.",
+  "fecha": "2026-10-15",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295442",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5549-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "OBJETO: PROTEGER EL DERECHO DE HUELGA, LA LIBERTAD SINDICAL Y LA PROTECCION FRENTE AL DESPIDO DISCRIMINATORIO, IMPIDIENDO QUE LAS MEDIDAS DE ACCION DIRECTA SINDICAL SE CONVIERTAN EN MOTIVO DE DESPIDO O EN OBJETO DE INTERVENCION POLICIAL Y REPRESION ADMINISTRATIVA; MODIFICACION DE LOS ARTICULOS 242 (JUSTA CAUSA) Y 245 BIS (DESPIDO DISCRIMINATORIO) DEL REGIMEN DE CONTRATO DE TRABAJO LEY 20744 (T.O. 1976) CONFORME A LAS MODIFICACIONES DE LA LEY 27742; DEROGASE LAS RESOLUCIONES 893/24 Y 901/24 COMPRENDIENDO EL COMANDO UNIFICADO DE SEGURIDAD PRODUCTIVA Y EL PROTOCOLO DE ACTUACION FRENTE A BLOQUEOS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5549-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "MOYANO, HUGO ANTONIO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 12,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION DEL TRABAJO",
+      "SEGURIDAD INTERIOR"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 156",
+    "texto_pdf": "6ad12bc71122d.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295442",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:46+00:00",
+  "estado": "descargado"
+}

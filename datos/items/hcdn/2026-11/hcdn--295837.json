@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295837",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA REALIZACION DEL XI COLOQUIO ALEDAR - CAPITULO ARGENTINA, \"LOS ESTUDIOS DEL DISCURSO FRENTE AL ESPEJO: DESAFIOS EPISTEMOLOGICOS, TERRITORIALES Y TRANSDISCIPLINARIOS EN CONTEXTOS DE POLARIZACION, FRAGMENTACION E INTELIGENCIA ARTIFICIAL\", A REALIZARSE DEL 25 AL 27 DE NOVIEMBRE DE 2026, EN LA CIUDAD DE SAN MIGUEL DE TUCUMAN.",
+  "fecha": "2026-11-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295837",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6039-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA REALIZACION DEL XI COLOQUIO ALEDAR - CAPITULO ARGENTINA, \"LOS ESTUDIOS DEL DISCURSO FRENTE AL ESPEJO: DESAFIOS EPISTEMOLOGICOS, TERRITORIALES Y TRANSDISCIPLINARIOS EN CONTEXTOS DE POLARIZACION, FRAGMENTACION E INTELIGENCIA ARTIFICIAL\", A REALIZARSE DEL 25 AL 27 DE NOVIEMBRE DE 2026, EN LA CIUDAD DE SAN MIGUEL DE TUCUMAN.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6039-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "YEDLIN, PABLO RAUL",
+    "autor_distrito": "TUCUMAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 170",
+    "texto_pdf": "6aeb4c00516c0.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295837",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:22+00:00",
+  "estado": "descargado"
+}

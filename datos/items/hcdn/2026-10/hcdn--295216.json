@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295216",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PROTECCION INTEGRAL DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES - LEY 26061 - . MODIFICACIONES PARA QUIENES PADEZCAN DISCAPACIDAD.",
+  "fecha": "2026-10-07",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295216",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5350-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PROTECCION INTEGRAL DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES - LEY 26061 - . MODIFICACIONES PARA QUIENES PADEZCAN DISCAPACIDAD.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5350-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "CASTAGNETO, CARLOS DANIEL",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 15,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "FAMILIAS, NIÑEZ Y JUVENTUDES",
+      "DISCAPACIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 151",
+    "texto_pdf": "6ac64171bf280.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295216",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:52+00:00",
+  "estado": "descargado"
+}

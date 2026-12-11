@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295445",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA REALIZACION DEL ENCUENTRO CULTURAL LA \"CRUZADA EVANGELISTICA SALVEMOS LA FAMILIA\", A REALIZARSE EL 10 Y 11 DE NOVIEMBRE DE 2026 EN LA PLAZA SAN MARTIN DE LA CIUDAD DE AZUL, PROVINCIA DE BUENOS AIRES.",
+  "fecha": "2026-10-15",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295445",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5543-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA REALIZACION DEL ENCUENTRO CULTURAL LA \"CRUZADA EVANGELISTICA SALVEMOS LA FAMILIA\", A REALIZARSE EL 10 Y 11 DE NOVIEMBRE DE 2026 EN LA PLAZA SAN MARTIN DE LA CIUDAD DE AZUL, PROVINCIA DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5543-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "TORRES, RUBEN DARIO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 156",
+    "texto_pdf": "6ad0ff2a2cba0.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295445",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:46+00:00",
+  "estado": "descargado"
+}

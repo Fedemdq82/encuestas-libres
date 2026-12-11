@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295678",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL 70° ANIVERSARIO DEL HOSPITAL DE REHABILITACION INTEGRAL \"DR. CARLOS VERA CANDIOTI\" SITO EN LA CIUDAD DE SANTA FE.",
+  "fecha": "2026-10-27",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295678",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5819-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL 70° ANIVERSARIO DEL HOSPITAL DE REHABILITACION INTEGRAL \"DR. CARLOS VERA CANDIOTI\" SITO EN LA CIUDAD DE SANTA FE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5819-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FARIAS, PABLO",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 164",
+    "texto_pdf": "6ae0f36852ced.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295678",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:32+00:00",
+  "estado": "descargado"
+}

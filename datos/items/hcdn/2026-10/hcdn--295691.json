@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295691",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES LA LABOR SOCIAL, EDUCATIVA Y COMUNITARIA DESARROLLADA POR LA FUNDACION HORACIO ZORRAQUIN",
+  "fecha": "2026-10-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295691",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1840-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES LA LABOR SOCIAL, EDUCATIVA Y COMUNITARIA DESARROLLADA POR LA FUNDACION HORACIO ZORRAQUIN",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1840-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "GALARETTO, EDUARDO HORACIO",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "UCR",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "EDUCACION Y CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 83",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295691",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:41+00:00",
+  "estado": "descargado"
+}

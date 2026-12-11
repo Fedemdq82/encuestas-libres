@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295836",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO A LOS ATAQUES CONTRA MUJERES TRANS TRABAJADORAS SEXUALES, PERPETRADOS EL 1 DE NOVIEMBRE DE 2026 EN LOS BOSQUES DE PALERMO, CIUDAD AUTONOMA DE BUENOS AIRES.",
+  "fecha": "2026-11-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295836",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6064-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO A LOS ATAQUES CONTRA MUJERES TRANS TRABAJADORAS SEXUALES, PERPETRADOS EL 1 DE NOVIEMBRE DE 2026 EN LOS BOSQUES DE PALERMO, CIUDAD AUTONOMA DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6064-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "MUJERES Y DIVERSIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 170",
+    "texto_pdf": "6aeb8e2d44ab1.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295836",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:23+00:00",
+  "estado": "descargado"
+}

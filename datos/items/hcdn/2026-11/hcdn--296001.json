@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296001",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN GENERAL DE CONTRATACIONES DE LA ADMINISTRACION PUBLICA NACIONAL -DECRETO 1023/2001-. MODIFICACION DEL ARTICULO 28 SOBRE LA EXPLORACION, EXPLOTACION, TRANSPORTE O COMERCIALIZACION DE RECURSOS NATURALES EN LA PLATAFORMA CONTINENTAL ARGENTINA SIN AUTORIZACION FORMAL.",
+  "fecha": "2026-11-17",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296001",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6265-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN GENERAL DE CONTRATACIONES DE LA ADMINISTRACION PUBLICA NACIONAL -DECRETO 1023/2001-. MODIFICACION DEL ARTICULO 28 SOBRE LA EXPLORACION, EXPLOTACION, TRANSPORTE O COMERCIALIZACION DE RECURSOS NATURALES EN LA PLATAFORMA CONTINENTAL ARGENTINA SIN AUTORIZACION FORMAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6265-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ARRIETA, LOURDES MICAELA",
+    "autor_distrito": "MENDOZA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "OBRAS PUBLICAS",
+      "INTERESES MARITIMOS, FLUVIALES, PESQUEROS Y PORTUARIOS",
+      "DEFENSA NACIONAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 176",
+    "texto_pdf": "6afc924573fff.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296001",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:15+00:00",
+  "estado": "descargado"
+}

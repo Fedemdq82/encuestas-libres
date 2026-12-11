@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295542",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "RENDIR HOMENAJE AL DR. CHRISTOFREDO JAKOB, EN RECONOCIMIENTO A SU PAPEL FUNDACIONAL EN LA CONSOLIDACION DE LA NEUROCIENCIA EN NUESTRO PAIS.",
+  "fecha": "2026-10-21",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295542",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5642-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "RENDIR HOMENAJE AL DR. CHRISTOFREDO JAKOB, EN RECONOCIMIENTO A SU PAPEL FUNDACIONAL EN LA CONSOLIDACION DE LA NEUROCIENCIA EN NUESTRO PAIS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5642-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LABOR PARLAMENTARIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 160",
+    "texto_pdf": "6ad925bce6203.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295542",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:39+00:00",
+  "estado": "descargado"
+}

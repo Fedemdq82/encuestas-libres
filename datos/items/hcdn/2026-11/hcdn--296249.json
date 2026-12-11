@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296249",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SOLICITAR INFORME SOBRE LAS CIRCUNSTANCIAS, CAUSAS, CONSECUENCIAS Y MEDIDAS ADOPTADAS EN LA EXPLOSION E INCENDIO OCURRIDOS EN LA LOCALIDAD DE REMEDIOS DE ESCALADA, PARTIDO DE LANUS, PROVINCIA DE BUENOS AIRES, EL 13 DE NOVIEMBRE DE 2026.",
+  "fecha": "2026-11-19",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296249",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de comunicacion 2030-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SOLICITAR INFORME SOBRE LAS CIRCUNSTANCIAS, CAUSAS, CONSECUENCIAS Y MEDIDAS ADOPTADAS EN LA EXPLOSION E INCENDIO OCURRIDOS EN LA LOCALIDAD DE REMEDIOS DE ESCALADA, PARTIDO DE LANUS, PROVINCIA DE BUENOS AIRES, EL 13 DE NOVIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2030-S-2026",
+    "tipo_proyecto": "COMUNICACION",
+    "autor": "LEWANDOWSKI, MARCELO NESTOR",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "MINERIA, ENERGIA Y COMBUSTIBLES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 92",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296249",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:11+00:00",
+  "estado": "descargado"
+}

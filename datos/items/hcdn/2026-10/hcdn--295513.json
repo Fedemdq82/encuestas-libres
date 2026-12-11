@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295513",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES LA INICIATIVA \"JUI SERVICIOS\", PLATAFORMA TECNOLOGICA ORIENTADA A PROMOVER LA INCLUSION LABORAL, FORTALECER EL TRABAJO INDEPENDIENTE Y EL EMPRENDEDURISMO, EN LA PROVINCIA DE JUJUY.",
+  "fecha": "2026-10-09",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295513",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1778-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES LA INICIATIVA \"JUI SERVICIOS\", PLATAFORMA TECNOLOGICA ORIENTADA A PROMOVER LA INCLUSION LABORAL, FORTALECER EL TRABAJO INDEPENDIENTE Y EL EMPRENDEDURISMO, EN LA PROVINCIA DE JUJUY.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1778-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "MOISES, MARIA CAROLINA",
+    "autor_distrito": "JUJUY",
+    "autor_bloque": "CONVICCION FEDERAL",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "SISTEMAS, MEDIOS DE COMUNICACION Y LIBERTAD DE EXPRESION"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 80",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295513",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:51+00:00",
+  "estado": "descargado"
+}

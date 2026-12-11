@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296183",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "RESTABLECER EL FONDO NACIONAL PARA LA EDUCACION TECNICO PROFESIONAL",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296183",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1972-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: REVERTIR LA DEROGACION DEL FONDO DISPUESTA POR EL PRESUPUESTO 2026 Y GARANTIZAR UN PISO DE FINANCIAMIENTO INTANGIBLE PARA ESCUELAS TECNICAS, FORMACION PROFESIONAL Y TECNICATURAS SUPERIORES, CON NUEVAS FUENTES PROVENIENTES DEL FONPEC Y DEL IMPUESTO A LOS COMBUSTIBLES; LEY 26058: RESTABLECIMIENTO DE LA VIGENCIA DEL ARTICULO 52 (CREACION Y PISO MINIMO); INCORPORACION DEL ARTICULO 52 BIS (INTEGRACION DEL FONDO); LEY 23966 (T.O. 1998) Y SUS MODIFICACIONES: SUSTITUCION DEL ARTICULO 19 (DISTRIBUCION IMPUESTO COMBUSTIBLES) DEL CAPITULO IV DEL TITULO III; PUBLICACION ANUAL DE EJECUCION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1972-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "DE PEDRO, EDUARDO ENRIQUE",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "EDUCACION Y CULTURA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 89",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296183",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:20+00:00",
+  "estado": "descargado"
+}

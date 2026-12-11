@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295640",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR PREOCUPACION POR LA DESAPARICION DE LA DOCENTE RURAL NANCI ESTELA GODOY DE LA ESCUELA Nº 626 DEL PARAJE EL MALEZA, PROVINCIA DE CORRIENTES, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-10-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295640",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5795-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR PREOCUPACION POR LA DESAPARICION DE LA DOCENTE RURAL NANCI ESTELA GODOY DE LA ESCUELA Nº 626 DEL PARAJE EL MALEZA, PROVINCIA DE CORRIENTES, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5795-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "SAND, NANCY",
+    "autor_distrito": "CORRIENTES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "MUJERES Y DIVERSIDAD",
+      "SEGURIDAD INTERIOR"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 163",
+    "texto_pdf": "6adfce530c864.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295640",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:35+00:00",
+  "estado": "descargado"
+}

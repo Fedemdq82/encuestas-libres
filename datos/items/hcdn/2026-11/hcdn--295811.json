@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295811",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL TRABAJO DEL CLUB DE PESCA VILLA MERCEDES, PROVINCIA DE SAN LUIS Y DECLARAR DE INTERES DE LA H. CAMARA EL PROYECTO CIRCUITO TURISTICO DE PESCA DE LOS HUMEDALES DE LAS LLANURAS DEL SUR DE LA MENCIONADA PROVINCIA.",
+  "fecha": "2026-11-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295811",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6022-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL TRABAJO DEL CLUB DE PESCA VILLA MERCEDES, PROVINCIA DE SAN LUIS Y DECLARAR DE INTERES DE LA H. CAMARA EL PROYECTO CIRCUITO TURISTICO DE PESCA DE LOS HUMEDALES DE LAS LLANURAS DEL SUR DE LA MENCIONADA PROVINCIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6022-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "ALI, ERNESTO \"PIPI\"",
+    "autor_distrito": "SAN LUIS",
+    "autor_bloque": "PRIMERO SAN LUIS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TURISMO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 169",
+    "texto_pdf": "6aea0fa160b7c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295811",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:24+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295758",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO A LOS DESTACADOS RESULTADOS OBTENIDOS POR LOS HERMANOS FIORELLA Y SANTINO PROPATO SAN MARTIN, EN LA OCTAVA FECHA DE LA FASE REGULAR DE LA LIGA ARGENTINA DE MENORES DE PADEL, DISPUTADA EN PILAR, PROVINCIA DE BUENOS AIRES.",
+  "fecha": "2026-10-30",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295758",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5939-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO A LOS DESTACADOS RESULTADOS OBTENIDOS POR LOS HERMANOS FIORELLA Y SANTINO PROPATO SAN MARTIN, EN LA OCTAVA FECHA DE LA FASE REGULAR DE LA LIGA ARGENTINA DE MENORES DE PADEL, DISPUTADA EN PILAR, PROVINCIA DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5939-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "IANNI, ANA MARIA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 6,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 167",
+    "texto_pdf": "6ae50844ca9fb.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295758",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:27+00:00",
+  "estado": "descargado"
+}

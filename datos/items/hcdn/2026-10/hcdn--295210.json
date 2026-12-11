@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295210",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR ADHESION AL DIA MUNDIAL DE LA SALUD MENTAL, QUE SE CONMEMORA EL 10 DE OCTUBRE DE CADA AÑO.",
+  "fecha": "2026-10-06",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5334-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR ADHESION AL DIA MUNDIAL DE LA SALUD MENTAL, QUE SE CONMEMORA EL 10 DE OCTUBRE DE CADA AÑO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5334-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ROBERTO, SANTIAGO LUIS",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 13,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 150",
+    "texto_pdf": "6ac511ef59552.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295210",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:53+00:00",
+  "estado": "descargado"
+}

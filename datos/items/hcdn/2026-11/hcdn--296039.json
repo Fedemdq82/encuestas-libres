@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296039",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA ABSTENCION DE LA REPUBLICA ARGENTINA EN LA VOTACION DE LA TERCERA COMISION DE LA ASAMBLEA GENERAL DE LAS NACIONES UNIDAS SOBRE INTENSIFICAR LOS ESFUERZOS PARA PREVENIR Y ELIMINAR TODAS LAS FORMAS DE VIOLENCIA CONTRA LAS MUJERES Y LAS NIÑAS.",
+  "fecha": "2026-11-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296039",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6310-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA ABSTENCION DE LA REPUBLICA ARGENTINA EN LA VOTACION DE LA TERCERA COMISION DE LA ASAMBLEA GENERAL DE LAS NACIONES UNIDAS SOBRE INTENSIFICAR LOS ESFUERZOS PARA PREVENIR Y ELIMINAR TODAS LAS FORMAS DE VIOLENCIA CONTRA LAS MUJERES Y LAS NIÑAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6310-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FREITES, ANDREA",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO",
+      "MUJERES Y DIVERSIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 177",
+    "texto_pdf": "6afe170e0fe03.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296039",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:13+00:00",
+  "estado": "descargado"
+}

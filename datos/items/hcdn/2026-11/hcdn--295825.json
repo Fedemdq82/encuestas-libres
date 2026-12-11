@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295825",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SOLICITAR AL PODER EJECUTIVO DISPONGA LA INTERVENCION TECNICA, AMBIENTAL Y ADMINISTRATIVA DE LA ADMINISTRACION DE PARQUES NACIONALES, RESPECTO DE LOS EMPRENDIMIENTOS TURISTICOS E INMOBILIARIOS DENOMINADOS CAUMA PATAGONIA, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-11-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295825",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6033-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "SOLICITAR AL PODER EJECUTIVO DISPONGA LA INTERVENCION TECNICA, AMBIENTAL Y ADMINISTRATIVA DE LA ADMINISTRACION DE PARQUES NACIONALES, RESPECTO DE LOS EMPRENDIMIENTOS TURISTICOS E INMOBILIARIOS DENOMINADOS CAUMA PATAGONIA, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6033-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MANGO, MARCELO",
+    "autor_distrito": "RIO NEGRO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 12,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 170",
+    "texto_pdf": "6aeb4704d9f89.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295825",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:22+00:00",
+  "estado": "descargado"
+}

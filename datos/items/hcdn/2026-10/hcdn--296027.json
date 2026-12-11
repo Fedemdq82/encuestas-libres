@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296027",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REPUDIAR Y EXPRESAR PREOCUPACION POR LA DESVINCULACION DE LA INVESTIGADORA VIRGINIA APARICIO, PERTENECIENTE AL INSTITUTO NACIONAL DE TECNOLOGIA AGROPECUARIA (INTA) Y DEL CONSEJO NACIONAL DE INVESTIGACIONES CIENTIFICAS Y TECNICAS (CONICET).",
+  "fecha": "2026-10-27",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296027",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1905-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "REPUDIAR Y EXPRESAR PREOCUPACION POR LA DESVINCULACION DE LA INVESTIGADORA VIRGINIA APARICIO, PERTENECIENTE AL INSTITUTO NACIONAL DE TECNOLOGIA AGROPECUARIA (INTA) Y DEL CONSEJO NACIONAL DE INVESTIGACIONES CIENTIFICAS Y TECNICAS (CONICET).",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1905-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "DE PEDRO, EDUARDO ENRIQUE",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "TRABAJO Y PREVISION SOCIAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 86",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296027",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:32+00:00",
+  "estado": "descargado"
+}

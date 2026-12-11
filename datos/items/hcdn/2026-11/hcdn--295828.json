@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295828",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA PRESENTACION MUNDIAL DEL PROYECTO DELFOS, CREADO POR EL ARTISTA CONCEPTUAL ALBERTO ECHEGARAY GUEVARA.",
+  "fecha": "2026-11-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295828",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6048-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA PRESENTACION MUNDIAL DEL PROYECTO DELFOS, CREADO POR EL ARTISTA CONCEPTUAL ALBERTO ECHEGARAY GUEVARA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6048-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "IBAÑEZ, MARIA CECILIA",
+    "autor_distrito": "CORDOBA",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 22,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 170",
+    "texto_pdf": "6aeb600112ea0.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295828",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:23+00:00",
+  "estado": "descargado"
+}

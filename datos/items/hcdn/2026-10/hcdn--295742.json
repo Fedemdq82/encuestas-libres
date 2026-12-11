@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295742",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO Y PREOCUPACION POR LA PERDIDA DE PUESTOS DE TRABAJO EN DEPENDENCIAS DE LA ADMINISTRACION PUBLICA NACIONAL CON ASIENTO EN LA PROVINCIA DE LA RIOJA.",
+  "fecha": "2026-10-29",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295742",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5902-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO Y PREOCUPACION POR LA PERDIDA DE PUESTOS DE TRABAJO EN DEPENDENCIAS DE LA ADMINISTRACION PUBLICA NACIONAL CON ASIENTO EN LA PROVINCIA DE LA RIOJA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5902-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "AGUIRRE, HILDA",
+    "autor_distrito": "LA RIOJA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION DEL TRABAJO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 166",
+    "texto_pdf": "6ae3777675fdf.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295742",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:29+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295402",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "RECHAZAR EL DECRETO DE NECESIDAD Y URGENCIA 1157/2026 POR EL QUE SE AUTORIZA LA SALIDA DEL TERRITORIO NACIONAL DE MEDIOS Y PERSONAL DE LAS FUERZAS ARMADAS PARA LA REALIZACION DEL EJERCICIO \"ARANDU 2026\".",
+  "fecha": "2026-10-14",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295402",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5524-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "RECHAZAR EL DECRETO DE NECESIDAD Y URGENCIA 1157/2026 POR EL QUE SE AUTORIZA LA SALIDA DEL TERRITORIO NACIONAL DE MEDIOS Y PERSONAL DE LAS FUERZAS ARMADAS PARA LA REALIZACION DEL EJERCICIO \"ARANDU 2026\".",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5524-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PROPATO, AGUSTINA LUCRECIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "DEFENSA NACIONAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 155",
+    "texto_pdf": "6acf9175ae30d.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295402",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:46+00:00",
+  "estado": "descargado"
+}

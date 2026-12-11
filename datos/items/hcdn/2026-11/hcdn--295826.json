@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295826",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LA PERSECUCION, VIOLENCIA Y DISCRIMINACION CONTRA PERSONAS Y COMUNIDADES CRISTIANAS EN DIVERSAS REGIONES DEL MUNDO, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-11-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295826",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6045-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LA PERSECUCION, VIOLENCIA Y DISCRIMINACION CONTRA PERSONAS Y COMUNIDADES CRISTIANAS EN DIVERSAS REGIONES DEL MUNDO, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6045-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MUÑOZ, GABRIELA LUCIANA",
+    "autor_distrito": "NEUQUEN",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 15,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 170",
+    "texto_pdf": "6aeb4f009d5cc.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295826",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:23+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296165",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PROHIBIR LA CAPTURA, IMPORTACION, EXHIBICION Y TENENCIA DE ORCAS EN CAUTIVERIO EN TODO EL TERRITORIO DE LA REPUBLICA ARGENTINA.",
+  "fecha": "2026-11-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296165",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1947-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: ESTABLECER UN MARCO LEGAL PREVENTIVO QUE IMPIDA EL CONFINAMIENTO FUTURO DE UNA ESPECIE DE ALTA COMPLEJIDAD SOCIAL Y COGNITIVA, CONFORME AL BIENESTAR ANIMAL Y LA CONSERVACION DE LA FAUNA MARINA; DEFINICION DE CAUTIVERIO; PROHIBICION DE EXHIBICION PUBLICA; PROHIBICION DE INGRESO; EXCEPCIONES POR VARAMIENTO; DESTINO DE LOS EJEMPLARES; ORGANISMO NACIONAL DE CONSERVACION DE FAUNA MARINA COMO AUTORIDAD DE APLICACION; SANCIONES; REGLAMENTACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1947-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "TERENZI, EDITH ELIZABETH",
+    "autor_distrito": "CHUBUT",
+    "autor_bloque": "DESPIERTA CHUBUT",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "AMBIENTE Y DESARROLLO SUSTENTABLE",
+      "JUSTICIA Y ASUNTOS PENALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 88",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296165",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:25+00:00",
+  "estado": "descargado"
+}

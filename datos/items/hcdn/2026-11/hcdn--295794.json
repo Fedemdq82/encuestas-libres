@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295794",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL XVII CONGRESO NACIONAL Y X CONGRESO INTERNACIONAL SOBRE DEMOCRACIA, BAJO EL LEMA \"LA DEMOCRACIA EN CUESTION: ENTRE LA MEMORIA HISTORICA Y LA DISPUTA POR SU SENTIDO\", A REALIZARSE DEL 2 AL 5 DE NOVIEMBRE DE 2026 EN ROSARIO, PROVINCIA DE SANTA FE. OBSERVACION: PROYECTO RETIRADO EN TP N° 170.",
+  "fecha": "2026-11-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295794",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5989-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL XVII CONGRESO NACIONAL Y X CONGRESO INTERNACIONAL SOBRE DEMOCRACIA, BAJO EL LEMA \"LA DEMOCRACIA EN CUESTION: ENTRE LA MEMORIA HISTORICA Y LA DISPUTA POR SU SENTIDO\", A REALIZARSE DEL 2 AL 5 DE NOVIEMBRE DE 2026 EN ROSARIO, PROVINCIA DE SANTA FE. OBSERVACION: PROYECTO RETIRADO EN TP N° 170.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5989-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 168",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295794",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:26+00:00",
+  "estado": "descargado"
+}

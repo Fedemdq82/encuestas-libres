@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295560",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA ELECCION DE LA CIUDAD AUTONOMA DE BUENOS AIRES COMO SEDE DEL 40° ENCUENTRO PLURINACIONAL DE MUJERES, LESBIANAS, TRANS, TRAVESTIS, BISEXUALES, INTERSEX Y NO BINARIES, A REALIZARSE EN EL AÑO 2027.",
+  "fecha": "2026-10-22",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295560",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5669-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA ELECCION DE LA CIUDAD AUTONOMA DE BUENOS AIRES COMO SEDE DEL 40° ENCUENTRO PLURINACIONAL DE MUJERES, LESBIANAS, TRANS, TRAVESTIS, BISEXUALES, INTERSEX Y NO BINARIES, A REALIZARSE EN EL AÑO 2027.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5669-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "CAMPORA, LUCIA",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 5,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "MUJERES Y DIVERSIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 161",
+    "texto_pdf": "6ada3ec2b23a8.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295560",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:38+00:00",
+  "estado": "descargado"
+}

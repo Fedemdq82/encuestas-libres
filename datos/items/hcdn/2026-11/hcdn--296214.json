@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296214",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SOLICITAR INFORMES SOBRE DIVERSOS PUNTOS RESPECTO AL ESTADO ACTUAL Y LAS POLITICAS EJECUTADAS PARA GARANTIZAR EL DERECHO HUMANO A LA CONECTIVIDAD.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296214",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de comunicacion 1990-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SOLICITAR INFORMES SOBRE DIVERSOS PUNTOS RESPECTO AL ESTADO ACTUAL Y LAS POLITICAS EJECUTADAS PARA GARANTIZAR EL DERECHO HUMANO A LA CONECTIVIDAD.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1990-S-2026",
+    "tipo_proyecto": "COMUNICACION",
+    "autor": "KIRCHNER, ALICIA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "SISTEMAS, MEDIOS DE COMUNICACION Y LIBERTAD DE EXPRESION"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 90",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296214",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:16+00:00",
+  "estado": "descargado"
+}

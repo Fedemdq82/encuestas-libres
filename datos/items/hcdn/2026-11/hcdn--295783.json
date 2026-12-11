@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295783",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DISPONESE UN INCREMENTO EXTRAORDINARIO DEL TREINTA POR CIENTO (30%) EN LAS ASIGNACIONES FAMILIARES, AYUDAS UNIVERSALES Y DEMAS BENEFICIOS PREVISIONALES, CON EL FIN DE MORIGERAR LOS PERJUICIOS OCASIONADOS POR EL FENOMENO METEOROLOGICO DENOMINADO \"EL NIÑO\".",
+  "fecha": "2026-11-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295783",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5959-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DISPONESE UN INCREMENTO EXTRAORDINARIO DEL TREINTA POR CIENTO (30%) EN LAS ASIGNACIONES FAMILIARES, AYUDAS UNIVERSALES Y DEMAS BENEFICIOS PREVISIONALES, CON EL FIN DE MORIGERAR LOS PERJUICIOS OCASIONADOS POR EL FENOMENO METEOROLOGICO DENOMINADO \"EL NIÑO\".",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5959-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "AVEIRO, MARTIN",
+    "autor_distrito": "MENDOZA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 8,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PREVISION Y SEGURIDAD SOCIAL",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 168",
+    "texto_pdf": "6ae8b9bd394da.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295783",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:26+00:00",
+  "estado": "descargado"
+}

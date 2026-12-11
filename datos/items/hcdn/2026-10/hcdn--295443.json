@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295443",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SISTEMA DE CONECTIVIDAD SATELITAL INTEGRAL DE EMERGENCIA Y RED CIVIL ANTE COLAPSO CRITICO DE INFRAESTRUCTURA. CREACION.",
+  "fecha": "2026-10-15",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295443",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5548-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "OBJETO: ASEGURAR CAPACIDADES DE COMUNICACION ESENCIALES Y SU RESTABLECIMIENTO PRIORITARIO DE LAS TELECOMUNICACIONES Y LA PROVISION INMEDIATA DE CONECTIVIDAD A INTERNET EN EL TERRITORIO NACIONAL ANTE SITUACIONES DE CATASTROFES NATURALES, SISMOS DE GRAN MAGNITUD, CRISIS HUMANITARIAS O EMERGENCIAS GENERALES QUE ANULEN LA INFRAESTRUCTURA TRADICIONAL; CONDICION DE ACTIVACION (GATILLO ESTRICTO); CREACION DEL SISTEMA NACIONAL DE CONECTIVIDAD SATELITAL DUAL DE EMERGENCIA; MODALIDADES TECNICAS DE ACCESO: CAPA DE AUXILIO INMEDIATO (DIRECTO AL CELULAR - DIRECT TO CELL) Y CAPA DE CONECTIVIDAD DE BANDA ANCHA MASIVA (WI - FI ABIERTO); RED DE SOLIDARIDAD CIVIL DIGITAL; INCORPORACION DE TERMINALES PRIVADAS: APERTURA DE RED VOLUNTARIA, ABASTECIMIENTO ENERGETICO Y COMPENSACION ECONOMICA; PROHIBICION DE ABONOS Y PAGO UNICO POR DEMANDA: PROHIBICION DE CANONES FIJOS Y PAGO POR CONSUMO EFECTIVO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5548-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PICON MARTINEZ, NANCY VIVIANA",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "PRODUCCION Y TRABAJO",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "COMUNICACIONES E INFORMATICA",
+      "SEGURIDAD INTERIOR",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 156",
+    "texto_pdf": "6ad1290bea3d9.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295443",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:46+00:00",
+  "estado": "descargado"
+}

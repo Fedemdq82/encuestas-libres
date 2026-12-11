@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296003",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "TOPE DE EMBARGABILIDAD SOBRE LAS REMUNERACIONES E INEMBARGABILIDAD DE LAS PRESTACIONES PREVISIONALES POR MULTAS DE TRANSITO. MODIFICACION DE LAS LEYES 20744 Y 24241.",
+  "fecha": "2026-11-17",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296003",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6282-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "TOPE DE EMBARGABILIDAD SOBRE LAS REMUNERACIONES E INEMBARGABILIDAD DE LAS PRESTACIONES PREVISIONALES POR MULTAS DE TRANSITO. MODIFICACION DE LAS LEYES 20744 Y 24241.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6282-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "GIUDICI, SILVANA",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION DEL TRABAJO",
+      "PREVISION Y SEGURIDAD SOCIAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 176",
+    "texto_pdf": "6afcd021c81d6.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296003",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:15+00:00",
+  "estado": "descargado"
+}

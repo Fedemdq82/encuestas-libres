@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295525",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EDUCACION, CONCIENTIZACION Y CAPACITACION EN DERECHOS DE LOS ANIMALES. REGIMEN. MODIFICACION DE LA LEY 26206, DE EDUCACION NACIONAL.",
+  "fecha": "2026-10-21",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295525",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5633-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EDUCACION, CONCIENTIZACION Y CAPACITACION EN DERECHOS DE LOS ANIMALES. REGIMEN. MODIFICACION DE LA LEY 26206, DE EDUCACION NACIONAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5633-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "DIAZ, FERNANDA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 10,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL",
+      "EDUCACION",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 160",
+    "texto_pdf": "6ad8fa879a826.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295525",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:39+00:00",
+  "estado": "descargado"
+}

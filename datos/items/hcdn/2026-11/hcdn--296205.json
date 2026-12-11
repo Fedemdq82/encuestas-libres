@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296205",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "ESTABLECER EL REGIMEN DE PROTECCION Y DESARROLLO ESTRATEGICO DEL SISTEMA NUCLEAR ARGENTINO",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296205",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1983-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: CONSOLIDAR UN MARCO JURIDICO PERMANENTE QUE PRESERVE LAS CAPACIDADES NUCLEARES DEL ESTADO MAS ALLA DE LOS CICLOS POLITICOS Y ECONOMICOS, CON CONTROL PARLAMENTARIO SOBRE DECISIONES IRREVERSIBLES; COMPOSICION DEL SISTEMA NUCLEAR; DECLARACION DE INTERES PUBLICO; BIENES ESTRATEGICOS; INENAJENABILIDAD DE ACTIVOS; CONTROL ESTATAL DE EMPRESAS; NULIDAD; CUARTA CENTRAL NUCLEAR; PLANTA INDUSTRIAL DE AGUA PESADA; MINERIA DE URANIO; REACTOR MULTIPROPOSITO RA-10; PROTOTIPO DE REACTOR CAREM; CENTRO ARGENTINO DE PROTONTERAPIA; CONTINUIDAD DE PROYECTOS; MAYORIAS AGRAVADAS; INFORME PREVIO; INFRAESTRUCTURA CRITICA; PROTECCION ESPECIAL; PLAN NUCLEAR NACIONAL; DESARROLLO TECNOLOGICO NACIONAL; RECURSOS HUMANOS; DEROGACIONES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1983-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "BENSUSAN, DANIEL PABLO",
+    "autor_distrito": "LA PAMPA",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "MINERIA, ENERGIA Y COMBUSTIBLES",
+      "CIENCIA Y TECNOLOGIA",
+      "ASUNTOS CONSTITUCIONALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 90",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296205",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:16+00:00",
+  "estado": "descargado"
+}

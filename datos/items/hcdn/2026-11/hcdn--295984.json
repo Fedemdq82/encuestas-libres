@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295984",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SOLICITAR ACUERDO PARA DESIGNAR VOCAL DE LA CAMARA NACIONAL DE CASACION EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL, VOCALIA N° 7, AL DR. DANIEL EDUARDO RAFECAS.",
+  "fecha": "2026-11-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295984",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de mensaje 359-PE-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SOLICITAR ACUERDO PARA DESIGNAR VOCAL DE LA CAMARA NACIONAL DE CASACION EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL, VOCALIA N° 7, AL DR. DANIEL EDUARDO RAFECAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "359-PE-2026",
+    "tipo_proyecto": "MENSAJE",
+    "autor": "MILEI, JAVIER GERARDO",
+    "autor_distrito": null,
+    "autor_bloque": "PODER EJECUTIVO",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "ACUERDOS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE S.A. 34",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295984",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:24+00:00",
+  "estado": "descargado"
+}

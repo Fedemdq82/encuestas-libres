@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295961",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA INCORPORACION DEL CAMPO DE PIEDRA POMEZ, DE LA PROVINCIA DE CATAMARCA, A LA TERCERA SELECCION DE 100 SITIOS DE PATRIMONIO GEOLOGICO DE LA UNION INTERNACIONAL DE CIENCIAS GEOLOGICAS (IUGS).",
+  "fecha": "2026-11-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295961",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6228-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA INCORPORACION DEL CAMPO DE PIEDRA POMEZ, DE LA PROVINCIA DE CATAMARCA, A LA TERCERA SELECCION DE 100 SITIOS DE PATRIMONIO GEOLOGICO DE LA UNION INTERNACIONAL DE CIENCIAS GEOLOGICAS (IUGS).",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6228-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "MONGUILLOT, FERNANDO",
+    "autor_distrito": "CATAMARCA",
+    "autor_bloque": "ELIJO CATAMARCA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "MINERIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 175",
+    "texto_pdf": "6afb4fd028a63.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295961",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:15+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296004",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "ENCOMENDAR AL PODER EJECUTIVO LA DIFUSION, INSTITUCIONALIZACION E IMPRESION DE LAS \"REGLAS PAPA FRANCISCO PARA EL TRATO HUMANO DE PERSONAS EXCLUIDAS EN EL SISTEMA JUDICIAL. DISPONER LA PUBLICACION POR PARTE DE LA IMPRENTA DEL CONGRESO DE LA NACION.",
+  "fecha": "2026-11-17",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296004",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6269-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "ENCOMENDAR AL PODER EJECUTIVO LA DIFUSION, INSTITUCIONALIZACION E IMPRESION DE LAS \"REGLAS PAPA FRANCISCO PARA EL TRATO HUMANO DE PERSONAS EXCLUIDAS EN EL SISTEMA JUDICIAL. DISPONER LA PUBLICACION POR PARTE DE LA IMPRENTA DEL CONGRESO DE LA NACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6269-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "TAIANA, JORGE",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "JUSTICIA",
+      "PETICIONES, PODERES Y REGLAMENTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 176",
+    "texto_pdf": "6afc94c9ac169.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296004",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:15+00:00",
+  "estado": "descargado"
+}

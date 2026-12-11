@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296045",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "IMPUESTOS INTERNOS -LEY 24674-. MODIFICACIONES SOBRE REGIMEN TRIBUTARIO DE LOS PRODUCTOS ALTERNATIVOS DE TABACO Y NICOTINA.",
+  "fecha": "2026-11-19",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296045",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6316-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "IMPUESTOS INTERNOS -LEY 24674-. MODIFICACIONES SOBRE REGIMEN TRIBUTARIO DE LOS PRODUCTOS ALTERNATIVOS DE TABACO Y NICOTINA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6316-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "RUIZ, YAMILA",
+    "autor_distrito": "MISIONES",
+    "autor_bloque": "ARGENTINA FEDERAL",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 178",
+    "texto_pdf": "6aff1715d67c3.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296045",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:11+00:00",
+  "estado": "descargado"
+}

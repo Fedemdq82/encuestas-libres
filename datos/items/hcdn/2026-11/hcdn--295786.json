@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295786",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL CIERRE DE LA FARMACIA PROPIA DE LA BASE NAVAL PUERTO BELGRANO Y DEL POLICONSULTORIO PUNTA ALTA, PARTIDO DE CORONEL DE MARINA LEONARDO ROSALES, PROVINCIA DE BUENOS AIRES.",
+  "fecha": "2026-11-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295786",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5943-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL CIERRE DE LA FARMACIA PROPIA DE LA BASE NAVAL PUERTO BELGRANO Y DEL POLICONSULTORIO PUNTA ALTA, PARTIDO DE CORONEL DE MARINA LEONARDO ROSALES, PROVINCIA DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5943-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MARINO, JUAN",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 12,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEFENSA NACIONAL",
+      "ACCION SOCIAL Y SALUD PUBLICA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 168",
+    "texto_pdf": "6ae89869b8790.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295786",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:25+00:00",
+  "estado": "descargado"
+}

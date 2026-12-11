@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295208",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA III EDICION DEL FORO INTERNACIONAL DE GENERO Y RURALIDAD, LLEVADO A CABO EN LA CIUDAD DE MAR DEL PLATA, PROVINCIA DE BUENOS AIRES, EL 3 DE OCTUBRE DE 2026.",
+  "fecha": "2026-10-06",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295208",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5345-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA III EDICION DEL FORO INTERNACIONAL DE GENERO Y RURALIDAD, LLEVADO A CABO EN LA CIUDAD DE MAR DEL PLATA, PROVINCIA DE BUENOS AIRES, EL 3 DE OCTUBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5345-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "LANESAN SANCHO, MOIRA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "MUJERES Y DIVERSIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 150",
+    "texto_pdf": "6ac5689fc7508.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295208",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:54+00:00",
+  "estado": "descargado"
+}

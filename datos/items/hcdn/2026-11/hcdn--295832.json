@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295832",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXHORTAR AL PODER EJECUTIVO A DEJAR SIN EFECTO LAS MEDIDAS DISPUESTAS EN EL MARCO DEL \"PLAN DEDALO\", Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-11-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295832",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6042-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXHORTAR AL PODER EJECUTIVO A DEJAR SIN EFECTO LAS MEDIDAS DISPUESTAS EN EL MARCO DEL \"PLAN DEDALO\", Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6042-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "PROPATO, AGUSTINA LUCRECIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEFENSA NACIONAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 170",
+    "texto_pdf": "6aeb47508f7fe.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295832",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:23+00:00",
+  "estado": "descargado"
+}

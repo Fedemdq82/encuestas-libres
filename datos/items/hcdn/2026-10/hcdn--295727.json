@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295727",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PROHIBICION DEL TESTEO EN ANIMALES DE PRODUCTOS COSMETICOS, DE ASEO, PERFUMES Y ABSORBENTES.",
+  "fecha": "2026-10-29",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295727",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5881-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PROHIBICION DEL TESTEO EN ANIMALES DE PRODUCTOS COSMETICOS, DE ASEO, PERFUMES Y ABSORBENTES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5881-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "MONTENEGRO, GUILLERMO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL",
+      "COMERCIO",
+      "INDUSTRIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 166",
+    "texto_pdf": "6ae33f575575d.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295727",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:29+00:00",
+  "estado": "descargado"
+}

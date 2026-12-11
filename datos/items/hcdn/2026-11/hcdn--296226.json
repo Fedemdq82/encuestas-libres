@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296226",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "ADHERIR A LA CONMEMORACION DEL ANIVERSARIO DE LA LOCALIDAD DE PUERTO SAN JULIAN, PROVINCIA DE SANTA CRUZ, EL 17 DE SEPTIEMBRE DE CADA AÑO.",
+  "fecha": "2026-11-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296226",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 2002-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "ADHERIR A LA CONMEMORACION DEL ANIVERSARIO DE LA LOCALIDAD DE PUERTO SAN JULIAN, PROVINCIA DE SANTA CRUZ, EL 17 DE SEPTIEMBRE DE CADA AÑO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2002-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "KIRCHNER, ALICIA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "ASUNTOS ADMINISTRATIVOS Y MUNICIPALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 91",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296226",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:12+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295478",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CREASE EL PROGRAMA INTERCOSECHA EN EL AMBITO DE LA SECRETARIA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL.",
+  "fecha": "2026-10-19",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295478",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5595-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CREASE EL PROGRAMA INTERCOSECHA EN EL AMBITO DE LA SECRETARIA DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5595-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "OLMOS, KELLY",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 15,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION DEL TRABAJO",
+      "AGRICULTURA Y GANADERIA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 158",
+    "texto_pdf": "6ad6649c4696c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295478",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:43+00:00",
+  "estado": "descargado"
+}

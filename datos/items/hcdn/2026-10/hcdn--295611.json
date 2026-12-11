@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295611",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "MODIFICAR LA LEY 24747 DE INICIATIVA LEGISLATIVA POPULAR, RESPECTO DE LA MODERNIZACION DEL PROCEDIMIENTO DE ADHESION MEDIANTE LA INCORPORACION DE TECNOLOGIA.",
+  "fecha": "2026-10-15",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295611",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1805-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: REDUCIR LA CARGA LOGISTICA QUE EL TRAMITE EXCLUSIVAMENTE EN SOPORTE PAPEL IMPONE A LOS PROMOTORES Y QUE EXPLICA EL ESCASO USO DEL INSTITUTO, CONSOLIDANDO COMO REGIMEN PERMANENTE LA PRUEBA PILOTO DE RECOLECCION DIGITAL AUTORIZADA POR LA CAMARA NACIONAL ELECTORAL; LEY 24747: SUSTITUCION DE LOS ARTICULOS 2 (SOPORTE PAPEL O ELECTRONICO), 5 (REQUISITOS DE LA PRESENTACION), 6 (RESUMEN DEL PROYECTO), 7 (VERIFICACION DE FIRMAS), 8 (PRESENTACION Y ADMISIBILIDAD), 9 (RECHAZO Y CONTRALOR) Y 12 (FINANCIAMIENTO PROHIBIDO); INCORPORACION DEL ARTICULO 6 BIS (PLATAFORMA DIGITAL); FINANCIAMIENTO; ACTUALIZACION PERIODICA; CLAUSULA TRANSITORIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1805-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "GUZMAN CORAITA, GONZALO",
+    "autor_distrito": "SALTA",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "SISTEMAS, MEDIOS DE COMUNICACION Y LIBERTAD DE EXPRESION"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 81",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295611",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:46+00:00",
+  "estado": "descargado"
+}

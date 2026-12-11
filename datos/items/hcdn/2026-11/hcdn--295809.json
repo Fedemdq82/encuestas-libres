@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295809",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA INTERCONEXION ELECTRICA RIO DIAMANTE CHARLONE O'HIGGINS Y EL ABASTECIMIENTO ELECTRICO DEL SUR SANTAFESINO.",
+  "fecha": "2026-11-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295809",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6016-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA INTERCONEXION ELECTRICA RIO DIAMANTE CHARLONE O'HIGGINS Y EL ABASTECIMIENTO ELECTRICO DEL SUR SANTAFESINO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6016-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "GIULIANO, DIEGO A.",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ENERGIA Y COMBUSTIBLES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 169",
+    "texto_pdf": "6ae9ceadb1829.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295809",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:24+00:00",
+  "estado": "descargado"
+}

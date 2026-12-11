@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295557",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "RESTABLECESE LA VENTA AL PUBLICO DE MEDICAMENTOS EXCLUSIVAMENTE EN FARMACIAS HABILITADAS Y BAJO LA RESPONSABILIDAD DE UN PROFESIONAL FARMACEUTICO. MODIFICACION DE LA LEY 17565 Y DEROGACION PARCIAL DEL DECRETO 70/2023.",
+  "fecha": "2026-10-22",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295557",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5660-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "RESTABLECESE LA VENTA AL PUBLICO DE MEDICAMENTOS EXCLUSIVAMENTE EN FARMACIAS HABILITADAS Y BAJO LA RESPONSABILIDAD DE UN PROFESIONAL FARMACEUTICO. MODIFICACION DE LA LEY 17565 Y DEROGACION PARCIAL DEL DECRETO 70/2023.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5660-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PAGANO, MARCELA MARINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "COHERENCIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA",
+      "DEFENSA DEL CONSUMIDOR, DEL USUARIO Y DE LA COMPETENCIA",
+      "ASUNTOS CONSTITUCIONALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 161",
+    "texto_pdf": "6ada2e8bcc011.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295557",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:38+00:00",
+  "estado": "descargado"
+}

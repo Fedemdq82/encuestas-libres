@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295770",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA CONMEMORACION DEL ONCEAVO ANIVERSARIO DE LA PUBLICACION DEL LIBRO \"LOS RENGOS DE PERON. CRONICA DE UN MILITANTE DEL FRENTE DE LISIADOS PERONISTAS\", DE AUTORIA DE ALEJANDRO ALONSO Y HECTOR RAMON CUENYA.",
+  "fecha": "2026-10-22",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295770",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1858-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA CONMEMORACION DEL ONCEAVO ANIVERSARIO DE LA PUBLICACION DEL LIBRO \"LOS RENGOS DE PERON. CRONICA DE UN MILITANTE DEL FRENTE DE LISIADOS PERONISTAS\", DE AUTORIA DE ALEJANDRO ALONSO Y HECTOR RAMON CUENYA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1858-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "DE PEDRO, EDUARDO ENRIQUE",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "EDUCACION Y CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 84",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295770",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:37+00:00",
+  "estado": "descargado"
+}

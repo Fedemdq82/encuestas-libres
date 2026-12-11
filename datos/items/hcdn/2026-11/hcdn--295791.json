@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295791",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECONOCIMIENTO AL JOVEN PUNTANO TOMAS VALENTIN GOMEZ SIRUR, QUIEN PARTICIPO EN LA CONFECCION DE LAS VESTIMENTAS LITURGICAS UTILIZADAS POR SU SANTIDAD EL PAPA LEON XIV DURANTE SU VISITA AL SANTUARIO DE NUESTRA SEÑORA DE LOURDES, DE FRANCIA, EN SEPTIEMBRE DE 2026.",
+  "fecha": "2026-11-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295791",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5951-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECONOCIMIENTO AL JOVEN PUNTANO TOMAS VALENTIN GOMEZ SIRUR, QUIEN PARTICIPO EN LA CONFECCION DE LAS VESTIMENTAS LITURGICAS UTILIZADAS POR SU SANTIDAD EL PAPA LEON XIV DURANTE SU VISITA AL SANTUARIO DE NUESTRA SEÑORA DE LOURDES, DE FRANCIA, EN SEPTIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5951-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ALI, ERNESTO \"PIPI\"",
+    "autor_distrito": "SAN LUIS",
+    "autor_bloque": "PRIMERO SAN LUIS",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 168",
+    "texto_pdf": "6ae89ddce4aed.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295791",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:25+00:00",
+  "estado": "descargado"
+}

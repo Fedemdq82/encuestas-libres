@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295621",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SOSTENIBILIDAD Y FORTALECIMIENTO PRESTACIONAL DEL SISTEMA DE SALUD. MODIFICACIONES A LAS LEYES 25413, 23349 Y 27541.",
+  "fecha": "2026-10-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295621",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5727-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "SOSTENIBILIDAD Y FORTALECIMIENTO PRESTACIONAL DEL SISTEMA DE SALUD. MODIFICACIONES A LAS LEYES 25413, 23349 Y 27541.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5727-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "BIELLA, BERNARDO",
+    "autor_distrito": "SALTA",
+    "autor_bloque": "ARGENTINA FEDERAL",
+    "cantidad_firmantes": 7,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 163",
+    "texto_pdf": "6adf688cf3e00.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295621",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:34+00:00",
+  "estado": "descargado"
+}

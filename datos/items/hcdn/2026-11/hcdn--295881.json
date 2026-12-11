@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295881",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL \"VII PREMIO MUJER EMPRESARIA DE TIERRA DEL FUEGO 2026\", A REALIZARSE EL 7 DE NOVIEMBRE DE 2026 EN LA CIUDAD DE RIO GRANDE, PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR.",
+  "fecha": "2026-11-06",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295881",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6129-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL \"VII PREMIO MUJER EMPRESARIA DE TIERRA DEL FUEGO 2026\", A REALIZARSE EL 7 DE NOVIEMBRE DE 2026 EN LA CIUDAD DE RIO GRANDE, PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6129-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "RODRIGUEZ, MIGUEL",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "MUJERES Y DIVERSIDAD",
+      "PEQUEÑAS Y MEDIANAS EMPRESAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 172",
+    "texto_pdf": "6aee592b8df0a.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295881",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:20+00:00",
+  "estado": "descargado"
+}

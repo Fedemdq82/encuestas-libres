@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296062",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DEROGACION DEL FONDO DE ASISTENCIA LABORAL (FAL). MODIFICACION DE LA LEY 27802, DE MODERNIZACION LABORAL.",
+  "fecha": "2026-11-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296062",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6341-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DEROGACION DEL FONDO DE ASISTENCIA LABORAL (FAL). MODIFICACION DE LA LEY 27802, DE MODERNIZACION LABORAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6341-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "DEL CAÑO, NICOLAS",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD",
+    "cantidad_firmantes": 4,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION DEL TRABAJO",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 179",
+    "texto_pdf": "6b009552d4624.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296062",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:10+00:00",
+  "estado": "descargado"
+}

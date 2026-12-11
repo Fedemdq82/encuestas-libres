@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295904",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL LIBRO \"HUMANITAS. PROPUESTA DE UN CAMINO COMPARTIDO\", DE HUGO GUERRIERI Y FABIAN RUOCCO.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295904",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6169-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL LIBRO \"HUMANITAS. PROPUESTA DE UN CAMINO COMPARTIDO\", DE HUGO GUERRIERI Y FABIAN RUOCCO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6169-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "OLMOS, KELLY",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 173",
+    "texto_pdf": "6af5ff8edb150.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295904",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:18+00:00",
+  "estado": "descargado"
+}

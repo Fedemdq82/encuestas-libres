@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296190",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "MODIFICAR LA LEY 19945 - CODIGO ELECTORAL NACIONAL - RESPECTO DE LAS SANCIONES POR LA NO EMISION DEL VOTO.",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296190",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1967-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: ELIMINAR LAS CONSECUENCIAS JURIDICAS DE LA NO EMISION DEL SUFRAGIO, SUSTITUYENDO EL ESQUEMA PUNITIVO DE MULTAS, INHABILITACIONES Y RESTRICCIONES ADMINISTRATIVAS POR UN MODELO DE FORMACION CIVICA Y PARTICIPACION VOLUNTARIA; LEY 19945: SUSTITUCION DE LOS ARTICULOS 18 (REGISTRO ESTADISTICO DE PARTICIPACION) Y 125 (NO EMISION DEL VOTO); DEROGACION DE LOS ARTICULOS 126 Y 127 (REGIMEN DE INFRACTORES) DEL CAPITULO I DEL TITULO VI; PROHIBICION DE EXIGIR CONSTANCIAS; APLICACION TEMPORAL; REGLAMENTACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1967-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "CARAMBIA, JOSE MARIA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "MOVERE SANTA CRUZ",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 89",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296190",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:20+00:00",
+  "estado": "descargado"
+}

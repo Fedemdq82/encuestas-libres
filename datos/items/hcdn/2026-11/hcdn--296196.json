@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296196",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO Y RECONOCIMIENTO A LOS EMPRENDIMIENTOS PAMPEANOS SELECCIONADOS PARA PARTICIPAR EN LA FINAL NACIONAL DEL CONCURSO \"EMPRENDIMIENTO ARGENTINO 2026\", EN CABA, EL 19 Y 20 DE NOVIEMBRE.",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296196",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1963-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO Y RECONOCIMIENTO A LOS EMPRENDIMIENTOS PAMPEANOS SELECCIONADOS PARA PARTICIPAR EN LA FINAL NACIONAL DEL CONCURSO \"EMPRENDIMIENTO ARGENTINO 2026\", EN CABA, EL 19 Y 20 DE NOVIEMBRE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1963-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "HUALA, MARIA VICTORIA",
+    "autor_distrito": "LA PAMPA",
+    "autor_bloque": "FRENTE PRO",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "ECONOMIAS REGIONALES, ECONOMIA SOCIAL, MICRO, PEQUEÑA Y MEDIANA EMPRESA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 89",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296196",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:20+00:00",
+  "estado": "descargado"
+}

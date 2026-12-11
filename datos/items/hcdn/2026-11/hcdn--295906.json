@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295906",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL \"X CONGRESO INTERNACIONAL DE LAS RELACIONES INTERPERSONALES: HACIA UNA CULTURA DEL CUIDADO. SOCIEDADES MAS HUMANAS, SOSTENIBLES, SOLIDARIAS\", A REALIZARSE EL 29 Y 30 DE NOVIEMBRE DE 2026 EN LA LOCALIDAD DE PILAR, PROVINCIA DE BUENOS AIRES.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295906",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6178-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL \"X CONGRESO INTERNACIONAL DE LAS RELACIONES INTERPERSONALES: HACIA UNA CULTURA DEL CUIDADO. SOCIEDADES MAS HUMANAS, SOSTENIBLES, SOLIDARIAS\", A REALIZARSE EL 29 Y 30 DE NOVIEMBRE DE 2026 EN LA LOCALIDAD DE PILAR, PROVINCIA DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6178-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FLORES, MARIA GABRIELA",
+    "autor_distrito": "SALTA",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 15,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 173",
+    "texto_pdf": "6af610d9df09b.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295906",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:19+00:00",
+  "estado": "descargado"
+}

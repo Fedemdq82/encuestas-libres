@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295805",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS MEDIDAS PREVISTAS PARA MITIGAR EL IMPACTO DEL FENOMENO DE EL NIÑO EN EL SECTOR TURISTICO DURANTE LA PROXIMA TEMPORADA ESTIVAL.",
+  "fecha": "2026-11-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295805",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6020-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS MEDIDAS PREVISTAS PARA MITIGAR EL IMPACTO DEL FENOMENO DE EL NIÑO EN EL SECTOR TURISTICO DURANTE LA PROXIMA TEMPORADA ESTIVAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6020-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "TITA, PAULO AGUSTIN",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 14,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO",
+      "TURISMO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 169",
+    "texto_pdf": "6aea0e6271eb2.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295805",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:24+00:00",
+  "estado": "descargado"
+}

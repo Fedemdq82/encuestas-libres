@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296056",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR PREOCUPACION POR EL DESMANTELAMIENTO Y REDUCCION DEL PERSONAL DE LA ESTACION EXPERIMENTAL AGROPECUARIA (EEA) UBICADA EN RIO GRANDE, PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-11-19",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296056",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6336-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR PREOCUPACION POR EL DESMANTELAMIENTO Y REDUCCION DEL PERSONAL DE LA ESTACION EXPERIMENTAL AGROPECUARIA (EEA) UBICADA EN RIO GRANDE, PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6336-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FREITES, ANDREA",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CIENCIA, TECNOLOGIA E INNOVACION PRODUCTIVA",
+      "AGRICULTURA Y GANADERIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 178",
+    "texto_pdf": "6aff7dc696196.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296056",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:12+00:00",
+  "estado": "descargado"
+}

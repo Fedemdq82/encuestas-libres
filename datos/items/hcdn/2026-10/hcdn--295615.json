@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295615",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "MODIFICAR LA LEY 26331 DE PRESUPUESTOS MINIMOS DE PROTECCION AMBIENTAL DE LOS BOSQUES NATIVOS, RESPECTO DE INCORPORAR UN REGIMEN DE PREVENCION DE INCENDIOS FORESTALES Y RESTAURACION DE BOSQUES NATIVOS.",
+  "fecha": "2026-10-15",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295615",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1806-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: ENFRENTAR LA CRECIENTE PERDIDA DE BOSQUES NATIVOS POR EL FUEGO, AGRAVADA POR EL CALENTAMIENTO GLOBAL Y LA ACUMULACION DE COMBUSTIBLE VEGETAL, MEDIANTE MANEJO PREVENTIVO, EDUCACION AMBIENTAL Y COORDINACION ENTRE NACION Y PROVINCIAS; LEY 26331: MODIFICACION DE LOS ARTICULOS 3 (OBJETIVOS), 4 (DEFINICIONES) Y 9 (CATEGORIAS DE CONSERVACION); INCORPORACION DE LOS ARTICULOS 26 BIS (PROGRAMA NACIONAL DE PREVENCION), 26 TER (MANEJO FORESTAL PREVENTIVO), 26 QUATER (CAMPAÑAS DE PREVENCION COMUNITARIA), 26 QUINQUIES (PROHIBICION DE CAMBIO DE USO), 26 SEXIES (PLAN NACIONAL DE RESTAURACION), 26 SEPTIES (RED NACIONAL DE VIVEROS) Y 26 OCTIES (FINANCIAMIENTO A VIVEROS) DEL CAPITULO 7 BIS; INCORPORACION DEL PUNTO 11 (RIESGO DE INCENDIO) DEL ANEXO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1806-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "SORIA, MARTIN",
+    "autor_distrito": "RIO NEGRO",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "AMBIENTE Y DESARROLLO SUSTENTABLE",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 81",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295615",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:46+00:00",
+  "estado": "descargado"
+}

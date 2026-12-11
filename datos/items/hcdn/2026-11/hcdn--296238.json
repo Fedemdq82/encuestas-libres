@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296238",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "ADHERIR A LA CONMEMORACION DEL ANIVERSARIO DE LA CREACION DE LA COMISION DE FOMENTO DE TRES LAGOS, PROVINCIA DE SANTA CRUZ, EL 3 DE AGOSTO DE CADA AÑO.",
+  "fecha": "2026-11-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296238",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 2019-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "ADHERIR A LA CONMEMORACION DEL ANIVERSARIO DE LA CREACION DE LA COMISION DE FOMENTO DE TRES LAGOS, PROVINCIA DE SANTA CRUZ, EL 3 DE AGOSTO DE CADA AÑO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2019-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "KIRCHNER, ALICIA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "EDUCACION Y CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 91",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296238",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:13+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295391",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "INSTAR A LAS AUTORIDADES DE LA PROVINCIA DE JUJUY A QUE ARBITRE LOS MEDIOS NECESARIOS PARA LA CREACION DE UN OBSERVATORIO PROVINCIAL DE ACCIDENTES VIALES.",
+  "fecha": "2026-10-14",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295391",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 5526-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "INSTAR A LAS AUTORIDADES DE LA PROVINCIA DE JUJUY A QUE ARBITRE LOS MEDIOS NECESARIOS PARA LA CREACION DE UN OBSERVATORIO PROVINCIAL DE ACCIDENTES VIALES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5526-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "SNOPEK, GUILLERMO",
+    "autor_distrito": "JUJUY",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 155",
+    "texto_pdf": "6acf9f15e85da.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295391",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:47+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296147",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REPUDIAR LA AUTORIZACION OTORGADA POR EL INTENDENTE DEL PARQUE NACIONAL TIERRA DEL FUEGO, MARCELO ALMIRON, PARA EL FONDEO DE DIVERSAS EMBARCACIONES Y EL TRASLADO DE PASAJEROS POR HELICOPTEROS, ENTRE EL 12 Y EL 18 DE NOVIEMBRE DE 2026.",
+  "fecha": "2026-10-29",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296147",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1914-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "REPUDIAR LA AUTORIZACION OTORGADA POR EL INTENDENTE DEL PARQUE NACIONAL TIERRA DEL FUEGO, MARCELO ALMIRON, PARA EL FONDEO DE DIVERSAS EMBARCACIONES Y EL TRASLADO DE PASAJEROS POR HELICOPTEROS, ENTRE EL 12 Y EL 18 DE NOVIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1914-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "LOPEZ, CANDIDA CRISTINA",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "AMBIENTE Y DESARROLLO SUSTENTABLE"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 87",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296147",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:28+00:00",
+  "estado": "descargado"
+}

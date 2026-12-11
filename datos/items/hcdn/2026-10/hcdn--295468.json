@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295468",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL \"PROGRAMA DE CIUDADANIA POR INVERSION\", ANUNCIADO OFICIALMENTE EL 2 DE OCTUBRE DE 2026.",
+  "fecha": "2026-10-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295468",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5568-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL \"PROGRAMA DE CIUDADANIA POR INVERSION\", ANUNCIADO OFICIALMENTE EL 2 DE OCTUBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5568-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "CARIGNANO, FLORENCIA",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "POBLACION Y DESARROLLO HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 157",
+    "texto_pdf": "6ad2522244857.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295468",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:45+00:00",
+  "estado": "descargado"
+}

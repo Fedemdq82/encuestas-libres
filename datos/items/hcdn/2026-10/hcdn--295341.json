@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295341",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CODIGO PENAL DE LA NACION. MODIFICACION DEL ARTICULO 173 SOBRE EL DELITO DE DEFRAUDACION.",
+  "fecha": "2026-10-13",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295341",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5440-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CODIGO PENAL DE LA NACION. MODIFICACION DEL ARTICULO 173 SOBRE EL DELITO DE DEFRAUDACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5440-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "MICHEL, GUILLERMO",
+    "autor_distrito": "ENTRE RIOS",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION PENAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 154",
+    "texto_pdf": "6ace1ccc82399.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295341",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:48+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295909",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL CENTENARIO DE LA INSTALACION EN LA PROVINCIA DE JUJUY DE LOS LABORATORIOS DE LA MISION DE ESTUDIOS DE PATOLOGIAS REGIONALES ARGENTINAS IMPULSADA POR EL DOCTOR SALVADOR MAZZA.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295909",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6184-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL CENTENARIO DE LA INSTALACION EN LA PROVINCIA DE JUJUY DE LOS LABORATORIOS DE LA MISION DE ESTUDIOS DE PATOLOGIAS REGIONALES ARGENTINAS IMPULSADA POR EL DOCTOR SALVADOR MAZZA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6184-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ZIGARAN, MARIA INES",
+    "autor_distrito": "JUJUY",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 173",
+    "texto_pdf": "6af63104ac2d7.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295909",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:19+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296258",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SOLICITAR ACUERDO PARA PROMOVER A LA CATEGORIA \"A\" EMBAJADOR EXTRAORDINARIO Y PLENIPOTENCIARIO A FUNCIONARIOS DE LA CATEGORIA \"B\" MINISTRO PLENIPOTENCIARIO DE PRIMERA CLASE DEL MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO.",
+  "fecha": "2026-10-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296258",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de mensaje 319-PE-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "MAXIMO EDUARDO GOWLAND, JOSE MARIA ARBILLA, JORGE MARIANO JORDAN, ATILIO BERARDI HUEDA, RODRIGO CARLOS BARDONESCHI, MARIA CAROLINA PEREZ COLMAN, ANA LAURA CACHAZA, GABRIELA MARTINIC, JULIO CESAR MERCADO, NATALIA SOLEDAD GUNSKI",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "319-PE-2026",
+    "tipo_proyecto": "MENSAJE",
+    "autor": "MILEI, JAVIER GERARDO",
+    "autor_distrito": null,
+    "autor_bloque": "PODER EJECUTIVO",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "ACUERDOS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE S.A. 32",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296258",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:40+00:00",
+  "estado": "descargado"
+}

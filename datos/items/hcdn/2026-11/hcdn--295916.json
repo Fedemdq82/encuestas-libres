@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295916",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "INSTAR AL PODER EJECUTIVO A QUE REQUIERA A LA PRESIDENCIA PRO TEMPORE DEL MERCOSUR LA CONVOCATORIA A UNA REUNION EXTRAORDINARIA DEL FORO DE CONSULTA Y CONCERTACION POLITICA, ANTE EL POSIBLE APOYO LOGISTICO QUE SE BRINDARIA A LA OCUPACION BRITANICA DE LAS ISLAS MALVINAS, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295916",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6141-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "INSTAR AL PODER EJECUTIVO A QUE REQUIERA A LA PRESIDENCIA PRO TEMPORE DEL MERCOSUR LA CONVOCATORIA A UNA REUNION EXTRAORDINARIA DEL FORO DE CONSULTA Y CONCERTACION POLITICA, ANTE EL POSIBLE APOYO LOGISTICO QUE SE BRINDARIA A LA OCUPACION BRITANICA DE LAS ISLAS MALVINAS, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6141-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "TROTTA, NICOLAS ALFREDO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 8,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 173",
+    "texto_pdf": "6af5c93c413ec.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295916",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:17+00:00",
+  "estado": "descargado"
+}

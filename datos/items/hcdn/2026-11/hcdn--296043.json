@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296043",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "NACIONAL DE TABACO - LEY 19800 -. FONDO ESPECIAL DEL TABACO - LEY 25465 -. MODIFICACIONES SOBRE PLAZOS Y TRANSPARENCIA.",
+  "fecha": "2026-11-19",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296043",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6315-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "NACIONAL DE TABACO - LEY 19800 -. FONDO ESPECIAL DEL TABACO - LEY 25465 -. MODIFICACIONES SOBRE PLAZOS Y TRANSPARENCIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6315-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "RUIZ, YAMILA",
+    "autor_distrito": "MISIONES",
+    "autor_bloque": "ARGENTINA FEDERAL",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 178",
+    "texto_pdf": "6aff10c4c8069.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296043",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:11+00:00",
+  "estado": "descargado"
+}

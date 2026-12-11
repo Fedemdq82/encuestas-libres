@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295720",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA LABOR REALIZADA POR EL PERSONAL DE VETERANOS DE MISIONES DE PAZ DE LAS NACIONES UNIDAS PERTENECIENTES AL \"EX BATALLON EJERCITO ARGENTINO 7\", DURANTE EL CONFLICTO ARMADO EN CROACIA EN EL AÑO 1995.",
+  "fecha": "2026-10-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295720",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5863-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA LABOR REALIZADA POR EL PERSONAL DE VETERANOS DE MISIONES DE PAZ DE LAS NACIONES UNIDAS PERTENECIENTES AL \"EX BATALLON EJERCITO ARGENTINO 7\", DURANTE EL CONFLICTO ARMADO EN CROACIA EN EL AÑO 1995.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5863-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PROPATO, AGUSTINA LUCRECIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEFENSA NACIONAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 165",
+    "texto_pdf": "6ae23f114b64c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295720",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:30+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296029",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR PREOCUPACION Y RECHAZO POR LA ACTUACION DEL GOBIERNO NACIONAL ANTE EL INGRESO Y TRANSITO POR EL TERRITORIO ARGENTINO DEL SENADOR FEDERAL DE LA REPUBLICA FEDERATIVA DE BRASIL FLAVIO NANTES BOLSONARO.",
+  "fecha": "2026-10-27",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296029",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1907-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "EXPRESAR PREOCUPACION Y RECHAZO POR LA ACTUACION DEL GOBIERNO NACIONAL ANTE EL INGRESO Y TRANSITO POR EL TERRITORIO ARGENTINO DEL SENADOR FEDERAL DE LA REPUBLICA FEDERATIVA DE BRASIL FLAVIO NANTES BOLSONARO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1907-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "BAHL, ADAN HUMBERTO",
+    "autor_distrito": "ENTRE RIOS",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 86",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296029",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:32+00:00",
+  "estado": "descargado"
+}

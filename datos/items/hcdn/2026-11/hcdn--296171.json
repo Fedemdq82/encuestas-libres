@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296171",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO Y RECONOCER A FEDERICO FERNANDEZ, DE LA CIUDAD DE NOGOYA, PROVINCIA DE ENTRE RIOS, QUIEN SE CONSAGRO CAMPEON EN EL XX CAMPEONATO MUNDIAL ABSOLUTO DE PELOTA VASCA, CELEBRADO EN LA REPUBLICA ARGENTINA, EN OCTUBRE DE 2026.",
+  "fecha": "2026-11-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296171",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1941-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO Y RECONOCER A FEDERICO FERNANDEZ, DE LA CIUDAD DE NOGOYA, PROVINCIA DE ENTRE RIOS, QUIEN SE CONSAGRO CAMPEON EN EL XX CAMPEONATO MUNDIAL ABSOLUTO DE PELOTA VASCA, CELEBRADO EN LA REPUBLICA ARGENTINA, EN OCTUBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1941-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "ALMEIDA, ROMINA",
+    "autor_distrito": "ENTRE RIOS",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "DEPORTE"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 88",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296171",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:24+00:00",
+  "estado": "descargado"
+}

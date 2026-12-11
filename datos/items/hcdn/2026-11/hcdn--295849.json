@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295849",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN DE CONTROL, IDENTIFICACION Y TRAZABILIDAD DE DISPOSITIVOS DE VISION NOCTURNA Y TERMICA PARA ARMAS DE FUEGO PARA PREVENIR DELITOS EN EL AMBITO RURAL.",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295849",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6089-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN DE CONTROL, IDENTIFICACION Y TRAZABILIDAD DE DISPOSITIVOS DE VISION NOCTURNA Y TERMICA PARA ARMAS DE FUEGO PARA PREVENIR DELITOS EN EL AMBITO RURAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6089-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "MORCHIO, FRANCISCO",
+    "autor_distrito": "ENTRE RIOS",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "SEGURIDAD INTERIOR",
+      "AGRICULTURA Y GANADERIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 171",
+    "texto_pdf": "6aecdacd4c416.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295849",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:22+00:00",
+  "estado": "descargado"
+}

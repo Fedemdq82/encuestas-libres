@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295480",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXIGIR AL PODER EJECUTIVO A QUE GARANTICE LA DISPONIBILIDAD Y EL ACCESO CONTINUO A LOS MEDICAMENTOS ESENCIALES PARA EL TRATAMIENTO DE LAS PERSONAS QUE PADECEN PARKINSON.",
+  "fecha": "2026-10-19",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295480",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5586-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXIGIR AL PODER EJECUTIVO A QUE GARANTICE LA DISPONIBILIDAD Y EL ACCESO CONTINUO A LOS MEDICAMENTOS ESENCIALES PARA EL TRATAMIENTO DE LAS PERSONAS QUE PADECEN PARKINSON.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5586-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 8,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 158",
+    "texto_pdf": "6ad63a701eadd.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295480",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:43+00:00",
+  "estado": "descargado"
+}

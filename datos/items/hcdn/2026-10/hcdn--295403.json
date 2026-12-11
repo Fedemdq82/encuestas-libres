@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295403",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXHORTAR AL PODER EJECUTIVO A GARANTIZAR EL RESTABLECIMIENTO DE LAS PRESTACIONES DEL INSTITUTO DE OBRA SOCIAL DE LAS FUERZAS ARMADAS (IOSFA) Y DE LA OBRA SOCIAL DE LAS FUERZAS ARMADAS (OSFA) EN LA CIUDAD DE ROSARIO, PROVINCIA DE SANTA FE.",
+  "fecha": "2026-10-14",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295403",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5522-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXHORTAR AL PODER EJECUTIVO A GARANTIZAR EL RESTABLECIMIENTO DE LAS PRESTACIONES DEL INSTITUTO DE OBRA SOCIAL DE LAS FUERZAS ARMADAS (IOSFA) Y DE LA OBRA SOCIAL DE LAS FUERZAS ARMADAS (OSFA) EN LA CIUDAD DE ROSARIO, PROVINCIA DE SANTA FE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5522-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "TEPP, CAREN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEFENSA NACIONAL",
+      "ACCION SOCIAL Y SALUD PUBLICA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 155",
+    "texto_pdf": "6acf9340ac87e.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295403",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:46+00:00",
+  "estado": "descargado"
+}

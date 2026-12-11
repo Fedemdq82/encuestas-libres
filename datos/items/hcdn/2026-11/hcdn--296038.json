@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296038",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECHAZO A LA PRORROGA DE LA INTERVENCION DEL PUERTO DE USHUAIA, DISPUESTA MEDIANTE LA RESOLUCION N° 69/2026 DE LA AGENCIA NACIONAL DE PUERTOS Y NAVEGACION.",
+  "fecha": "2026-11-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296038",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6311-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECHAZO A LA PRORROGA DE LA INTERVENCION DEL PUERTO DE USHUAIA, DISPUESTA MEDIANTE LA RESOLUCION N° 69/2026 DE LA AGENCIA NACIONAL DE PUERTOS Y NAVEGACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6311-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "TITA, PAULO AGUSTIN",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 11,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "INTERESES MARITIMOS, FLUVIALES, PESQUEROS Y PORTUARIOS",
+      "ASUNTOS CONSTITUCIONALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 177",
+    "texto_pdf": "6afe2ba132f29.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296038",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:13+00:00",
+  "estado": "descargado"
+}

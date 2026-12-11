@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295966",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "MODIFICAR LOS ARTICULOS 128 Y 131 DEL CODIGO PENAL, RESPECTO DE LOS DELITOS CONTRA LA INTEGRIDAD SEXUAL DE PERSONAS MENORES DE EDAD.",
+  "fecha": "2026-10-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295966",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1868-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: ELEVAR LAS ESCALAS PENALES DE LA PRODUCCION, DIFUSION Y TENENCIA DE MATERIAL DE ABUSO SEXUAL INFANTIL Y DEL GROOMING ANTE SU CRECIMIENTO EN ENTORNOS DIGITALES; LEY 11179: MODIFICACION DE LOS ARTICULOS 128 (MATERIAL DE ABUSO SEXUAL) Y 131 (GROOMING Y AGRAVANTE).",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1868-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "GUZMAN CORAITA, GONZALO",
+    "autor_distrito": "SALTA",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "JUSTICIA Y ASUNTOS PENALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 85",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295966",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:33+00:00",
+  "estado": "descargado"
+}

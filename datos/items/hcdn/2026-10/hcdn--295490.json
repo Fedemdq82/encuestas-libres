@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295490",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR PREOCUPACION POR LA SITUACION QUE ATRAVIESAN LOS AFILIADOS DE OSFA (EX IOSFA), DE LA CIUDAD DE ROSARIO, PROVINCIA DE SANTA FE.",
+  "fecha": "2026-10-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295490",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5604-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR PREOCUPACION POR LA SITUACION QUE ATRAVIESAN LOS AFILIADOS DE OSFA (EX IOSFA), DE LA CIUDAD DE ROSARIO, PROVINCIA DE SANTA FE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5604-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ROSSI, AGUSTIN OSCAR",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEFENSA NACIONAL",
+      "ACCION SOCIAL Y SALUD PUBLICA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 159",
+    "texto_pdf": "6ad77295e9f69.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295490",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:42+00:00",
+  "estado": "descargado"
+}

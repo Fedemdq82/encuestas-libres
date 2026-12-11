@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295672",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "ESTABLECER COMO PASO NO INOCENTE EL TRANSITO DE BUQUES O ARTEFACTOS NAVALES QUE SE DIRIJAN A PUERTOS UBICADOS EN LAS ISLAS MALVINAS, GEORGIAS DEL SUR Y SANDWICH DEL SUR, Y LOS ESPACIOS MARITIMOS E INSULARES.",
+  "fecha": "2026-10-27",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295672",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5831-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "ESTABLECER COMO PASO NO INOCENTE EL TRANSITO DE BUQUES O ARTEFACTOS NAVALES QUE SE DIRIJAN A PUERTOS UBICADOS EN LAS ISLAS MALVINAS, GEORGIAS DEL SUR Y SANDWICH DEL SUR, Y LOS ESPACIOS MARITIMOS E INSULARES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5831-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PROPATO, AGUSTINA LUCRECIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 22,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEFENSA NACIONAL",
+      "INTERESES MARITIMOS, FLUVIALES, PESQUEROS Y PORTUARIOS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 164",
+    "texto_pdf": "6ae1195ecb125.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295672",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:33+00:00",
+  "estado": "descargado"
+}

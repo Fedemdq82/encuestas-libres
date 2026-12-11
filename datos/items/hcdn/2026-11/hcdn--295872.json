@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295872",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PROGRAMA NACIONAL DE CONCIENTIZACION, DETECCION TEMPRANA Y ABORDAJE INTEGRAL DEL SINDROME DE TOURETTE. CREACION.",
+  "fecha": "2026-11-06",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295872",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6101-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PROGRAMA NACIONAL DE CONCIENTIZACION, DETECCION TEMPRANA Y ABORDAJE INTEGRAL DEL SINDROME DE TOURETTE. CREACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6101-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ANDINO, CRISTIAN",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 10,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA",
+      "EDUCACION",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 172",
+    "texto_pdf": "6aedef009b8f4.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295872",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:19+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295810",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS MEDIDAS PRESENTADAS COMO ALIVIO PARA LA SITUACION FINANCIERA DE LAS EMPRESAS, ANUNCIADAS POR EL MINISTRO DE ECONOMIA EN LA 32ª CONFERENCIA INDUSTRIAL DE LA UNION INDUSTRIAL ARGENTINA.",
+  "fecha": "2026-11-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295810",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6029-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS MEDIDAS PRESENTADAS COMO ALIVIO PARA LA SITUACION FINANCIERA DE LAS EMPRESAS, ANUNCIADAS POR EL MINISTRO DE ECONOMIA EN LA 32ª CONFERENCIA INDUSTRIAL DE LA UNION INDUSTRIAL ARGENTINA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6029-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MONZON, ROXANA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 14,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA",
+      "PEQUEÑAS Y MEDIANAS EMPRESAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 169",
+    "texto_pdf": "6aea3bf0eb995.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295810",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:24+00:00",
+  "estado": "descargado"
+}

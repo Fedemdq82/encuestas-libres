@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296044",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN NACIONAL DE PROMOCION DE LA ELECTROMOVILIDAD Y DEL DESARROLLO PRODUCTIVO NACIONAL.",
+  "fecha": "2026-11-19",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296044",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6324-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN NACIONAL DE PROMOCION DE LA ELECTROMOVILIDAD Y DEL DESARROLLO PRODUCTIVO NACIONAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6324-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ANDINO, CRISTIAN",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ENERGIA Y COMBUSTIBLES",
+      "TRANSPORTES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 178",
+    "texto_pdf": "6aff1d77e1e77.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296044",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:11+00:00",
+  "estado": "descargado"
+}

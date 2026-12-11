@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295852",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DEROGASE EL DECRETO DE NECESIDAD Y URGENCIA 1286/2026 POR EL CUAL SE DISPUSO LA LIQUIDACION DEL EX INSTITUTO DE OBRA SOCIAL DE LAS FUERZAS ARMADAS (IOSFA). RESTABLECESE LA VIGENCIA DEL DNU 88/2026. DEJASE SIN EFECTO TODA FORMA DE EXTINCION DE LOS CONTRATOS DE TRABAJO.",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295852",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6096-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DEROGASE EL DECRETO DE NECESIDAD Y URGENCIA 1286/2026 POR EL CUAL SE DISPUSO LA LIQUIDACION DEL EX INSTITUTO DE OBRA SOCIAL DE LAS FUERZAS ARMADAS (IOSFA). RESTABLECESE LA VIGENCIA DEL DNU 88/2026. DEJASE SIN EFECTO TODA FORMA DE EXTINCION DE LOS CONTRATOS DE TRABAJO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6096-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ROSSI, AGUSTIN OSCAR",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 8,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "DEFENSA NACIONAL",
+      "LEGISLACION DEL TRABAJO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 171",
+    "texto_pdf": "6aed168b00f85.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295852",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:22+00:00",
+  "estado": "descargado"
+}

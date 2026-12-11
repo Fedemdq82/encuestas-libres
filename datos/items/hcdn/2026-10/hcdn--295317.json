@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295317",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL CONVENIO DE PRESTAMO BIRF 9252 (PROYECTO DE DESARROLLO SUSTENTABLE DE LA CUENCA MATANZA - RIACHUELO).",
+  "fecha": "2026-10-08",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295317",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5400-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL CONVENIO DE PRESTAMO BIRF 9252 (PROYECTO DE DESARROLLO SUSTENTABLE DE LA CUENCA MATANZA - RIACHUELO).",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5400-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "AVEIRO, MARTIN",
+    "autor_distrito": "MENDOZA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 152",
+    "texto_pdf": "6ac80c253acb3.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295317",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:52+00:00",
+  "estado": "descargado"
+}

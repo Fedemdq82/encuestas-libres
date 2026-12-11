@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295482",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS ACCIONES ADOPTADAS O PREVISTAS PARA ASEGURAR LA PROTECCION Y EL USO SUSTENTABLE DEL RECURSO HIDRICO COMPARTIDO CON LA REPUBLICA DEL PARAGUAY DEL PROYECTO DENOMINADO \"IGUAZU AI CITY\".",
+  "fecha": "2026-10-19",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295482",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5598-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS ACCIONES ADOPTADAS O PREVISTAS PARA ASEGURAR LA PROTECCION Y EL USO SUSTENTABLE DEL RECURSO HIDRICO COMPARTIDO CON LA REPUBLICA DEL PARAGUAY DEL PROYECTO DENOMINADO \"IGUAZU AI CITY\".",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5598-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "OLMOS, KELLY",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO",
+      "INTERESES MARITIMOS, FLUVIALES, PESQUEROS Y PORTUARIOS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 158",
+    "texto_pdf": "6ad674f4e7851.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295482",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:43+00:00",
+  "estado": "descargado"
+}

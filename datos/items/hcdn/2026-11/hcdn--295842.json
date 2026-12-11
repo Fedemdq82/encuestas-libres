@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295842",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN FEDERAL DE GRATUIDAD DEL TRANSPORTE PUBLICO EN JORNADAS ELECTORALES NACIONALES. CREACION.",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295842",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6075-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN FEDERAL DE GRATUIDAD DEL TRANSPORTE PUBLICO EN JORNADAS ELECTORALES NACIONALES. CREACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6075-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "MANGO, MARCELO",
+    "autor_distrito": "RIO NEGRO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 13,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 171",
+    "texto_pdf": "6aeca249c7b4c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295842",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:21+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295311",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "INSTITUYASE EL 29 DE OCTUBRE DE CADA AÑO COMO EL \"DIA NACIONAL DE LOS CUIDADOS Y EL APOYO\".",
+  "fecha": "2026-10-08",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295311",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5375-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "INSTITUYASE EL 29 DE OCTUBRE DE CADA AÑO COMO EL \"DIA NACIONAL DE LOS CUIDADOS Y EL APOYO\".",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5375-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "TOLOSA PAZ, VICTORIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL",
+      "LEGISLACION DEL TRABAJO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 152",
+    "texto_pdf": "6ac796d9071de.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295311",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:51+00:00",
+  "estado": "descargado"
+}

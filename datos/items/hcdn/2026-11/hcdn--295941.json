@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295941",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PRORROGASE, HASTA EL 31 DE DICIEMBRE DE 2027, EL PLAZO PREVISTO EN LOS ARTICULOS 197 Y 212 DE LA LEY 27802, DE MODERNIZACION LABORAL. CREASE UNA COMISION ESPECIFICA PARA ANALIZAR LA ACTUALIZACION DE LOS ESTATUTOS DEL PERIODISTA PROFESIONAL Y DEL ESTATUTO DEL EMPLEADO ADMINISTRATIVO DE EMPRESAS PERIODISTICAS.",
+  "fecha": "2026-11-13",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295941",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6194-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PRORROGASE, HASTA EL 31 DE DICIEMBRE DE 2027, EL PLAZO PREVISTO EN LOS ARTICULOS 197 Y 212 DE LA LEY 27802, DE MODERNIZACION LABORAL. CREASE UNA COMISION ESPECIFICA PARA ANALIZAR LA ACTUALIZACION DE LOS ESTATUTOS DEL PERIODISTA PROFESIONAL Y DEL ESTATUTO DEL EMPLEADO ADMINISTRATIVO DE EMPRESAS PERIODISTICAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6194-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PALAZZO, SERGIO OMAR",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 9,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION DEL TRABAJO",
+      "LIBERTAD DE EXPRESION"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 174",
+    "texto_pdf": "6af76f4250b34.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295941",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:16+00:00",
+  "estado": "descargado"
+}

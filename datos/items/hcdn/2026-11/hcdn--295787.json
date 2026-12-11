@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295787",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SOLICITAR AL PODER EJECUTIVO DISPONGA INCORPORAR A LAS PYMES AL REGIMEN DE SUSPENSION DEL INICIO DE JUICIOS DE EJECUCION FISCAL Y DE LA TRABA DE MEDIDAS CAUTELARES.",
+  "fecha": "2026-11-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295787",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5963-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "SOLICITAR AL PODER EJECUTIVO DISPONGA INCORPORAR A LAS PYMES AL REGIMEN DE SUSPENSION DEL INICIO DE JUICIOS DE EJECUCION FISCAL Y DE LA TRABA DE MEDIDAS CAUTELARES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5963-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "NUÑEZ, JOSE",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 11,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA",
+      "PEQUEÑAS Y MEDIANAS EMPRESAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 168",
+    "texto_pdf": "6ae8becdf1d92.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295787",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:26+00:00",
+  "estado": "descargado"
+}

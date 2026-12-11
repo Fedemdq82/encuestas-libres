@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295645",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LOS VUELOS DE AERONAVES CIVILES ENTRE EL TERRITORIO CONTINENTAL ARGENTINO Y LAS ISLAS MALVINAS, DESDE EL 1° DE ENERO DE 2024.",
+  "fecha": "2026-10-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295645",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5741-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LOS VUELOS DE AERONAVES CIVILES ENTRE EL TERRITORIO CONTINENTAL ARGENTINO Y LAS ISLAS MALVINAS, DESDE EL 1° DE ENERO DE 2024.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5741-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "GALMARINI, SEBASTIAN",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 13,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES",
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 163",
+    "texto_pdf": "6adf7515debe8.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295645",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:35+00:00",
+  "estado": "descargado"
+}

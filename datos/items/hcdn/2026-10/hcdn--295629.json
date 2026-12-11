@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295629",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LOS RECONOCIMIENTOS OTORGADOS A DIVERSOS JUGADORES ARGENTINOS POR PARTE DE LA FEDERACION INTERNACIONAL DE HOCKEY (FIH).",
+  "fecha": "2026-10-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295629",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5721-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LOS RECONOCIMIENTOS OTORGADOS A DIVERSOS JUGADORES ARGENTINOS POR PARTE DE LA FEDERACION INTERNACIONAL DE HOCKEY (FIH).",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5721-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 163",
+    "texto_pdf": "6adf62e522fc4.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295629",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:34+00:00",
+  "estado": "descargado"
+}

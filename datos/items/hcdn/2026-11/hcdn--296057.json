@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296057",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR EL CIERRE DE LA PLANTA INDUSTRIAL DE PAPELERA DEL SUR UBICADA EN TORNQUIST, PROVINCIA DE BUENOS AIRES Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-11-19",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296057",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6330-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR EL CIERRE DE LA PLANTA INDUSTRIAL DE PAPELERA DEL SUR UBICADA EN TORNQUIST, PROVINCIA DE BUENOS AIRES Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6330-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "DEL PLA, ROMINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "PARTIDO OBRERO EN EL FRENTE DE IZQUIERDA Y DE TRABAJADORES-U",
+    "cantidad_firmantes": 4,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION DEL TRABAJO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 178",
+    "texto_pdf": "6aff4db1359f7.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296057",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:12+00:00",
+  "estado": "descargado"
+}

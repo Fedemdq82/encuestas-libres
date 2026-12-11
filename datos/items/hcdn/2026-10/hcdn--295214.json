@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295214",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL CERTAMEN \"PRE COSQUIN - SEDE PUERTO PIRAMIDES\", QUE SE DESARROLLA EN LA LOCALIDAD HOMONIMA DE LA PROVINCIA DEL CHUBUT.",
+  "fecha": "2026-10-06",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295214",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 5340-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL CERTAMEN \"PRE COSQUIN - SEDE PUERTO PIRAMIDES\", QUE SE DESARROLLA EN LA LOCALIDAD HOMONIMA DE LA PROVINCIA DEL CHUBUT.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5340-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "LUQUE, JUAN PABLO",
+    "autor_distrito": "CHUBUT",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 150",
+    "texto_pdf": "6ac549c4e2a2a.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295214",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:54+00:00",
+  "estado": "descargado"
+}

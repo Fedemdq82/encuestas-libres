@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295905",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR QUE VERIA CON AGRADO QUE EL PODER EJECUTIVO INCORPORE AL PRESUPUESTO GENERAL DE LA ADMINISTRACION NACIONAL PARA EL EJERCICIO FISCAL DEL AÑO 2027 LAS PARTIDAS PARA LA REALIZACION DE DIVERSAS OBRAS.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295905",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6172-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR QUE VERIA CON AGRADO QUE EL PODER EJECUTIVO INCORPORE AL PRESUPUESTO GENERAL DE LA ADMINISTRACION NACIONAL PARA EL EJERCICIO FISCAL DEL AÑO 2027 LAS PARTIDAS PARA LA REALIZACION DE DIVERSAS OBRAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6172-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ARRIETA, LOURDES MICAELA",
+    "autor_distrito": "MENDOZA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 173",
+    "texto_pdf": "6af6037cd46bd.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295905",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:18+00:00",
+  "estado": "descargado"
+}

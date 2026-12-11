@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295890",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN FEDERAL DE PROMOCION DE INVERSIONES PARA LA REACTIVACION DE YACIMIENTOS MADUROS Y POZOS INACTIVOS CONVENCIONALES. CREACION.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295890",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6173-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN FEDERAL DE PROMOCION DE INVERSIONES PARA LA REACTIVACION DE YACIMIENTOS MADUROS Y POZOS INACTIVOS CONVENCIONALES. CREACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6173-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ARRIETA, LOURDES MICAELA",
+    "autor_distrito": "MENDOZA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ENERGIA Y COMBUSTIBLES",
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 173",
+    "texto_pdf": "6af6055b1b725.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295890",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:18+00:00",
+  "estado": "descargado"
+}

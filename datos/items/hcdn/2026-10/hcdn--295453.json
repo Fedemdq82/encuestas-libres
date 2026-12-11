@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295453",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DEROGASE EL ARTICULO 154 DEL DNU 70/2023. RESTITUYASE LA PLENA VIGENCIA DE LA LEY 26737 DE REGIMEN DE PROTECCION AL DOMINIO NACIONAL SOBRE LA PROPIEDAD, POSESION O TENENCIA DE LAS TIERRAS RURALES.",
+  "fecha": "2026-10-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295453",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5567-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DEROGASE EL ARTICULO 154 DEL DNU 70/2023. RESTITUYASE LA PLENA VIGENCIA DE LA LEY 26737 DE REGIMEN DE PROTECCION AL DOMINIO NACIONAL SOBRE LA PROPIEDAD, POSESION O TENENCIA DE LAS TIERRAS RURALES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5567-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ARRIETA, LOURDES MICAELA",
+    "autor_distrito": "MENDOZA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL",
+      "ASUNTOS CONSTITUCIONALES",
+      "AGRICULTURA Y GANADERIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 157",
+    "texto_pdf": "6ad24e93edbf0.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295453",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:45+00:00",
+  "estado": "descargado"
+}

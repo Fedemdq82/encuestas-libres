@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295717",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SOLICITAR AL PODER EJECUTIVO DISPONGA FORTALECER Y AMPLIAR LA CONECTIVIDAD AEREA DE LA CIUDAD DE RIO GRANDE, PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR.",
+  "fecha": "2026-10-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295717",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5849-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "SOLICITAR AL PODER EJECUTIVO DISPONGA FORTALECER Y AMPLIAR LA CONECTIVIDAD AEREA DE LA CIUDAD DE RIO GRANDE, PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5849-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ARAUJO HERNANDEZ, JORGE NERI",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES",
+      "DEFENSA DEL CONSUMIDOR, DEL USUARIO Y DE LA COMPETENCIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 165",
+    "texto_pdf": "6ae1ffc0c0b4c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295717",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:30+00:00",
+  "estado": "descargado"
+}

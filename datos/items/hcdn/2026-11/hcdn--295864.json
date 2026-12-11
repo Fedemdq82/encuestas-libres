@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295864",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO AL ATAQUE TRANSFOBICO PERPETRADO CONTRA MUJERES TRAVESTIS Y TRANS EN LOS BOSQUES DE PALERMO, CIUDAD AUTONOMA DE BUENOS AIRES Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295864",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6088-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO AL ATAQUE TRANSFOBICO PERPETRADO CONTRA MUJERES TRAVESTIS Y TRANS EN LOS BOSQUES DE PALERMO, CIUDAD AUTONOMA DE BUENOS AIRES Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6088-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "VALDES, EDUARDO FELIX",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "MUJERES Y DIVERSIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 171",
+    "texto_pdf": "6aecd788a067d.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295864",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:22+00:00",
+  "estado": "descargado"
+}

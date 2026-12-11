@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295449",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CREASE UN REGIMEN DE PAGO DIFERIDO DE CONTRIBUCIONES PATRONALES PARA ACTIVIDADES ESTACIONALES.",
+  "fecha": "2026-10-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295449",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5561-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CREASE UN REGIMEN DE PAGO DIFERIDO DE CONTRIBUCIONES PATRONALES PARA ACTIVIDADES ESTACIONALES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5561-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ANDINO, CRISTIAN",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 8,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA",
+      "LEGISLACION DEL TRABAJO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 157",
+    "texto_pdf": "6ad23a1787737.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295449",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:45+00:00",
+  "estado": "descargado"
+}

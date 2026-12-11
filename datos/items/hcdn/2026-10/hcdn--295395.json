@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295395",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CREASE UNA COMISION ESPECIAL INVESTIGADORA SOBRE LA INTERVENCION DEL PUERTO DE USHUAIA, EN LA PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR EN EL AMBITO DE ESTA H. CAMARA.",
+  "fecha": "2026-10-14",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295395",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5527-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CREASE UNA COMISION ESPECIAL INVESTIGADORA SOBRE LA INTERVENCION DEL PUERTO DE USHUAIA, EN LA PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR EN EL AMBITO DE ESTA H. CAMARA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5527-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ARAUJO HERNANDEZ, JORGE NERI",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 15,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PETICIONES, PODERES Y REGLAMENTO",
+      "INTERESES MARITIMOS, FLUVIALES, PESQUEROS Y PORTUARIOS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 155",
+    "texto_pdf": "6acfa3c2c1332.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295395",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:47+00:00",
+  "estado": "descargado"
+}

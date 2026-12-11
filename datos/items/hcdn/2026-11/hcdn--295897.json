@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295897",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL 79º ANIVERSARIO DE LA FUNDACION DEL MUNICIPIO MISIONERO DE SANTIAGO DE LINIERS, CONMEMORADO EL 11 DE NOVIEMBRE DE 2026.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295897",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6135-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL 79º ANIVERSARIO DE LA FUNDACION DEL MUNICIPIO MISIONERO DE SANTIAGO DE LINIERS, CONMEMORADO EL 11 DE NOVIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6135-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "RUIZ, YAMILA",
+    "autor_distrito": "MISIONES",
+    "autor_bloque": "ARGENTINA FEDERAL",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS MUNICIPALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 173",
+    "texto_pdf": "6af5c590c1aae.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295897",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:16+00:00",
+  "estado": "descargado"
+}

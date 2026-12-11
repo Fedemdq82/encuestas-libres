@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295738",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR PESAR POR LAS VICTIMAS FATALES DEL ACCIDENTE FERROVIARIO OCURRIDO EL 28 DE OCTUBRE DE 2026 EN TOLEDO, REINO DE ESPAÑA. SOLICITAR AL PODER EJECUTIVO DISPONGA BRINDAR ASISTENCIA Y ACOMPAÑAMIENTO A LOS CIUDADANOS ARGENTINOS AFECTADO POR EL SINIESTRO.",
+  "fecha": "2026-10-29",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295738",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5909-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR PESAR POR LAS VICTIMAS FATALES DEL ACCIDENTE FERROVIARIO OCURRIDO EL 28 DE OCTUBRE DE 2026 EN TOLEDO, REINO DE ESPAÑA. SOLICITAR AL PODER EJECUTIVO DISPONGA BRINDAR ASISTENCIA Y ACOMPAÑAMIENTO A LOS CIUDADANOS ARGENTINOS AFECTADO POR EL SINIESTRO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5909-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 166",
+    "texto_pdf": "6ae3899b1e11d.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295738",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:30+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295740",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECHAZO POR EL DICTADO DE LA RESOLUCION N° 2076/2026 DEL DIRECTORIO DEL INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMIA SOCIAL MEDIANTE LA CUAL SE DISPUSO LA SUSPENSION DE LA AUTORIZACION PARA EL FUNCIONAMIENTO DE COOPERATIVAS Y MUTUALES, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-10-29",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295740",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5891-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECHAZO POR EL DICTADO DE LA RESOLUCION N° 2076/2026 DEL DIRECTORIO DEL INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMIA SOCIAL MEDIANTE LA CUAL SE DISPUSO LA SUSPENSION DE LA AUTORIZACION PARA EL FUNCIONAMIENTO DE COOPERATIVAS Y MUTUALES, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5891-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PALLADINO, CLAUDIA MARIA",
+    "autor_distrito": "CATAMARCA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 11,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS COOPERATIVOS, MUTUALES Y ORGANIZACIONES NO GUBERNAMENTALES",
+      "LEGISLACION GENERAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 166",
+    "texto_pdf": "6ae35bce6d137.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295740",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:29+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,41 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295710",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES VERBALES AL MINISTRO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO Y A LA MINISTRA DE SEGURIDAD DE LA NACION, SOBRE LA PARTICIPACION DEL ESTADO EN EL INGRESO Y EGRESO DEL PAIS DEL SENADOR BRASILEÑO FLAVIO BOLSONARO Y SU GRUPO FAMILIAR, ENTRE EL 26 Y 28 DE OCTUBRE DE 2026.",
+  "fecha": "2026-10-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295710",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5875-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES VERBALES AL MINISTRO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO Y A LA MINISTRA DE SEGURIDAD DE LA NACION, SOBRE LA PARTICIPACION DEL ESTADO EN EL INGRESO Y EGRESO DEL PAIS DEL SENADOR BRASILEÑO FLAVIO BOLSONARO Y SU GRUPO FAMILIAR, ENTRE EL 26 Y 28 DE OCTUBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5875-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FERRARO, MAXIMILIANO",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "COALICION CIVICA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "POBLACION Y DESARROLLO HUMANO",
+      "RELACIONES EXTERIORES Y CULTO",
+      "SEGURIDAD INTERIOR"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 165",
+    "texto_pdf": "6ae25cb2498e2.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295710",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:31+00:00",
+  "estado": "descargado"
+}

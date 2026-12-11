@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296210",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL 50 ANIVERSARIO DE LA ASOCIACION COOPERADORA DE LA ESTACION EXPERIMENTAL AGROPECUARIA INGENIERO AGRONOMO EMILIO DRUZIANICH DEL INTA, DE LA LOCALIDAD DE LAS BREÑAS, PROVINCIA DEL CHACO.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1984-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL 50 ANIVERSARIO DE LA ASOCIACION COOPERADORA DE LA ESTACION EXPERIMENTAL AGROPECUARIA INGENIERO AGRONOMO EMILIO DRUZIANICH DEL INTA, DE LA LOCALIDAD DE LAS BREÑAS, PROVINCIA DEL CHACO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1984-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "SCHNEIDER, SILVANA LORENA",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "UCR",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "AGRICULTURA, GANADERIA Y PESCA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 90",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296210",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:16+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295479",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL DIA NACIONAL DEL DERECHO A LA IDENTIDAD, A CONMEMORARSE EL 22 DE OCTUBRE DE 2026 EN RECONOCIMIENTO A LOS 49 AÑOS DE LUCHA DE ABUELAS DE PLAZA DE MAYO.",
+  "fecha": "2026-10-19",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295479",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5583-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL DIA NACIONAL DEL DERECHO A LA IDENTIDAD, A CONMEMORARSE EL 22 DE OCTUBRE DE 2026 EN RECONOCIMIENTO A LOS 49 AÑOS DE LUCHA DE ABUELAS DE PLAZA DE MAYO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5583-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MANGO, MARCELO",
+    "autor_distrito": "RIO NEGRO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 13,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DERECHOS HUMANOS Y GARANTIAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 158",
+    "texto_pdf": "6ad624d583437.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295479",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:43+00:00",
+  "estado": "descargado"
+}

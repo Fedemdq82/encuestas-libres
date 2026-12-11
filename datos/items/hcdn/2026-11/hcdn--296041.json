@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296041",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECHAZO A LA DECISION DEL GOBIERNO NACIONAL DE ABSTENERSE EN LA VOTACION DE LA RESOLUCION DE LAS NACIONES UNIDAS DESTINADA A INTENSIFICAR LOS ESFUERZOS PARA PREVENIR Y ELIMINAR TODAS LAS FORMAS DE VIOLENCIA CONTRA LAS MUJERES Y LAS NIÑAS, EL 17 DE NOVIEMBRE DE 2026.",
+  "fecha": "2026-11-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296041",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6306-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECHAZO A LA DECISION DEL GOBIERNO NACIONAL DE ABSTENERSE EN LA VOTACION DE LA RESOLUCION DE LAS NACIONES UNIDAS DESTINADA A INTENSIFICAR LOS ESFUERZOS PARA PREVENIR Y ELIMINAR TODAS LAS FORMAS DE VIOLENCIA CONTRA LAS MUJERES Y LAS NIÑAS, EL 17 DE NOVIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6306-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "FRADE, MONICA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "COALICION CIVICA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO",
+      "MUJERES Y DIVERSIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 177",
+    "texto_pdf": "6afdff9a152b7.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296041",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:13+00:00",
+  "estado": "descargado"
+}

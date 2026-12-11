@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295833",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA REALIZACION DE LA 31ª EDICION DE LA FIESTA DEL TALAR, DESARROLLADA DEL 26 DE OCTUBRE AL 1º DE NOVIEMBRE DE 2026, EN GENERAL MADARIAGA, PROVINCIA DE BUENOS AIRES.",
+  "fecha": "2026-11-04",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295833",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6047-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA REALIZACION DE LA 31ª EDICION DE LA FIESTA DEL TALAR, DESARROLLADA DEL 26 DE OCTUBRE AL 1º DE NOVIEMBRE DE 2026, EN GENERAL MADARIAGA, PROVINCIA DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6047-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "JULIANO, PABLO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 170",
+    "texto_pdf": "6aeb5befee1ef.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295833",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:23+00:00",
+  "estado": "descargado"
+}

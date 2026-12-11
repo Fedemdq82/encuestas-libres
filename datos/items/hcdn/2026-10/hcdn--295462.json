@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295462",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR PREOCUPACION POR EL DICTADO DE LA RESOLUCION N° 1447/2026 DEL MINISTERIO DE SALUD DE LA NACION MEDIANTE LA CUAL SE APROBO EL LISTADO DE MEDICAMENTOS ESENCIALES LIMITADO A LA PREVENCION Y TRATAMIENTO DE ENFERMEDADES VASCULARES.",
+  "fecha": "2026-10-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295462",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5574-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR PREOCUPACION POR EL DICTADO DE LA RESOLUCION N° 1447/2026 DEL MINISTERIO DE SALUD DE LA NACION MEDIANTE LA CUAL SE APROBO EL LISTADO DE MEDICAMENTOS ESENCIALES LIMITADO A LA PREVENCION Y TRATAMIENTO DE ENFERMEDADES VASCULARES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5574-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "YEDLIN, PABLO RAUL",
+    "autor_distrito": "TUCUMAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 157",
+    "texto_pdf": "6ad2a0648cdc8.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295462",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:45+00:00",
+  "estado": "descargado"
+}

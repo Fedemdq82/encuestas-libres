@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295461",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL CONVERSATORIO DENOMINADO \"LEGADO DEL BRIGADIER GENERAL ESTANISLAO LOPEZ, MALVINAS Y ARGENTINA BICONTINENTAL\", A REALIZARSE EL 28 DE OCTUBRE DE 2026 EN LA UNIVERSIDAD NACIONAL DEL LITORAL, PROVINCIA DE SANTA FE.",
+  "fecha": "2026-10-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295461",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5573-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL CONVERSATORIO DENOMINADO \"LEGADO DEL BRIGADIER GENERAL ESTANISLAO LOPEZ, MALVINAS Y ARGENTINA BICONTINENTAL\", A REALIZARSE EL 28 DE OCTUBRE DE 2026 EN LA UNIVERSIDAD NACIONAL DEL LITORAL, PROVINCIA DE SANTA FE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5573-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FARIAS, PABLO",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA",
+      "DEFENSA NACIONAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 157",
+    "texto_pdf": "6ad283a06cacd.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295461",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:45+00:00",
+  "estado": "descargado"
+}

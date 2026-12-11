@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295680",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL ESTUDIO \"OBSTACULOS A LA PARTICIPACION POLITICA DE LAS MUJERES. INVESTIGACION SOBRE LA VIOLENCIA CONTRA LAS MUJERES EN POLITICA EN ARGENTINA\" DESARROLLADO POR EL CENTRO DE INVESTIGACIONES EN ESTADISTICA APLICADA.",
+  "fecha": "2026-10-27",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295680",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5808-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL ESTUDIO \"OBSTACULOS A LA PARTICIPACION POLITICA DE LAS MUJERES. INVESTIGACION SOBRE LA VIOLENCIA CONTRA LAS MUJERES EN POLITICA EN ARGENTINA\" DESARROLLADO POR EL CENTRO DE INVESTIGACIONES EN ESTADISTICA APLICADA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5808-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "TOLOSA PAZ, VICTORIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "MUJERES Y DIVERSIDAD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 164",
+    "texto_pdf": "6ae0b32a123b2.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295680",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:32+00:00",
+  "estado": "descargado"
+}

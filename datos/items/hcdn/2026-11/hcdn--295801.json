@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295801",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SISTEMA DE VERIFICACION DE IDENTIDAD DIGITAL MEDIANTE VALIDACION BIOMETRICA EN PLATAFORMAS DIGITALES Y REDES SOCIALES. CREACION EN EL AMBITO DEL REGISTRO NACIONAL DE LAS PERSONAS - RE.NA.PER -.",
+  "fecha": "2026-11-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295801",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6018-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "SISTEMA DE VERIFICACION DE IDENTIDAD DIGITAL MEDIANTE VALIDACION BIOMETRICA EN PLATAFORMAS DIGITALES Y REDES SOCIALES. CREACION EN EL AMBITO DEL REGISTRO NACIONAL DE LAS PERSONAS - RE.NA.PER -.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6018-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "LOPEZ PASQUALI, CECILIA",
+    "autor_distrito": "SANTIAGO DEL ESTERO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 4,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL",
+      "COMUNICACIONES E INFORMATICA",
+      "FAMILIAS, NIÑEZ Y JUVENTUDES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 169",
+    "texto_pdf": "6ae9ff451d6cf.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295801",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:24+00:00",
+  "estado": "descargado"
+}

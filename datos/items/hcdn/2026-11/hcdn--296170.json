@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296170",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES LA 50 EDICION DE LA FIESTA NACIONAL DEL SURUBI, A CELEBRARSE EN LA CIUDAD DE GOYA, PROVINCIA DE CORRIENTES, DEL 28 DE ABRIL AL 2 DE MAYO DEL 2027.",
+  "fecha": "2026-11-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296170",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1940-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES LA 50 EDICION DE LA FIESTA NACIONAL DEL SURUBI, A CELEBRARSE EN LA CIUDAD DE GOYA, PROVINCIA DE CORRIENTES, DEL 28 DE ABRIL AL 2 DE MAYO DEL 2027.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1940-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "VALENZUELA, MERCEDES GABRIELA",
+    "autor_distrito": "CORRIENTES",
+    "autor_bloque": "UCR",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "DEPORTE"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 88",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296170",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:24+00:00",
+  "estado": "descargado"
+}

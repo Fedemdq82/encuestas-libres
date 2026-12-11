@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295497",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LA DETENCION DE REPRESENTANTES DE LA ASOCIACION GREMIAL DE TRABAJADORES DEL SUBTERRANEO Y PREMETRO, OCURRIDA EL 20 DE OCTUBRE DE 2026, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-10-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295497",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5611-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LA DETENCION DE REPRESENTANTES DE LA ASOCIACION GREMIAL DE TRABAJADORES DEL SUBTERRANEO Y PREMETRO, OCURRIDA EL 20 DE OCTUBRE DE 2026, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5611-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "BREGMAN, MYRIAM",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD",
+    "cantidad_firmantes": 10,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "SEGURIDAD INTERIOR",
+      "LEGISLACION DEL TRABAJO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 159",
+    "texto_pdf": "6ad7aa770e9ce.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295497",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:42+00:00",
+  "estado": "descargado"
+}

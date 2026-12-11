@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295397",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA \"SEMANA HOMENAJE AL GENERAL JUSTO JOSE DE URQUIZA\" A REALIZARSE DEL 18 AL 25 DE OCTUBRE DE 2026 EN LA CIUDAD DE CONCEPCION DEL URUGUAY, PROVINCIA DE ENTRE RIOS.",
+  "fecha": "2026-10-14",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295397",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5525-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA \"SEMANA HOMENAJE AL GENERAL JUSTO JOSE DE URQUIZA\" A REALIZARSE DEL 18 AL 25 DE OCTUBRE DE 2026 EN LA CIUDAD DE CONCEPCION DEL URUGUAY, PROVINCIA DE ENTRE RIOS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5525-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MARCLAY, MARIANELA",
+    "autor_distrito": "ENTRE RIOS",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 155",
+    "texto_pdf": "6acf9c24c358c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295397",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:46+00:00",
+  "estado": "descargado"
+}

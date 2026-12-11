@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296161",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA REALIZACION DE LA V EXPO BUFALO, EN LA LOCALIDAD DE GENERAL JOSE DE SAN MARTIN, PROVINCIA DEL CHACO, DEL 19 AL 21 DE NOVIEMBRE DE 2026.",
+  "fecha": "2026-10-29",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296161",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1935-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA REALIZACION DE LA V EXPO BUFALO, EN LA LOCALIDAD DE GENERAL JOSE DE SAN MARTIN, PROVINCIA DEL CHACO, DEL 19 AL 21 DE NOVIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1935-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "SCHNEIDER, SILVANA LORENA",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "UCR",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "AGRICULTURA, GANADERIA Y PESCA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 87",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296161",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:29+00:00",
+  "estado": "descargado"
+}

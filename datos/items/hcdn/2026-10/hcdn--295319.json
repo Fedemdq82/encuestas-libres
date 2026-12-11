@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295319",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA PLANTA INDUSTRIAL DE AGUA PESADA (PIAP) DE LA PROVINCIA DEL NEUQUEN.",
+  "fecha": "2026-10-08",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295319",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5378-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA PLANTA INDUSTRIAL DE AGUA PESADA (PIAP) DE LA PROVINCIA DEL NEUQUEN.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5378-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "SERQUIS, ADRIANA CRISTINA",
+    "autor_distrito": "RIO NEGRO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 5,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ENERGIA Y COMBUSTIBLES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 152",
+    "texto_pdf": "6ac7b517d4b7f.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295319",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:51+00:00",
+  "estado": "descargado"
+}

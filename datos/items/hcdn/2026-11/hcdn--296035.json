@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296035",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA ACTUACION DE LA AGENCIA FEDERAL DE EMERGENCIAS (AFE), FRENTE AL TEMPORAL QUE AFECTO A LA LOCALIDAD DE EMBARCACION, DEPARTAMENTO GENERAL JOSE DE SAN MARTIN, PROVINCIA DE SALTA.",
+  "fecha": "2026-11-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296035",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6289-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA ACTUACION DE LA AGENCIA FEDERAL DE EMERGENCIAS (AFE), FRENTE AL TEMPORAL QUE AFECTO A LA LOCALIDAD DE EMBARCACION, DEPARTAMENTO GENERAL JOSE DE SAN MARTIN, PROVINCIA DE SALTA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6289-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "VEGA, YOLANDA",
+    "autor_distrito": "SALTA",
+    "autor_bloque": "ARGENTINA FEDERAL",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "SEGURIDAD INTERIOR",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 177",
+    "texto_pdf": "6afdbe4e45de9.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296035",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:13+00:00",
+  "estado": "descargado"
+}

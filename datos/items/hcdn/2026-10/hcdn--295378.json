@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295378",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA INICIATIVA \"CARROZAS SUSTENTABLES\", IMPULSADA POR EL MINISTERIO DE AMBIENTE Y CAMBIO CLIMATICO DE LA PROVINCIA DE JUJUY, EN EL MARCO DE LA 75° FIESTA NACIONAL DE LOS ESTUDIANTES 2026.",
+  "fecha": "2026-10-13",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295378",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5487-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA INICIATIVA \"CARROZAS SUSTENTABLES\", IMPULSADA POR EL MINISTERIO DE AMBIENTE Y CAMBIO CLIMATICO DE LA PROVINCIA DE JUJUY, EN EL MARCO DE LA 75° FIESTA NACIONAL DE LOS ESTUDIANTES 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5487-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ZIGARAN, MARIA INES",
+    "autor_distrito": "JUJUY",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO",
+      "EDUCACION"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 154",
+    "texto_pdf": "6ace5aa04ccfd.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295378",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:49+00:00",
+  "estado": "descargado"
+}

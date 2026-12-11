@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295731",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARASE LA EMERGENCIA HIDRICA, ECONOMICA Y SANITARIA POR EL TERMINO DE TRESCIENTOS SESENTA Y CINCO DIAS EN LAS PROVINCIAS DE MISIONES, FORMOSA, CORRIENTES, CHACO, SANTA FE, ENTRE RIOS Y BUENOS AIRES.",
+  "fecha": "2026-10-29",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295731",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5900-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARASE LA EMERGENCIA HIDRICA, ECONOMICA Y SANITARIA POR EL TERMINO DE TRESCIENTOS SESENTA Y CINCO DIAS EN LAS PROVINCIAS DE MISIONES, FORMOSA, CORRIENTES, CHACO, SANTA FE, ENTRE RIOS Y BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5900-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "SELVA, SABRINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 18,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA",
+      "ECONOMIAS Y DESARROLLO REGIONAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 166",
+    "texto_pdf": "6ae37705dad9c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295731",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:29+00:00",
+  "estado": "descargado"
+}

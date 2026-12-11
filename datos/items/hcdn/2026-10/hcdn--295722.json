@@ -1,0 +1,41 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295722",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL VERBALES AL JEFE DE GABINETE DE MINISTROS, A LA MINISTRA DE SEGURIDAD DE LA NACION Y AL MINISTRO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, SOBRE EL INGRESO Y EGRESO DEL PAIS DEL SENADOR BRASILEÑO FLAVIO BOLSONARO Y SU GRUPO FAMILIAR.",
+  "fecha": "2026-10-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295722",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5879-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL VERBALES AL JEFE DE GABINETE DE MINISTROS, A LA MINISTRA DE SEGURIDAD DE LA NACION Y AL MINISTRO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, SOBRE EL INGRESO Y EGRESO DEL PAIS DEL SENADOR BRASILEÑO FLAVIO BOLSONARO Y SU GRUPO FAMILIAR.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5879-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MARTINEZ, GERMAN PEDRO",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 92,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "POBLACION Y DESARROLLO HUMANO",
+      "RELACIONES EXTERIORES Y CULTO",
+      "SEGURIDAD INTERIOR"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 165",
+    "texto_pdf": "6ae27c27266c7.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295722",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:31+00:00",
+  "estado": "descargado"
+}

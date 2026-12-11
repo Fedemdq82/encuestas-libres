@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296145",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "TRANSFERIR A TITULO GRATUITO A FAVOR DE LA MUNICIPALIDAD DE LA CIUDAD DE MENDOZA, PROVINCIA HOMONIMA, UN INMUEBLE PROPIEDAD DEL ESTADO NACIONAL DENOMINADO \"DISTRITO SUSTENTABLE: ESTACION MENDOZA\", UBICADO EN DICHA CIUDAD.",
+  "fecha": "2026-10-29",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296145",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1923-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: RECONVERTIR EL PREDIO DE LA EX ESTACION MENDOZA DEL FERROCARRIL GENERAL SAN MARTIN, VACIO URBANO DE VEINTICUATRO HECTAREAS EN EL AREA CENTRAL, PARA INTEGRARLO AL TEJIDO URBANO BAJO TITULARIDAD MUNICIPAL; CARGO Y DESTINO; EJECUCION POR ETAPAS; PRESERVACION DEL PATRIMONIO HISTORICO; ALCANCE DE LA TRANSFERENCIA; GASTOS E INSTRUMENTACION; AGENCIA DE ADMINISTRACION DE BIENES DEL ESTADO COMO ORGANISMO INSTRUMENTADOR; PLAZO DE CUMPLIMIENTO; SEGUIMIENTO E INFORMACION; REVERSION POR INCUMPLIMIENTO; AUTORIZACIONES DE VENTA INCOMPATIBLES; ANEXOS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1923-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "SUAREZ, RODOLFO ALEJANDRO",
+    "autor_distrito": "MENDOZA",
+    "autor_bloque": "UCR",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "ASUNTOS ADMINISTRATIVOS Y MUNICIPALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 87",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296145",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:28+00:00",
+  "estado": "descargado"
+}

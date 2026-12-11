@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295452",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARASE DE INTERES PUBLICO Y DE PRIORIDAD SANITARIA LA GARANTIA DE ACCESO EQUITATIVO, OPORTUNO Y GRATUITO A LOS MEDICAMENTOS ESENCIALES E INSUMOS SANITARIOS EN LA ATENCION PRIMARIA DE LA SALUD (APS). DEROGASE LA RESOLUCION 1447/2026 DEL MINISTERIO DE SALUD.",
+  "fecha": "2026-10-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295452",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5570-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARASE DE INTERES PUBLICO Y DE PRIORIDAD SANITARIA LA GARANTIA DE ACCESO EQUITATIVO, OPORTUNO Y GRATUITO A LOS MEDICAMENTOS ESENCIALES E INSUMOS SANITARIOS EN LA ATENCION PRIMARIA DE LA SALUD (APS). DEROGASE LA RESOLUCION 1447/2026 DEL MINISTERIO DE SALUD.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5570-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "AVEIRO, MARTIN",
+    "autor_distrito": "MENDOZA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 157",
+    "texto_pdf": "6ad262edb42d8.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295452",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:45+00:00",
+  "estado": "descargado"
+}

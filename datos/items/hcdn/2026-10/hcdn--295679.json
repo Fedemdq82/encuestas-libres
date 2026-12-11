@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295679",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LA PERSECUCION JUDICIAL EJERCIDA CONTRA EL EX INSPECTOR GENERAL DE JUSTICIA, DR. RICARDO AUGUSTO NISSEN, COMO CONSECUENCIA DEL EJERCICIO REGULAR DE SUS COMPETENCIAS INSTITUCIONALES DE FISCALIZACION Y CONTRALOR SOCIETARIO.",
+  "fecha": "2026-10-27",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295679",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5826-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LA PERSECUCION JUDICIAL EJERCIDA CONTRA EL EX INSPECTOR GENERAL DE JUSTICIA, DR. RICARDO AUGUSTO NISSEN, COMO CONSECUENCIA DEL EJERCICIO REGULAR DE SUS COMPETENCIAS INSTITUCIONALES DE FISCALIZACION Y CONTRALOR SOCIETARIO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5826-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "TAILHADE, RODOLFO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 14,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "JUSTICIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 164",
+    "texto_pdf": "6ae11bd7be11e.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295679",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:33+00:00",
+  "estado": "descargado"
+}

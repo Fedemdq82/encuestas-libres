@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295565",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS MODIFICACIONES IMPLEMENTADAS EN EL PROGRAMA REMEDIAR.",
+  "fecha": "2026-10-22",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295565",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5649-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS MODIFICACIONES IMPLEMENTADAS EN EL PROGRAMA REMEDIAR.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5649-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MICHEL, GUILLERMO",
+    "autor_distrito": "ENTRE RIOS",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 161",
+    "texto_pdf": "6ada055b838e5.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295565",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:37+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296222",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR PREOCUPACION Y REPUDIO POR EL CIERRE DE LOS CENTROS DE REFERENCIA DE LA ACTUAL SECRETARIA DE NIÑEZ, ADOLESCENCIA Y FAMILIA DEL MINISTERIO DE CAPITAL HUMANO DE LA NACION.",
+  "fecha": "2026-11-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296222",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1998-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "EXPRESAR PREOCUPACION Y REPUDIO POR EL CIERRE DE LOS CENTROS DE REFERENCIA DE LA ACTUAL SECRETARIA DE NIÑEZ, ADOLESCENCIA Y FAMILIA DEL MINISTERIO DE CAPITAL HUMANO DE LA NACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1998-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "KIRCHNER, ALICIA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "POBLACION Y DESARROLLO HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 91",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296222",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:12+00:00",
+  "estado": "descargado"
+}

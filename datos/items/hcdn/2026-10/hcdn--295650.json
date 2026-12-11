@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295650",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LAS DECLARACIONES DEL PRESIDENTE DE LA NACION, JAVIER MILEI, DURANTE LA CENA DE RECAUDACION DE LA FUNDACION FARO CONTRA TRABAJADORES DE PRENSA, EL 23 DE OCTUBRE DE 2026.",
+  "fecha": "2026-10-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295650",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 5738-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LAS DECLARACIONES DEL PRESIDENTE DE LA NACION, JAVIER MILEI, DURANTE LA CENA DE RECAUDACION DE LA FUNDACION FARO CONTRA TRABAJADORES DE PRENSA, EL 23 DE OCTUBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5738-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "TROTTA, NICOLAS ALFREDO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 18,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LIBERTAD DE EXPRESION",
+      "ASUNTOS CONSTITUCIONALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 163",
+    "texto_pdf": "6adf854be57e4.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295650",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:34+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295960",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR PREOCUPACION POR LA DEMORA DE LA DIRECCION NACIONAL DE VIALIDAD EN CONVALIDAR EL PROYECTO DEL NUDO VIAL DEL CRUCE DE LA RUTA NACIONAL Nº 9 Y LA RUTA PROVINCIAL Nº 8, EN LOS ALISOS, PROVINCIA DE JUJUY, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-11-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295960",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6203-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR PREOCUPACION POR LA DEMORA DE LA DIRECCION NACIONAL DE VIALIDAD EN CONVALIDAR EL PROYECTO DEL NUDO VIAL DEL CRUCE DE LA RUTA NACIONAL Nº 9 Y LA RUTA PROVINCIAL Nº 8, EN LOS ALISOS, PROVINCIA DE JUJUY, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6203-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "ZIGARAN, MARIA INES",
+    "autor_distrito": "JUJUY",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 175",
+    "texto_pdf": "6afb1be6ec912.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295960",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:15+00:00",
+  "estado": "descargado"
+}

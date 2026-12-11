@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295591",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LAS DECLARACIONES AGRAVIANTES DEL PRESIDENTE DE LA NACION, JAVIER MILEI, CONTRA EL PRESIDENTE DEL GOBIERNO ESPAÑOL, PEDRO SANCHEZ.",
+  "fecha": "2026-10-23",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295591",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5705-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LAS DECLARACIONES AGRAVIANTES DEL PRESIDENTE DE LA NACION, JAVIER MILEI, CONTRA EL PRESIDENTE DEL GOBIERNO ESPAÑOL, PEDRO SANCHEZ.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5705-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 162",
+    "texto_pdf": "6adbe402be397.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295591",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:37+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296066",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL \"IV CONCURSO BIPROVINCIAL DE CUENTOS SALTA-JUJUY 2026\".",
+  "fecha": "2026-11-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296066",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6343-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL \"IV CONCURSO BIPROVINCIAL DE CUENTOS SALTA-JUJUY 2026\".",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6343-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FLORES, MARIA GABRIELA",
+    "autor_distrito": "SALTA",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 13,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 179",
+    "texto_pdf": "6b00a5e5682d2.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296066",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:10+00:00",
+  "estado": "descargado"
+}

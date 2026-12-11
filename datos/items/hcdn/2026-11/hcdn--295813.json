@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295813",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA AL REGISTRO DEL ESTADO CIVIL Y CAPACIDAD DE LAS PERSONAS, DE LA PROVINCIA DE SAN JUAN, PRIMER REGISTRO CIVIL DEL PAIS.",
+  "fecha": "2026-11-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295813",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6017-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA AL REGISTRO DEL ESTADO CIVIL Y CAPACIDAD DE LAS PERSONAS, DE LA PROVINCIA DE SAN JUAN, PRIMER REGISTRO CIVIL DEL PAIS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6017-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "PICON MARTINEZ, NANCY VIVIANA",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "PRODUCCION Y TRABAJO",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 169",
+    "texto_pdf": "6ae9fc4ecaf4b.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295813",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:24+00:00",
+  "estado": "descargado"
+}

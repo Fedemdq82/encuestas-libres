@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295535",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA DECIMA EDICION DEL FESTIVAL DE LA CHACARERA DEL MONTE IMPENETRABLE, A REALIZARSE EL 21 Y 22 DE NOVIEMBRE DE 2026 EN LA PROVINCIA DEL CHACO.",
+  "fecha": "2026-10-21",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295535",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5628-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA DECIMA EDICION DEL FESTIVAL DE LA CHACARERA DEL MONTE IMPENETRABLE, A REALIZARSE EL 21 Y 22 DE NOVIEMBRE DE 2026 EN LA PROVINCIA DEL CHACO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5628-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "DOLCE, SERGIO",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 160",
+    "texto_pdf": "6ad8e6572ef03.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295535",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:39+00:00",
+  "estado": "descargado"
+}

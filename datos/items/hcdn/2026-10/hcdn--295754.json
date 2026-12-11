@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295754",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR EL FEMICIDIO DE LA DOCENTE RURAL NANCI ESTELA GODOY PERPETRADO EN EL DEPARTAMENTO DE ESQUINA, PROVINCIA DE CORRIENTES, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-10-30",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295754",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5941-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR EL FEMICIDIO DE LA DOCENTE RURAL NANCI ESTELA GODOY PERPETRADO EN EL DEPARTAMENTO DE ESQUINA, PROVINCIA DE CORRIENTES, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5941-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "DEL PLA, ROMINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "PARTIDO OBRERO EN EL FRENTE DE IZQUIERDA Y DE TRABAJADORES-U",
+    "cantidad_firmantes": 5,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "MUJERES Y DIVERSIDAD",
+      "SEGURIDAD INTERIOR"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 167",
+    "texto_pdf": "6ae51b830a6d2.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295754",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:27+00:00",
+  "estado": "descargado"
+}

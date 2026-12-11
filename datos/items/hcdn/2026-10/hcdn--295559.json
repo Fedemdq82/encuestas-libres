@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295559",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA 2ª. JORNADA INTERNACIONAL DE MEDICINA HIPERBARICA 2026, A REALIZARSE EL 20 Y 21 DE NOVIEMBRE EN LA PROVINCIA DE SALTA.",
+  "fecha": "2026-10-22",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295559",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5668-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA 2ª. JORNADA INTERNACIONAL DE MEDICINA HIPERBARICA 2026, A REALIZARSE EL 20 Y 21 DE NOVIEMBRE EN LA PROVINCIA DE SALTA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5668-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "BIELLA, BERNARDO",
+    "autor_distrito": "SALTA",
+    "autor_bloque": "ARGENTINA FEDERAL",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 161",
+    "texto_pdf": "6ada399c31593.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295559",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:38+00:00",
+  "estado": "descargado"
+}

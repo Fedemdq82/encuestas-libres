@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295545",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LOS ACTOS DE VANDALISMO COMETIDOS EN EL CEMENTERIO DE DARWIN SOBRE OBJETOS CONMEMORATIVOS DEDICADOS A LA MEMORIA DE LOS SOLDADOS ARGENTINOS.",
+  "fecha": "2026-10-21",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295545",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5646-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LOS ACTOS DE VANDALISMO COMETIDOS EN EL CEMENTERIO DE DARWIN SOBRE OBJETOS CONMEMORATIVOS DEDICADOS A LA MEMORIA DE LOS SOLDADOS ARGENTINOS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5646-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PROPATO, AGUSTINA LUCRECIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 14,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO",
+      "DEFENSA NACIONAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 160",
+    "texto_pdf": "6ada17dd2ced1.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295545",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:40+00:00",
+  "estado": "descargado"
+}

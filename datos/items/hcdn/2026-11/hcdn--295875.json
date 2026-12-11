@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295875",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL CONGRESO ARGENTINA SPACE 2026, QUE SE LLEVARA A CABO DEL 11 AL 13 DE NOVIEMBRE EN LA CIUDAD DE SALTA.",
+  "fecha": "2026-11-06",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295875",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6099-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL CONGRESO ARGENTINA SPACE 2026, QUE SE LLEVARA A CABO DEL 11 AL 13 DE NOVIEMBRE EN LA CIUDAD DE SALTA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6099-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FARIAS, PABLO",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CIENCIA, TECNOLOGIA E INNOVACION PRODUCTIVA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 172",
+    "texto_pdf": "6aedea009423b.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295875",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:19+00:00",
+  "estado": "descargado"
+}

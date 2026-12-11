@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295957",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS AL ESCAPE DE GAS Y POSTERIOR IGNICION OCURRIDOS EL 13 DE NOVIEMBRE DE 2026 EN REMEDIOS DE ESCALADA, PROVINCIA DE BUENOS AIRES, EN LA RED DE DISTRIBUCION DE LA LICENCIATARIA METROGAS S.A. OBSERVACION: PROYECTO RETIRADO EN TP N° 176",
+  "fecha": "2026-11-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295957",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6257-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS AL ESCAPE DE GAS Y POSTERIOR IGNICION OCURRIDOS EL 13 DE NOVIEMBRE DE 2026 EN REMEDIOS DE ESCALADA, PROVINCIA DE BUENOS AIRES, EN LA RED DE DISTRIBUCION DE LA LICENCIATARIA METROGAS S.A. OBSERVACION: PROYECTO RETIRADO EN TP N° 176",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6257-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PENACCA, PAULA ANDREA",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 4,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ENERGIA Y COMBUSTIBLES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 175",
+    "texto_pdf": "6afc6be6255ac.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295957",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:16+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295206",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL 1° \"DESAFIO IDENTIDAD\", COMPETENCIA DEPORTIVA DESARROLLADA EL 27 DE SEPTIEMBRE DE 2026, EN LA CIUDAD DE COLON, PROVINCIA DE BUENOS AIRES.",
+  "fecha": "2026-10-06",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295206",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5341-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL 1° \"DESAFIO IDENTIDAD\", COMPETENCIA DEPORTIVA DESARROLLADA EL 27 DE SEPTIEMBRE DE 2026, EN LA CIUDAD DE COLON, PROVINCIA DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5341-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "DIAZ, FERNANDA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 150",
+    "texto_pdf": "6ac54a910c7cb.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295206",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:54+00:00",
+  "estado": "descargado"
+}

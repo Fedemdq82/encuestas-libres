@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295878",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CITAR A LA MINISTRA DE CAPITAL HUMANO LIC. SANDRA VIVIANA PETTOVELLO A FIN DE QUE BRINDE INFORMES SOBRE EL CONGELAMIENTO DEL BONO EXTRAORDINARIO A LOS JUBILADOS DEL HABER MINIMO, PENSION UNIVERSAL PARA EL ADULTO MAYOR Y BENEFICIARIOS DE PENSIONES NO CONTRIBUTIVAS POR INVALIDEZ Y VEJEZ DESDE MARZO DE 2024.",
+  "fecha": "2026-11-06",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295878",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6106-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CITAR A LA MINISTRA DE CAPITAL HUMANO LIC. SANDRA VIVIANA PETTOVELLO A FIN DE QUE BRINDE INFORMES SOBRE EL CONGELAMIENTO DEL BONO EXTRAORDINARIO A LOS JUBILADOS DEL HABER MINIMO, PENSION UNIVERSAL PARA EL ADULTO MAYOR Y BENEFICIARIOS DE PENSIONES NO CONTRIBUTIVAS POR INVALIDEZ Y VEJEZ DESDE MARZO DE 2024.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6106-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "CASTAGNETO, CARLOS DANIEL",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 13,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "PREVISION Y SEGURIDAD SOCIAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 172",
+    "texto_pdf": "6aee14dab95d2.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295878",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:19+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295476",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARASE LA EMERGENCIA DEL SECTOR EDITORIAL Y LIBRERO EN TODO EL TERRITORIO NACIONAL POR EL PLAZO DE DOS AÑOS. MODIFICACION DE LA LEY DE IMPUESTO AL VALOR AGREGADO.",
+  "fecha": "2026-10-19",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295476",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5600-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARASE LA EMERGENCIA DEL SECTOR EDITORIAL Y LIBRERO EN TODO EL TERRITORIO NACIONAL POR EL PLAZO DE DOS AÑOS. MODIFICACION DE LA LEY DE IMPUESTO AL VALOR AGREGADO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5600-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 158",
+    "texto_pdf": "6ad68285d6c40.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295476",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:43+00:00",
+  "estado": "descargado"
+}

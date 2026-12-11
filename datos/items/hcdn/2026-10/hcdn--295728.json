@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295728",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "GARANTICESE LA INCLUSION EDUCATIVA Y LA IGUALDAD DE OPORTUNIDADES DE NIÑOS, NIÑAS Y ADOLESCENTES CON DIABETES MELLITUS TIPO 1 EN ESTABLECIMIENTOS EDUCATIVOS PUBLICOS Y PRIVADOS DE TODOS LOS NIVELES Y MODALIDADES.",
+  "fecha": "2026-10-29",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295728",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5886-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "GARANTICESE LA INCLUSION EDUCATIVA Y LA IGUALDAD DE OPORTUNIDADES DE NIÑOS, NIÑAS Y ADOLESCENTES CON DIABETES MELLITUS TIPO 1 EN ESTABLECIMIENTOS EDUCATIVOS PUBLICOS Y PRIVADOS DE TODOS LOS NIVELES Y MODALIDADES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5886-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ARRUA, ALBERTO",
+    "autor_distrito": "MISIONES",
+    "autor_bloque": "ARGENTINA FEDERAL",
+    "cantidad_firmantes": 15,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "EDUCACION",
+      "FAMILIAS, NIÑEZ Y JUVENTUDES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 166",
+    "texto_pdf": "6ae350aecf8a1.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295728",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:29+00:00",
+  "estado": "descargado"
+}

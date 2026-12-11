@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295784",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LA PERSECUCION INSTITUCIONAL CONTRA EL JUEZ NACIONAL DE PRIMERA INSTANCIA DEL TRABAJO, DR. RAUL HORACIO OJEDA, EN RAZON SUS RESOLUCIONES DICTADAS EN LA CAUSA QUE CUESTIONA LA CONSTITUCIONALIDAD DE LA LEY DE MODERNIZACION LABORAL.",
+  "fecha": "2026-11-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295784",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5948-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LA PERSECUCION INSTITUCIONAL CONTRA EL JUEZ NACIONAL DE PRIMERA INSTANCIA DEL TRABAJO, DR. RAUL HORACIO OJEDA, EN RAZON SUS RESOLUCIONES DICTADAS EN LA CAUSA QUE CUESTIONA LA CONSTITUCIONALIDAD DE LA LEY DE MODERNIZACION LABORAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5948-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "OLMOS, KELLY",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 8,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "JUSTICIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 168",
+    "texto_pdf": "6ae89c1861e90.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295784",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:25+00:00",
+  "estado": "descargado"
+}

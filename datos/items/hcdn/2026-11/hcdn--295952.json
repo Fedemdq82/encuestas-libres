@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295952",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN NACIONAL DE DOBLE CARRERA DEL ESTUDIANTE-DEPORTISTA. MODIFICACION DE LA LEY 24521.",
+  "fecha": "2026-11-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295952",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6227-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN NACIONAL DE DOBLE CARRERA DEL ESTUDIANTE-DEPORTISTA. MODIFICACION DE LA LEY 24521.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6227-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "MONGUILLOT, FERNANDO",
+    "autor_distrito": "CATAMARCA",
+    "autor_bloque": "ELIJO CATAMARCA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "EDUCACION",
+      "DEPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 175",
+    "texto_pdf": "6afb4f4bdcfae.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295952",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:15+00:00",
+  "estado": "descargado"
+}

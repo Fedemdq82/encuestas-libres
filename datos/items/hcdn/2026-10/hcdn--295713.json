@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295713",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA EXONERACION DE LA INVESTIGADORA VIRGINIA CAROLINA APARICIO DISPUESTA POR EL CONSEJO DIRECTIVO DEL INSTITUTO NACIONAL DE TECNOLOGIA AGROPECUARIA Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-10-28",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295713",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5873-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA EXONERACION DE LA INVESTIGADORA VIRGINIA CAROLINA APARICIO DISPUESTA POR EL CONSEJO DIRECTIVO DEL INSTITUTO NACIONAL DE TECNOLOGIA AGROPECUARIA Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5873-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "GARCIA, MARIA TERESA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "AGRICULTURA Y GANADERIA",
+      "CIENCIA, TECNOLOGIA E INNOVACION PRODUCTIVA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 165",
+    "texto_pdf": "6ae25b397f113.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295713",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:31+00:00",
+  "estado": "descargado"
+}

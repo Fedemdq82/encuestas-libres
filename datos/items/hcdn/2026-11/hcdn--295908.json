@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295908",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL SUBCAMPEONATO QUE OBTUVO LA SELECCION FEMENINA SENIOR \"LAS AGUILAS\" EN EL CAMPEONATO MUNDIAL DE HOCKEY SOBRE PATINES REALIZADO DEL 4 AL 18 DE OCTUBRE DE 2026, EN LA REPUBLICA DEL PARAGUAY.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295908",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6181-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL SUBCAMPEONATO QUE OBTUVO LA SELECCION FEMENINA SENIOR \"LAS AGUILAS\" EN EL CAMPEONATO MUNDIAL DE HOCKEY SOBRE PATINES REALIZADO DEL 4 AL 18 DE OCTUBRE DE 2026, EN LA REPUBLICA DEL PARAGUAY.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6181-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "CHICA, JORGE",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 173",
+    "texto_pdf": "6af61825b6ecd.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295908",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:19+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295859",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN DE DIFERIMIENTO FISCAL PARA EL REEQUIPAMIENTO TECNOLOGICO Y LA MODERNIZACION PRODUCTIVA MIPYME (RER- MIPYME).",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295859",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6087-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN DE DIFERIMIENTO FISCAL PARA EL REEQUIPAMIENTO TECNOLOGICO Y LA MODERNIZACION PRODUCTIVA MIPYME (RER- MIPYME).",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6087-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "AVEIRO, MARTIN",
+    "autor_distrito": "MENDOZA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PEQUEÑAS Y MEDIANAS EMPRESAS",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 171",
+    "texto_pdf": "6aecd72e9154b.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295859",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:22+00:00",
+  "estado": "descargado"
+}

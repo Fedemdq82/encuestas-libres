@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295563",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL V CONGRESO INTERNACIONAL DE SEGURIDAD VIAL Y FORMACION CIUDADANA A DESARROLLARSE EN LA CIUDAD DE SANTIAGO DEL ESTERO DE LA PROVINCIA HOMONIMA.",
+  "fecha": "2026-10-22",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295563",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5673-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL V CONGRESO INTERNACIONAL DE SEGURIDAD VIAL Y FORMACION CIUDADANA A DESARROLLARSE EN LA CIUDAD DE SANTIAGO DEL ESTERO DE LA PROVINCIA HOMONIMA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5673-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "LOPEZ PASQUALI, CECILIA",
+    "autor_distrito": "SANTIAGO DEL ESTERO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 5,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 161",
+    "texto_pdf": "6ada57b9b4abe.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295563",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:38+00:00",
+  "estado": "descargado"
+}

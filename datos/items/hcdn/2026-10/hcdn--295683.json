@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295683",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA CONMEMORACION DEL 105 ANIVERSARIO DE LA FUNDACION DEL CLUB SOCIAL Y DEPORTIVO JUVENTUD UNIDA, DE LA LOCALIDAD DE CHARATA, PROVINCIA DEL CHACO, EL 29 DE OCTUBRE DE 2026.",
+  "fecha": "2026-10-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295683",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1831-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA CONMEMORACION DEL 105 ANIVERSARIO DE LA FUNDACION DEL CLUB SOCIAL Y DEPORTIVO JUVENTUD UNIDA, DE LA LOCALIDAD DE CHARATA, PROVINCIA DEL CHACO, EL 29 DE OCTUBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1831-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "SCHNEIDER, SILVANA LORENA",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "UCR",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "DEPORTE"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 83",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295683",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:41+00:00",
+  "estado": "descargado"
+}

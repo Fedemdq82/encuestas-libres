@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295505",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PRORROGAR LA DECLARACION DE EMERGENCIA SANITARIA DE LA SALUD PEDIATRICA Y DE LAS RESIDENCIAS NACIONALES EN SALUD (LEY 27796).",
+  "fecha": "2026-10-09",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295505",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1787-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: SOSTENER EL FINANCIAMIENTO DE LA ATENCION PEDIATRICA PUBLICA Y DEL SISTEMA DE RESIDENCIAS ANTE LA PERSISTENCIA DE LAS CAUSALES DE LA EMERGENCIA, LA FALTA DE EJECUCION PRESUPUESTARIA Y LA MIGRACION DE PROFESIONALES; LEY 27796: PRORROGA DE LA EMERGENCIA SANITARIA HASTA EL 31 DE DICIEMBRE DE 2027; REASIGNACION DE PARTIDAS PRESUPUESTARIAS; ASIGNACIONES PRIORITARIAS; EXENCION IMPOSITIVA SOBRE GUARDIAS; INFORME TRIMESTRAL AL CONGRESO; VIGENCIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1787-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "CAPITANICH, JORGE",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "SALUD",
+      "POBLACION Y DESARROLLO HUMANO",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 80",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295505",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:51+00:00",
+  "estado": "descargado"
+}

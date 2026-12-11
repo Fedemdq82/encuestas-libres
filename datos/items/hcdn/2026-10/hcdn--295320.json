@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295320",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PROMOVER JUICIO POLITICO AL PRESIDENTE DE LA NACION, JAVIER GERARDO MILEI, POR LA CAUSAL DE MAL DESEMPEÑO EN EL EJERCICIO DE SUS FUNCIONES.",
+  "fecha": "2026-10-08",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295320",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5387-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PROMOVER JUICIO POLITICO AL PRESIDENTE DE LA NACION, JAVIER GERARDO MILEI, POR LA CAUSAL DE MAL DESEMPEÑO EN EL EJERCICIO DE SUS FUNCIONES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5387-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FRADE, MONICA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "COALICION CIVICA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "JUICIO POLITICO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 152",
+    "texto_pdf": "6ac7d476eac13.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295320",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:52+00:00",
+  "estado": "descargado"
+}

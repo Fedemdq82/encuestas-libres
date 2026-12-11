@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295901",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA VISITA APOSTOLICA DE SU SANTIDAD EL PAPA LEON XIV A LA REPUBLICA ARGENTINA. DISPONER LA COMPILACION Y PUBLICACION, POR PARTE DE LA BIBLIOTECA DEL CONGRESO DE LA NACION, DE LOS MENSAJES PRONUNCIADOS DURANTE SU ESTADIA EN EL PAIS.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295901",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6130-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA VISITA APOSTOLICA DE SU SANTIDAD EL PAPA LEON XIV A LA REPUBLICA ARGENTINA. DISPONER LA COMPILACION Y PUBLICACION, POR PARTE DE LA BIBLIOTECA DEL CONGRESO DE LA NACION, DE LOS MENSAJES PRONUNCIADOS DURANTE SU ESTADIA EN EL PAIS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6130-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MONZON, ROXANA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 23,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 173",
+    "texto_pdf": "6af59d556c318.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295901",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:16+00:00",
+  "estado": "descargado"
+}

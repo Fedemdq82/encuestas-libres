@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295396",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "INVITAR AL EMBAJADOR DE LA REPUBLICA DE CHILE A QUE CONCURRA A LA COMISION DE RELACIONES EXTERIORES Y CULTO DE ESTA H. CAMARA A FIN DE QUE BRINDE INFORMES SOBRE LA POSICION OFICIAL DE SU GOBIERNO RESPECTO DE LA APERTURA DE LA RUTA PUNTA ARENAS-MALVINAS Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-10-14",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295396",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5533-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "INVITAR AL EMBAJADOR DE LA REPUBLICA DE CHILE A QUE CONCURRA A LA COMISION DE RELACIONES EXTERIORES Y CULTO DE ESTA H. CAMARA A FIN DE QUE BRINDE INFORMES SOBRE LA POSICION OFICIAL DE SU GOBIERNO RESPECTO DE LA APERTURA DE LA RUTA PUNTA ARENAS-MALVINAS Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5533-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "CAFIERO, SANTIAGO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 13,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 155",
+    "texto_pdf": "6acfeaa506a16.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295396",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:47+00:00",
+  "estado": "descargado"
+}

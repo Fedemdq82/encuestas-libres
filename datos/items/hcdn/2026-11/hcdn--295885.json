@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295885",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR PREOCUPACION Y REPUDIO POR LA SITUACION QUE ATRAVIESAN TRABAJADORES DE LA EMPRESA BUNGE ARGENTINA Y DEMANDAR SU INMEDIATA REINCORPORACION.",
+  "fecha": "2026-11-06",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295885",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6098-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR PREOCUPACION Y REPUDIO POR LA SITUACION QUE ATRAVIESAN TRABAJADORES DE LA EMPRESA BUNGE ARGENTINA Y DEMANDAR SU INMEDIATA REINCORPORACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6098-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "STRADA, JULIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 8,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION DEL TRABAJO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 172",
+    "texto_pdf": "6aede7835fc55.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295885",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:19+00:00",
+  "estado": "descargado"
+}

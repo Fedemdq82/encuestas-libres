@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295760",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL 30° ANIVERSARIO DE LA ASOCIACION DE BOMBEROS VOLUNTARIOS DE UNQUILLO, PROVINCIA DE CORDOBA, FUNDADA EN EL AÑO 1996.",
+  "fecha": "2026-10-30",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295760",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 5935-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL 30° ANIVERSARIO DE LA ASOCIACION DE BOMBEROS VOLUNTARIOS DE UNQUILLO, PROVINCIA DE CORDOBA, FUNDADA EN EL AÑO 1996.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5935-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "ESTEVEZ, GABRIELA BEATRIZ",
+    "autor_distrito": "CORDOBA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS COOPERATIVOS, MUTUALES Y ORGANIZACIONES NO GUBERNAMENTALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 167",
+    "texto_pdf": "6ae4fc12a3170.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295760",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:27+00:00",
+  "estado": "descargado"
+}

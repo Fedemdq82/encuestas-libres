@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295788",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL LIBRO \"MATEO. EL GUERRERO INCANSABLE, DE ADRIANA JUAREZ.",
+  "fecha": "2026-11-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295788",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5988-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL LIBRO \"MATEO. EL GUERRERO INCANSABLE, DE ADRIANA JUAREZ.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5988-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "RAUSCHENBERGER, ARIEL",
+    "autor_distrito": "LA PAMPA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 168",
+    "texto_pdf": "6ae8d87a766d3.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295788",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:26+00:00",
+  "estado": "descargado"
+}

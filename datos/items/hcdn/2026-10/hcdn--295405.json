@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295405",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "RESTABLECIMIENTO DEL SUBSIDIO AL GAS PARA LA PATAGONIA, MALARGÜE Y LA PUNA. MODIFICACION DE LAS LEYES 27828 Y 25565.",
+  "fecha": "2026-10-14",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295405",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5521-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "RESTABLECIMIENTO DEL SUBSIDIO AL GAS PARA LA PATAGONIA, MALARGÜE Y LA PUNA. MODIFICACION DE LAS LEYES 27828 Y 25565.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5521-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "MANGO, MARCELO",
+    "autor_distrito": "RIO NEGRO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 17,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ENERGIA Y COMBUSTIBLES",
+      "DEFENSA DEL CONSUMIDOR, DEL USUARIO Y DE LA COMPETENCIA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 155",
+    "texto_pdf": "6acf8fab5bf4e.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295405",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:46+00:00",
+  "estado": "descargado"
+}

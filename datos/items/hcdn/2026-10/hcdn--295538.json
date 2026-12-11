@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295538",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA PRESTACION DEL SERVICIO FERROVIARIO DE PASAJEROS EN EL RAMAL MERLO - LOBOS DE LA LINEA SARMIENTO.",
+  "fecha": "2026-10-21",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295538",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5640-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA PRESTACION DEL SERVICIO FERROVIARIO DE PASAJEROS EN EL RAMAL MERLO - LOBOS DE LA LINEA SARMIENTO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5640-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "SALZMANN, MARINA DOROTEA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 10,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 160",
+    "texto_pdf": "6ad91e71b6b13.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295538",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:39+00:00",
+  "estado": "descargado"
+}

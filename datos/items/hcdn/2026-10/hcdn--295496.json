@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295496",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA REALIZACION Y PRODUCCION DEL DOCUMENTAL \"AURORA, EL AMANECER DE LA MEMORIA\", QUE RECONSTRUYE EL CRIMEN DE ESTADO DE DANIEL BANFI BARANZANO, PERPETRADO EL 13 DE SEPTIEMBRE DE 1974.",
+  "fecha": "2026-10-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295496",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5617-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA REALIZACION Y PRODUCCION DEL DOCUMENTAL \"AURORA, EL AMANECER DE LA MEMORIA\", QUE RECONSTRUYE EL CRIMEN DE ESTADO DE DANIEL BANFI BARANZANO, PERPETRADO EL 13 DE SEPTIEMBRE DE 1974.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5617-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MOREAU, CECILIA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA",
+      "DERECHOS HUMANOS Y GARANTIAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 159",
+    "texto_pdf": "6ad7c24d5bc1c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295496",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:42+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295759",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR LA DESTACADA PARTICIPACION DE LA PATINADORA SANTACRUCEÑA ABRIL ORTEGA EN LOS WORLD SKATE GAMES 2026, CELEBRADOS DEL 2 AL 18 DE OCTUBRE DE 2026 EN ASUNCION, REPUBLICA DEL PARAGUAY.",
+  "fecha": "2026-10-30",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295759",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5938-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR LA DESTACADA PARTICIPACION DE LA PATINADORA SANTACRUCEÑA ABRIL ORTEGA EN LOS WORLD SKATE GAMES 2026, CELEBRADOS DEL 2 AL 18 DE OCTUBRE DE 2026 EN ASUNCION, REPUBLICA DEL PARAGUAY.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5938-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "IANNI, ANA MARIA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 6,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 167",
+    "texto_pdf": "6ae507cb16b37.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295759",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:27+00:00",
+  "estado": "descargado"
+}

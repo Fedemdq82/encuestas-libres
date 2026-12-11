@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295503",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CREAR EL COMPLEJO PENITENCIARIO FEDERAL DE TUCUMAN",
+  "fecha": "2026-10-09",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295503",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1772-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: DOTAR A LA JUSTICIA FEDERAL DE TUCUMAN DE UN ESTABLECIMIENTO PROPIO QUE EVITE EL ALOJAMIENTO DE DETENIDOS FEDERALES EN COMISARIAS Y SU TRASLADO A OTRAS PROVINCIAS; CREACION DEL COMPLEJO EN EL SERVICIO PENITENCIARIO FEDERAL, CON ASIENTO EN TRANCAS; OBJETO DEL COMPLEJO; CARACTERISTICAS; ALCAIDIA FEDERAL; INMUEBLE; PROYECTO EJECUTIVO DE LA OBRA; DOTACION DE PERSONAL; FORMACION DE PERSONAL; CONVENIOS TRANSITORIOS; ALOJAMIENTO EN COMISARIAS; ORGANISMOS DE CONTROL; INFORME ANUAL AL CONGRESO; MINISTERIO DE SEGURIDAD NACIONAL COMO AUTORIDAD DE APLICACION; PRESUPUESTO; INVITACION A COLABORAR.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1772-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "AVILA, BEATRIZ LUISA",
+    "autor_distrito": "TUCUMAN",
+    "autor_bloque": "INDEPENDENCIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "JUSTICIA Y ASUNTOS PENALES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 80",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295503",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:50+00:00",
+  "estado": "descargado"
+}

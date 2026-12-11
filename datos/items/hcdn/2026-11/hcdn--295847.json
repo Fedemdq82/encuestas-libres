@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295847",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN FISCAL SIMPLIFICADO Y VENTANILLA UNICA DE LOS CLUBES DE BARRIO Y DE PUEBLO. MODIFICACION DE LA LEY 27098.",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295847",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6080-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN FISCAL SIMPLIFICADO Y VENTANILLA UNICA DE LOS CLUBES DE BARRIO Y DE PUEBLO. MODIFICACION DE LA LEY 27098.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6080-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "PAGANO, MARCELA MARINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "COHERENCIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 171",
+    "texto_pdf": "6aecb9f5de11c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295847",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:21+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296010",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS AL ESCAPE DE GAS Y POSTERIOR IGNICION OCURRIDOS EN LA LOCALIDAD DE REMEDIOS DE ESCALADA, PROVINCIA DE BUENOS AIRES, DURANTE LA EJECUCION DE UNA OBRA A CARGO DE LA CONTRATISTA EXGADET S.A. EN LA RED DE DISTRIBUCION DE LA LICENCIATARIA METROGAS S.A.",
+  "fecha": "2026-11-17",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296010",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6264-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS AL ESCAPE DE GAS Y POSTERIOR IGNICION OCURRIDOS EN LA LOCALIDAD DE REMEDIOS DE ESCALADA, PROVINCIA DE BUENOS AIRES, DURANTE LA EJECUCION DE UNA OBRA A CARGO DE LA CONTRATISTA EXGADET S.A. EN LA RED DE DISTRIBUCION DE LA LICENCIATARIA METROGAS S.A.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6264-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PENACCA, PAULA ANDREA",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 8,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ENERGIA Y COMBUSTIBLES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 176",
+    "texto_pdf": "6afc792baf166.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296010",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:13+00:00",
+  "estado": "descargado"
+}

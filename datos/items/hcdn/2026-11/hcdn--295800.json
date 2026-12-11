@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295800",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DISPONESE, POR UNICA VEZ, LA DISTRIBUCION ENTRE LAS PROVINCIAS Y LA CIUDAD AUTONOMA DE BUENOS AIRES DEL 50% DEL REMANENTE ACUMULADO Y NO DISTRIBUIDO DEL FONDO DE APORTES DEL TESORO NACIONAL A LAS PROVINCIAS PARA LA ATENCION DE EMERGENCIAS CLIMATICAS",
+  "fecha": "2026-11-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295800",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6031-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DISPONESE, POR UNICA VEZ, LA DISTRIBUCION ENTRE LAS PROVINCIAS Y LA CIUDAD AUTONOMA DE BUENOS AIRES DEL 50% DEL REMANENTE ACUMULADO Y NO DISTRIBUIDO DEL FONDO DE APORTES DEL TESORO NACIONAL A LAS PROVINCIAS PARA LA ATENCION DE EMERGENCIAS CLIMATICAS",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6031-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "MARTINEZ, GERMAN PEDRO",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 37,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA",
+      "SEGURIDAD INTERIOR"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 169",
+    "texto_pdf": "6aea5de82adc4.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295800",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:24+00:00",
+  "estado": "descargado"
+}

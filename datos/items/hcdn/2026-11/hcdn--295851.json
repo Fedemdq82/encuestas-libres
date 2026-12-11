@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295851",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN DE UNIFICACION Y REFINANCIACION DE DEUDAS TRIBUTARIAS PARA PYMES, MONOTRIBUTISTAS, AUTONOMOS Y ENTIDADES SIN FINES DE LUCRO. CREACION.",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295851",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6093-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN DE UNIFICACION Y REFINANCIACION DE DEUDAS TRIBUTARIAS PARA PYMES, MONOTRIBUTISTAS, AUTONOMOS Y ENTIDADES SIN FINES DE LUCRO. CREACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6093-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "NUÑEZ, JOSE",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 10,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PEQUEÑAS Y MEDIANAS EMPRESAS",
+      "ASUNTOS COOPERATIVOS, MUTUALES Y ORGANIZACIONES NO GUBERNAMENTALES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 171",
+    "texto_pdf": "6aece6f9a5460.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295851",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:22+00:00",
+  "estado": "descargado"
+}

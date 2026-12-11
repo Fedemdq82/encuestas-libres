@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295802",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN DE SIMPLIFICACION DE SALDOS TECNICOS DEL IMPUESTO AL VALOR AGREGADO PARA EMPRESAS INDUSTRIALES.",
+  "fecha": "2026-11-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295802",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6030-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN DE SIMPLIFICACION DE SALDOS TECNICOS DEL IMPUESTO AL VALOR AGREGADO PARA EMPRESAS INDUSTRIALES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6030-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "NUÑEZ, JOSE",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 13,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "INDUSTRIA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 169",
+    "texto_pdf": "6aea3cc16b7d4.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295802",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:24+00:00",
+  "estado": "descargado"
+}

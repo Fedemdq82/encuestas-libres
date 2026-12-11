@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296219",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES EL \"SEMINARIO SOBRE LACTANCIA HUMANA, MICROBIOMA INTESTINAL Y RESISTENCIA A LOS ANTIMICROBIANOS\", A REALIZARSE EN MODALIDAD VIRTUAL, EL 12 DE NOVIEMBRE.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296219",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 1995-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES EL \"SEMINARIO SOBRE LACTANCIA HUMANA, MICROBIOMA INTESTINAL Y RESISTENCIA A LOS ANTIMICROBIANOS\", A REALIZARSE EN MODALIDAD VIRTUAL, EL 12 DE NOVIEMBRE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1995-S-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "ABDALA, BARTOLOME ESTEBAN",
+    "autor_distrito": "SAN LUIS",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "SALUD"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 90",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296219",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:16+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296259",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "SOLICITAR ACUERDO PARA PROMOVER A LA CATEGORIA \"B\" MINISTRO PLENIPOTENCIARIO DE PRIMERA CLASE A FUNCIONARIOS DE LA CATEGORIA \"C\" MINISTRO PLENIPOTENCIARIO DE SEGUNDA CLASE DEL MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO.",
+  "fecha": "2026-10-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296259",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de mensaje 321-PE-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "JORGE FRANCISCO STEVENS, MARINA NURIA MANTECON FUMADO, MARIANO ZARAZAGA, MARIA LUZ MELON, DIEGO EMILIO SADOFSCHI, RAFAEL HECTOR DALO, RAUL EUGENIO COMELLI, LEANDRO WAISMAN, ALICIA SILVANA BARONE, ANA CAROLINA GHIGGINO, ALEJANDRA ELENA DI VICO, MARIANA ALVAREZ RODRIGUEZ, GABRIEL ALEJANDRO JORQUERA, MARCELO ANGEL BALBI CALVO, MARIA BELEN GARCIA ALCAT, ALEXIS DAMIAN ELIAS AM, CHRISTIAN FEDERICO HOTTON, ROMINA PAOLA BOCACHE, SILVINA ISABEL MONTENEGRO, GONZALO MARTIN JORDAN, IVANNA JAZMIN SILVA, RAMIRO IGNACIO LASCANO, MARIA LORENA CAPRA, EZEQUIEL PAEZ, MARIA CAROLINA BUSTOS",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "321-PE-2026",
+    "tipo_proyecto": "MENSAJE",
+    "autor": "MILEI, JAVIER GERARDO",
+    "autor_distrito": null,
+    "autor_bloque": "PODER EJECUTIVO",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "ACUERDOS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE S.A. 32",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296259",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:40+00:00",
+  "estado": "descargado"
+}

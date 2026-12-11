@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296192",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "MODIFICAR EL CODIGO PENAL DE LA NACION, RESPECTO DE INCORPORAR UNA AGRAVANTE AL DELITO DE INSTIGACION PUBLICA A COMETER DELITO.",
+  "fecha": "2026-11-05",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296192",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1971-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: ADECUAR LA RESPUESTA PENAL A LA DIFUSION MASIVA EN ENTORNOS DIGITALES, ELEVANDO EN UN TERCIO EL MINIMO Y EL MAXIMO DE LA PENA CUANDO EL AUTOR UTILICE DELIBERADAMENTE MEDIOS IDONEOS PARA AMPLIFICAR SU ALCANCE; LEY 11179: INCORPORACION DEL ARTICULO 209 TER (INSTIGACION CON DIFUSION AMPLIFICADA) DEL CAPITULO I DEL TITULO VIII DEL LIBRO SEGUNDO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1971-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "CARAMBIA, JOSE MARIA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "MOVERE SANTA CRUZ",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "JUSTICIA Y ASUNTOS PENALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 89",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296192",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:20+00:00",
+  "estado": "descargado"
+}

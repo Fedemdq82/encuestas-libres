@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295958",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO Y DECLARAR DE INTERES DE LA H. CAMARA LA REALIZACION DE LA ESCUELA INTERNACIONAL DE VERANO 2027 - DIPLOMA SUPERIOR DE POSGRADO EN ESTUDIOS ANTARTICOS, A REALIZARSE DEL 1 AL 26 DE FEBRERO DE 2027 EN USHUAIA, PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR.",
+  "fecha": "2026-11-16",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295958",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6221-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO Y DECLARAR DE INTERES DE LA H. CAMARA LA REALIZACION DE LA ESCUELA INTERNACIONAL DE VERANO 2027 - DIPLOMA SUPERIOR DE POSGRADO EN ESTUDIOS ANTARTICOS, A REALIZARSE DEL 1 AL 26 DE FEBRERO DE 2027 EN USHUAIA, PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6221-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FREITES, ANDREA",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "EDUCACION"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 175",
+    "texto_pdf": "6afb48fa1b401.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295958",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:15+00:00",
+  "estado": "descargado"
+}

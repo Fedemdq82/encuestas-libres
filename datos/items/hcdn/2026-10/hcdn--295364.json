@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295364",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN DE DESARROLLO Y FORTALECIMIENTO DEL AUTOPARTISMO ARGENTINO - LEY 27263 - . MODIFICACIONES PRORROGANDO HASTA EL 31 DE DICIEMBRE DE 2032 EL PLAZO DE LAS EMPRESAS PARA SOLICITAR SU INCORPORACION AL REGIMEN. MODIFICACION DE LA LEY 27686.",
+  "fecha": "2026-10-13",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295364",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5500-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN DE DESARROLLO Y FORTALECIMIENTO DEL AUTOPARTISMO ARGENTINO - LEY 27263 - . MODIFICACIONES PRORROGANDO HASTA EL 31 DE DICIEMBRE DE 2032 EL PLAZO DE LAS EMPRESAS PARA SOLICITAR SU INCORPORACION AL REGIMEN. MODIFICACION DE LA LEY 27686.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5500-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "GUTIERREZ, CARLOS",
+    "autor_distrito": "CORDOBA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 10,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA",
+      "INDUSTRIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 154",
+    "texto_pdf": "6ace7b4e2a1b0.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295364",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:49+00:00",
+  "estado": "descargado"
+}

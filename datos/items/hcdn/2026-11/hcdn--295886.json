@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295886",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "GARANTICESE EL DERECHO A LA IDENTIDAD DE ORIGEN A TODAS LAS PERSONAS NACIDAS EN EL TERRITORIO NACIONAL. MODIFICACION A LA LEY 26548 - BANCO NACIONAL DE DATOS GENETICOS -.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295886",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6139-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "GARANTICESE EL DERECHO A LA IDENTIDAD DE ORIGEN A TODAS LAS PERSONAS NACIDAS EN EL TERRITORIO NACIONAL. MODIFICACION A LA LEY 26548 - BANCO NACIONAL DE DATOS GENETICOS -.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6139-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "FRADE, MONICA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "COALICION CIVICA",
+    "cantidad_firmantes": 11,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL",
+      "DERECHOS HUMANOS Y GARANTIAS",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 173",
+    "texto_pdf": "6af5c80ef16dd.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295886",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:17+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,41 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295361",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PROGRAMA NACIONAL DE PREVENCION, CONCIENTIZACION, DETECCION, REGISTRACION, ACOMPAÑAMIENTO Y TRATAMIENTO DE LA EXPOSICION PRENATAL A SUSTANCIAS PSICOACTIVAS Y DEL SINDROME DE ABSTINENCIA NEONATAL.",
+  "fecha": "2026-10-13",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295361",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5438-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PROGRAMA NACIONAL DE PREVENCION, CONCIENTIZACION, DETECCION, REGISTRACION, ACOMPAÑAMIENTO Y TRATAMIENTO DE LA EXPOSICION PRENATAL A SUSTANCIAS PSICOACTIVAS Y DEL SINDROME DE ABSTINENCIA NEONATAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5438-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "BRÜGGE, JUAN FERNANDO",
+    "autor_distrito": "CORDOBA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ACCION SOCIAL Y SALUD PUBLICA",
+      "PREVENCION DE ADICCIONES Y CONTROL DEL NARCOTRAFICO",
+      "FAMILIAS, NIÑEZ Y JUVENTUDES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 154",
+    "texto_pdf": "6ace17fce3fde.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295361",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:48+00:00",
+  "estado": "descargado"
+}

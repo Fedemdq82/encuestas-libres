@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295589",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LA DETENCION DE LA EX CANDIDATA A PRESIDENTA DE LA REPUBLICA DEL ECUADOR, LUISA GONZALEZ, EN PLENA CAMPAÑA ELECTORAL.",
+  "fecha": "2026-10-23",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295589",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 5696-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LA DETENCION DE LA EX CANDIDATA A PRESIDENTA DE LA REPUBLICA DEL ECUADOR, LUISA GONZALEZ, EN PLENA CAMPAÑA ELECTORAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5696-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PENACCA, PAULA ANDREA",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 162",
+    "texto_pdf": "6adba9416e411.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295589",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:36+00:00",
+  "estado": "descargado"
+}

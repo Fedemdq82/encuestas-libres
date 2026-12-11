@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296036",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA PRESENTACION DEL LIBRO \"TILO WENNER, MEMORIA DE UN POETA (DES)APARECIDO\", DEL LIC. GASTON FLEITA MOREYRA, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-11-18",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296036",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6309-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA PRESENTACION DEL LIBRO \"TILO WENNER, MEMORIA DE UN POETA (DES)APARECIDO\", DEL LIC. GASTON FLEITA MOREYRA, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6309-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "OSUNA, BLANCA INES",
+    "autor_distrito": "ENTRE RIOS",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA",
+      "DERECHOS HUMANOS Y GARANTIAS"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 177",
+    "texto_pdf": "6afe0f44e733f.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296036",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:13+00:00",
+  "estado": "descargado"
+}

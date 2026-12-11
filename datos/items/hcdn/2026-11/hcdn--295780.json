@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295780",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARASE FERIADO NACIONAL EL 3 DE FEBRERO DE CADA AÑO EN CONMEMORACION DEL COMBATE DE SAN LORENZO.",
+  "fecha": "2026-11-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295780",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 5956-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARASE FERIADO NACIONAL EL 3 DE FEBRERO DE CADA AÑO EN CONMEMORACION DEL COMBATE DE SAN LORENZO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "5956-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ROSSI, AGUSTIN OSCAR",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 6,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL",
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 168",
+    "texto_pdf": "6ae8d5138ab35.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295780",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:26+00:00",
+  "estado": "descargado"
+}

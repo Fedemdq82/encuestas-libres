@@ -1,0 +1,42 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295596",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "ESTABLECER UN REGIMEN DE CABOTAJE, MARINA MERCANTE Y ADMISION TEMPORARIA",
+  "fecha": "2026-10-20",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295596",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 72-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: AMPLIAR LA OFERTA DE TRANSPORTE POR AGUA Y REDUCIR LOS COSTOS LOGISTICOS DE LAS PRODUCCIONES REGIONALES MEDIANTE LA APERTURA DEL CABOTAJE NACIONAL A BUQUES DE BANDERA EXTRANJERA, CON ACTIVIDADES RESERVADAS A LA BANDERA ARGENTINA; OPERACION DE BUQUES EXTRANJEROS; BANDERA Y NORMATIVA AMBIENTAL; ALICUOTA DE GANANCIAS; AMORTIZACION ACELERADA; LEY 22415: INCORPORACION DEL ARTICULO 487 BIS (CONTENEDORES EN ADMISION TEMPORARIA); LIBRAMIENTO DE EXPORTACIONES; REMOVIDO SIMPLIFICADO Y DIGITALIZACION; CESE DE BANDERA; LEY 20094: DEROGACION DEL ARTICULO 56; LEY 27419: DEROGACION DEL ARTICULO 30; LEY 24921: DEROGACION DEL ARTICULO 46; REGLAMENTACION; DISPOSICIONES TRANSITORIAS; VIGENCIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "72-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "MOISES, MARIA CAROLINA",
+    "autor_distrito": "JUJUY",
+    "autor_bloque": "CONVICCION FEDERAL",
+    "cantidad_firmantes": 15,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "INFRAESTRUCTURA, VIVIENDA Y TRANSPORTE",
+      "PRESUPUESTO Y HACIENDA",
+      "INTERESES MARITIMOS, FLUVIALES, PESQUEROS Y PORTUARIOS",
+      "TRANSPORTES",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 81",
+    "texto_pdf": "6b06de99562ac.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295596",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:40+00:00",
+  "estado": "descargado"
+}

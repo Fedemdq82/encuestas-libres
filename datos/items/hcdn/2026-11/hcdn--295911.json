@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "295911",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL MARCO REGULATORIO, CLASIFICACION TECNICA, TRAMITES DE AUTORIZACION Y LOGISTICA DE EXPORTACION DE CHATARRA METALICA, RESIDUOS ELECTRONICOS Y METALES ESTRATEGICOS.",
+  "fecha": "2026-11-12",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295911",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6175-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL MARCO REGULATORIO, CLASIFICACION TECNICA, TRAMITES DE AUTORIZACION Y LOGISTICA DE EXPORTACION DE CHATARRA METALICA, RESIDUOS ELECTRONICOS Y METALES ESTRATEGICOS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6175-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ARRIETA, LOURDES MICAELA",
+    "autor_distrito": "MENDOZA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 173",
+    "texto_pdf": "6af6068f99f4c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--295911",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T16:20:18+00:00",
+  "estado": "descargado"
+}
