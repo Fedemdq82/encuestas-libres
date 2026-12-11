@@ -2,8 +2,8 @@
  *
  * Sin dependencias ni compilación: HTML + JS que GitHub Pages sirve tal cual.
  * Pantallas (por la dirección después del #):
- *   #/                     inicio: si no eligió lugar, #/donde; si eligió, "¿Qué querés ver?" (3 botones)
- *   #/donde                ¿Sobre qué querés opinar? (municipio, provincia, país)
+ *   #/ (o #/donde)         inicio: ¿Sobre qué querés opinar? (municipio, provincia, país)
+ *   #/menu                 ¿Qué querés ver? (3 botones) para el lugar elegido
  *   #/vivos                Se está por decidir: proyectos sin votar y DNU
  *   #/decidido             Ya decidido: fichas de normas publicadas
  *   #/n/<id>               ficha de la norma, con citas del Boletín Oficial
@@ -265,11 +265,8 @@
       '<a href="#/como-funciona">Cómo funciona y qué guardamos →</a></div>';
   }
 
-  function inicio() {
-    var e = eleccion();
-    if (!elegida(e)) return pantallaDonde();
-    pantallaMenu(e);
-  }
+  // La pantalla inicial es siempre la elección del lugar; el menú vive en #/menu.
+  function inicio() { pantallaDonde(); }
 
   // Pantalla 1: ¿Sobre qué querés opinar?
   function pantallaDonde() {
@@ -278,7 +275,7 @@
       ? '<div class="tarjeta"><label for="municipio" class="etiqueta-grande">¿En qué municipio vivís?</label>' +
         '<select id="municipio" class="campo grande"><option value="">Tocá para elegir</option>' +
         MUNICIPIOS.map(function (m) { return '<option' + (m === e.municipio ? ' selected' : '') + '>' + esc(m) + '</option>'; }).join('') +
-        '</select>' + (e.municipio ? '<a class="boton principal" href="#/">Seguir con ' + esc(e.municipio) + '</a>' : '') + '</div>'
+        '</select>' + (e.municipio ? '<a class="boton principal" href="#/menu">Seguir con ' + esc(e.municipio) + '</a>' : '') + '</div>'
       : '';
     function opcion(nv, icono, titulo, frase) {
       return '<button class="boton-grande" data-nivel="' + nv + '" aria-pressed="' + (e.nivel === nv) + '"><span class="icono" aria-hidden="true">' + icono + '</span>' +
@@ -303,13 +300,13 @@
         guardarEleccion({ nivel: nv, municipio: e.municipio });
         agendaFiltro.jur = jurAgenda(nv);
         if (nv === 'municipal' && !e.municipio) { pantallaDonde(); var s2 = document.getElementById('municipio'); if (s2) s2.focus(); return; }
-        if (location.hash === '#/' || location.hash === '') inicio(); else location.hash = '#/';
+        location.hash = '#/menu';
       });
     });
     var sel = document.getElementById('municipio');
     if (sel) sel.addEventListener('change', function () {
       guardarEleccion({ nivel: 'municipal', municipio: sel.value });
-      if (sel.value) { if (location.hash === '#/' || location.hash === '') inicio(); else location.hash = '#/'; }
+      if (sel.value) { location.hash = '#/menu'; }
     });
     ponerEstado();
   }
@@ -319,9 +316,9 @@
     var decididas = normas.filter(function (n) { return pasaFiltro(n, e) && !esDNU(n); }).length;
     var compras = e.nivel === 'provincial' ? 'Qué compra el Gobierno de Tucumán y a cuánto'
       : e.nivel === 'nacional' ? 'Qué compra el Gobierno nacional (todavía sin datos)' : 'Qué compra tu municipio (todavía sin datos)';
-    pintar(barra({ volver: '#/donde', volverTexto: 'Cambiar lugar' }) +
+    pintar(barra({ volver: '#/', volverTexto: 'Cambiar lugar' }) +
       '<main>' +
-      '<div class="lugar"><span class="chip">' + esc(nombreLugar(e)) + '</span> <a href="#/donde">Cambiar</a></div>' +
+      '<div class="lugar"><span class="chip">' + esc(nombreLugar(e)) + '</span> <a href="#/">Cambiar</a></div>' +
       '<h1>¿Qué querés ver?</h1>' +
       '<div class="botones-grandes">' +
         botonGrande('#/vivos', '🗳️', 'Se está por decidir', 'Todavía no se votó. <strong>Tu opinión puede influir.</strong>', ' style="border-color:var(--verde)"') +
@@ -338,7 +335,7 @@
     var e = eleccion();
     if (!elegida(e)) return pantallaDonde();
     var dnus = normas.filter(function (n) { return pasaFiltro(n, e) && esDNU(n); });
-    pintar(barra({ volver: '#/', volverTexto: 'Volver' }) +
+    pintar(barra({ volver: '#/menu', volverTexto: 'Volver' }) +
       '<main>' +
       '<div class="lugar"><span class="chip">' + esc(nombreLugar(e)) + '</span> <span class="chip vivo">Todavía se puede cambiar</span></div>' +
       '<h1>Se está por decidir</h1>' +
@@ -362,7 +359,7 @@
     var d = local();
     var lista = normas.filter(function (n) { return pasaFiltro(n, e) && !esDNU(n); });
     var hechas = lista.filter(function (n) { return d.respuestas[n.id]; }).length;
-    pintar(barra({ volver: '#/', volverTexto: 'Volver' }) +
+    pintar(barra({ volver: '#/menu', volverTexto: 'Volver' }) +
       '<main>' +
       '<div class="lugar"><span class="chip">' + esc(nombreLugar(e)) + '</span> <span class="chip">Ya decidida</span></div>' +
       '<h1>Ya decidido</h1>' +
@@ -526,7 +523,7 @@
       '<div class="tarjeta nota"><p>Tu opinión: <strong>' + esc(mia ? mia.label : r.opinion) + '</strong>' + (r.enviada ? '' : ' <span class="chico">(pendiente de envío)</span>') + '</p></div>';
     var cola = '<div class="tarjeta"><p class="chico">Estos números muestran lo que opinan quienes respondieron, no lo que opina todo Tucumán. ' +
       'Como no validamos identidad, alguien podría responder desde varios celulares. Cada respuesta vale uno; los grupos solo separan los resultados.</p></div>' +
-      '</main>' + pie('<a class="boton secundario" href="#/">Ver otras normas</a><a class="boton texto" href="#/n/' + esc(n.id) + '/opinar">Cambiar mi opinión</a>');
+      '</main>' + pie('<a class="boton secundario" href="#/decidido">Ver otras normas</a><a class="boton texto" href="#/n/' + esc(n.id) + '/opinar">Cambiar mi opinión</a>');
     if (MODO_PRUEBA) {
       pintar(cabeza + avisoModo() + '<div class="tarjeta"><p>Cuando se conecte la planilla, acá vas a ver cuántas personas opinaron y qué eligieron, en total y según cómo les fue en las preguntas.</p></div>' + cola, 'Resultados');
       return;
@@ -666,7 +663,7 @@
         '<p class="chico">Contado el ' + esc(fecha(d.cobertura.contado)) + ' en <a href="' + esc(d.cobertura.fuente) + '" target="_blank" rel="noopener">compras.tucuman.gov.ar</a>.</p></section>' +
         '<a class="boton secundario" href="#/compras/metodo">Cómo comparamos</a>' +
         '</main>', 'Compras');
-    }).catch(function () { pintar(barra({ volver: '#/', volverTexto: 'Volver' }) + '<main><p class="cargando">No se pudieron cargar las compras.</p></main>'); });
+    }).catch(function () { pintar(barra({ volver: '#/menu', volverTexto: 'Volver' }) + '<main><p class="cargando">No se pudieron cargar las compras.</p></main>'); });
   }
 
   // Compras actuales: qué se adjudicó, a quién y por cuánto (Boletín Oficial).
@@ -693,7 +690,7 @@
       '</li>';
   }
   function comprasInicio() {
-    pintar(barra({ volver: '#/', volverTexto: 'Volver' }) + '<main><p class="cargando">Cargando compras…</p></main>', 'Compras');
+    pintar(barra({ volver: '#/menu', volverTexto: 'Volver' }) + '<main><p class="cargando">Cargando compras…</p></main>', 'Compras');
     cargarActuales().then(function (d) {
       var grandes = d.adjudicaciones.filter(function (a) { return a.en_pareto; });
       var resto = d.adjudicaciones.filter(function (a) { return !a.en_pareto; });
@@ -701,7 +698,7 @@
         return '<li>' + esc(p.organismo) + ', ' + esc(p.procedimiento) + ': ' + esc(p.objeto) + ', presupuesto oficial ' + esc(pesos(p.presupuesto_oficial)) +
           ' (apertura ' + esc(p.apertura) + '). <a href="' + esc(p.url) + '" target="_blank" rel="noopener">Llamado en el portal</a> · <a href="' + esc(p.boletin_llamado) + '" target="_blank" rel="noopener">aviso en el Boletín</a></li>';
       }).join('');
-      pintar(barra({ volver: '#/', volverTexto: 'Volver' }) +
+      pintar(barra({ volver: '#/menu', volverTexto: 'Volver' }) +
         '<main>' +
         '<div class="chips"><span class="chip">Auditoría ciudadana</span><span class="chip">' + esc(d.jurisdiccion) + '</span><span class="chip aviso">Prototipo</span></div>' +
         '<h1>¿Qué está comprando el Estado y a cuánto?</h1>' +
@@ -714,7 +711,7 @@
         (pend ? '<section class="tarjeta"><h2>Llamados grandes sin adjudicación publicada</h2><p class="chico">Están en el portal con su presupuesto oficial, pero no encontramos su decreto de adjudicación en el Boletín. No quiere decir que no se hayan adjudicado.</p><ul>' + pend + '</ul></section>' : '') +
         '<a class="boton secundario" href="#/compras/anteriores">Prototipo: precios por unidad en compras anteriores</a>' +
         '</main>', 'Compras');
-    }).catch(function () { pintar(barra({ volver: '#/', volverTexto: 'Volver' }) + '<main><p class="cargando">No se pudieron cargar las compras.</p></main>'); });
+    }).catch(function () { pintar(barra({ volver: '#/menu', volverTexto: 'Volver' }) + '<main><p class="cargando">No se pudieron cargar las compras.</p></main>'); });
   }
 
   // Nivel 1 y 2: el organismo, sus compras y sus rubros.
@@ -908,8 +905,8 @@
   function sinAcentos(t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
   function sinDatosNivel(titulo, que, volver) {
     var e = eleccion();
-    pintar(barra({ volver: volver || '#/', volverTexto: 'Volver' }) +
-      '<main><div class="lugar"><span class="chip">' + esc(nombreLugar(e)) + '</span> <a href="#/donde">Cambiar</a></div>' +
+    pintar(barra({ volver: volver || '#/menu', volverTexto: 'Volver' }) +
+      '<main><div class="lugar"><span class="chip">' + esc(nombreLugar(e)) + '</span> <a href="#/">Cambiar</a></div>' +
       '<h1>' + titulo + '</h1>' +
       '<div class="tarjeta alerta"><p>' + que + '</p></div>' +
       '<p class="chico">Acá mostramos solo lo de ' + esc(nombreLugar(e).replace(/^El país$/, 'todo el país')) + '. No te mostramos datos de otro lugar para no confundir.</p>' +
@@ -978,7 +975,7 @@
           return '<button class="opcion" data-t="' + esc(t) + '" aria-pressed="' + (elegidos.indexOf(t) >= 0) + '">' + esc(agenda.temas[t]) +
             ' <span class="chico">(' + (cuenta[t] || 0) + ')</span></button>';
         }).join('');
-        pintar(barra({ volver: '#/', volverTexto: 'Volver' }) +
+        pintar(barra({ volver: '#/menu', volverTexto: 'Volver' }) +
           '<main><div class="chips"><span class="chip">Agenda ciudadana</span><span class="chip aviso">Prueba</span></div>' +
           '<h1>¿Qué temas te interesan?</h1>' +
           '<p>Elegí de 1 a 5. Te mostramos primero los proyectos de esos temas, para que no tengas que leer cientos. Lo podés cambiar cuando quieras.</p>' +
@@ -1213,6 +1210,7 @@
     var p = h.split('/');
     if (!h) return inicio();
     if (p[0] === 'donde') return pantallaDonde();
+    if (p[0] === 'menu') { var eM = eleccion(); return elegida(eM) ? pantallaMenu(eM) : pantallaDonde(); }
     if (p[0] === 'vivos') return pantallaVivos();
     if (p[0] === 'decidido') return pantallaDecidido();
     if (p[0] === 'como-funciona') return comoFunciona();

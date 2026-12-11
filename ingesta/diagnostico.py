@@ -100,7 +100,7 @@ def compras_nacionales(s, hoy: date | None = None) -> None:
         print(f"  HTTP {r.status_code}, {len(avisos)} avisos en la primera página; rubros: {rubros}")
         muestras = 0
         for a in avisos:
-            texto_lista = " ".join(str(a.get(k) or "") for k in ("organismo", "norma", "sumario"))
+            texto_lista = " ".join(str(a.get(k) or "") for k in ("rubro", "organismo", "norma", "sumario"))
             print(f"    [{a.get('rubro')}] {texto_lista[:150]!r}")
             if muestras < 2 and re.search(r"adjudic", texto_lista, re.IGNORECASE):
                 det = s.get(f"{bo.BASE}/detalleAviso/tercera/{a['id']}/{a['fecha']}", timeout=40)
