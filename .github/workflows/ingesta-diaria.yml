@@ -36,6 +36,11 @@ jobs:
     # Variables). Sin la variable corre en los servidores de GitHub.
     runs-on: ${{ vars.RUNNER_INGESTA || 'ubuntu-latest' }}
     timeout-minutes: 240
+    env:
+      # En Windows la consola usa cp1252 y un print con "→" cortaba la
+      # actualización de las fichas. Python en UTF-8 en todos los pasos.
+      PYTHONUTF8: "1"
+      PYTHONIOENCODING: utf-8
     steps:
       # En Windows, "bash" puede resolver al bash de WSL (C:\Windows\system32),
       # que no sirve si no hay una distribución instalada. Se antepone el de
@@ -98,5 +103,11 @@ jobs:
             echo "Sin novedades"
           else
             git commit -m "Ingesta $(date -u +%Y-%m-%d)"
-            git push
+            # Mientras corre (15 min o más) otros robots o un PR pueden haber
+            # cambiado main: se trae lo nuevo y se reintenta.
+            for i in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+              sleep $((i * 15))
+            done
+            exit 1
           fi
