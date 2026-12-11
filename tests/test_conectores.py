@@ -253,3 +253,13 @@ def test_hcdn_rango_largo_por_tramos_y_tope_de_paginas(monkeypatch):
     rangos = {(p["fecha_desde"], p["fecha_hasta"]) for p in pedidos}
     assert rangos == {("2026-10-06", "2026-11-04"), ("2026-11-05", "2026-12-04"),
                       ("2026-12-05", "2026-12-11")}
+
+
+def test_cargar_historico_no_atrasa_el_cursor():
+    from datetime import date
+    from ingesta.__main__ import cursor_nuevo
+    previo = {"hasta": "2026-12-11", "ultimo_con_datos": "2026-12-11"}
+    e = cursor_nuevo(previo, date(2026, 1, 31), date(2026, 1, 31), True)
+    assert e["hasta"] == "2026-12-11" and e["ultimo_con_datos"] == "2026-12-11"
+    e = cursor_nuevo({}, date(2026, 12, 12), date(2026, 12, 12), False)
+    assert e["hasta"] == "2026-12-12" and e["ultimo_con_datos"] is None

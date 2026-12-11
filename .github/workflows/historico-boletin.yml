@@ -1,0 +1,90 @@
+name: Cargar histórico del Boletín
+
+# Trae publicaciones viejas de una fuente, mes por mes, y guarda después de
+# cada mes (si se corta, lo ya traído queda y lo repetido no se vuelve a bajar).
+# No mueve el punto donde sigue la corrida diaria y no usa IA.
+on:
+  workflow_dispatch:
+    inputs:
+      fuente:
+        description: "Fuente (por ejemplo boletin_oficial)"
+        default: "boletin_oficial"
+      desde:
+        description: "Mes más viejo a traer (AAAA-MM)"
+        default: "2026-01"
+      hasta:
+        description: "Mes más nuevo (AAAA-MM). Vacío: el mes actual"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    shell: bash
+
+# Comparte el turno con la ingesta diaria para no pisarse.
+concurrency:
+  group: ingesta
+  cancel-in-progress: false
+
+jobs:
+  historico:
+    runs-on: ${{ vars.RUNNER_INGESTA || 'ubuntu-latest' }}
+    timeout-minutes: 1440
+    env:
+      PYTHONUTF8: "1"
+      PYTHONIOENCODING: utf-8
+    steps:
+      - name: Usar Git Bash en Windows
+        if: runner.os == 'Windows'
+        shell: cmd
+        run: echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        if: runner.os != 'Windows'
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Python de la máquina (Windows)
+        if: runner.os == 'Windows'
+        run: |
+          py -3.12 -m venv "$RUNNER_TEMP/venv"
+          echo "${RUNNER_TEMP}\\venv\\Scripts" >> "$GITHUB_PATH"
+      - run: pip install -r requirements.txt
+
+      # Del mes más nuevo al más viejo: si la corrida se corta, ya está lo
+      # más útil. Si el sitio no tiene nada en 3 meses seguidos, se termina.
+      - name: Traer mes por mes
+        env:
+          FUENTE: ${{ inputs.fuente }}
+          DESDE_MES: ${{ inputs.desde }}
+          HASTA_MES: ${{ inputs.hasta }}
+        run: |
+          # Entradas del formulario: se validan antes de usarlas.
+          [[ "$FUENTE" =~ ^[a-z_]+$ ]] || { echo "Fuente inválida"; exit 1; }
+          [[ "$DESDE_MES" =~ ^20[0-9]{2}-[01][0-9]$ ]] || { echo "Mes inválido: $DESDE_MES"; exit 1; }
+          [[ -z "$HASTA_MES" || "$HASTA_MES" =~ ^20[0-9]{2}-[01][0-9]$ ]] || { echo "Mes inválido: $HASTA_MES"; exit 1; }
+          git config user.name "lupa-ciudadana-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          vacios=0
+          python -m piloto.meses "$DESDE_MES" "$HASTA_MES" > "$RUNNER_TEMP/meses.txt"
+          while read DESDE HASTA; do
+            echo "::group::$FUENTE $DESDE a $HASTA"
+            antes=$(git status --porcelain datos/items | wc -l)
+            python -m ingesta descargar --historico --fuente "$FUENTE" --desde "$DESDE" --hasta "$HASTA" || echo "El mes $DESDE tuvo errores; sigue con el próximo"
+            nuevos=$(( $(git status --porcelain datos/items | wc -l) - antes ))
+            python -m piloto.boletin || true
+            git add datos/ docs/app/datos/
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Histórico $FUENTE ${DESDE:0:7}"
+              for i in 1 2 3; do
+                git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && break
+                sleep $((i * 15))
+              done
+            fi
+            echo "::endgroup::"
+            if [ "$nuevos" -le 0 ]; then vacios=$((vacios + 1)); else vacios=0; fi
+            if [ "$vacios" -ge 3 ]; then echo "Tres meses seguidos sin nada nuevo: el sitio no tiene más para atrás."; break; fi
+          done < "$RUNNER_TEMP/meses.txt"

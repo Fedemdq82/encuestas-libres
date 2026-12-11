@@ -29,14 +29,24 @@ def test_lista_sin_ficha_ni_avisos(tmp_path):
     normas = tmp_path / "normas.json"
     normas.write_text(json.dumps({"normas": [{"fuente": {"item": "boletin_oficial--5"}}]}), encoding="utf-8")
     d = boletin.armar(tmp_path, normas)
-    ids = [n["id"] for n in d["normas"]]
+    dic = d["meses"]["2026-12"]["normas"]
+    ids = [n["id"] for n in dic]
     assert ids == ["boletin_tucuman--7", "boletin_oficial--1", "boletin_oficial--3", "boletin_oficial--6"]  # ley, decreto, resto
-    por = {n["id"]: n for n in d["normas"]}
+    por = {n["id"]: n for n in dic}
     assert por["boletin_oficial--1"]["resumen"] == "Designación."
     assert "resumen" not in por["boletin_oficial--3"]  # solo el código
     assert "resumen" not in por["boletin_oficial--6"]  # tiene un DNI
-    assert d["hasta"] == "2026-12-11" and d["desde"] == "2026-11-11"
+    # Lo viejo no se pierde: queda en su mes, y el índice lista los meses.
+    assert [n["id"] for n in d["meses"]["2026-10"]["normas"]] == ["boletin_oficial--4"]
+    assert [m["mes"] for m in d["indice"]["meses"]] == ["2026-12", "2026-10"]
+    assert d["indice"]["meses"][0]["cantidad"] == {"provincial": 1, "nacional": 3}
 
 
 def test_el_json_publicado_esta_al_dia():
-    assert json.loads(boletin.SALIDA.read_text(encoding="utf-8")) == boletin.armar(), "Correr: python -m piloto.boletin"
+    d = boletin.armar()
+    leer = lambda f: json.loads(f.read_text(encoding="utf-8"))  # noqa: E731
+    assert leer(boletin.SALIDA / "indice.json") == d["indice"], "Correr: python -m piloto.boletin"
+    publicados = {f.stem for f in boletin.SALIDA.glob("*.json")} - {"indice"}
+    assert publicados == set(d["meses"]), "Correr: python -m piloto.boletin"
+    for mes, contenido in d["meses"].items():
+        assert leer(boletin.SALIDA / f"{mes}.json") == contenido, "Correr: python -m piloto.boletin"

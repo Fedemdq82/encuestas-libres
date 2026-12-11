@@ -1,29 +1,29 @@
 """Normas publicadas en los boletines que todavía no tienen ficha.
 
 "Ya decidido" muestra las fichas (resumen, preguntas y citas). Mientras las
-fichas no se arman solas, la app lista además el resto de las normas de los
-últimos días con su título oficial y el enlace al Boletín, para que se vea
-todo lo que se publicó y no solo lo que tiene ficha.
+fichas no se arman solas, la app lista además el resto de las normas con su
+título oficial y el enlace al Boletín, para que se vea todo lo que se publicó y
+no solo lo que tiene ficha. Incluye lo traído como histórico (sin IA).
 
 Sale de lo que ya bajó la lectura diaria (datos/items/), sin IA. No se muestra
 el texto de la norma: solo el título oficial, el organismo y, en las normas
 nacionales, la síntesis oficial corta del sumario.
 
-Uso:  python -m piloto.boletin   (escribe docs/app/datos/boletin.json)
+Uso:  python -m piloto.boletin
+Escribe docs/app/datos/boletin/indice.json (meses con datos) y un archivo por
+mes (AAAA-MM.json), para que el celular baje solo el mes que se mira.
 """
 from __future__ import annotations
 
 import json
 import re
 import sys
-from datetime import date, timedelta
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 ITEMS = RAIZ / "datos" / "items"
 NORMAS_APP = RAIZ / "docs" / "app" / "datos" / "normas.json"
-SALIDA = RAIZ / "docs" / "app" / "datos" / "boletin.json"
-DIAS = 30  # ventana, contada desde la publicación más nueva
+SALIDA = RAIZ / "docs" / "app" / "datos" / "boletin"
 
 # Nación: normas, no avisos, concursos ni remates.
 RUBROS_NACION = ("LEYES", "DECRETOS", "RESOLUCIONES", "RESOLUCIONES GENERALES",
@@ -63,49 +63,60 @@ def _peso(n: dict) -> int:
 
 
 def armar(items: Path = ITEMS, normas_app: Path = NORMAS_APP) -> dict:
+    """{"indice": {...}, "meses": {"AAAA-MM": {"mes": ..., "normas": [...]}}}"""
     con_ficha = set()
     if normas_app.exists():
         con_ficha = {(n.get("fuente") or {}).get("item") for n in json.loads(normas_app.read_text(encoding="utf-8"))["normas"]}
-    todos = []
+    meses: dict[str, list] = {}
     for fuente in ("boletin_oficial", "boletin_tucuman"):
         for f in sorted((items / fuente).glob("*/*.json")):
             it = json.loads(f.read_text(encoding="utf-8"))
             if it.get("tipo") != "norma_vigente" or it["id"] in con_ficha or not _rubro_ok(it):
                 continue
-            todos.append(it)
-    if not todos:
-        return {"version": 1, "desde": None, "hasta": None, "normas": []}
-    hasta = max(it["fecha"] for it in todos)
-    desde = (date.fromisoformat(hasta) - timedelta(days=DIAS)).isoformat()
-    normas = []
-    for it in todos:
-        if it["fecha"] < desde:
-            continue
-        j = it.get("jurisdiccion") or {}
-        n = {"id": it["id"], "nivel": j.get("nivel"), "fecha": it["fecha"],
-             "titulo": re.sub(r"\s+", " ", it["titulo"]).strip(), "url": it["url"]}
-        if j.get("municipio"):
-            n["municipio"] = j["municipio"]
-        if it.get("organismo") and it["organismo"] not in n["titulo"]:
-            n["organismo"] = it["organismo"]
-        r = _resumen(it)
-        if r:
-            n["resumen"] = r
-        normas.append(n)
-    # Primero leyes y decretos (lo que más pesa), después el resto; cada grupo
-    # de lo más nuevo a lo más viejo.
-    normas.sort(key=lambda n: (n["fecha"], n["id"]), reverse=True)
-    normas.sort(key=_peso)
-    return {"version": 1, "desde": desde, "hasta": hasta, "normas": normas}
+            j = it.get("jurisdiccion") or {}
+            n = {"id": it["id"], "nivel": j.get("nivel"), "fecha": it["fecha"],
+                 "titulo": re.sub(r"\s+", " ", it["titulo"]).strip(), "url": it["url"]}
+            if j.get("municipio"):
+                n["municipio"] = j["municipio"]
+            if it.get("organismo") and it["organismo"] not in n["titulo"]:
+                n["organismo"] = it["organismo"]
+            r = _resumen(it)
+            if r:
+                n["resumen"] = r
+            meses.setdefault(it["fecha"][:7], []).append(n)
+    salida, indice = {}, []
+    for mes in sorted(meses, reverse=True):
+        normas = meses[mes]
+        # Primero leyes y decretos (lo que más pesa), después el resto; cada
+        # grupo de lo más nuevo a lo más viejo.
+        normas.sort(key=lambda n: (n["fecha"], n["id"]), reverse=True)
+        normas.sort(key=_peso)
+        salida[mes] = {"version": 2, "mes": mes, "normas": normas}
+        cuenta = {}
+        for n in normas:
+            cuenta[n["nivel"]] = cuenta.get(n["nivel"], 0) + 1
+        indice.append({"mes": mes, "desde": min(n["fecha"] for n in normas),
+                       "hasta": max(n["fecha"] for n in normas), "cantidad": cuenta})
+    return {"indice": {"version": 2, "meses": indice}, "meses": salida}
+
+
+def _escribir(ruta: Path, datos: dict) -> None:
+    texto = json.dumps(datos, ensure_ascii=False, separators=(",", ":")) + "\n"
+    if not ruta.exists() or ruta.read_text(encoding="utf-8") != texto:
+        ruta.write_text(texto, encoding="utf-8")
 
 
 def main() -> int:
     datos = armar()
-    SALIDA.write_text(json.dumps(datos, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    por = {}
-    for n in datos["normas"]:
-        por[n["nivel"]] = por.get(n["nivel"], 0) + 1
-    print(f"{len(datos['normas'])} normas sin ficha {por} → {SALIDA.relative_to(RAIZ)}")
+    SALIDA.mkdir(parents=True, exist_ok=True)
+    for mes, contenido in datos["meses"].items():
+        _escribir(SALIDA / f"{mes}.json", contenido)
+    for f in SALIDA.glob("*.json"):  # meses que ya no tienen nada
+        if f.stem != "indice" and f.stem not in datos["meses"]:
+            f.unlink()
+    _escribir(SALIDA / "indice.json", datos["indice"])
+    total = sum(len(m["normas"]) for m in datos["meses"].values())
+    print(f"{total} normas sin ficha en {len(datos['meses'])} meses → {SALIDA.relative_to(RAIZ)}")
     return 0
 
 
