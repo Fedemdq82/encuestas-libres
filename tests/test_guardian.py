@@ -1,7 +1,7 @@
 import json
 from datetime import date, datetime, timezone
 
-from guardian import (Hallazgo, armar_estado, claves_en_cuerpo, cuerpo_issue, dias_habiles_entre,
+from guardian import (Hallazgo, armar_estado, claves_en_cuerpo, cuerpo_issue, dias_habiles_entre, estado_robot,
                       enlaces, horarios, leer_cron, muestra_por_sitio, revisar_corridas,
                       revisar_datos)
 
@@ -120,3 +120,27 @@ def test_issue_y_estado():
     e = armar_estado(hs, {"fecha": "2026-12-09", "fin": "2026-12-10T01:13:00+00:00"}, None, None)
     assert e["estado"] == "problema" and len(e["problemas"]) == 2
     assert armar_estado([], None, None, None)["estado"] == "ok"
+
+
+COMPRAS = {"id": "compras_nacion", "nombre": "Compras del país", "donde": "GitHub", "cuando": "9:00"}
+
+
+def test_robot_compras_fallido_en_rojo():
+    ahora = utc(2026, 12, 11, 14, 0)
+    runs = [run(9, utc(2026, 12, 11, 12, 1), conclusion="failure")]
+    h, disparar = revisar_corridas(runs, utc(2026, 12, 11, 12, 0), ahora, CFG, COMPRAS)
+    assert not disparar and h[0].clave == "compras_nacion:fallo:9" and h[0].robot == "compras_nacion"
+    assert "«Compras del país»" in h[0].texto and "PC" not in h[0].texto
+    fila = estado_robot(COMPRAS, runs, h, None)
+    assert fila["estado"] == "problema" and fila["resultado"] == "failure" and fila["enlace"] == "https://x/9"
+    otro = estado_robot({"id": "guardian", "nombre": "Guardián"}, [run(1, ahora)], h, None)
+    assert otro["estado"] == "ok"
+
+
+def test_guardian_sin_horario_solo_mira_resultado():
+    h, disparar = revisar_corridas([], None, utc(2026, 12, 11, 14, 0), CFG, {"id": "guardian", "nombre": "Guardián"})
+    assert h == [] and not disparar
+
+
+def test_estado_incluye_robots():
+    assert armar_estado([], None, None, None, [{"id": "x"}])["robots"] == [{"id": "x"}]

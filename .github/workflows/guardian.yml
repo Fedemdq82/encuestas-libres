@@ -1,6 +1,6 @@
 name: Guardián
 
-# Vigila la actualización diaria (ver guardian/__init__.py). Corre en los
+# Vigila los tres robots (ver ROBOTS.md y guardian/__init__.py). Corre en los
 # servidores de GitHub, no en la PC de la ingesta, para poder avisar aunque esa
 # máquina esté apagada. Reporta en un issue (llega por mail) y en
 # docs/app/datos/estado.json (la app muestra la última actualización).
@@ -11,7 +11,7 @@ on:
     - cron: "37 */2 * * *"
   # Apenas termina cada ingesta, para avisar de un fallo sin esperar.
   workflow_run:
-    workflows: ["Ingesta diaria"]
+    workflows: ["Ingesta diaria", "Compras nacionales"]
     types: [completed]
   workflow_dispatch:
 

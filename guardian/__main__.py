@@ -18,7 +18,7 @@ from pathlib import Path
 import requests
 import yaml
 
-from . import (Hallazgo, armar_estado, claves_en_cuerpo, cuerpo_issue, enlaces, hora_ar,
+from . import (Hallazgo, armar_estado, claves_en_cuerpo, cuerpo_issue, enlaces, estado_robot, hora_ar,
                horarios, leer_cron, muestra_por_sitio, revisar_corridas, revisar_datos,
                ultima_corrida)
 
@@ -151,22 +151,45 @@ def main(argv=None) -> int:
     hallazgos: list[Hallazgo] = []
     repo, token = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
     gh = GitHub(repo, token) if repo and token else None
+    esta_corrida = os.environ.get("GITHUB_RUN_ID")
 
+    # Los tres robots (ver ROBOTS.md). Sin la lista en la config, solo la ingesta.
+    robots = cfg.get("robots") or [{"id": "ingesta", "workflow": workflow, "nombre": "la ingesta", "en_pc": True}]
+    corridas: dict[str, list[dict]] = {}
+    proximos: dict[str, datetime | None] = {}
     if gh:
-        runs = gh.get(f"/actions/workflows/{workflow}/runs", per_page=30)["workflow_runs"]
-        h, disparar = revisar_corridas(runs, ultimo, ahora, cfg)
-        if disparar and not args.solo_leer:
+        for robot in robots:
+            wf = robot["workflow"]
             try:
-                gh.send("POST", f"/actions/workflows/{workflow}/dispatches", {"ref": "main"})
-                print(f"Ingesta disparada a mano ({hora_ar(ahora)})")
+                runs = gh.get(f"/actions/workflows/{wf}/runs", per_page=30)["workflow_runs"]
             except requests.HTTPError as e:
-                h.append(Hallazgo("disparo", "problema",
-                                  f"El guardián no pudo disparar la ingesta: {e.response.status_code}."))
-        hallazgos += h
+                hallazgos.append(Hallazgo(f"{robot['id']}:sin_workflow", "problema",
+                                          f"No se pudo leer el robot «{robot['nombre']}» ({wf}): "
+                                          f"{e.response.status_code}.", None, robot["id"]))
+                continue
+            # El guardián no se juzga por la corrida que está haciendo ahora.
+            runs = [r for r in runs if str(r["id"]) != esta_corrida]
+            corridas[robot["id"]] = runs
+            ult = prox = None
+            if not robot.get("solo_resultado"):
+                ult, prox = horarios(leer_cron((RAIZ / ".github" / "workflows" / wf).read_text(encoding="utf-8")), ahora)
+            proximos[robot["id"]] = prox
+            h, disparar = revisar_corridas(runs, ult, ahora, cfg, robot)
+            if disparar and not args.solo_leer:
+                try:
+                    gh.send("POST", f"/actions/workflows/{wf}/dispatches", {"ref": "main"})
+                    print(f"{robot['nombre']}: disparado a mano ({hora_ar(ahora)})")
+                except requests.HTTPError as e:
+                    h.append(Hallazgo(f"{robot['id']}:disparo" if robot["id"] != "ingesta" else "disparo",
+                                      "problema", f"El guardián no pudo disparar «{robot['nombre']}»: "
+                                      f"{e.response.status_code}.", None, robot["id"]))
+            hallazgos += h
     else:
         print("Sin GITHUB_TOKEN/GITHUB_REPOSITORY: no se revisan las corridas de Actions.")
 
-    hallazgos += revisar_datos(DATOS, hoy, cfg)
+    for h in revisar_datos(DATOS, hoy, cfg):
+        h.robot = h.robot or "ingesta"
+        hallazgos.append(h)
     if not args.sin_red:
         hallazgos += revisar_app(cfg, ahora.timetuple().tm_yday)
 
@@ -187,7 +210,9 @@ def main(argv=None) -> int:
         if issue:
             print("Issue:", issue)
 
-    if escribir_estado(armar_estado(hallazgos, ultima_corrida(DATOS), proximo, issue)):
+    filas = [estado_robot(r, corridas[r["id"]], hallazgos, proximos.get(r["id"]))
+             for r in robots if r["id"] in corridas]
+    if escribir_estado(armar_estado(hallazgos, ultima_corrida(DATOS), proximo, issue, filas)):
         print("estado.json actualizado")
     return 0
 

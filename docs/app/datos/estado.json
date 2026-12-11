@@ -27,5 +27,43 @@
     }
   ],
   "issue": "https://github.com/Fedemdq82/lupa-ciudadana/issues/45",
-  "generado": "2026-12-11T02:41:59+00:00"
+  "generado": "2026-12-11T02:41:59+00:00",
+  "robots": [
+    {
+      "id": "ingesta",
+      "nombre": "Lectura diaria de boletines y Congreso",
+      "donde": "Tu PC en Argentina",
+      "cuando": "Lunes a viernes, 8:17",
+      "estado": "problema",
+      "ultima": "2026-12-11T00:53:14Z",
+      "resultado": "cancelled",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48685488365",
+      "proxima": "2026-12-11T11:17:00+00:00",
+      "detalle": "La última corrida de la ingesta (10/12 21:53) terminó con resultado «cancelled». Abrí el enlace y mirá el paso en rojo."
+    },
+    {
+      "id": "compras_nacion",
+      "nombre": "Compras del país",
+      "donde": "Servidores de GitHub",
+      "cuando": "Lunes a viernes, 9:00",
+      "estado": "ok",
+      "ultima": "2026-12-11T02:14:00Z",
+      "resultado": "success",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48696498402",
+      "proxima": "2026-12-11T12:00:00+00:00",
+      "detalle": null
+    },
+    {
+      "id": "guardian",
+      "nombre": "Guardián",
+      "donde": "Servidores de GitHub",
+      "cuando": "Cada 2 horas",
+      "estado": "ok",
+      "ultima": "2026-12-11T02:05:51Z",
+      "resultado": "success",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48695435386",
+      "proxima": null,
+      "detalle": null
+    }
+  ]
 }

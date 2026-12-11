@@ -3,7 +3,9 @@
 Corre en los servidores de GitHub (no en la PC de la ingesta), así sigue
 funcionando aunque esa máquina esté apagada. Revisa:
 
-- que la corrida programada de la ingesta haya arrancado, y si no, la dispara;
+- los tres robots (ingesta diaria, compras del país y el propio guardián): que
+  la corrida programada haya arrancado (si no, la dispara) y que la última no
+  haya fallado;
 - que no haya corridas esperando en la cola (señal de que el runner está apagado);
 - que la última corrida no haya fallado;
 - el reporte de salud del día (datos/corridas/): errores, alertas y fuentes omitidas;
@@ -38,6 +40,7 @@ class Hallazgo:
     nivel: str      # "problema" (abre issue) o "aviso"
     texto: str      # en castellano, para una persona
     enlace: str | None = None
+    robot: str | None = None  # id del robot al que corresponde (ver config/guardian.yaml)
 
     def dict(self) -> dict:
         return {k: v for k, v in asdict(self).items() if v is not None}
@@ -68,6 +71,8 @@ def dias_habiles_entre(desde: date, hasta: date) -> int:
 def _rango(campo: str, minimo: int, maximo: int) -> set[int]:
     if campo == "*":
         return set(range(minimo, maximo + 1))
+    if campo.startswith("*/"):
+        return set(range(minimo, maximo + 1, int(campo[2:])))
     valores: set[int] = set()
     for parte in campo.split(","):
         if "-" in parte:
@@ -110,46 +115,75 @@ def horarios(cron: str, ahora: datetime) -> tuple[datetime, datetime]:
 
 # ---------- corridas en GitHub Actions ----------
 
-def revisar_corridas(runs: list[dict], ultimo_horario: datetime, ahora: datetime,
-                     cfg: dict) -> tuple[list[Hallazgo], bool]:
-    """runs: corridas del workflow de la ingesta, de la más nueva a la más vieja,
-    como las da la API de GitHub. Devuelve los hallazgos y si hay que dispararla."""
+def revisar_corridas(runs: list[dict], ultimo_horario: datetime | None, ahora: datetime,
+                     cfg: dict, robot: dict | None = None) -> tuple[list[Hallazgo], bool]:
+    """runs: corridas del workflow del robot, de la más nueva a la más vieja,
+    como las da la API de GitHub. Devuelve los hallazgos y si hay que dispararlo.
+    Sin robot se entiende la ingesta diaria (lo de siempre). Con ultimo_horario
+    None no se revisa el atraso (el guardián no puede atrasarse a sí mismo)."""
+    robot = robot or {"id": "ingesta", "nombre": "la ingesta", "en_pc": True}
+    rid = robot["id"]
+    de = robot.get("de") or ("de la ingesta" if rid == "ingesta" else f"de «{robot['nombre']}»")
+    pre = "" if rid == "ingesta" else f"{rid}:"
     hallazgos: list[Hallazgo] = []
     margen = timedelta(minutes=30)
     for r in runs:
         creada = parse_iso(r["created_at"])
         if r["status"] in EN_COLA and ahora - creada > timedelta(hours=cfg.get("horas_en_cola", 1)):
             horas = int((ahora - creada).total_seconds() // 3600)
+            causa = ("Casi siempre es que la PC de la ingesta está apagada, suspendida o sin "
+                     "internet: prendela y fijate que el servicio del runner esté corriendo."
+                     if robot.get("en_pc") else "GitHub está demorado; si sigue así, cancelala y corrila a mano.")
             hallazgos.append(Hallazgo(
-                f"en_cola:{r['id']}", "problema",
-                f"Hay una corrida de la ingesta esperando en la cola desde hace {horas} h "
-                f"(desde el {hora_ar(creada)}). Casi siempre es que la PC de la ingesta "
-                "está apagada, suspendida o sin internet: prendela y fijate que el "
-                "servicio del runner esté corriendo.", r.get("html_url")))
+                f"{pre}en_cola:{r['id']}", "problema",
+                f"Hay una corrida {de} esperando en la cola desde hace {horas} h "
+                f"(desde el {hora_ar(creada)}). {causa}", r.get("html_url"), rid))
 
-    desde_horario = [r for r in runs if parse_iso(r["created_at"]) >= ultimo_horario - margen]
     activas = [r for r in runs if r["status"] in ACTIVAS]
-    atraso = ahora - ultimo_horario
     disparar = False
+    desde_horario = ([r for r in runs if parse_iso(r["created_at"]) >= ultimo_horario - margen]
+                     if ultimo_horario else runs)
+    atraso = ahora - ultimo_horario if ultimo_horario else timedelta(0)
     if not desde_horario and atraso > timedelta(hours=cfg.get("tolerancia_atraso_horas", 2)):
         horas = int(atraso.total_seconds() // 3600)
-        disparar = bool(cfg.get("disparar_si_atrasa", True)) and not activas
+        disparar = bool(robot.get("disparar_si_atrasa", cfg.get("disparar_si_atrasa", True))) and not activas
         accion = (" El guardián la dispara a mano." if disparar else
                   " Ya hay una corrida en curso o en cola." if activas else "")
         hallazgos.append(Hallazgo(
-            f"atrasada:{ultimo_horario:%Y-%m-%dT%H%M}", "aviso" if disparar or activas else "problema",
-            f"La corrida programada del {hora_ar(ultimo_horario)} no arrancó: GitHub la "
-            f"lleva atrasada {horas} h.{accion}"))
+            f"{pre}atrasada:{ultimo_horario:%Y-%m-%dT%H%M}", "aviso" if disparar or activas else "problema",
+            f"La corrida programada {de} del {hora_ar(ultimo_horario)} no arrancó: GitHub la "
+            f"lleva atrasada {horas} h.{accion}", None, rid))
 
     terminadas = [r for r in runs if r["status"] == "completed"]
     if terminadas and terminadas[0].get("conclusion") not in BIEN:
         r = terminadas[0]
         hallazgos.append(Hallazgo(
-            f"fallo:{r['id']}", "problema",
-            f"La última corrida de la ingesta ({hora_ar(parse_iso(r['created_at']))}) terminó "
+            f"{pre}fallo:{r['id']}", "problema",
+            f"La última corrida {de} ({hora_ar(parse_iso(r['created_at']))}) terminó "
             f"con resultado «{r.get('conclusion')}». Abrí el enlace y mirá el paso en rojo.",
-            r.get("html_url")))
+            r.get("html_url"), rid))
     return hallazgos, disparar
+
+
+def estado_robot(robot: dict, runs: list[dict], hallazgos: list[Hallazgo],
+                 proximo: datetime | None) -> dict:
+    """Una fila de la tabla de robots que muestra la app: verde o rojo."""
+    terminadas = [r for r in runs if r["status"] == "completed"]
+    ultima = terminadas[0] if terminadas else None
+    propios = [h for h in hallazgos if h.robot == robot["id"]]
+    problemas = [h for h in propios if h.nivel == "problema"]
+    return {
+        "id": robot["id"],
+        "nombre": robot["nombre"],
+        "donde": robot.get("donde", ""),
+        "cuando": robot.get("cuando", ""),
+        "estado": "problema" if problemas else "ok",
+        "ultima": ultima["created_at"] if ultima else None,
+        "resultado": ultima.get("conclusion") if ultima else None,
+        "enlace": ultima.get("html_url") if ultima else None,
+        "proxima": proximo.isoformat() if proximo else None,
+        "detalle": problemas[0].texto if problemas else (propios[0].texto if propios else None),
+    }
 
 
 # ---------- datos que dejó la ingesta ----------
@@ -250,7 +284,7 @@ def estado_general(hallazgos: list[Hallazgo]) -> str:
 
 
 def armar_estado(hallazgos: list[Hallazgo], corrida: dict | None, proximo: datetime | None,
-                 issue: str | None) -> dict:
+                 issue: str | None, robots: list[dict] | None = None) -> dict:
     """Contenido de docs/app/datos/estado.json (sin la marca de tiempo, que se
     agrega solo si algo cambió, para no hacer un commit en cada revisión)."""
     return {
@@ -261,6 +295,7 @@ def armar_estado(hallazgos: list[Hallazgo], corrida: dict | None, proximo: datet
         "proxima_programada": proximo.isoformat() if proximo else None,
         "problemas": [{"nivel": h.nivel, "texto": h.texto} for h in hallazgos],
         "issue": issue,
+        "robots": robots or [],
     }
 
 

@@ -198,3 +198,17 @@ h1:focus { outline: none; }
 .grilla-municipios { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .grilla-municipios .muni { min-height: 52px; font-size: 16px; padding: 6px 8px; line-height: 1.2; }
 #municipios { scroll-margin-top: 80px; }
+
+/* Estado de cada robot: verde o rojo */
+.robots { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.robot { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 12px; background: var(--verde-claro); }
+.robot.mal { background: var(--rojo-claro); }
+.robot .punto { flex: none; width: 14px; height: 14px; margin-top: 4px; border-radius: 50%; background: var(--verde); }
+.robot.mal .punto { background: var(--rojo); }
+.robot p { margin: 2px 0 0; }
+
+/* Buscador simple */
+.buscador { margin: 12px 0 4px; }
+.buscador .campo { margin-bottom: 4px; }
+.buscador p:empty { display: none; }
+[hidden] { display: none !important; }

@@ -13,6 +13,7 @@ Hoja de ruta (etapas, hitos y responsables): [docs/ROADMAP.md](docs/ROADMAP.md).
 - **Paso 2, ingesta de fuentes oficiales:** en este repositorio. Descarga a diario normas y proyectos, los clasifica y genera borradores de ficha con cita textual al documento oficial. Ver [docs/INGESTA.md](docs/INGESTA.md).
 - **Paso 3, app del piloto de San Miguel de Tucumán:** fichas de normas reales con citas del Boletín Oficial, cuestionario, encuesta no validada y resultados. Ver [docs/PILOTO.md](docs/PILOTO.md).
 - **Auditoría ciudadana de compras (prototipo):** precio por unidad de compras de Tucumán, comparado con la compra anterior del mismo ítem en tres vistas (misma época, inflación, dólar oficial). Ver [docs/COMPRAS.md](docs/COMPRAS.md).
+- **Robots que actualizan la app** (qué hace cada uno, dónde corre, a qué hora y qué hacer si falla): [ROBOTS.md](ROBOTS.md).
 - Paso 4, identidad real y transparencia: pendiente.
 
 ## Probarlo en tu computadora
