@@ -13,7 +13,7 @@ from __future__ import annotations
 import json
 import re
 import shutil
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from . import diputados as dip
@@ -56,7 +56,16 @@ def es_ley(p: dict) -> bool:
     return t in ("PL", "LEY") or t.endswith(" DE LEY")
 
 
-def armar(datos: Path, desde: str, salida: Path = SALIDA) -> dict:
+def ventana(desde: str, hoy: date | None = None) -> str:
+    """Inicio de los "últimos 12 meses": así todos se comparan en el mismo
+    período, sin importar cuántos años lleve cada uno en el cargo."""
+    hace_un_anio = ((hoy or date.today()) - timedelta(days=365)).isoformat()
+    return max(desde, hace_un_anio)
+
+
+def armar(datos: Path, desde: str, salida: Path = SALIDA, hoy: date | None = None) -> dict:
+    inicio = ventana(desde, hoy)
+    fecha_votacion: dict[str, str] = {}
     legisladores: list[dict] = []
     hasta_abiertos = ""
     votaciones: list[dict] = []
@@ -111,6 +120,7 @@ def armar(datos: Path, desde: str, salida: Path = SALIDA) -> dict:
                 if lid:
                     por_legislador[lid]["votos"][a["id"]] = v["voto"]
             _escribir(salida / "v" / f"{a['id']}.json", {"id": a["id"], "votos": filas})
+            fecha_votacion[a["id"]] = a["fecha"]
             votaciones.append({
                 "id": a["id"], "c": camara[0], "fecha": a["fecha"], "titulo": a["titulo"],
                 "tipo": a.get("tipo", ""), "res": a["resultado"], "url": a["url"],
@@ -119,18 +129,24 @@ def armar(datos: Path, desde: str, salida: Path = SALIDA) -> dict:
 
         for l in legis:
             d = por_legislador[l["id"]]
-            proyectos = [p for p in d["proyectos"] if not p.get("fecha") or p["fecha"] >= desde]
+            proyectos = [p for p in d["proyectos"] if not p.get("fecha") or p["fecha"] >= inicio]
             votos = d["votos"]
+            en_ventana = [x for vid, x in votos.items() if fecha_votacion.get(vid, "") >= inicio]
             autor = [p for p in proyectos if p.get("autor")]
             legisladores.append({
                 "id": l["id"], "c": camara[0], "ap": l["apellido"], "no": l["nombre"],
                 "prov": l["provincia"], "bloque": l["bloque"], "foto": l["foto"], "url": l["url"],
                 "desde": l["desde"], "hasta": l["hasta"],
+                # Todo en los últimos 12 meses. p: firmados; pa: como autor
+                # principal; pl / pla: lo mismo, solo proyectos de ley; ps: firmados
+                # sin dato todavía de quién es el autor (Diputados reciente).
                 "p": len(proyectos),
                 "pa": len(autor),
                 "pl": sum(1 for p in proyectos if es_ley(p)),
-                "vt": len(votos),
-                "vp": sum(1 for x in votos.values() if x in PRESENTE),
+                "pla": sum(1 for p in autor if es_ley(p)),
+                "ps": sum(1 for p in proyectos if p.get("autor") is None),
+                "vt": len(en_ventana),
+                "vp": sum(1 for x in en_ventana if x in PRESENTE),
             })
             _escribir(salida / "l" / f"{l['id']}.json", {
                 "id": l["id"],
@@ -153,6 +169,8 @@ def armar(datos: Path, desde: str, salida: Path = SALIDA) -> dict:
         "version": 1,
         "actualizado": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "desde": desde,
+        # Los números de cada legislador cuentan desde acá (últimos 12 meses).
+        "ventana": inicio,
         "fuentes": FUENTES,
         # Hasta qué fecha llegan los datos abiertos de Diputados (autor principal).
         "diputados_abiertos_hasta": hasta_abiertos,

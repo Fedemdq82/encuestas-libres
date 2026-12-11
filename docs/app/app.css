@@ -267,3 +267,5 @@ h1:focus { outline: none; }
 .selector-fecha { margin: 4px 0 14px; }
 .selector-fecha .chico { margin: 8px 0 4px; }
 .selector-fecha .chip-boton { min-height: 44px; }
+.segmento.cuatro { grid-template-columns: 1fr 1fr; }
+.segmento.cuatro .chip-boton { font-size: 15px; }

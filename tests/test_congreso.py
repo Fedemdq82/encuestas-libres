@@ -1,4 +1,5 @@
 import json
+from datetime import date
 
 from congreso import armar, diputados, senado
 from congreso.provincias import PROVINCIAS, codigo
@@ -112,13 +113,14 @@ def test_armar(tmp_path):
     (salida / "l").mkdir(parents=True)
     (salida / "l" / "s1.json").write_text("{}")
 
-    r = armar.armar(datos, "2025-12-10", salida)
+    r = armar.armar(datos, "2025-12-10", salida, hoy=date(2026, 12, 11))
     assert r["Senado"] == {"legisladores": 2, "votaciones": 1, "proyectos": 3}
     assert not (salida / "l" / "s1.json").exists()
 
     ind = json.loads((salida / "indice.json").read_text(encoding="utf-8"))
     abad = next(l for l in ind["legisladores"] if l["id"] == "s546")
-    assert (abad["p"], abad["pa"], abad["pl"], abad["vt"], abad["vp"]) == (3, 1, 1, 1, 1)
+    assert (abad["p"], abad["pa"], abad["pl"], abad["pla"], abad["vt"], abad["vp"]) == (3, 1, 1, 1, 1, 1)
+    assert ind["ventana"] == "2025-12-11"
     aguero = next(l for l in ind["legisladores"] if l["id"] == "d-gcaguero")
     assert (aguero["vt"], aguero["vp"], aguero["pa"]) == (1, 1, 0)
     ali = next(l for l in ind["legisladores"] if l["id"] == "d-eali")
@@ -166,3 +168,8 @@ def test_diputados_datos_abiertos_y_union():
     assert [(p["exp"], p["autor"]) for p in u] == [
         ("6246-D-2026", None), ("50-D-2026", True), ("1200-D-2026", True), ("5938-D-2025", None)]
     assert armar.es_ley({"tipo": "Mensaje y proyecto de ley"}) and not armar.es_ley({"tipo": "Resolucion"})
+
+
+def test_ventana_ultimos_12_meses():
+    assert armar.ventana("2025-12-10", date(2026, 6, 1)) == "2025-12-10"
+    assert armar.ventana("2025-12-10", date(2027, 8, 1)) == "2026-08-01"
