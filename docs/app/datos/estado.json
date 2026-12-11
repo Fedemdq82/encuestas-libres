@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "estado": "problema",
-  "fecha_datos": "2026-12-09",
-  "ultima_ingesta": "2026-12-10T01:13:00+00:00",
+  "estado": "aviso",
+  "fecha_datos": "2026-12-10",
+  "ultima_ingesta": "2026-12-11T03:10:03+00:00",
   "proxima_programada": "2026-12-11T11:17:00+00:00",
   "problemas": [
     {
-      "nivel": "problema",
-      "texto": "La última corrida de la ingesta (10/12 23:25) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
+      "nivel": "aviso",
+      "texto": "hcdn: omitida. https://datos.hcdn.gob.ar/api/3/action/package_show?id=proyectos-parlamentarios solo acepta conexiones desde Argentina. Correr la ingesta desde una máquina en Argentina."
     },
     {
-      "nivel": "problema",
-      "texto": "Los datos son viejos: la última corrida que guardó resultados es del 9/12 (2 días hábiles atrás)."
+      "nivel": "aviso",
+      "texto": "concejo_smt: la descarga falló (ConnectionError: HTTPSConnectionPool(host='hcdtucuman.com.ar', port=443): Max retries exceeded with url: /wp-json/wp/v2/media?mime_type=application/pdf&per_page=50&page=1&after=2026-11-25T00:00:00&bef). Puede ser el sitio caído o un cambio de formato: correr «python -m ingesta diagnostico»."
     },
     {
       "nivel": "aviso",
@@ -26,20 +26,19 @@
       "texto": "Enlace roto en la app (404): https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
     }
   ],
-  "issue": "https://github.com/Fedemdq82/lupa-ciudadana/issues/45",
-  "generado": "2026-12-11T02:41:59+00:00",
+  "issue": null,
   "robots": [
     {
       "id": "ingesta",
       "nombre": "Lectura diaria de boletines y Congreso",
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:17",
-      "estado": "problema",
-      "ultima": "2026-12-11T00:53:14Z",
-      "resultado": "cancelled",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48685488365",
+      "estado": "ok",
+      "ultima": "2026-12-11T02:54:44Z",
+      "resultado": "success",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48701806906",
       "proxima": "2026-12-11T11:17:00+00:00",
-      "detalle": "La última corrida de la ingesta (10/12 21:53) terminó con resultado «cancelled». Abrí el enlace y mirá el paso en rojo."
+      "detalle": "hcdn: omitida. https://datos.hcdn.gob.ar/api/3/action/package_show?id=proyectos-parlamentarios solo acepta conexiones desde Argentina. Correr la ingesta desde una máquina en Argentina."
     },
     {
       "id": "compras_nacion",
@@ -47,9 +46,9 @@
       "donde": "Servidores de GitHub",
       "cuando": "Lunes a viernes, 9:00",
       "estado": "ok",
-      "ultima": "2026-12-11T02:14:00Z",
+      "ultima": "2026-12-11T02:23:35Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48696498402",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48697753294",
       "proxima": "2026-12-11T12:00:00+00:00",
       "detalle": null
     },
@@ -59,11 +58,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada 2 horas",
       "estado": "ok",
-      "ultima": "2026-12-11T02:05:51Z",
+      "ultima": "2026-12-11T02:41:42Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48695435386",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48700130732",
       "proxima": null,
       "detalle": null
     }
-  ]
+  ],
+  "generado": "2026-12-11T03:11:05+00:00"
 }
