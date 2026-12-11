@@ -1,13 +1,17 @@
 {
   "version": 1,
-  "estado": "aviso",
+  "estado": "problema",
   "fecha_datos": "2026-12-09",
   "ultima_ingesta": "2026-12-10T01:13:00+00:00",
   "proxima_programada": "2026-12-11T11:17:00+00:00",
   "problemas": [
     {
-      "nivel": "aviso",
-      "texto": "La corrida programada del 10/12 08:17 no arrancó: GitHub la lleva atrasada 5 h. El guardián la dispara a mano."
+      "nivel": "problema",
+      "texto": "La última corrida de la ingesta (10/12 21:53) terminó con resultado «cancelled». Abrí el enlace y mirá el paso en rojo."
+    },
+    {
+      "nivel": "problema",
+      "texto": "Los datos son viejos: la última corrida que guardó resultados es del 9/12 (2 días hábiles atrás)."
     },
     {
       "nivel": "aviso",
@@ -22,6 +26,6 @@
       "texto": "Enlace roto en la app (404): https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD"
     }
   ],
-  "issue": null,
-  "generado": "2026-12-10T16:53:18+00:00"
+  "issue": "https://github.com/Fedemdq82/lupa-ciudadana/issues/45",
+  "generado": "2026-12-11T02:06:17+00:00"
 }
