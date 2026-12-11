@@ -1,25 +1,17 @@
 {
   "version": 1,
   "estado": "aviso",
-  "fecha_datos": "2026-12-10",
-  "ultima_ingesta": "2026-12-11T03:10:03+00:00",
-  "proxima_programada": "2026-12-11T11:17:00+00:00",
+  "fecha_datos": "2026-12-11",
+  "ultima_ingesta": "2026-12-11T14:47:26+00:00",
+  "proxima_programada": "2026-12-14T11:17:00+00:00",
   "problemas": [
     {
       "nivel": "aviso",
-      "texto": "hcdn: omitida. https://datos.hcdn.gob.ar/api/3/action/package_show?id=proyectos-parlamentarios solo acepta conexiones desde Argentina. Correr la ingesta desde una máquina en Argentina."
-    },
-    {
-      "nivel": "aviso",
-      "texto": "concejo_smt: la descarga falló (ConnectionError: HTTPSConnectionPool(host='hcdtucuman.com.ar', port=443): Max retries exceeded with url: /wp-json/wp/v2/media?mime_type=application/pdf&per_page=50&page=1&after=2026-11-25T00:00:00&bef). Puede ser el sitio caído o un cambio de formato: correr «python -m ingesta diagnostico»."
+      "texto": "La corrida programada de «Compras del país» del 11/12 09:00 no arrancó: GitHub la lleva atrasada 2 h. El guardián la dispara a mano."
     },
     {
       "nivel": "aviso",
       "texto": "concejo_smt: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
-    },
-    {
-      "nivel": "aviso",
-      "texto": "hcdn: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
     },
     {
       "nivel": "aviso",
@@ -34,11 +26,11 @@
       "donde": "Tu PC en Argentina",
       "cuando": "Lunes a viernes, 8:17",
       "estado": "ok",
-      "ultima": "2026-12-11T02:54:44Z",
+      "ultima": "2026-12-11T14:38:44Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48701806906",
-      "proxima": "2026-12-11T11:17:00+00:00",
-      "detalle": "hcdn: omitida. https://datos.hcdn.gob.ar/api/3/action/package_show?id=proyectos-parlamentarios solo acepta conexiones desde Argentina. Correr la ingesta desde una máquina en Argentina."
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48804578553",
+      "proxima": "2026-12-14T11:17:00+00:00",
+      "detalle": "concejo_smt: todavía no trajo ninguna publicación. Si el sitio publica, revisar el conector."
     },
     {
       "id": "compras_nacion",
@@ -49,7 +41,19 @@
       "ultima": "2026-12-11T02:23:35Z",
       "resultado": "success",
       "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48697753294",
-      "proxima": "2026-12-11T12:00:00+00:00",
+      "proxima": "2026-12-14T12:00:00+00:00",
+      "detalle": "La corrida programada de «Compras del país» del 11/12 09:00 no arrancó: GitHub la lleva atrasada 2 h. El guardián la dispara a mano."
+    },
+    {
+      "id": "congreso",
+      "nombre": "Qué hace cada legislador",
+      "donde": "Tu PC en Argentina",
+      "cuando": "Lunes a viernes, 10:37",
+      "estado": "ok",
+      "ultima": "2026-12-11T14:37:08Z",
+      "resultado": "success",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48804292340",
+      "proxima": "2026-12-14T13:37:00+00:00",
       "detalle": null
     },
     {
@@ -58,12 +62,12 @@
       "donde": "Servidores de GitHub",
       "cuando": "Cada 2 horas",
       "estado": "ok",
-      "ultima": "2026-12-11T03:10:29Z",
+      "ultima": "2026-12-11T09:24:44Z",
       "resultado": "success",
-      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48703797474",
+      "enlace": "https://github.com/Fedemdq82/lupa-ciudadana/actions/runs/48753823756",
       "proxima": null,
       "detalle": null
     }
   ],
-  "generado": "2026-12-11T09:25:11+00:00"
+  "generado": "2026-12-11T14:48:08+00:00"
 }
