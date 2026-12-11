@@ -4,7 +4,7 @@
  "anio": 2026,
  "fuente": "https://www.boletinoficial.gob.ar/seccion/tercera",
  "desde": "2026-11-02",
- "buscado": "2026-12-10",
+ "buscado": "2026-12-11",
  "pareto": 0.8,
  "total_ars": 3530743962.26,
  "adjudicaciones": [
@@ -886,6 +886,30 @@
    "objeto": "Sin descripción en el aviso",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421733/20261204",
    "fecha_boletin": "04/12/2026"
+  },
+  {
+   "id": "bo3-2422150",
+   "organismo": "ARMADA ARGENTINA",
+   "procedimiento": "Licitación Pública 319/2026",
+   "objeto": "La adquisición de repuestos para Aeronave SH-3H (gancho de carga, válvula de freno, cono de rodamiento, retén, cojinete, etc.) imprescindible contar con dichos repuestos para realizar el mantenimiento preventivo en dicha Aeronave",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422150/20261211",
+   "fecha_boletin": "11/12/2026"
+  },
+  {
+   "id": "bo3-2422151",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL ADUANERA CENTRAL",
+   "procedimiento": "Adjudicaciones Varias",
+   "objeto": "Mantenimiento Edilicio Edificio Zona Primaria Aduanera La Rioja",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422151/20261211",
+   "fecha_boletin": "11/12/2026"
+  },
+  {
+   "id": "bo3-2422152",
+   "organismo": "AGENCIA DE ADMINISTRACIÓN DE BIENES DEL ESTADO",
+   "procedimiento": "Subasta Pública 75/2026",
+   "objeto": "Venta Inmueble Santos Dumont Nº 2.677 - CIUDAD AUTÓNOMA DE BUENOS AIRES",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422152/20261211",
+   "fecha_boletin": "11/12/2026"
   }
  ]
 }
