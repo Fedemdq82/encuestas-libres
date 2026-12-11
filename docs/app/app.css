@@ -264,3 +264,6 @@ h1:focus { outline: none; }
 .segmento.tres .chip-boton { font-size: 14px; padding: 0 4px; line-height: 1.15; }
 .puesto { flex: none; width: 30px; text-align: center; font-size: 18px; font-weight: 800; color: var(--texto-3); }
 .lista-normas li:nth-child(-n+3) .puesto { color: var(--ocre); }
+.selector-fecha { margin: 4px 0 14px; }
+.selector-fecha .chico { margin: 8px 0 4px; }
+.selector-fecha .chip-boton { min-height: 44px; }

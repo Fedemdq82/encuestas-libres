@@ -393,32 +393,86 @@
   }
 
   // Ya decidido
-  // Normas del Boletín que todavía no tienen ficha (datos/boletin.json): título oficial y enlace.
-  var boletin;
-  function cargarBoletin() {
-    if (boletin !== undefined) return Promise.resolve(boletin);
-    return fetch('datos/boletin.json', { cache: 'no-cache' })
+  // Normas del Boletín que todavía no tienen ficha: título oficial y enlace.
+  // datos/boletin/indice.json dice qué meses hay; cada mes está en su archivo
+  // (AAAA-MM.json) y se baja solo el que se mira.
+  var indiceBoletin, mesesBoletin = {}, elegidoBoletin = { anio: null, mes: null };
+  var NOMBRE_MES = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'];
+  function traer(url) {
+    return fetch(url, { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.json() : null; })
-      .catch(function () { return null; })
-      .then(function (j) { boletin = j; return j; });
+      .catch(function () { return null; });
+  }
+  function cargarIndiceBoletin() {
+    if (indiceBoletin !== undefined) return Promise.resolve(indiceBoletin);
+    return traer('datos/boletin/indice.json').then(function (j) { indiceBoletin = j; return j; });
+  }
+  function cargarMesBoletin(mes) {
+    if (!mesesBoletin[mes]) mesesBoletin[mes] = traer('datos/boletin/' + mes + '.json').then(function (j) {
+      if (!j) delete mesesBoletin[mes];
+      return j ? j.normas : [];
+    });
+    return mesesBoletin[mes];
   }
   var MAX_OTRAS = 20;
-  function otrasHTML(e, b) {
-    if (!b) return '';
-    var lista = b.normas.filter(function (n) {
-      return n.nivel === e.nivel && (e.nivel !== 'municipal' || n.municipio === e.municipio);
-    });
-    if (!lista.length) return '';
+  function delLugar(e) {
+    return function (n) { return n.nivel === e.nivel && (e.nivel !== 'municipal' || n.municipio === e.municipio); };
+  }
+  function selectorBoletinHTML(meses) {
+    var anios = [];
+    meses.forEach(function (m) { var a = m.mes.slice(0, 4); if (anios.indexOf(a) < 0) anios.push(a); });
+    var sel = elegidoBoletin;
+    var html = anios.length > 1 ? '<p class="chico">Año</p><div class="chips" role="group" aria-label="Año">' + anios.map(function (a) {
+      return '<button class="chip-boton" data-anio="' + a + '" aria-pressed="' + (a === sel.anio) + '">' + a + '</button>';
+    }).join('') + '</div>' : '';
+    var delAnio = meses.filter(function (m) { return m.mes.slice(0, 4) === sel.anio; });
+    html += '<p class="chico">Mes de ' + esc(sel.anio) + '</p><div class="chips" role="group" aria-label="Mes">' + delAnio.map(function (m) {
+      return '<button class="chip-boton" data-mes="' + m.mes + '" aria-pressed="' + (m.mes === sel.mes) + '">' + NOMBRE_MES[Number(m.mes.slice(5)) - 1] + '</button>';
+    }).join('') + (delAnio.length > 1 ? '<button class="chip-boton" data-mes="" aria-pressed="' + (sel.mes === '') + '">Todo ' + esc(sel.anio) + '</button>' : '') + '</div>';
+    return '<div class="selector-fecha">' + html + '</div>';
+  }
+  function otrasListaHTML(lista, etiqueta) {
+    if (!lista.length) return '<p class="chico">No hay otras normas en ' + esc(etiqueta) + '.</p>';
     var filas = lista.map(function (n, i) {
       return '<li data-buscable' + (i >= MAX_OTRAS ? ' data-extra hidden' : '') + '><a class="norma-link" href="' + esc(n.url) + '" target="_blank" rel="noopener">' +
         '<span class="t" style="font-size:16px">' + esc(n.titulo) + '</span>' +
         (n.resumen ? '<span class="meta">' + esc(n.resumen) + '</span>' : '') +
         '<span class="meta">' + (n.organismo ? esc(n.organismo) + ' · ' : '') + 'Boletín Oficial del ' + esc(fecha(n.fecha)) + ' ↗</span></a></li>';
     }).join('');
-    return '<h2 data-titulo>Todo lo demás que se publicó</h2>' +
-      '<ul class="lista-normas" data-grupo>' + filas + '</ul>' +
-      '<p class="chico" data-sin-busqueda>Del ' + esc(fecha(b.desde)) + ' al ' + esc(fecha(b.hasta)) + ': ' + lista.length + ' normas con su título oficial. Todavía no tienen resumen ni preguntas; tocá una para leerla en el Boletín Oficial.</p>' +
+    return '<ul class="lista-normas" data-grupo>' + filas + '</ul>' +
+      '<p class="chico" data-sin-busqueda>' + esc(etiqueta) + ': ' + lista.length + (lista.length === 1 ? ' norma' : ' normas') + ' con su título oficial. Todavía no tienen resumen ni preguntas; tocá una para leerla en el Boletín Oficial.</p>' +
       (lista.length > MAX_OTRAS ? '<button class="boton secundario" id="ver-todas" data-sin-busqueda>Ver las ' + lista.length + '</button>' : '');
+  }
+  // Pinta "Todo lo demás que se publicó" en `el`. Devuelve false si no hay nada para este lugar.
+  function pintarOtras(el, e, idx) {
+    var meses = ((idx && idx.meses) || []).filter(function (m) { return (m.cantidad[e.nivel] || 0) > 0; });
+    if (!meses.length) return false;
+    var sel = elegidoBoletin;
+    if (!meses.some(function (m) { return m.mes.slice(0, 4) === sel.anio; })) { sel.anio = meses[0].mes.slice(0, 4); sel.mes = null; }
+    var delAnio = meses.filter(function (m) { return m.mes.slice(0, 4) === sel.anio; });
+    if (sel.mes === null || (sel.mes && !delAnio.some(function (m) { return m.mes === sel.mes; }))) sel.mes = delAnio[0].mes;
+    var aTraer = sel.mes ? [sel.mes] : delAnio.map(function (m) { return m.mes; });
+    var etiqueta = sel.mes ? NOMBRE_MES[Number(sel.mes.slice(5)) - 1] + ' de ' + sel.anio : 'Todo ' + sel.anio;
+    el.innerHTML = '<h2>Todo lo demás que se publicó</h2>' + selectorBoletinHTML(meses) + '<div id="otras-lista"><p class="chico">Cargando…</p></div>';
+    el.querySelectorAll('[data-anio]').forEach(function (b) {
+      b.addEventListener('click', function () { sel.anio = b.getAttribute('data-anio'); sel.mes = null; pintarOtras(el, e, idx); });
+    });
+    el.querySelectorAll('[data-mes]').forEach(function (b) {
+      b.addEventListener('click', function () { sel.mes = b.getAttribute('data-mes'); pintarOtras(el, e, idx); });
+    });
+    Promise.all(aTraer.map(cargarMesBoletin)).then(function (partes) {
+      var cont = document.getElementById('otras-lista');
+      if (!cont || !/^#\/decidido/.test(location.hash)) return;
+      var lista = [].concat.apply([], partes).filter(delLugar(e));
+      cont.innerHTML = otrasListaHTML(lista, etiqueta);
+      var todas = document.getElementById('ver-todas');
+      if (todas) todas.addEventListener('click', function () {
+        cont.querySelectorAll('[data-extra]').forEach(function (x) { x.removeAttribute('data-extra'); x.hidden = false; });
+        todas.remove();
+      });
+      var c = document.getElementById('busca'); if (c && c.value) c.dispatchEvent(new Event('search'));
+    });
+    return true;
   }
 
   function pantallaDecidido() {
@@ -438,17 +492,10 @@
       '<div id="otras"></div>' +
       '</main>', 'Ya decidido');
     activarBuscador();
-    cargarBoletin().then(function (b) {
+    cargarIndiceBoletin().then(function (idx) {
       var el = document.getElementById('otras');
       if (!el || !/^#\/decidido/.test(location.hash)) return;
-      var html = otrasHTML(e, b);
-      el.innerHTML = html || (lista.length ? '' : vacioHTML(e));
-      var todas = document.getElementById('ver-todas');
-      if (todas) todas.addEventListener('click', function () {
-        el.querySelectorAll('[data-extra]').forEach(function (x) { x.removeAttribute('data-extra'); x.hidden = false; });
-        todas.remove();
-      });
-      var c = document.getElementById('busca'); if (c && c.value) c.dispatchEvent(new Event('search'));
+      if (!pintarOtras(el, e, idx) && !lista.length) el.innerHTML = vacioHTML(e);
     });
     app.querySelectorAll('[data-nivel]').forEach(function (b) {
       b.addEventListener('click', function () { location.hash = '#/donde'; });

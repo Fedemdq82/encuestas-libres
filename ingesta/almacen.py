@@ -59,8 +59,11 @@ def existe(item: Item) -> bool:
     return item.id in indice(item.fuente) or ruta_item(item).exists()
 
 
-def guardar_item(item: Item, original: bytes | None = None, extension: str = "html") -> dict:
-    """Guarda un item nuevo con el hash de su original. No pisa uno existente."""
+def guardar_item(item: Item, original: bytes | None = None, extension: str = "html",
+                 estado: str = "descargado") -> dict:
+    """Guarda un item nuevo con el hash de su original. No pisa uno existente.
+    Lo traído como histórico queda en estado "historico": se lista en la app
+    con su título oficial, pero la IA no lo procesa."""
     ruta = ruta_item(item)
     if existe(item):
         return {}
@@ -79,7 +82,7 @@ def guardar_item(item: Item, original: bytes | None = None, extension: str = "ht
         }
     if item.texto:
         registro["texto_sha256"] = sha256(item.texto)
-    registro["estado"] = "descargado"  # -> clasificado -> ficha_borrador -> auditado
+    registro["estado"] = estado  # descargado -> clasificado -> ficha_borrador -> auditado
     escribir(ruta, registro)
     indice(item.fuente).add(item.id)
     p = _ruta_indice(item.fuente)

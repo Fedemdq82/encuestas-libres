@@ -36,6 +36,19 @@ def ventana(conector, hoy: date) -> tuple[date, date]:
     return desde, hoy
 
 
+def cursor_nuevo(previo: dict, hasta: date, hoy: date, hubo_datos: bool) -> dict:
+    """Estado a guardar tras revisar una fuente. Al cargar el histórico
+    (--hasta en el pasado) el cursor no retrocede: la corrida diaria sigue
+    desde donde iba."""
+    def mayor(a, b):
+        return max(x for x in (a, b) if x) if (a or b) else None
+    return {
+        "hasta": mayor(previo.get("hasta"), hasta.isoformat()),
+        "corrida": almacen.ahora(),
+        "ultimo_con_datos": mayor(previo.get("ultimo_con_datos"), hoy.isoformat() if hubo_datos else None),
+    }
+
+
 DIAS_SIN_DATOS_TOLERADOS = 5  # cubre fines de semana largos y feriados puente
 
 
@@ -75,14 +88,12 @@ def descargar(args) -> dict:
                 if args.prueba:
                     print(f"  {d.item.fecha} {d.item.jurisdiccion.clave()} | {d.item.titulo[:90]}")
                     continue
-                if almacen.guardar_item(d.item, d.original, d.extension):
+                if almacen.guardar_item(d.item, d.original, d.extension,
+                                        estado="historico" if args.historico else "descargado"):
                     res["nuevos"] += 1
             if not args.prueba:
                 previo = almacen.leer_estado(c.nombre)
-                almacen.guardar_estado(c.nombre, {
-                    "hasta": hasta.isoformat(), "corrida": almacen.ahora(),
-                    "ultimo_con_datos": hoy.isoformat() if res["vistos"] else previo.get("ultimo_con_datos"),
-                })
+                almacen.guardar_estado(c.nombre, cursor_nuevo(previo, hasta, hoy, bool(res["vistos"])))
         except http.SoloDesdeArgentina as e:
             # Conocido y no se arregla con código: se informa sin hacer fallar la corrida.
             res["omitida"] = (f"{e}. Correr la ingesta desde una máquina en Argentina; si la PC "
@@ -99,7 +110,7 @@ def descargar(args) -> dict:
         print(f"  -> {res}")
         reporte["fuentes"][c.nombre] = res
     reporte["fin"] = almacen.ahora()
-    if not args.prueba:
+    if not args.prueba and not args.historico:  # el histórico no cuenta como corrida del día
         almacen.escribir(almacen.RAIZ / "corridas" / f"{hoy.isoformat()}.json", reporte)
     return reporte
 
@@ -146,6 +157,8 @@ def main(argv=None) -> int:
         sp.add_argument("--fuente", action="append", help="limitar a una fuente (repetible)")
         sp.add_argument("--desde", help="AAAA-MM-DD, pisa el cursor guardado")
         sp.add_argument("--hasta", help="AAAA-MM-DD, por defecto hoy")
+        sp.add_argument("--historico", action="store_true",
+                        help="carga de histórico: guarda sin pasar por la IA")
         sp.add_argument("--forzar-semanales", action="store_true", help="correr InfoLEG y SAIJ aunque no sea lunes")
         sp.add_argument("--prueba", action="store_true", help="no guarda nada, muestra lo que encuentra")
         sp.add_argument("--limite", type=int, default=5, help="con --prueba, máximo por fuente")
