@@ -1,0 +1,112 @@
+{
+ "pagina1": {
+  "items": [
+   {
+    "clave": "pap-296296",
+    "expediente": "0368-PE-2026",
+    "tipo": "MENSAJE",
+    "titulo": "COMUNICA EL DICTADO DEL DECRETO Nº 1442/26, POR EL CUAL SE AMPLIA EL TEMARIO DE SESIONES EXTRAORDINARIAS.",
+    "sumario": null,
+    "autor": "MILEI, JAVIER GERARDO",
+    "autor_distrito": null,
+    "autor_bloque": "PODER EJECUTIVO",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Senado",
+    "periodo": 144,
+    "publicacion_tipo": "DAE",
+    "publicacion_numero": 96,
+    "publicacion_fecha": "2026-12-03",
+    "comisiones": [
+     "A LA PRESIDENCIA"
+    ],
+    "estado": "en_tramite",
+    "ley_nro": null,
+    "fecha_presentacion": "2026-12-03",
+    "expediente_de": "Senado",
+    "exp_diputados": null,
+    "exp_senado": "0368-PE-2026",
+    "texto_pdf": null,
+    "dictamenes": null,
+    "movimientos": null,
+    "firmantes": null,
+    "giros": null,
+    "tramite_comision": null
+   },
+   {
+    "clave": "pap-296295",
+    "expediente": "6523-D-2026",
+    "tipo": "RESOLUCION",
+    "titulo": "RENDIR HOMENAJE A LAS VICTIMAS DE LOS CRIMENES COMETIDOS POR EL EJERCITO REVOLUCIONARIO DEL PUEBLO (ERP), CONDUCIDO POR MARIO ROBERTO SANTUCHO.",
+    "sumario": null,
+    "autor": "MAYORAZ, NICOLAS",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 36,
+    "camara_origen": "Diputados",
+    "periodo": 144,
+    "publicacion_tipo": "TP",
+    "publicacion_numero": 186,
+    "publicacion_fecha": "2026-12-02",
+    "comisiones": [
+     "LABOR PARLAMENTARIA"
+    ],
+    "estado": "en_tramite",
+    "ley_nro": null,
+    "fecha_presentacion": "2026-12-02",
+    "expediente_de": "Diputados",
+    "exp_diputados": "6523-D-2026",
+    "exp_senado": null,
+    "texto_pdf": "6b1005498afd6.pdf",
+    "dictamenes": null,
+    "movimientos": null,
+    "firmantes": null,
+    "giros": null,
+    "tramite_comision": null
+   }
+  ],
+  "total": 3,
+  "datos": {
+   "hasta": "2026-12-03"
+  }
+ },
+ "pagina2": {
+  "items": [
+   {
+    "clave": "pap-296290",
+    "expediente": "6526-D-2026",
+    "tipo": "LEY",
+    "titulo": "DEMOCRATIZACION DE LA REPRESENTACION POLITICA, LA TRANSPARENCIA Y LA EQUIDAD ELECTORAL -LEY 26571- MODIFICACIONES INCORPORANDO EL REGIMEN DE ELECCIONES PRIMARIAS, ABIERTAS, SIMULTANEAS Y OPTATIVAS (PASO). MODIFICACION DE LA LEY 26215.",
+    "sumario": null,
+    "autor": "SCAGLIA, GISELA",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "periodo": 144,
+    "publicacion_tipo": "TP",
+    "publicacion_numero": 186,
+    "publicacion_fecha": "2026-12-02",
+    "comisiones": [
+     "ASUNTOS CONSTITUCIONALES",
+     "JUSTICIA",
+     "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "ley_nro": null,
+    "fecha_presentacion": "2026-12-02",
+    "expediente_de": "Diputados",
+    "exp_diputados": "6526-D-2026",
+    "exp_senado": null,
+    "texto_pdf": "6b1034a477524.pdf",
+    "dictamenes": null,
+    "movimientos": null,
+    "firmantes": null,
+    "giros": null,
+    "tramite_comision": null
+   }
+  ]
+ },
+ "pagina3": {
+  "items": []
+ }
+}

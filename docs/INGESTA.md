@@ -56,6 +56,7 @@ Resultado verificado el 9 de diciembre de 2026 desde el runner en Argentina:
 | Fuente | Resultado |
 |---|---|
 | Datos abiertos de Diputados | Funciona desde Argentina **sin VPN** (con VPN el portal también rechaza) |
+| Buscador de proyectos de Diputados (API `www.hcdn.gob.ar/proyectos/buscador/api/v1/proyectos`) | Relevado el 11/12/2026 desde la PC: al día (proyectos del 3/12). Desde entonces es la fuente principal de `hcdn`; el portal de datos abiertos, que quedó en el 6/10/2026, queda de respaldo |
 | Boletín Oficial de Tucumán | Funciona: 49 normas de la edición del 4 de diciembre |
 | Legislatura de Tucumán y Concejo de San Miguel de Tucumán | Responden; no hubo sesiones en la ventana probada. Los PDFs se verificaron a mano con `python -m ingesta relevar` |
 | Avisos municipales y comunales del Boletín de Tucumán (ej. Las Talitas) | **Sin verificar contra el sitio real**: el formato de la sección de avisos generales se supuso igual al de normas. Confirmar en la primera corrida diaria que aparezcan items con jurisdicción `municipal/tucuman/...` |
