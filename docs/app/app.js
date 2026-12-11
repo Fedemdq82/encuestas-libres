@@ -272,10 +272,10 @@
   function pantallaDonde() {
     var e = eleccion();
     var muni = e.nivel === 'municipal'
-      ? '<div class="tarjeta"><label for="municipio" class="etiqueta-grande">¿En qué municipio vivís?</label>' +
-        '<select id="municipio" class="campo grande"><option value="">Tocá para elegir</option>' +
-        MUNICIPIOS.map(function (m) { return '<option' + (m === e.municipio ? ' selected' : '') + '>' + esc(m) + '</option>'; }).join('') +
-        '</select>' + (e.municipio ? '<a class="boton principal" href="#/menu">Seguir con ' + esc(e.municipio) + '</a>' : '') + '</div>'
+      // Botones en vez de un <select>: en algunos Android el selector nativo no avisaba el cambio.
+      ? '<div class="tarjeta" id="municipios"><p class="etiqueta-grande">¿En qué municipio vivís?</p><div class="grilla-municipios">' +
+        MUNICIPIOS.map(function (m) { return '<button class="chip-boton muni" data-muni="' + esc(m) + '" aria-pressed="' + (m === e.municipio) + '">' + esc(m) + '</button>'; }).join('') +
+        '</div></div>'
       : '';
     function opcion(nv, icono, titulo, frase) {
       return '<button class="boton-grande" data-nivel="' + nv + '" aria-pressed="' + (e.nivel === nv) + '"><span class="icono" aria-hidden="true">' + icono + '</span>' +
@@ -299,14 +299,15 @@
         var nv = b.getAttribute('data-nivel');
         guardarEleccion({ nivel: nv, municipio: e.municipio });
         agendaFiltro.jur = jurAgenda(nv);
-        if (nv === 'municipal' && !e.municipio) { pantallaDonde(); var s2 = document.getElementById('municipio'); if (s2) s2.focus(); return; }
+        if (nv === 'municipal') { pantallaDonde(); var lista = document.getElementById('municipios'); if (lista) lista.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
         location.hash = '#/menu';
       });
     });
-    var sel = document.getElementById('municipio');
-    if (sel) sel.addEventListener('change', function () {
-      guardarEleccion({ nivel: 'municipal', municipio: sel.value });
-      if (sel.value) { location.hash = '#/menu'; }
+    app.querySelectorAll('[data-muni]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        guardarEleccion({ nivel: 'municipal', municipio: b.getAttribute('data-muni') });
+        location.hash = '#/menu';
+      });
     });
     ponerEstado();
   }

@@ -194,3 +194,7 @@ h1:focus { outline: none; }
 .meta-firmas .falta { font-size: 17px; }
 .aviso-intencion { color: var(--ocre); }
 .boton-grande.firmar { border-color: var(--verde); margin-top: 8px; }
+
+.grilla-municipios { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.grilla-municipios .muni { min-height: 52px; font-size: 16px; padding: 6px 8px; line-height: 1.2; }
+#municipios { scroll-margin-top: 80px; }
