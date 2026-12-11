@@ -16,8 +16,10 @@ La portada del boletín se arma con un servicio JSON público que devuelve la
 
 Cada aviso trae su texto en `sumario` y un enlace al detalle
 (/Aviso/Detalle/<id>/<clase>), que se guarda como original. El servicio solo
-da la última edición; la corrida diaria la toma cada mañana. Para recuperar
-días salteados está el buscador /Aviso/Search (MinDate/MaxDate), pendiente.
+da la última edición; la corrida diaria la toma cada mañana. Para el
+histórico (python -m ingesta descargar --historico) se recorre la biblioteca de
+boletines (/Boletines/SearchBoletin?Clase=2&BoletinFilter.Numero=N), que lista
+los avisos oficiales de cada edición bajo su rubro.
 """
 from __future__ import annotations
 
@@ -147,6 +149,60 @@ def texto_detalle(html: str) -> str:
     return cuerpo.get_text("\n", strip=True)
 
 
+MESES = {m: i for i, m in enumerate(("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+                                      "septiembre", "octubre", "noviembre", "diciembre"), 1)}
+RE_EDICION = re.compile(r"Bolet[ií]n\s+n[uú]mero\s+([\d.,]+)\s+del\s+\w+,?\s+(\d{1,2})\s+de\s+(\w+)\s+de\s+(\d{4})", re.I)
+RE_ENLACE_EDICION = re.compile(r"BoletinFilter\.Numero=(\d+)")
+RE_FECHA_DMA = re.compile(r"(\d{1,2})/(\d{1,2})/(\d{4})")
+RE_DETALLE = re.compile(r"/Aviso/Detalle/(\d+)/(\d)")
+
+
+def dias_habiles(desde: date, hasta: date) -> int:
+    """Días de lunes a viernes en (desde, hasta]. Negativo si hasta < desde."""
+    from datetime import timedelta
+    if hasta < desde:
+        return -dias_habiles(hasta, desde)
+    n, d = 0, desde
+    while d < hasta:
+        d += timedelta(days=1)
+        n += d.weekday() < 5
+    return n
+
+
+def parsear_edicion(html: str) -> dict:
+    """Página de la biblioteca de boletines. Sin número: la lista de las
+    últimas ediciones ("ultima": (número, fecha)). Con número: la fecha de esa
+    edición y sus avisos con el rubro bajo el que aparecen."""
+    soup = BeautifulSoup(html, "lxml")
+    out: dict = {"avisos": []}
+    texto = soup.get_text(" ", strip=True)
+    m = RE_EDICION.search(texto)
+    if m and MESES.get(m.group(3).lower()):
+        out["numero"] = int(re.sub(r"\D", "", m.group(1)))
+        out["fecha"] = date(int(m.group(4)), MESES[m.group(3).lower()], int(m.group(2))).isoformat()
+    for a in soup.select("a[href]"):
+        e = RE_ENLACE_EDICION.search(a["href"])
+        f = RE_FECHA_DMA.search(a.get_text(" ", strip=True))
+        if e and f and "ultima" not in out:
+            out["ultima"] = (int(e.group(1)), date(int(f.group(3)), int(f.group(2)), int(f.group(1))))
+    rubro = ""
+    cuerpo = soup.select_one("main") or soup.body or soup
+    for nodo in cuerpo.descendants:
+        if getattr(nodo, "name", None) == "a":
+            m = RE_DETALLE.search(nodo.get("href", ""))
+            if m:
+                titulo = re.sub(r"(\s*-\s*)+$", "", nodo.get_text(" ", strip=True).lstrip("▸ ").strip())
+                out["avisos"].append({"id": m.group(1), "clase": int(m.group(2)), "rubro": rubro,
+                                      "titulo": re.sub(r"\s+", " ", titulo),
+                                      "url": f"/Aviso/Detalle/{m.group(1)}/{m.group(2)}"})
+        elif isinstance(nodo, str) and nodo.parent is not None and nodo.parent.find_parent("a") is None \
+                and nodo.parent.name != "a":
+            t = nodo.strip()
+            if 2 < len(t) <= 40 and t.upper() == t and re.search(r"[A-ZÁÉÍÓÚÑ]{3}", t) and "▸" not in t:
+                rubro = t
+    return out
+
+
 class BoletinTucuman(Conector):
     nombre = "boletin_tucuman"
     descripcion = "Boletín Oficial de la Provincia de Tucumán (leyes, decretos, resoluciones y normas municipales y comunales)"
@@ -155,57 +211,105 @@ class BoletinTucuman(Conector):
 
     def descargar(self, desde: date, hasta: date) -> Iterator[Descarga]:
         s = http.sesion()
-        juris = Jurisdiccion("provincial", provincia=PROVINCIA)
+        if self.historico:
+            yield from self._historico(s, desde, hasta)
+            return
         for clase in CLASES:
             datos = http.get(s, f"{BASE}/api/frontend/GetAvisosFromTodayBoletin/{clase}").json()
             edicion = (datos.get("boletinDelDia") or {}).get("titulo")
             print(f"  [{self.nombre}] clase {clase}: {edicion}")
             for rubro, a in avisos(datos):
-                id_ext = str(a["detalleBoletinId"])
-                if self.ya_guardado(id_ext):
-                    continue
-                # En la sección de normas provinciales se mira solo el título:
-                # una ley que dona un terreno "a la Municipalidad de ..." sigue
-                # siendo provincial.
-                local = (emisor_local(a.get("titulo", ""), a.get("sumario", "")) if clase == CLASE_GENERALES
-                         else emisor_local(a.get("titulo", "")))
-                if clase == CLASE_GENERALES and not local:
-                    continue   # edictos judiciales, licitaciones y avisos de privados
-                juris_aviso = (Jurisdiccion(local["nivel"], provincia=PROVINCIA, municipio=local["municipio"])
-                               if local else juris)
-                fecha = (a.get("fecha") or hasta.isoformat())[:10]
-                url = BASE + (a.get("url") or f"/Aviso/Detalle/{id_ext}/{clase}")
-                norma = (norma_local(local, fecha, a.get("titulo", ""), a.get("sumario", "")) if local
-                         else norma_de_titulo(a.get("titulo", ""), fecha))
-                sumario = (a.get("sumario") or "").strip()
-                original, ext, texto = json.dumps(a, ensure_ascii=False).encode("utf-8"), "json", sumario
-                try:
-                    r = http.get(s, url)
-                    detalle = texto_detalle(r.text)
-                    original, ext = r.content, "html"
-                    if len(detalle) > len(sumario):
-                        texto = detalle
-                except Exception as e:  # noqa: BLE001 - el sumario ya trae el texto
-                    print(f"  [{self.nombre}] detalle {url}: {e}")
-                yield Descarga(Item(
-                    fuente=self.nombre,
-                    id_externo=id_ext,
-                    tipo="norma_vigente",
-                    titulo=(a.get("titulo") or norma.get("norma") or id_ext)[:300],
-                    fecha=fecha,
-                    url=url,
-                    jurisdiccion=juris_aviso,
-                    norma=norma.get("norma"),
-                    organismo=(local or {}).get("organismo") or norma.get("organismo"),
-                    sumario_oficial=sumario[:1000] or None,
-                    texto=texto or None,
-                    url_texto=url,
-                    extra={
-                        "clave_norma": norma.get("clave_norma"),
-                        "rubro": rubro,
-                        "seccion": "normas" if clase == CLASE_NORMAS else "avisos_generales",
-                        "numero_boletin": a.get("numeroBoletin"),
-                        "numero_aviso": a.get("numeroAviso"),
-                        "edicion": edicion,
-                    },
-                ), original, ext)
+                d = self._armar(s, clase, rubro, a, edicion, hasta)
+                if d:
+                    yield d
+
+    def _armar(self, s, clase: int, rubro: str, a: dict, edicion, hasta: date) -> Descarga | None:
+        id_ext = str(a["detalleBoletinId"])
+        if self.ya_guardado(id_ext):
+            return None
+        # En la sección de normas provinciales se mira solo el título:
+        # una ley que dona un terreno "a la Municipalidad de ..." sigue
+        # siendo provincial.
+        local = (emisor_local(a.get("titulo", ""), a.get("sumario", "")) if clase == CLASE_GENERALES
+                 else emisor_local(a.get("titulo", "")))
+        if clase == CLASE_GENERALES and not local:
+            return None   # edictos judiciales, licitaciones y avisos de privados
+        juris_aviso = (Jurisdiccion(local["nivel"], provincia=PROVINCIA, municipio=local["municipio"])
+                       if local else Jurisdiccion("provincial", provincia=PROVINCIA))
+        fecha = (a.get("fecha") or hasta.isoformat())[:10]
+        url = BASE + (a.get("url") or f"/Aviso/Detalle/{id_ext}/{clase}")
+        norma = (norma_local(local, fecha, a.get("titulo", ""), a.get("sumario", "")) if local
+                 else norma_de_titulo(a.get("titulo", ""), fecha))
+        sumario = (a.get("sumario") or "").strip()
+        original, ext, texto = json.dumps(a, ensure_ascii=False).encode("utf-8"), "json", sumario
+        try:
+            r = http.get(s, url)
+            detalle = texto_detalle(r.text)
+            original, ext = r.content, "html"
+            if len(detalle) > len(sumario):
+                texto = detalle
+        except Exception as e:  # noqa: BLE001 - el sumario ya trae el texto
+            print(f"  [{self.nombre}] detalle {url}: {e}")
+        return Descarga(Item(
+            fuente=self.nombre,
+            id_externo=id_ext,
+            tipo="norma_vigente",
+            titulo=(a.get("titulo") or norma.get("norma") or id_ext)[:300],
+            fecha=fecha,
+            url=url,
+            jurisdiccion=juris_aviso,
+            norma=norma.get("norma"),
+            organismo=(local or {}).get("organismo") or norma.get("organismo"),
+            sumario_oficial=sumario[:1000] or None,
+            texto=texto or None,
+            url_texto=url,
+            extra={
+                "clave_norma": norma.get("clave_norma"),
+                "rubro": rubro,
+                "seccion": "normas" if clase == CLASE_NORMAS else "avisos_generales",
+                "numero_boletin": a.get("numeroBoletin"),
+                "numero_aviso": a.get("numeroAviso"),
+                "edicion": edicion,
+            },
+        ), original, ext)
+
+    # ---- histórico: la biblioteca de boletines, edición por edición ----
+    def _edicion(self, s, numero: int | None = None) -> dict | None:
+        params = {"Clase": CLASE_NORMAS, "BoletinFilter.Fecha": "", "BoletinFilter.Numero": numero} if numero else None
+        try:
+            r = http.get(s, f"{BASE}/Boletines/SearchBoletin", params=params)
+        except Exception as e:  # noqa: BLE001 - una edición que no carga no frena el resto
+            print(f"  [{self.nombre}] edición {numero}: {e}")
+            return None
+        return parsear_edicion(r.text)
+
+    def _historico(self, s, desde: date, hasta: date) -> Iterator[Descarga]:
+        """Recorre las ediciones de la más nueva a la más vieja del rango. El
+        número de edición sube uno por día hábil, así que se estima dónde
+        empezar y se baja de a una."""
+        portada = self._edicion(s)
+        if not portada or not portada.get("ultima"):
+            raise ValueError("no se encontró la última edición en la biblioteca de boletines")
+        ultima_num, ultima_fecha = portada["ultima"]
+        numero = min(ultima_num, ultima_num - dias_habiles(hasta, ultima_fecha) + 3)
+        fallas = 0
+        while numero > 0 and fallas < 10:
+            ed = self._edicion(s, numero)
+            numero -= 1
+            if not ed or not ed.get("fecha"):
+                fallas += 1
+                continue
+            fallas = 0
+            f = date.fromisoformat(ed["fecha"])
+            if f > hasta:
+                continue
+            if f < desde:
+                break
+            titulo = f"Boletín número {ed['numero']} del {f:%d/%m/%Y}"
+            print(f"  [{self.nombre}] {titulo}: {len(ed['avisos'])} avisos")
+            for a in ed["avisos"]:
+                d = self._armar(s, a["clase"], a["rubro"], {
+                    "detalleBoletinId": a["id"], "titulo": a["titulo"], "fecha": ed["fecha"],
+                    "url": a["url"], "numeroBoletin": ed["numero"]}, titulo, f)
+                if d:
+                    yield d

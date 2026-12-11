@@ -7,3 +7,9 @@
 https://www.hcdn.gob.ar/proyectos/buscador/api/v1/proyectos?pagina=1
 https://www.hcdn.gob.ar/proyectos/buscador/api/v1/proyectos?pagina=1&fecha_desde=2026-11-20
 https://www.hcdn.gob.ar/proyectos/buscador/api/v1/proyectos?pagina=2&fecha_desde=2026-11-20
+# Diciembre 2026: histórico del Boletín de Tucumán. La API del sitio da solo la
+# edición del día; se mira el buscador de avisos (filtro por fechas) y la
+# biblioteca de boletines por número.
+https://boletin.tucuman.gob.ar/Aviso/Search
+https://boletin.tucuman.gob.ar/Boletines/SearchBoletin?Clase=1&BoletinFilter.Fecha=&BoletinFilter.Numero=31000
+https://boletin.tucuman.gob.ar/Aviso/Detalle/600000/2

@@ -55,8 +55,18 @@ def relevar(url: str, s=None, contextos: tuple[str, ...] = ()) -> None:
     for f in soup.select("form"):
         campos = [i.get("name") for i in f.select("input,select") if i.get("name")]
         print(f"  form {f.get('method', 'get')} {f.get('action')}: {campos}")
+        # Valores posibles y por defecto: hacen falta para armar la consulta a mano.
+        for i in f.select("input[name],select[name]"):
+            if i.name == "select":
+                ops = [f"{o.get('value')}={o.get_text(' ', strip=True)[:30]}" for o in i.select("option")][:20]
+                print(f"    {i['name']}: {ops}")
+            elif i.get("type") not in ("hidden",) or not i["name"].startswith("__"):
+                print(f"    {i['name']} type={i.get('type')} value={i.get('value')!r} placeholder={i.get('placeholder')!r}")
     for t in soup.select("table")[:3]:
         print("  tabla:", [th.get_text(' ', strip=True)[:30] for th in t.select("th")][:12])
+    cuerpo = soup.select_one("main") or soup.body
+    if cuerpo:
+        print("  texto: " + cuerpo.get_text(" ", strip=True)[:1500])
     host = urlparse(r.url).netloc
     codigo = " ".join(sc.get_text() for sc in soup.select("script:not([src])"))
     for sc in soup.select("script[src]"):

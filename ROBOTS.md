@@ -14,7 +14,7 @@ Además hay un robot que se corre a mano, una vez:
 
 | Robot | Qué hace | Dónde corre | Cómo |
 |---|---|---|---|
-| Histórico del Boletín | Trae normas viejas, del mes más nuevo al más viejo, y guarda después de cada mes. No usa IA ni gasta tokens: las normas viejas se listan con su título oficial y el enlace. No mueve la lectura diaria. Si el sitio no tiene nada en 3 meses seguidos, termina solo. | Tu PC en Argentina (runner propio) | Actions → "Cargar histórico del Boletín" → Run workflow. Elegís la fuente y el mes más viejo (por ejemplo 2026-01). Se puede volver a correr: lo ya traído no se baja de nuevo. |
+| Histórico del Boletín | Trae normas viejas, del mes más nuevo al más viejo, y guarda después de cada mes. No usa IA ni gasta tokens: las normas viejas se listan con su título oficial y el enlace. No mueve la lectura diaria. Si el sitio no tiene nada en 3 meses seguidos, termina solo. | Tu PC en Argentina (runner propio) | Actions → "Cargar histórico del Boletín" → Run workflow. Elegís la fuente (`boletin_oficial` para Nación, `boletin_tucuman` para Tucumán) y el mes más viejo (por ejemplo 2026-01). Una corrida por fuente. Se puede volver a correr: lo ya traído no se baja de nuevo. |
 
 Por qué la lectura diaria corre en tu PC: varios sitios del Estado (Diputados,
 por ejemplo) solo aceptan conexiones desde Argentina. Las compras del país y el

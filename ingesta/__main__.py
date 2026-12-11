@@ -74,6 +74,7 @@ def descargar(args) -> dict:
             continue
         if c.frecuencia == "semanal" and hoy.weekday() != 0 and not args.forzar_semanales:
             continue
+        c.historico = bool(getattr(args, "historico", False))
         desde, hasta = ventana(c, hoy)
         if args.desde:
             desde = date.fromisoformat(args.desde)
