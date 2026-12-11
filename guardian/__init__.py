@@ -211,8 +211,9 @@ def revisar_datos(datos: Path, hoy: date, cfg: dict) -> list[Hallazgo]:
 
     for nombre, res in corrida.get("fuentes", {}).items():
         if "error" in res:
+            nivel = cfg.get("fuentes", {}).get(nombre, cfg.get("fuente_por_defecto", {})).get("nivel", "problema")
             hallazgos.append(Hallazgo(
-                f"error:{nombre}", "problema",
+                f"error:{nombre}", nivel,
                 f"{nombre}: la descarga falló ({res['error'][:200]}). Puede ser el sitio caído "
                 "o un cambio de formato: correr «python -m ingesta diagnostico»."))
         if "alerta" in res:

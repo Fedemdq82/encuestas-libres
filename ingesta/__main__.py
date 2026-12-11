@@ -191,7 +191,11 @@ def main(argv=None) -> int:
         print("\nFuentes con problemas:")
         for k, v in problemas.items():
             print(f"  {k}: {v}")
-        return 1  # hace fallar la Action para que llegue el aviso por correo
+        # Una fuente caída no frena las demás ni pone en rojo toda la corrida:
+        # el guardián la informa con el nivel de esa fuente (config/guardian.yaml).
+        # Solo falla si no anduvo ninguna.
+        if len(problemas) + len(omitidas) >= len(reporte["fuentes"]):
+            return 1
     return 0
 
 
