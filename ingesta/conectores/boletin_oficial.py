@@ -103,10 +103,10 @@ class BoletinOficial(Conector):
     frecuencia = "diaria"
     minimo_esperado_dia_habil = 10
 
-    def listar_dia(self, s, dia: date) -> tuple[list[dict], bool]:
+    def listar_dia(self, s, dia: date, seccion: str = "primera") -> tuple[list[dict], bool]:
         """Devuelve (avisos, completo). `completo` es False si la paginación falló."""
-        r = http.get(s, f"{BASE}/seccion/primera/{dia:%Y%m%d}")
-        avisos = parsear_listado(r.text)
+        r = http.get(s, f"{BASE}/seccion/{seccion}/{dia:%Y%m%d}")
+        avisos = parsear_listado(r.text, seccion=seccion)
         if len(avisos) < TOPE_LISTADO:
             return avisos, True
         m = RE_ULTIMO_RUBRO.search(r.text)
@@ -114,11 +114,11 @@ class BoletinOficial(Conector):
         pagina = 2
         try:
             for _ in range(MAX_PAGINAS):
-                rp = http.get(s, f"{BASE}/seccion/actualizar/primera",
+                rp = http.get(s, f"{BASE}/seccion/actualizar/{seccion}",
                               params={"pag": pagina, "ult_rubro": ult_rubro},
                               headers={"X-Requested-With": "XMLHttpRequest"})
                 datos = rp.json()
-                nuevos = parsear_listado(datos.get("html", ""), rubro_inicial=ult_rubro)
+                nuevos = parsear_listado(datos.get("html", ""), seccion=seccion, rubro_inicial=ult_rubro)
                 ids = {a["id"] for a in avisos}
                 avisos.extend(a for a in nuevos if a["id"] not in ids)
                 if not datos.get("hay_mas_datos"):
