@@ -47,6 +47,10 @@ def bajar(camara: str, modulo, s, max_proyectos: int) -> list[str]:
         legis = modulo.descargar_listado(s)
     else:
         legis = modulo.descargar_nomina(s)
+        try:
+            _guardar(base / "datos_abiertos.json", modulo.descargar_datos_abiertos(s, DESDE))
+        except Exception as e:
+            problemas.append(f"datos abiertos de Diputados: {e}")
     _guardar(base / "legisladores.json", legis)
     print(f"{camara}: {len(legis)} legisladores")
 

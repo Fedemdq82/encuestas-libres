@@ -52,11 +52,13 @@ def es_en_general(v: dict) -> bool:
 
 
 def es_ley(p: dict) -> bool:
-    return p.get("tipo", "").upper() in ("PL", "LEY")
+    t = plano(p.get("tipo", ""))
+    return t in ("PL", "LEY") or t.endswith(" DE LEY")
 
 
 def armar(datos: Path, desde: str, salida: Path = SALIDA) -> dict:
     legisladores: list[dict] = []
+    hasta_abiertos = ""
     votaciones: list[dict] = []
     por_legislador: dict[str, dict] = {}
     resumen: dict[str, dict] = {}
@@ -72,9 +74,18 @@ def armar(datos: Path, desde: str, salida: Path = SALIDA) -> dict:
         for l in legis:
             por_clave[dip.clave(l["apellido"], l["nombre"], l["provincia"])] = l["id"]
             por_apellido.setdefault(f"{plano(l['apellido'])}|{l['provincia']}", []).append(l["id"])
+        # Diputados: autor principal según datos abiertos (por apellido y nombre).
+        abiertos: dict[str, list[dict]] = {}
+        lista_abiertos = _leer(base / "datos_abiertos.json", [])
+        if lista_abiertos:
+            hasta_abiertos = max(p["fecha"] for p in lista_abiertos)
+        for p in lista_abiertos:
+            abiertos.setdefault(dip.clave(p["autor_ap"], p["autor_no"], None), []).append(p)
         for l in legis:
-            por_legislador[l["id"]] = {"proyectos": _leer(base / "proyectos" / f"{l['id']}.json", []),
-                                       "votos": {}}
+            propios = _leer(base / "proyectos" / f"{l['id']}.json", [])
+            if camara == "Diputados":
+                propios = dip.unir_proyectos(propios, abiertos.get(dip.clave(l["apellido"], l["nombre"], None), []))
+            por_legislador[l["id"]] = {"proyectos": propios, "votos": {}}
 
         n_votaciones = 0
         for a in sorted(actas, key=lambda x: (x["fecha"], x["id"]), reverse=True):
@@ -116,7 +127,7 @@ def armar(datos: Path, desde: str, salida: Path = SALIDA) -> dict:
                 "prov": l["provincia"], "bloque": l["bloque"], "foto": l["foto"], "url": l["url"],
                 "desde": l["desde"], "hasta": l["hasta"],
                 "p": len(proyectos),
-                "pa": len(autor) if camara == "Senado" else None,
+                "pa": len(autor),
                 "pl": sum(1 for p in proyectos if es_ley(p)),
                 "vt": len(votos),
                 "vp": sum(1 for x in votos.values() if x in PRESENTE),
@@ -143,6 +154,8 @@ def armar(datos: Path, desde: str, salida: Path = SALIDA) -> dict:
         "actualizado": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         "desde": desde,
         "fuentes": FUENTES,
+        # Hasta qué fecha llegan los datos abiertos de Diputados (autor principal).
+        "diputados_abiertos_hasta": hasta_abiertos,
         "provincias": {c: list(v) for c, v in PROVINCIAS.items()},
         "legisladores": legisladores,
         "votaciones": votaciones,

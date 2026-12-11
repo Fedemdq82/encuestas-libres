@@ -120,7 +120,7 @@ def test_armar(tmp_path):
     abad = next(l for l in ind["legisladores"] if l["id"] == "s546")
     assert (abad["p"], abad["pa"], abad["pl"], abad["vt"], abad["vp"]) == (3, 1, 1, 1, 1)
     aguero = next(l for l in ind["legisladores"] if l["id"] == "d-gcaguero")
-    assert (aguero["vt"], aguero["vp"], aguero["pa"]) == (1, 1, None)
+    assert (aguero["vt"], aguero["vp"], aguero["pa"]) == (1, 1, 0)
     ali = next(l for l in ind["legisladores"] if l["id"] == "d-eali")
     assert ali["vt"] == 1  # "ALI, ERNESTO "PIPI"" se cruza con la nómina
 
@@ -146,3 +146,23 @@ def test_diputados_codificacion():
         headers = {"content-type": "text/html"}
         encoding = "ISO-8859-1"
     assert diputados._utf8(R()).encoding == "utf-8"
+
+
+def test_diputados_datos_abiertos_y_union():
+    filas = [
+        {"publicacion_fecha": "2026-03-01T00:00:00", "exp_diputados": "1200-D-2026", "tipo": "LEY",
+         "titulo": "REGIMEN DE PROMOCION", "autor": "AGUIRRE, HILDA"},
+        {"publicacion_fecha": "2026-03-02T00:00:00", "exp_diputados": "0050-D-2026", "tipo": "RESOLUCION",
+         "titulo": "PEDIDO DE INFORMES", "autor": "AGUIRRE, HILDA"},
+        {"publicacion_fecha": "2025-01-01T00:00:00", "exp_diputados": "1-D-2025", "tipo": "LEY",
+         "titulo": "VIEJO", "autor": "AGUIRRE, HILDA"},
+        {"publicacion_fecha": "2026-03-01T00:00:00", "exp_diputados": "17-PE-2026", "tipo": "MENSAJE",
+         "titulo": "DEL EJECUTIVO", "autor": "MILEI, JAVIER"},
+    ]
+    ab = diputados.leer_datos_abiertos(filas, "2025-12-10")
+    assert [p["exp"] for p in ab] == ["1200-D-2026", "50-D-2026"]
+    listado, _ = diputados.leer_proyectos(leer("diputados_proyectos.html"), "https://www.hcdn.gob.ar/diputados/haguirre/")
+    u = diputados.unir_proyectos(listado, ab)
+    assert [(p["exp"], p["autor"]) for p in u] == [
+        ("6246-D-2026", None), ("50-D-2026", True), ("1200-D-2026", True), ("5938-D-2025", None)]
+    assert armar.es_ley({"tipo": "Mensaje y proyecto de ley"}) and not armar.es_ley({"tipo": "Resolucion"})

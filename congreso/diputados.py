@@ -159,7 +159,54 @@ def leer_proyectos(html: str, url_pagina: str) -> tuple[list[dict], str | None]:
     return out, siguiente
 
 
+def leer_datos_abiertos(filas, desde: str) -> list[dict]:
+    """Proyectos de Diputados del portal de datos abiertos (columna AUTOR: el
+    autor principal). El portal llega con meses de atraso; lo más nuevo sale
+    del listado de cada diputado."""
+    from ingesta.conectores.hcdn import normalizar_expediente
+    out = []
+    for f in filas:
+        fecha = (f.get("publicacion_fecha") or "")[:10]
+        exp = normalizar_expediente(f.get("exp_diputados"))
+        autor = (f.get("autor") or "").strip()
+        if not fecha or fecha < desde or not exp or "-D-" not in exp or "," not in autor:
+            continue
+        ap, no = separar_nombre(autor)
+        out.append({
+            "exp": exp,
+            "tipo": (f.get("tipo") or "").capitalize(),
+            "fecha": fecha,
+            "titulo": (f.get("titulo") or "").strip(),
+            "autor_ap": ap,
+            "autor_no": no,
+            "url": URL_PROYECTO.format(exp=exp),
+        })
+    return out
+
+
+def unir_proyectos(listado: list[dict], abiertos: list[dict]) -> list[dict]:
+    """Une el listado del diputado (firmados, sin decir si es autor) con los
+    proyectos donde figura como autor principal en datos abiertos."""
+    from ingesta.conectores.hcdn import normalizar_expediente
+    por_exp: dict[str, dict] = {}
+    for p in abiertos:
+        por_exp[p["exp"]] = {k: p[k] for k in ("exp", "tipo", "fecha", "titulo", "url")} | {"autor": True}
+    for p in listado:
+        exp = normalizar_expediente(p["exp"]) or p["exp"]
+        if exp in por_exp:
+            continue
+        por_exp[exp] = dict(p, exp=exp)
+    return sorted(por_exp.values(), key=lambda p: (p.get("fecha") or "", p["exp"]), reverse=True)
+
+
 # ---------------------------------------------------------------- descarga
+
+def descargar_datos_abiertos(s, desde: str) -> list[dict]:
+    from ingesta.conectores import ckan
+    from ingesta.conectores.hcdn import PAQUETE, PORTAL
+    recurso = ckan.elegir_recurso(ckan.recursos(s, PORTAL, PAQUETE), formatos=("CSV",))
+    return leer_datos_abiertos(ckan.filas_csv(ckan.descargar_a_disco(s, recurso["url"])), desde)
+
 
 def _utf8(r):
     """Diputados no declara la codificación en la respuesta: sin esto se lee
@@ -197,6 +244,11 @@ def descargar_proyectos(s, diputado: dict, desde: str, conocidos: set[str], max_
         if not url:
             break
         r = _utf8(http.get(s, url))
+        if "Redirigiendo" in r.text[:2000]:
+            # Las páginas siguientes del listado a veces no existen y el sitio
+            # vuelve a la primera: se corta acá. Lo que falta lo completan los
+            # datos abiertos y, día a día, la primera página.
+            break
         filas, url = leer_proyectos(r.text, url)
         if not filas:
             break
