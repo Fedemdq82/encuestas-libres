@@ -63,7 +63,8 @@ def ventana(desde: str, hoy: date | None = None) -> str:
     return max(desde, hace_un_anio)
 
 
-def armar(datos: Path, desde: str, salida: Path = SALIDA, hoy: date | None = None) -> dict:
+def armar(datos: Path, desde: str, salida: Path = SALIDA, hoy: date | None = None,
+          items_hcdn: Path | None = Path("datos/items/hcdn")) -> dict:
     inicio = ventana(desde, hoy)
     fecha_votacion: dict[str, str] = {}
     legisladores: list[dict] = []
@@ -86,6 +87,12 @@ def armar(datos: Path, desde: str, salida: Path = SALIDA, hoy: date | None = Non
         # Diputados: autor principal según datos abiertos (por apellido y nombre).
         abiertos: dict[str, list[dict]] = {}
         lista_abiertos = _leer(base / "datos_abiertos.json", [])
+        if camara == "Diputados" and items_hcdn is not None and items_hcdn.exists():
+            # Lo más nuevo, con autor, sale del buscador de Diputados que lee la
+            # lectura diaria. Se suma a los datos abiertos sin repetir expedientes.
+            vistos = {p["exp"] for p in lista_abiertos}
+            items = (_leer(f, {}) for f in items_hcdn.glob("*/*.json"))
+            lista_abiertos += [p for p in dip.leer_items_buscador(items, desde) if p["exp"] not in vistos]
         if lista_abiertos:
             hasta_abiertos = max(p["fecha"] for p in lista_abiertos)
         for p in lista_abiertos:
@@ -145,12 +152,16 @@ def armar(datos: Path, desde: str, salida: Path = SALIDA, hoy: date | None = Non
                 "pl": sum(1 for p in proyectos if es_ley(p)),
                 "pla": sum(1 for p in autor if es_ley(p)),
                 "ps": sum(1 for p in proyectos if p.get("autor") is None),
+                # pp: propios que van a la Comisión de Presupuesto (cuestan plata);
+                # None si la cámara no publica los giros.
+                "pp": (sum(1 for p in autor if p.get("presupuesto")) if any(p.get("presupuesto") is not None for p in autor)
+                       else None),
                 "vt": len(en_ventana),
                 "vp": sum(1 for x in en_ventana if x in PRESENTE),
             })
             _escribir(salida / "l" / f"{l['id']}.json", {
                 "id": l["id"],
-                "proyectos": [{k: p.get(k) for k in ("exp", "tipo", "fecha", "titulo", "autor", "url")}
+                "proyectos": [{k: p.get(k) for k in ("exp", "tipo", "fecha", "titulo", "autor", "url", "presupuesto")}
                               for p in proyectos],
                 "votos": votos,
             })

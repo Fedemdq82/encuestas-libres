@@ -98,7 +98,7 @@
   function notaDiputados() {
     var h = indice.diputados_abiertos_hasta;
     if (!h) return '';
-    return '<p class="chico muted">En Diputados, quién es el autor principal sale de los datos abiertos de la Cámara, que hoy llegan hasta el ' + L().fecha(h) +
+    return '<p class="chico muted">En Diputados, quién es el autor principal sale de los datos abiertos y del buscador de proyectos de la Cámara, que hoy llegan hasta el ' + L().fecha(h) +
       '. Los proyectos más nuevos aparecen como «firmados, sin dato del autor todavía» hasta que la Cámara lo publique. Diputados tampoco publica completa la lista de los que acompañó antes de esa fecha.</p>';
   }
   function selector(opciones, actual) {
@@ -225,7 +225,7 @@
       }
       function filaProyecto(p, i) {
         return '<li' + (i >= 8 ? ' data-mas hidden' : '') + '><a class="fila-voto" href="' + u.esc(p.url) + '" target="_blank" rel="noopener">' +
-          '<span class="chips"><span class="chip">' + u.esc(tipoProyecto(p.tipo)) + '</span></span>' +
+          '<span class="chips"><span class="chip">' + u.esc(tipoProyecto(p.tipo)) + '</span>' + (p.presupuesto ? '<span class="chip aviso">💰 Cuesta plata</span>' : '') + '</span>' +
           '<span class="t">' + u.esc(u.corto(u.legible(p.titulo), 160)) + '</span><span class="meta">' + u.esc(p.exp) + ' · ' + u.fecha(p.fecha) + ' · ver en el sitio oficial ↗</span></a></li>';
       }
       function lista(items, fila, cuantos) {
@@ -245,12 +245,14 @@
         '<div class="cabeza-leg">' + foto(l, 88) + '<div><h1>' + u.esc(nombre(l)) + '</h1>' +
           '<p>' + cam + ' · ' + u.esc(provincia(l.prov)) + '</p><p class="chico">' + u.esc(l.bloque) + (l.hasta ? ' · mandato hasta el ' + u.fecha(l.hasta) : '') + '</p></div></div>' +
         '<div class="indicadores dos">' +
-          '<div class="indicador"><span class="chico">Proyectos propios</span><b>' + l.pa + '</b><span class="chico">' + l.pla + ' de ley · además acompañó ' + (l.p - l.pa - (l.ps || 0)) + '</span></div>' +
+          '<div class="indicador"><span class="chico">Proyectos propios</span><b>' + l.pa + '</b><span class="chico">' + l.pla + ' de ley' + (l.p - l.pa - (l.ps || 0) > 0 ? ' · además acompañó ' + (l.p - l.pa - (l.ps || 0)) : '') + '</span></div>' +
           '<div class="indicador"><span class="chico">Presencia al votar</span><b>' + (pr != null ? pr + '%' : '–') + '</b><span class="chico">' +
             (l.vt ? 'votó en ' + l.vp + ' de ' + l.vt : 'sin votaciones todavía') + '</span></div>' +
         '</div>' +
         '<section class="tarjeta" data-lista><h2>Proyectos que presentó (autor principal)</h2>' +
           '<p class="chico">Los que escribió y presentó, ' + enVentana() + '. Muestran su línea de trabajo. Primero los proyectos de ley.</p>' +
+          (l.pp != null ? '<p class="plata"><strong>💰 ' + l.pp + ' de sus ' + l.pa + ' proyectos propios cuestan plata.</strong> La Cámara los mandó a la Comisión de Presupuesto: implican gasto o recursos del Estado. Proponer derechos es fácil; lo importante es quién los paga.</p>'
+            : (l.c === 'S' ? '<p class="chico muted">En el Senado todavía no sabemos cuáles cuestan plata: no publica de forma abierta a qué comisión va cada proyecto.</p>' : '')) +
           (propios.length ? lista(propios, filaProyecto) : '<p class="chico">No encontramos proyectos presentados como autor en ese período.</p>') +
           (acompano.length ? '<details><summary class="resumen-lista">Ver ' + plural(acompano.length, 'proyecto', 'proyectos') + ' de otros que acompañó con su firma</summary>' +
             '<ul class="lista-votos">' + acompano.map(function (p) { return filaProyecto(p, 0); }).join('') + '</ul></details>' : '') +
@@ -300,7 +302,7 @@
       return '<li data-buscable' + (i >= 30 ? ' data-extra hidden' : '') + '><a class="norma-link fila-leg" href="#/congreso/l/' + u.esc(l.id) + '">' +
         '<span class="puesto">' + puesto + '</span>' + foto(l, 48) +
         '<span class="textos"><span class="t">' + u.esc(nombre(l)) + '</span><span class="meta">' + u.esc(provincia(l.prov)) + ' · ' + u.esc(l.bloque) + '</span>' +
-        '<span class="cifras-leg"><b>' + c.u(val, l) + '</b></span></span></a></li>';
+        '<span class="cifras-leg"><b>' + c.u(val, l) + '</b>' + (crit !== 'presencia' && l.pp != null ? '<span>💰 ' + plural(l.pp, 'cuesta plata', 'cuestan plata') + '</span>' : '') + '</span></span></a></li>';
     }).join('');
     u.pintar(u.barra({ volver: '#/congreso/' + cam.toLowerCase(), volverTexto: 'Mapa' }) +
       '<main><h1>Ranking: ¿quién produce más?</h1>' +

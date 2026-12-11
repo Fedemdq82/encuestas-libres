@@ -269,3 +269,4 @@ h1:focus { outline: none; }
 .selector-fecha .chip-boton { min-height: 44px; }
 .segmento.cuatro { grid-template-columns: 1fr 1fr; }
 .segmento.cuatro .chip-boton { font-size: 15px; }
+.plata { margin: 0; padding: 10px 12px; border-radius: 10px; background: var(--ocre-claro); color: var(--texto); font-size: 15px; }
