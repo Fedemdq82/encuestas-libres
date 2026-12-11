@@ -82,6 +82,10 @@ class Hcdn(Conector):
         d, h = desde.isoformat(), hasta.isoformat()
         for fila in ckan.filas_csv(archivo):
             item = fila_a_item(fila)
+            if item and (self.ultima_fecha_fuente or "") < item.fecha:
+                # Hasta qué fecha llega el archivo: el portal se actualiza con
+                # semanas de demora y sin esto solo se vería "no trajo nada".
+                self.ultima_fecha_fuente = item.fecha
             if item and d <= item.fecha <= h:
                 item.extra["recurso_ckan"] = recurso["url"]
                 yield Descarga(item, None)

@@ -218,6 +218,15 @@ def revisar_datos(datos: Path, hoy: date, cfg: dict) -> list[Hallazgo]:
                 "o un cambio de formato: correr «python -m ingesta diagnostico»."))
         if "alerta" in res:
             hallazgos.append(Hallazgo(f"alerta:{nombre}", "problema", f"{nombre}: {res['alerta']}"))
+        ultima = res.get("ultima_en_fuente")
+        if ultima and not res.get("vistos"):
+            f = date.fromisoformat(ultima)
+            atraso_fuente = (hoy - f).days
+            if atraso_fuente > 14:
+                hallazgos.append(Hallazgo(
+                    f"fuente_atrasada:{nombre}", "aviso",
+                    f"{nombre}: el sitio oficial publica sus datos con atraso; lo más nuevo que tiene "
+                    f"es del {f.day}/{f.month}/{f.year} ({atraso_fuente} días). No es un error nuestro."))
         if "omitida" in res:
             hallazgos.append(Hallazgo(f"omitida:{nombre}", "aviso", f"{nombre}: omitida. {res['omitida']}"))
 

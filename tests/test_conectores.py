@@ -169,3 +169,15 @@ def test_boletin_tucuman_lee_las_dos_secciones(monkeypatch, tmp_path):
     assert items["2"].norma == "Decreto 600"
     assert items["2"].extra["seccion"] == "avisos_generales"
     assert items["4"].jurisdiccion.clave() == "comunal/tucuman/comuna-rural-el-mollar"
+
+
+def test_hcdn_informa_hasta_que_fecha_llega(monkeypatch):
+    from datetime import date
+    monkeypatch.setattr(ckan, "recursos", lambda *a: [{"format": "CSV", "url": "u"}])
+    monkeypatch.setattr(ckan, "elegir_recurso", lambda r, formatos: r[0])
+    monkeypatch.setattr(ckan, "descargar_a_disco", lambda s, u: FIXTURES / "hcdn.csv")
+    c = hcdn.Hcdn()
+    fechas = [x.item.fecha for x in c.descargar(date(2030, 1, 1), date(2030, 1, 31))]
+    assert fechas == []  # nada en la ventana
+    todas = [it.fecha for it in (hcdn.fila_a_item(f) for f in ckan.filas_csv(FIXTURES / "hcdn.csv")) if it]
+    assert c.ultima_fecha_fuente == max(todas)
