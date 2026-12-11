@@ -315,7 +315,7 @@
   function pantallaMenu(e) {
     var decididas = normas.filter(function (n) { return pasaFiltro(n, e) && !esDNU(n); }).length;
     var compras = e.nivel === 'provincial' ? 'Qué compra el Gobierno de Tucumán y a cuánto'
-      : e.nivel === 'nacional' ? 'Qué compra el Gobierno nacional (todavía sin datos)' : 'Qué compra tu municipio (todavía sin datos)';
+      : e.nivel === 'nacional' ? 'Qué compra el Gobierno nacional y a cuánto' : 'Qué compra tu municipio (todavía sin datos)';
     pintar(barra({ volver: '#/', volverTexto: 'Cambiar lugar' }) +
       '<main>' +
       '<div class="lugar"><span class="chip">' + esc(nombreLugar(e)) + '</span> <a href="#/">Cambiar</a></div>' +
@@ -668,11 +668,13 @@
 
   // Compras actuales: qué se adjudicó, a quién y por cuánto (Boletín Oficial).
   var actuales = null;
-  function cargarActuales() {
-    if (actuales) return Promise.resolve(actuales);
-    return fetch('datos/compras_actuales.json', { cache: 'no-cache' })
+  var actualesPorArchivo = {};
+  function cargarActuales(archivo) {
+    archivo = archivo || 'compras_actuales.json';
+    if (actualesPorArchivo[archivo]) return Promise.resolve(actualesPorArchivo[archivo]);
+    return fetch('datos/' + archivo, { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (j) { actuales = j; return j; });
+      .then(function (j) { actualesPorArchivo[archivo] = j; if (archivo === 'compras_actuales.json') actuales = j; return j; });
   }
   function filaAdjudicacion(a, moneda) {
     var monto = moneda === 'USD' ? dolares(a.monto) : pesos(a.monto);
@@ -686,32 +688,45 @@
       '<p><strong>' + esc(monto) + '</strong>' + (a.participacion != null ? ' <span class="muted chico">(' + String(a.participacion).replace('.', ',') + ' % de lo publicado)</span>' : '') + '</p>' +
       '<p class="chico">Adjudicado a: ' + esc(a.adjudicatarios.join(', ')) + '</p>' + unit +
       (a.nota ? '<p class="chico muted">' + esc(a.nota) + '</p>' : '') +
-      '<details class="cita"><summary>Ver de dónde sale</summary><blockquote>«' + esc(a.cita) + '»<footer><a href="' + esc(a.url) + '" target="_blank" rel="noopener">' + esc(a.decreto) + '</a>, Boletín Oficial N° ' + esc(a.boletin) + ' del ' + esc(a.fecha_boletin) + ', aviso N° ' + esc(a.aviso) + '</footer></blockquote></details>' +
+      '<details class="cita"><summary>Ver de dónde sale</summary><blockquote>«' + esc(a.cita) + '»<footer><a href="' + esc(a.url) + '" target="_blank" rel="noopener">' + esc(a.decreto) + '</a>, ' + (a.boletin ? 'Boletín Oficial N° ' + esc(a.boletin) : 'Boletín Oficial de la Nación') + ' del ' + esc(a.fecha_boletin) + ', aviso N° ' + esc(a.aviso) + '</footer></blockquote></details>' +
       '</li>';
   }
   function comprasInicio() {
+    var nacion = eleccion().nivel === 'nacional';
     pintar(barra({ volver: '#/menu', volverTexto: 'Volver' }) + '<main><p class="cargando">Cargando compras…</p></main>', 'Compras');
-    cargarActuales().then(function (d) {
+    cargarActuales(nacion ? 'compras_nacion.json' : 'compras_actuales.json').then(function (d) {
       var grandes = d.adjudicaciones.filter(function (a) { return a.en_pareto; });
       var resto = d.adjudicaciones.filter(function (a) { return !a.en_pareto; });
-      var pend = d.sin_adjudicacion_publicada.map(function (p) {
+      var pend = (d.sin_adjudicacion_publicada || []).map(function (p) {
         return '<li>' + esc(p.organismo) + ', ' + esc(p.procedimiento) + ': ' + esc(p.objeto) + ', presupuesto oficial ' + esc(pesos(p.presupuesto_oficial)) +
           ' (apertura ' + esc(p.apertura) + '). <a href="' + esc(p.url) + '" target="_blank" rel="noopener">Llamado en el portal</a> · <a href="' + esc(p.boletin_llamado) + '" target="_blank" rel="noopener">aviso en el Boletín</a></li>';
       }).join('');
+      var sinMonto = (d.sin_monto_legible || []).map(function (p) {
+        return '<li>' + esc(p.organismo) + ', ' + esc(p.procedimiento) + ': ' + esc(p.objeto) + ' (' + esc(p.fecha_boletin) + '). <a href="' + esc(p.url) + '" target="_blank" rel="noopener">Ver el aviso</a></li>';
+      }).join('');
+      var intro = nacion
+        ? '<p>Adjudicaciones del Gobierno nacional publicadas en el Boletín Oficial de la Nación (sección contrataciones): qué se contrató, a quién y por cuánto. Cada monto tiene la cita textual del aviso.</p>'
+        : '<p>Adjudicaciones ' + d.anio + ' publicadas en el Boletín Oficial: qué se contrató, a quién y por cuánto. Cada monto tiene la cita textual del decreto.</p>';
+      var nota = nacion
+        ? '<p class="chico">Desde el ' + esc(fecha(d.desde)) + ' hasta el ' + esc(fecha(d.buscado)) + '. El Boletín publica solo una parte: el detalle completo de las compras nacionales está en COMPR.AR. Esta lista es lo que <strong>sí</strong> está publicado en el Boletín.</p>'
+        : '<p class="chico">El Boletín no publica todas las adjudicaciones: muchas se resuelven por resolución del ministerio y no aparecen ahí. Esta lista es lo que <strong>sí</strong> está publicado.</p>';
       pintar(barra({ volver: '#/menu', volverTexto: 'Volver' }) +
         '<main>' +
-        '<div class="chips"><span class="chip">Auditoría ciudadana</span><span class="chip">' + esc(d.jurisdiccion) + '</span><span class="chip aviso">Prototipo</span></div>' +
-        '<h1>¿Qué está comprando el Estado y a cuánto?</h1>' +
-        '<p>Adjudicaciones ' + d.anio + ' publicadas en el Boletín Oficial: qué se contrató, a quién y por cuánto. Cada monto tiene la cita textual del decreto.</p>' +
-        '<div class="tarjeta nota"><p class="chico"><strong>' + d.adjudicaciones.length + ' adjudicaciones en pesos, ' + esc(pesos(d.total_ars)) + ' en total.</strong> Las ' + grandes.length + ' más grandes suman el ' + Math.round(100 * d.pareto) + ' %. Buscado el ' + esc(fecha(d.buscado)) + '.</p>' +
-        '<p class="chico">El Boletín no publica todas las adjudicaciones: muchas se resuelven por resolución del ministerio y no aparecen ahí. Esta lista es lo que <strong>sí</strong> está publicado.</p></div>' +
-        '<h2>Las más grandes</h2><ul class="lista-adj">' + grandes.map(function (a) { return filaAdjudicacion(a, 'ARS'); }).join('') + '</ul>' +
-        '<details class="tarjeta"><summary>Ver las otras ' + resto.length + '</summary><ul class="lista-adj">' + resto.map(function (a) { return filaAdjudicacion(a, 'ARS'); }).join('') + '</ul></details>' +
+        '<div class="chips"><span class="chip">Auditoría ciudadana</span><span class="chip">' + esc(nacion ? 'El país' : d.jurisdiccion) + '</span><span class="chip aviso">Prototipo</span></div>' +
+        '<h1>¿Qué está comprando el Estado y a cuánto?</h1>' + intro +
+        '<div class="tarjeta nota"><p class="chico"><strong>' + d.adjudicaciones.length + ' adjudicaciones en pesos, ' + esc(pesos(d.total_ars)) + ' en total.</strong>' +
+          (grandes.length ? ' Las ' + grandes.length + ' más grandes suman el ' + Math.round(100 * d.pareto) + ' %.' : '') + (nacion ? '' : ' Buscado el ' + esc(fecha(d.buscado)) + '.') + '</p>' + nota + '</div>' +
+        (grandes.length ? '<h2>Las más grandes</h2><ul class="lista-adj">' + grandes.map(function (a) { return filaAdjudicacion(a, 'ARS'); }).join('') + '</ul>' : '') +
+        (resto.length ? '<details class="tarjeta"><summary>Ver las otras ' + resto.length + '</summary><ul class="lista-adj">' + resto.map(function (a) { return filaAdjudicacion(a, 'ARS'); }).join('') + '</ul></details>' : '') +
         (d.en_dolares.length ? '<h2>Adjudicadas en dólares</h2><p class="chico">No se suman a los pesos.</p><ul class="lista-adj">' + d.en_dolares.map(function (a) { return filaAdjudicacion(a, 'USD'); }).join('') + '</ul>' : '') +
+        (sinMonto ? '<details class="tarjeta"><summary>Otras ' + (d.sin_monto_legible || []).length + ' adjudicaciones con el monto en otro formato</summary><p class="chico">No pudimos leer un único monto con su cita (por ejemplo, varias empresas por renglón). Están acá con el enlace al aviso oficial y no se suman.</p><ul>' + sinMonto + '</ul></details>' : '') +
         (pend ? '<section class="tarjeta"><h2>Llamados grandes sin adjudicación publicada</h2><p class="chico">Están en el portal con su presupuesto oficial, pero no encontramos su decreto de adjudicación en el Boletín. No quiere decir que no se hayan adjudicado.</p><ul>' + pend + '</ul></section>' : '') +
-        '<a class="boton secundario" href="#/compras/anteriores">Prototipo: precios por unidad en compras anteriores</a>' +
+        (nacion ? '' : '<a class="boton secundario" href="#/compras/anteriores">Prototipo: precios por unidad en compras anteriores</a>') +
         '</main>', 'Compras');
-    }).catch(function () { pintar(barra({ volver: '#/menu', volverTexto: 'Volver' }) + '<main><p class="cargando">No se pudieron cargar las compras.</p></main>'); });
+    }).catch(function () {
+      if (nacion) return sinDatosNivel('¿En qué gasta el Estado?', 'Todavía no tenemos las compras del Estado nacional. El robot diario las empieza a bajar del Boletín Oficial de la Nación; en cuanto haya datos aparecen acá, cada monto con su cita.');
+      pintar(barra({ volver: '#/menu', volverTexto: 'Volver' }) + '<main><p class="cargando">No se pudieron cargar las compras.</p></main>');
+    });
   }
 
   // Nivel 1 y 2: el organismo, sus compras y sus rubros.
@@ -1216,6 +1231,7 @@
     if (p[0] === 'como-funciona') return comoFunciona();
     if (p[0] === 'estado') return pantallaEstado();
     if (p[0] === 'agenda') { if (!p[1]) return agendaInicio(); if (p[1] === 'temas') return agendaTemas(); if (p[1] === 'ranking') return agendaRanking(); if (p[1] === 'iniciativa') return agendaIniciativa(); if (p[1] === 'p' && p[2]) return agendaProyecto(decodeURIComponent(p[2])); }
+    if (p[0] === 'compras' && eleccion().nivel === 'nacional' && !p[1]) return comprasInicio();
     if (p[0] === 'compras' && eleccion().nivel !== 'provincial') {
       var eC = eleccion();
       if (!elegida(eC)) return pantallaDonde();
