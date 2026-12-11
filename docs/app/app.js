@@ -393,6 +393,34 @@
   }
 
   // Ya decidido
+  // Normas del Boletín que todavía no tienen ficha (datos/boletin.json): título oficial y enlace.
+  var boletin;
+  function cargarBoletin() {
+    if (boletin !== undefined) return Promise.resolve(boletin);
+    return fetch('datos/boletin.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; })
+      .then(function (j) { boletin = j; return j; });
+  }
+  var MAX_OTRAS = 20;
+  function otrasHTML(e, b) {
+    if (!b) return '';
+    var lista = b.normas.filter(function (n) {
+      return n.nivel === e.nivel && (e.nivel !== 'municipal' || n.municipio === e.municipio);
+    });
+    if (!lista.length) return '';
+    var filas = lista.map(function (n, i) {
+      return '<li data-buscable' + (i >= MAX_OTRAS ? ' data-extra hidden' : '') + '><a class="norma-link" href="' + esc(n.url) + '" target="_blank" rel="noopener">' +
+        '<span class="t" style="font-size:16px">' + esc(n.titulo) + '</span>' +
+        (n.resumen ? '<span class="meta">' + esc(n.resumen) + '</span>' : '') +
+        '<span class="meta">' + (n.organismo ? esc(n.organismo) + ' · ' : '') + 'Boletín Oficial del ' + esc(fecha(n.fecha)) + ' ↗</span></a></li>';
+    }).join('');
+    return '<h2 data-titulo>Todo lo demás que se publicó</h2>' +
+      '<ul class="lista-normas" data-grupo>' + filas + '</ul>' +
+      '<p class="chico" data-sin-busqueda>Del ' + esc(fecha(b.desde)) + ' al ' + esc(fecha(b.hasta)) + ': ' + lista.length + ' normas con su título oficial. Todavía no tienen resumen ni preguntas; tocá una para leerla en el Boletín Oficial.</p>' +
+      (lista.length > MAX_OTRAS ? '<button class="boton secundario" id="ver-todas" data-sin-busqueda>Ver las ' + lista.length + '</button>' : '');
+  }
+
   function pantallaDecidido() {
     var e = eleccion();
     if (!elegida(e)) return pantallaDonde();
@@ -404,11 +432,24 @@
       '<div class="lugar"><span class="chip">' + esc(nombreLugar(e)) + '</span> <span class="chip">Ya decidida</span></div>' +
       '<h1>Ya decidido</h1>' +
       '<p>Estas normas ya se aprobaron y se publicaron en el Boletín Oficial. Ya rigen. Tu opinión no las cambia, pero muestra qué piensa la gente.</p>' +
-      '<p class="chico">En cada una te contamos qué dice en palabras simples, respondés 3 preguntas cortas y das tu opinión.</p>' +
-      avisoModo() +
-      (lista.length ? buscadorHTML() + '<p class="chico" data-sin-busqueda>' + hechas + ' de ' + lista.length + ' respondidas en este celular.</p><ul class="lista-normas" data-grupo>' + lista.map(filaNorma).join('') + '</ul>' : vacioHTML(e)) +
+      '<p class="chico">En las que tienen ficha te contamos qué dicen en palabras simples, respondés 3 preguntas cortas y das tu opinión.</p>' +
+      avisoModo() + buscadorHTML() +
+      (lista.length ? '<h2 data-titulo>Con resumen y preguntas</h2><p class="chico" data-sin-busqueda>' + hechas + ' de ' + lista.length + ' respondidas en este celular.</p><ul class="lista-normas" data-grupo>' + lista.map(filaNorma).join('') + '</ul>' : '') +
+      '<div id="otras"></div>' +
       '</main>', 'Ya decidido');
     activarBuscador();
+    cargarBoletin().then(function (b) {
+      var el = document.getElementById('otras');
+      if (!el || !/^#\/decidido/.test(location.hash)) return;
+      var html = otrasHTML(e, b);
+      el.innerHTML = html || (lista.length ? '' : vacioHTML(e));
+      var todas = document.getElementById('ver-todas');
+      if (todas) todas.addEventListener('click', function () {
+        el.querySelectorAll('[data-extra]').forEach(function (x) { x.removeAttribute('data-extra'); x.hidden = false; });
+        todas.remove();
+      });
+      var c = document.getElementById('busca'); if (c && c.value) c.dispatchEvent(new Event('search'));
+    });
     app.querySelectorAll('[data-nivel]').forEach(function (b) {
       b.addEventListener('click', function () { location.hash = '#/donde'; });
     });
