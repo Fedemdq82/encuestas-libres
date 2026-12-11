@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351573",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1474/2026 - MINISTERIO PÚBLICO",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351573/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1474/2026",
+  "organismo": "MINISTERIO PÚBLICO",
+  "sumario_oficial": "DECTO-2026-1474-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga la Ley N° 27.148 y el artículo 99, inciso 1 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase FISCAL GENERAL DE LA UNIDAD FISCAL SAN LUIS, PROVINCIA DE SAN LUIS, al doctor Federico Miguel BAQUIONI (D.N.I. N° 29.759.236).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 10/12/2026 N° 92728/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1474-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351573",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:56:36+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351573.html.gz",
+    "sha256": "0710874a6343379662d465c9283588546d524676bf17e463b883a3c9bd4ffb1c",
+    "bytes": 52682
+  },
+  "texto_sha256": "6b68dc8c99554eae4a9ff8b38f2bd3f0159e1df039390edc6b84ccec8a29cfe8",
+  "estado": "descargado"
+}

@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "29-CD-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Comunica resolucion, por la cual designa a los diputados nacionales juan fernando brügge como miembro titular y a la diputada maria florencia de sensi como miembro suplente del consejo de la magistratura del poder judicial de la nacion.",
+  "fecha": "2026-12-09",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/29.26/CD/CD",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 29-CD-2026 (comunicación de diputados)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SECRETARIA PARLAMENTARIA: COMUNICA RESOLUCION, POR LA CUAL DESIGNA A LOS DIPUTADOS NACIONALES JUAN FERNANDO BRÜGGE COMO MIEMBRO TITULAR Y A LA DIPUTADA MARIA FLORENCIA DE SENSI COMO MIEMBRO SUPLENTE DEL CONSEJO DE LA MAGISTRATURA DEL PODER JUDICIAL DE LA NACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "29-CD-2026",
+    "tipo_proyecto": "CD",
+    "autor": "SECRETARIA PARLAMENTARIA",
+    "exp_hcd": null
+  },
+  "id": "senado--29-cd-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T03:08:16+00:00",
+  "estado": "descargado"
+}

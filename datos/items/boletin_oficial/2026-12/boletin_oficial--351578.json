@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351578",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1472/2026 - MINISTERIO PÚBLICO",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351578/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1472/2026",
+  "organismo": "MINISTERIO PÚBLICO",
+  "sumario_oficial": "DECTO-2026-1472-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga la Ley N° 27.148 y el artículo 99, inciso 1 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase FISCAL ANTE LOS JUZGADOS NACIONALES EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL, FISCALÍA N° 49, a la doctora María Noel FERNÁNDEZ RIVERA (D.N.I. N° 26.282.447).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 10/12/2026 N° 92727/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1472-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351578",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:56:41+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351578.html.gz",
+    "sha256": "71446be654a6b810b0a7f73470abeca505df4318f208abfdebd22af77635a99c",
+    "bytes": 52730
+  },
+  "texto_sha256": "3d3249fe040705a16ee3432c9b6b4b9ce806eebcabe66a310e70e012f4d436bb",
+  "estado": "descargado"
+}

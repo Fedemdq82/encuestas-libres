@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646452",
+  "tipo": "norma_vigente",
+  "titulo": "FIDEICOMISO FONDO FIDUCIARIO COMUNA DE EL MOLLAR",
+  "fecha": "2026-12-10",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646452/1",
+  "jurisdiccion": {
+    "nivel": "comunal",
+    "provincia": "Tucumán",
+    "municipio": "Comuna Rural El Mollar"
+  },
+  "norma": null,
+  "organismo": "Comuna Rural El Mollar",
+  "sumario_oficial": "POR 1 DÍA -  FIDEICOMISO FONDO FIDUCIARIO COMUNA DE EL MOLLAR. Se hace saber que por Expediente N° 7144-205-F-2026 de fecha 13/11/2026 se encuentra en trámite la inscripción del instrumento de fecha 08/06/2026 por el cual se configura el contrato de “FIDEICOMISO FONDO FIDUCIARIO COMUNA DE EL MOLLAR”. FIDUCIANTE/FIDEICOMISARIO/BENEFICIARIO: LA COMUNA DE EL MOLLAR, representado en este acto por el Sr. ÁVILA RAMÓN PACÍFICO, D.N.I. Nº 30.769.135, Comisionado Comunal que acredita con Decreto Acuerdo de Necesidad y Urgencia N° 2/10 (MI) de fecha 5 de Febrero de 2025, y por expresa facultad conferida por el Decreto N° 1.264/3 (MEyP), de fecha 04 de Junio del 2026. FIDUCIARIO: CAJA POPULAR DE AHORROS DE LA PROVINCIA, representado en este acto por PEYREL JAVIER, D.N.I. Nº 24.671.031, según lo acredita RES. DE INTERVENCION N° 182/26. OBJETO: El objeto del presente Contrato es la constitución de un fideicomiso de administración con la finalidad exclusiva e irrevocable de aplicar los fondos cedido",
+  "texto": "FIDEICOMISO FONDO FIDUCIARIO COMUNA DE EL MOLLAR\nBoletin n°: 31.339 - Aviso n°: 276.051 - Fecha Boletín: 10/12/2026\nPOR 1 DÍA -  FIDEICOMISO FONDO FIDUCIARIO COMUNA DE EL MOLLAR. Se hace saber que por Expediente N° 7144-205-F-2026 de fecha 13/11/2026 se encuentra en trámite la inscripción del instrumento de fecha 08/06/2026 por el cual se configura el contrato de “FIDEICOMISO FONDO FIDUCIARIO COMUNA DE EL MOLLAR”. FIDUCIANTE/FIDEICOMISARIO/BENEFICIARIO: LA COMUNA DE EL MOLLAR, representado en este acto por el Sr. ÁVILA RAMÓN PACÍFICO, D.N.I. Nº 30.769.135, Comisionado Comunal que acredita con Decreto Acuerdo de Necesidad y Urgencia N° 2/10 (MI) de fecha 5 de Febrero de 2025, y por expresa facultad conferida por el Decreto N° 1.264/3 (MEyP), de fecha 04 de Junio del 2026. FIDUCIARIO: CAJA POPULAR DE AHORROS DE LA PROVINCIA, representado en este acto por PEYREL JAVIER, D.N.I. Nº 24.671.031, según lo acredita RES. DE INTERVENCION N° 182/26. OBJETO: El objeto del presente Contrato es la constitución de un fideicomiso de administración con la finalidad exclusiva e irrevocable de aplicar los fondos cedidos en propiedad fiduciaria a los fines indicados en la Ley Nº 8.773 sus modificatorias y/o las que en el futuro la reemplacen, en los convenios de préstamos celebrados en virtud de tales normas; y a las disposiciones relativas a la asignación de recursos Nacionales y Provinciales que las Comunas transfieran al fideicomiso. PLAZO: seis (6) años desde el 04 de Marzo de 2026. SAN MIGUEL DE TUCUMAN, 04 de Diciembre de 2026.  E y V 10/12/2026.  Sin Cargo. Aviso N° 276.051.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646452/1",
+  "extra": {
+    "clave_norma": null,
+    "rubro": "SOCIEDADES",
+    "seccion": "avisos_generales",
+    "numero_boletin": 31339,
+    "numero_aviso": 276051,
+    "edicion": "Número 31.339 del jueves, 10 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646452",
+  "jurisdiccion_clave": "comunal/tucuman/comuna-rural-el-mollar",
+  "descargado": "2026-12-11T03:08:42+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646452.html.gz",
+    "sha256": "4731e28c2acde8f641f47b2d4c44a9bdb7a740825e657f555b48339eb2491bb8",
+    "bytes": 5923
+  },
+  "texto_sha256": "5ef667a87e98642481871797655b64f0f82c4e26b79c1551cdefb25e164f5230",
+  "estado": "descargado"
+}

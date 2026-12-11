@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646486",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 4781 (DGC) del 03/12/2026",
+  "fecha": "2026-12-10",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646486/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 4781",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 4781 (DGC) del 03/12/2026\nBoletin n°: 31.339 - Aviso n°: 276.362 - Fecha Boletín: 10/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646486/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-4781-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31339,
+    "numero_aviso": 276362,
+    "edicion": "Número 31.339 del jueves, 10 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646486",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-11T03:08:24+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646486.html.gz",
+    "sha256": "cfdd5e044d377d8b12c426cda6081b11a9f70715b3b6f46f29e6d315a5f4442b",
+    "bytes": 4657
+  },
+  "texto_sha256": "81e0fd39c484d631919bda75baafb59668f4088d924717db565220a919a60b44",
+  "estado": "descargado"
+}

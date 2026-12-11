@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351562",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1465/2026 - JUSTICIA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351562/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1465/2026",
+  "organismo": "JUSTICIA",
+  "sumario_oficial": "DECTO-2026-1465-APN-PTE - Nombramientos.",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga el artículo 99, inciso 4 de la CONSTITUCIÓN NACIONAL y el artículo 8° de la Ley N° 27.439.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbranse CONJUECES DE LOS JUZGADOS NACIONALES DE PRIMERA INSTANCIA DEL TRABAJO DE LA JURISDICCIÓN DE LA CÁMARA NACIONAL DE APELACIONES DEL TRABAJO DE LA CAPITAL FEDERAL a los doctores Mariano Gastón PIACENTI (D.N.I. N° 25.495.525), Roberto Oscar COPERTARI (D.N.I. N° 17.726.221), Osvaldo Javier de UGARTE (D.N.I. N° 24.966.225), Alberto César VEGA (D.N.I. N° 16.577.159), Ignacio HERMIDA (D.N.I. N° 20.987.743), Christian Gabriel APARICIO (D.N.I. N° 25.248.830) y Pablo Alberto GASQUET (D.N.I. N° 21.104.836) y a las doctoras Natalia Beatriz CAVIGLIA (D.N.I. N° 23.343.667) y Alejandra GARCÍA (D.N.I. N° 20.404.926).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 10/12/2026 N° 92718/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1465-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351562",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:56:25+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351562.html.gz",
+    "sha256": "a6632295581193099222f7e2c38c88a1425e2091778b1fb42e5fe2829a22a5ea",
+    "bytes": 53121
+  },
+  "texto_sha256": "421ad7807b7d047fb72254be6c0ae8c17f4d742a2a913025e3e1d03378fef511",
+  "estado": "descargado"
+}

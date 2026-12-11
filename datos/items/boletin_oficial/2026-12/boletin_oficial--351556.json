@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351556",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1447/2026 - JUSTICIA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351556/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1447/2026",
+  "organismo": "JUSTICIA",
+  "sumario_oficial": "DECTO-2026-1447-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga el artículo 99, inciso 4 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase JUEZ DEL JUZGADO NACIONAL DE PRIMERA INSTANCIA EN LO CONTENCIOSO ADMINISTRATIVO FEDERAL N° 7 DE LA CAPITAL FEDERAL al doctor Leonardo Marco TOIA (D.N.I. Nº 25.558.774).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 10/12/2026 N° 92702/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1447-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351556",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:56:17+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351556.html.gz",
+    "sha256": "e9db7378b707fa9ecb06a135bde00bf1d82b185057c9309acc2bd282eb0a9cf0",
+    "bytes": 52617
+  },
+  "texto_sha256": "0ced99579575a7b11d711c7cbd730fd2192a60f40120bdd3a5760e4729c3a674",
+  "estado": "descargado"
+}

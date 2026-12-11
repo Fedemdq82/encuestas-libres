@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351564",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1468/2026 - MINISTERIO PÚBLICO",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351564/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1468/2026",
+  "organismo": "MINISTERIO PÚBLICO",
+  "sumario_oficial": "DECTO-2026-1468-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga la Ley N° 27.148 y el artículo 99, inciso 1 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase FISCAL ANTE LOS JUZGADOS NACIONALES EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL, FISCALÍA N° 18, al doctor Eduardo Miguel ROCCHI (D.N.I. N° 21.495.885).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 10/12/2026 N° 92719/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1468-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351564",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:56:27+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351564.html.gz",
+    "sha256": "f21d7f203ff31ae27fb392ef0ed44554189dd7c34a8844646869a068434d7249",
+    "bytes": 51160
+  },
+  "texto_sha256": "e07306ea3de687a431334b69dbc11093e922bb1da6126d6d77013a67631e884f",
+  "estado": "descargado"
+}

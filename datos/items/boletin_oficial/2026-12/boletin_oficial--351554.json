@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351554",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1461/2026 - JUSTICIA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351554/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1461/2026",
+  "organismo": "JUSTICIA",
+  "sumario_oficial": "DECTO-2026-1461-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga el artículo 99, inciso 4 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase VOCAL DE LA CÁMARA NACIONAL DE APELACIONES DEL TRABAJO DE LA CAPITAL FEDERAL, SALA IX, al doctor Matías Sebastián MORENO ESPEJA (D.N.I. Nº 25.608.346).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 10/12/2026 N° 92715/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1461-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351554",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:56:14+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351554.html.gz",
+    "sha256": "7d36d4e942abfacb22d38b23dac3131c1a38181f1b5679d021cfd843c01be673",
+    "bytes": 52601
+  },
+  "texto_sha256": "7a2e0987fcabd462b89bb3e04b7973487255e2a82bd6e5b481f8e2e4481dd4f6",
+  "estado": "descargado"
+}

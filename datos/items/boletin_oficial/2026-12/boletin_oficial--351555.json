@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351555",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1450/2026 - JUSTICIA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351555/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1450/2026",
+  "organismo": "JUSTICIA",
+  "sumario_oficial": "DECTO-2026-1450-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga el artículo 99, inciso 4 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase JUEZ DEL TRIBUNAL FEDERAL DE JUICIO DE RESISTENCIA, PROVINCIA DEL CHACO, al doctor Juan Mateo DIJOU (D.N.I. Nº 25.876.790).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 10/12/2026 N° 92700/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1450-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351555",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:56:15+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351555.html.gz",
+    "sha256": "95b6559eeed6337cc0957dcc03c19518949b0204b23074fb1405a41facc7028c",
+    "bytes": 52570
+  },
+  "texto_sha256": "69194bae0286301ac2ff62f5f92764701abd2014a4e97abfd87f8ab08082dd3a",
+  "estado": "descargado"
+}

@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351619",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1090/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351619/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1090/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1090-APN-ENACOM#JGM FECHA 04/12/2026\nEX-2025-125604659-APN-REYS#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- REVOCAR por las razones expuestas en los considerandos la Resolución Nº 461/26, dictada por este ENACOM en virtud de la cual se otorgó licencia y Registro del Servicio de Transporte de Señales de Radiodifusión a la firma WARNER BROS. ENTERTAINMENT LATIN AMERICA S.R.L. 2.- Instruir a las dependencias competentes de este ENACOM a asentar la revocación dispuesta en el Artículo 1° del presente acto en los registros Pertinentes. 3.- Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL.- Firmado: Andres MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 10/12/2026 N° 92084/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1090-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351619",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:57:22+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351619.html.gz",
+    "sha256": "be1dc71fe8f0cb16641768dd08291bc5d4263820fbb79993a40ca4b64427d72e",
+    "bytes": 53079
+  },
+  "texto_sha256": "7f810e35480a42b1f30b832420b2a7a16dd8ff9326360d1da55d05efbea2cadf",
+  "estado": "descargado"
+}

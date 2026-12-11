@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351609",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1078/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351609/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1078/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1078-APN-ENACOM#JGM FECHA 04/12/2026\nEX-2026-80565672- APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Otorgar al señor Cristian David REINHARDT, Licencia para la prestación de Servicios TIC, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacionales, con o sin infraestructura propia. 2.- Inscribir al señor Cristian David REINHARDT en el Registro de Servicios TIC, el Servicio de Valor Agregado – Acceso a Internet. 3.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL, de garantizar la disponibilidad de frecuencias del espectro radioeléctrico, para la prestación del servicio registrado, debiendo la autorización, y/o el permiso de uso de frecuencias del espectro radioeléctrico, tramitarse ante este ENACOM. 4.- Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL.- Firmado: Andres MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 10/12/2026 N° 92074/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1078-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351609",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:57:12+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351609.html.gz",
+    "sha256": "9c0f08cd48cd0865d92d763bb00a223d8d01bede7f5664b30a840235a4abaa25",
+    "bytes": 53319
+  },
+  "texto_sha256": "c1220952c6b11af2177a6e03587cb10916361bd02df183a4db5ba19c6d32e14c",
+  "estado": "descargado"
+}

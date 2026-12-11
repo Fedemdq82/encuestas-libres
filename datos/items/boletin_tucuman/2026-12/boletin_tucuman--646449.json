@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646449",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2916/10 (MI) del 18/11/2026",
+  "fecha": "2026-12-10",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646449/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2916/10",
+  "organismo": "MI",
+  "sumario_oficial": "DECRETO N° 2.916/10 (MI), del 18/11/2026. \r\nVISTO, que se hace necesario autorizar al señor Ministro de Interior,  Dn Jorge Darío Monteros, a trasladarse en Misión Oficial vía aérea, a la Ciudad Autónoma de Buenos Aires, el día 18 de noviembre de 2026, con fecha de regreso el día 20 de noviembre del corriente año, y \r\nCONSIDERANDO: \r\nQue dicho viaje es con el objeto de participar de reuniones de trabajo en dicha ciudad. \r\nQue, en consecuencia, se estima del caso dictar la medida administrativa pertinente, como así también designar a la persona que se le encomendara la atención del Despacho del Ministerio de Interior, mientras dure la ausencia de su titular. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1º.- Autorízase al señor Ministro de Interior, Dn. Jorge Darío Monteros, a trasladarse en Misión Oficial, vía aérea, a la Ciudad Autónoma de Buenos Aires, el día 18 de noviembre de 2026, con fecha de regreso el día 20 de noviembre del corriente \r\naño. \r\nARTICULO 2",
+  "texto": "DECRETO N° 2916/10 (MI) del 18/11/2026\nBoletin n°: 31.339 - Aviso n°: 276.365 - Fecha Boletín: 10/12/2026\nDECRETO N° 2.916/10 (MI), del 18/11/2026. \r\nVISTO, que se hace necesario autorizar al señor Ministro de Interior,  Dn Jorge Darío Monteros, a trasladarse en Misión Oficial vía aérea, a la Ciudad Autónoma de Buenos Aires, el día 18 de noviembre de 2026, con fecha de regreso el día 20 de noviembre del corriente año, y \r\nCONSIDERANDO: \r\nQue dicho viaje es con el objeto de participar de reuniones de trabajo en dicha ciudad. \r\nQue, en consecuencia, se estima del caso dictar la medida administrativa pertinente, como así también designar a la persona que se le encomendara la atención del Despacho del Ministerio de Interior, mientras dure la ausencia de su titular. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1º.- Autorízase al señor Ministro de Interior, Dn. Jorge Darío Monteros, a trasladarse en Misión Oficial, vía aérea, a la Ciudad Autónoma de Buenos Aires, el día 18 de noviembre de 2026, con fecha de regreso el día 20 de noviembre del corriente \r\naño. \r\nARTICULO 2º.- Encárgase la atención del despacho del citado Ministerio, mientras dure la ausencia de su titular, al señor Ministro de Obras, Infraestructura y Transporte Público. \r\nARTICULO 3º.- El gasto que demande el cumplimiento del presente Decreto en concepto de pasajes y viáticos será atendido con las partidas presupuestarias específicas con que a tal fin cuenta la Unidad de Organización 322 en el Presupuesto General en vigencia. \r\nARTICULO 4º.- El presente Decreto será refrendado por el señor Ministro de Seguridad. \r\nARTICULO 5º.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646449/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2916-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31339,
+    "numero_aviso": 276365,
+    "edicion": "Número 31.339 del jueves, 10 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646449",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-11T03:08:28+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646449.html.gz",
+    "sha256": "f9787b3f092891b45416aff0e50ad940df101a677924e6894dda9e14f7f88abf",
+    "bytes": 6318
+  },
+  "texto_sha256": "19e56dd0b433338b596e1b00c0e6a37d2144b790224821ee943eb7050fb4e017",
+  "estado": "descargado"
+}

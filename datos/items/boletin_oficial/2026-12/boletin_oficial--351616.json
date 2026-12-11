@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351616",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1087/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351616/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1087/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1087-APN-ENACOM#JGM FECHA 4/12/2026\nEX-2026-97936405- -APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- OTORGAR a la firma BRAND PLUS S.R.L., Licencia para la prestación de Servicios de TIC, sean fijos o móviles, alámbricos o inalámbricos, nacionales o internacionales. 2.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL de garantizar la disponibilidad de frecuencias del espectro radioeléctrico para la prestación del servicio registrado, debiendo la autorización y/o el permiso de uso de frecuencias del espectro radioeléctrico tramitarse ante este ENACOM. 3. - Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL. - Firmado: Andrés MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 10/12/2026 N° 92407/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1087-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351616",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:57:19+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351616.html.gz",
+    "sha256": "d7fc60fda993e0d3300bbc25a00c63779afada8202e3e250ecca0014cb974de2",
+    "bytes": 53146
+  },
+  "texto_sha256": "e7752c3f7874f27e934c8d58730ce8d4854f70468db7be4f4c792fcf33834993",
+  "estado": "descargado"
+}

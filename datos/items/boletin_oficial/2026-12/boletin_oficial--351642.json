@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351642",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición Sintetizada 12540/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351642/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición Sintetizada 12540/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "DI-2026-12540-APN-DNLAYR#ENACOM FECHA 04/12/2026\nEX-2026-82479720- APN-DNLAYR#ENACOM\nLA DIRECCIÓN NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES ha dispuesto: 1- Inscribir a la firma EXPRESO DIFERENCIAL CÓRDOBA RÍO CUARTO SOCIEDAD DE RESPONSABILIDAD LIMITADA , bajo el número de prestador postal MIL CUATROCIENTOS SETENTA Y TRES (Nro. P.P. 1.473) para la oferta y prestación de los siguientes servicios: CARTA SIMPLE, con cobertura parcial en el ámbito nacional, en las provincias de BUENOS AIRES y CÓRDOBA. ENCOMIENDA/PAQUETE POSTAL, con cobertura parcial en el ámbito nacional, en las provincias de BUENOS AIRES y CÓRDOBA. 2- Notifíquese, publíquese en extracto y cumplido, archívese. Firmado: Sofia Angelica Fariña. Directora Nacional de la DIRECCION NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 10/12/2026 N° 92318/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-sintetizada-12540-2026",
+    "rubro": "DISPOSICIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351642",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T03:07:47+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351642.html.gz",
+    "sha256": "621e475064500c88fa9c3fa0a7dde93f1998462c148731b7a428033f92233b13",
+    "bytes": 53061
+  },
+  "texto_sha256": "7a6524f151ee363bae15f793571047ff7be3634f5132f4f14b527c1094987b9d",
+  "estado": "descargado"
+}

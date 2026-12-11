@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351665",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351665/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "EDICTO\nEl Banco Central de la República Argentina, cita y emplaza por el término de 10 (diez) días hábiles bancarios al representante legal de la firma Plataforma Aloc S.A. (CUIT 30-71592982-8), para que comparezca en la Gerencia de Asuntos Contenciosos en lo Cambiario, sita en Reconquista 266, Edificio Reconquista 250, Piso 6°, Oficina “8602”, Ciudad Autónoma de Buenos Aires, a estar a derecho en el Expediente Electrónico 185978/23 (EX-2023-00185978- GDEBCRA-GFC#BCRA), Sumario 8703, que se sustancia en esta Institución de acuerdo con el artículo 8° de la Ley de Régimen Penal Cambiario N° 19.359 (TO por Decreto 480/95), bajo apercibimiento de declarar su rebeldía. Publíquese por 5 (cinco) días en el Boletín Oficial.\nMariana Berta Bernetich, Jefa, Gerencia de Asuntos Contenciosos en lo Cambiario - Hernán Javier Clark, Analista Sr., Gerencia de Asuntos Contenciosos en lo Cambiario.\ne. 03/12/2026 N° 91091/26 v. 11/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES  - ANTERIOR",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351665",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T03:08:10+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351665.html.gz",
+    "sha256": "fbcea5e84af12b73a176789a0973e6a672aea95acb569076dc174627b89e800d",
+    "bytes": 52666
+  },
+  "texto_sha256": "0e59db90f18194a6d0bd06e6deae222d345e95c055551bee84554159b82c9514",
+  "estado": "descargado"
+}

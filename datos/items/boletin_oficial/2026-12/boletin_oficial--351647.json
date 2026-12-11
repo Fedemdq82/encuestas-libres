@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351647",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351647/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "INSTITUTO NACIONAL DE ASOCIATIVISMO Y ECONOMÍA SOCIAL",
+  "sumario_oficial": "",
+  "texto": "EL INSTITUTO NACIONAL de ASOCIATIVISMO y ECONOMÍA SOCIAL con domicilio legal en Av. Belgrano 1656 – CABA-, NOTIFICA que ha resuelto CANCELAR mediante RESFC-2026-2559-APN-DI#INAES las matrículas de las Cooperativas inscriptas en el Registro Nacional que figuran bajo el IF-2026-65658170-APN-DILEIJ#INAES. Contra la medida dispuesta, son oponibles los siguientes recursos en los plazos que se les detallan, de acuerdo con lo establecido por el Decreto N.º 1759/72, (T.O. 2017, modificado por Decreto N.º 695/24): Revisión, treinta (30) días hábiles administrativos (artículo 100); Reconsideración, veinte (20) días hábiles administrativos (artículo 84); Aclaratoria, cinco (5) días hábiles administrativos (artículo 102); o a opción de las interesadas: Alzada, treinta (30) días hábiles administrativos (artículo 94) o la acción judicial pertinente, ciento ochenta días hábiles judiciales (180) (artículo 25 ley N.º 19549 modificada por ley N.º 27742). Queda usted debidamente notificado.\nNicolas Alves, Asistente Administrativo, Despacho.\nNOTA: El/los Anexo/s que integra/n este(a) Aviso Oficial se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 10/12/2026 N° 92518/26 v. 14/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351647",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T03:07:52+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351647.html.gz",
+    "sha256": "80853f9725cf07f7f4ee86262703750318326ca79070738184c5c0f5636b6af1",
+    "bytes": 54751
+  },
+  "texto_sha256": "37d3a5af7928f62e90cdbbf7d98f63de1fa6b880c127258fdf0a5e8a67261c93",
+  "estado": "descargado"
+}

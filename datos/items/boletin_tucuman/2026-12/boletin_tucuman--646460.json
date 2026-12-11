@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646460",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 105 (DGR) del 09/12/2026",
+  "fecha": "2026-12-10",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646460/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 105",
+  "organismo": "DGR",
+  "sumario_oficial": "DIRECCION GENERAL DE RENTAS. RESOLUCIÓN GENERAL Nº 105/26, del 09/12/2026.\r\nVISTO el artículo 16 de la Ley Nº 8467 (TC), y\r\nCONSIDERANDO:\r\nQue conforme a lo dispuesto por el artículo citado en el Visto, corresponde proceder a establecer el valor de aquellas unidades respecto de las cuales la Asociación de Concesionarios de Automotores de la República Argentina (ACARA) o la Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor y de Créditos Prendarios (DNRPA) no hayan fijado el referido valor, a los efectos de determinar y liquidar el impuesto único anual a los Automotores y Rodados año 2027;\r\nQue han tomado la intervención que les compete los Departamentos Técnico Tributario, Técnico Legal, Recaudación, Informática y Auditoría Interna y Control de Gestión;\r\nPor ello,\r\n\r\nLA DIRECTORA GENERAL DE LA DIRECCIÓN GENERAL DE RENTAS\r\nRESUELVE:\r\n\r\nArtículo 1º.- Establecer el valor de aquellos vehículos automotores y rodados cuyo modelo año no se encuentra fijado por la Aso",
+  "texto": "RESOLUCIONES N° 105 (DGR) del 09/12/2026\nBoletin n°: 31.339 - Aviso n°: 276.368 - Fecha Boletín: 10/12/2026\nDIRECCION GENERAL DE RENTAS. RESOLUCIÓN GENERAL Nº 105/26, del 09/12/2026.\r\nVISTO el artículo 16 de la Ley Nº 8467 (TC), y\r\nCONSIDERANDO:\r\nQue conforme a lo dispuesto por el artículo citado en el Visto, corresponde proceder a establecer el valor de aquellas unidades respecto de las cuales la Asociación de Concesionarios de Automotores de la República Argentina (ACARA) o la Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor y de Créditos Prendarios (DNRPA) no hayan fijado el referido valor, a los efectos de determinar y liquidar el impuesto único anual a los Automotores y Rodados año 2027;\r\nQue han tomado la intervención que les compete los Departamentos Técnico Tributario, Técnico Legal, Recaudación, Informática y Auditoría Interna y Control de Gestión;\r\nPor ello,\r\n\r\nLA DIRECTORA GENERAL DE LA DIRECCIÓN GENERAL DE RENTAS\r\nRESUELVE:\r\n\r\nArtículo 1º.- Establecer el valor de aquellos vehículos automotores y rodados cuyo modelo año no se encuentra fijado por la Asociación de Concesionarios de Automotores de la República Argentina (ACARA) o por la Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor y de Créditos Prendarios (DNRPA), para determinar y liquidar el impuesto único anual a los Automotores y Rodados año 2027, de la forma que a continuación se indica:\r\n1.\tPara las unidades con modelo año igual o posterior al año 2002: el valor fijado por ACARA o DNRPA para el año de fabricación inmediato posterior o subsiguiente en el que haya fijado valor o, en su defecto, en el inmediato anterior o subsiguiente en el que haya fijado valor.\r\n2.\tPara las unidades cero (0) kilómetro que sean lanzadas al mercado en el mes de Diciembre de 2026: el valor fijado por la DNRPA correspondiente al momento de la inscripción de las respectivas unidades, o en su defecto, el valor que surja de la factura de venta o alguno de los valores a los que alude el tercer párrafo del artículo 16 de la Ley Impositiva.\r\n3.\tPara las restantes unidades que ACARA o la DNRPA no fijaron valor, el establecido en la tabla que bajo la denominación “Tabla de Valuación DGR - Período Fiscal 2027”, será publicada en la página web de esta Autoridad de Aplicación (www.rentastucuman.gob.ar) en el link “Padrones y Nóminas”.-\r\n\r\nArtículo 2º.- Aprobar la “Tabla de Valuación DGR – Período Fiscal 2027”, a la cual se refiere el inciso 3. del artículo 1° de la presente resolución general.-\r\n\r\nArtículo 3º.- Notifíquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646460/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-105-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31339,
+    "numero_aviso": 276368,
+    "edicion": "Número 31.339 del jueves, 10 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646460",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-11T03:08:23+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646460.html.gz",
+    "sha256": "43d39d9986aaac21290c1e0b2f7ab1564c93945203ab261edccbed9c9dc54d16",
+    "bytes": 7351
+  },
+  "texto_sha256": "183fc25613a1077e1ff7fd6022088cfbdc162da43ef431e7b7aa485c3fbcf784",
+  "estado": "descargado"
+}

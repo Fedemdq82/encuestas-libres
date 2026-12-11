@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646485",
+  "tipo": "norma_vigente",
+  "titulo": "FIDEICOMISO FONDO FIDUCIARIO COMUNA DE ESTACION ARAOZ Y TACANAS",
+  "fecha": "2026-12-10",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646485/1",
+  "jurisdiccion": {
+    "nivel": "comunal",
+    "provincia": "Tucumán",
+    "municipio": "Comuna Rural Estacion Araoz y Tacanas"
+  },
+  "norma": "Decreto 100/10",
+  "organismo": "Comuna Rural Estacion Araoz y Tacanas",
+  "sumario_oficial": "POR 1 DÍA -  FIDEICOMISO FONDO FIDUCIARIO COMUNA DE ESTACION ARAOZ Y TACANAS. Se hace saber que por Expediente N° 7578-205-F-2026 de fecha 02/12/2026 se encuentra en trámite la inscripción del instrumento de fecha 08/06/2026 por el cual se configura el contrato de “FIDEICOMISO FONDO FIDUCIARIO COMUNA DE ESTACION ARAOZ Y TACANAS”. FIDUCIANTE/FIDEICOMISARIO/BENEFICIARIO: LA COMUNA DE ESTACIÓN ARÁOZ Y TACANAS, representado en este acto por el Sr. OSVALDO EMILIO CARATTI, D.N.I. Nº 28.131.366, Comisionado Comunal que acredita con Decreto N° 100/10 (MI) de fecha 30 de Octubre de 2023, y por expresa facultad conferida por el Decreto N° 1.264/3 (MEyP), de fecha 04 de Junio del 2026. FIDUCIARIO: CAJA POPULAR DE AHORROS DE LA PROVINCIA, representado en este acto por PEYREL JAVIER, D.N.I. Nº 24.671.031, según lo acredita RES. DE INTERVENCION N° 182/26. OBJETO: El objeto del presente Contrato es la constitución de un fideicomiso de administración con la finalidad exclusiva e irrevocable de aplicar",
+  "texto": "FIDEICOMISO FONDO FIDUCIARIO COMUNA DE ESTACION ARAOZ Y TACANAS\nBoletin n°: 31.339 - Aviso n°: 276.044 - Fecha Boletín: 10/12/2026\nPOR 1 DÍA -  FIDEICOMISO FONDO FIDUCIARIO COMUNA DE ESTACION ARAOZ Y TACANAS. Se hace saber que por Expediente N° 7578-205-F-2026 de fecha 02/12/2026 se encuentra en trámite la inscripción del instrumento de fecha 08/06/2026 por el cual se configura el contrato de “FIDEICOMISO FONDO FIDUCIARIO COMUNA DE ESTACION ARAOZ Y TACANAS”. FIDUCIANTE/FIDEICOMISARIO/BENEFICIARIO: LA COMUNA DE ESTACIÓN ARÁOZ Y TACANAS, representado en este acto por el Sr. OSVALDO EMILIO CARATTI, D.N.I. Nº 28.131.366, Comisionado Comunal que acredita con Decreto N° 100/10 (MI) de fecha 30 de Octubre de 2023, y por expresa facultad conferida por el Decreto N° 1.264/3 (MEyP), de fecha 04 de Junio del 2026. FIDUCIARIO: CAJA POPULAR DE AHORROS DE LA PROVINCIA, representado en este acto por PEYREL JAVIER, D.N.I. Nº 24.671.031, según lo acredita RES. DE INTERVENCION N° 182/26. OBJETO: El objeto del presente Contrato es la constitución de un fideicomiso de administración con la finalidad exclusiva e irrevocable de aplicar los fondos cedidos en propiedad fiduciaria a los fines indicados en la Ley Nº 8.773 sus modificatorias y/o las que en el futuro la reemplacen, en los convenios de préstamos celebrados en virtud de tales normas; y a las disposiciones relativas a la asignación de recursos Nacionales y Provinciales que las Comunas transfieran al fideicomiso. PLAZO: seis (6) años desde el 04 de Marzo de 2026. SAN MIGUEL DE TUCUMAN, 04 de Diciembre de 2026.  E y V 10/12/2026.  Sin Cargo. Aviso N° 276.044.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646485/1",
+  "extra": {
+    "clave_norma": "tucuman/comuna-rural-estacion-araoz-y-tacanas/decreto-100-2026",
+    "rubro": "SOCIEDADES",
+    "seccion": "avisos_generales",
+    "numero_boletin": 31339,
+    "numero_aviso": 276044,
+    "edicion": "Número 31.339 del jueves, 10 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646485",
+  "jurisdiccion_clave": "comunal/tucuman/comuna-rural-estacion-araoz-y-tacanas",
+  "descargado": "2026-12-11T03:08:54+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646485.html.gz",
+    "sha256": "8eb5382fab14cff9ddcd4e76ff9c2879214f438c048d7162b440aa6575f68c5c",
+    "bytes": 5951
+  },
+  "texto_sha256": "a0c601592b15728381af21766ec2a25b66765f4e047d117b3e51a600af333eb1",
+  "estado": "descargado"
+}

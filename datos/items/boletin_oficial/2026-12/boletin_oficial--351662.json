@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351662",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351662/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "EDICTO\nEl Banco Central de la República Argentina, cita y emplaza al representante legal de TORJO S.A. (C.U.I.T. N° 30-71411096-5) para que en el plazo de 10 días hábiles bancarios comparezca ante la Gerencia de Asuntos Contenciosos en lo Cambiario (“GACC”) del BCRA, sita en Reconquista 250, Piso 6°, Oficina “8601”, de la CABA (previa solicitud de turno a gerencia.cambiaria@bcra.gob.ar), a estar a derecho en el marco del Expediente Electrónico N° EX-2024-00132523- -GDEBCRA-GSENF#BCRA (vinculado al Sumario en lo Cambiario N° 8604), caratulado “TORJO S.A. Y OTROS”, que se sustancia en esta Institución de acuerdo con el artículo 8° de la Ley del Régimen Penal Cambiario N ° 19.359 (t.o. por Decreto N° 480/95), haciéndole saber, a tal fin, la existencia de servicios jurídicos gratuitos, incluyendo dentro de ellos a las Defensorías y Unidad de Letrados Móviles correspondientes al Ministerio Público de la Defensa, bajo apercibimiento de declarar su rebeldía. Asimismo, en el contexto de estos autos, este BCRA notifica que por auto de fecha 30/11/26 se resolvió citar a prestar declaraciones a Rafael González QUINTANA (D.N.I. N° 94.623.655) y Faustino VALDEZ GARCÍA (D.N.I. N° 95.008.976), conforme a los términos del art. 5°, inciso c) del citado cuerpo normativo, ante la GACC de este BCRA para el día 16 de diciembre de 2026, a las 11:00 hs. y 12:00 hs., bajo apercibimiento de declarar sus rebeldías. Publíquese por 5 (cinco) días en el Boletín Oficial.\nHernán Javier Clark, Analista Sr., Gerencia de Asuntos Contenciosos en lo Cambiario - María Andrea Hernandez Rossi, Analista Sr., Gerencia de Asuntos Contenciosos en lo Cambiario.\ne. 02/12/2026 N° 90271/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES  - ANTERIOR",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351662",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T03:08:07+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351662.html.gz",
+    "sha256": "f27111e179c41b11abc8c7c27de9bcf1eed6a12ee216e5f876f89b41eb9a4752",
+    "bytes": 53449
+  },
+  "texto_sha256": "0fe5a18d56f85026406b141affb13792898ecc946b1357e19d5073a7cc56ad56",
+  "estado": "descargado"
+}

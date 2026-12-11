@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351558",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1448/2026 - JUSTICIA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351558/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1448/2026",
+  "organismo": "JUSTICIA",
+  "sumario_oficial": "DECTO-2026-1448-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga el artículo 99, inciso 4 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase JUEZ DEL JUZGADO FEDERAL DE PRIMERA INSTANCIA N° 1 DE SAN NICOLÁS, PROVINCIA DE BUENOS AIRES, al doctor Luciano Cruz SAVIGNANO (D.N.I. N° 26.341.381).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 10/12/2026 N° 92705/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1448-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351558",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:56:21+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351558.html.gz",
+    "sha256": "f5a72bd359f18a953e52c1e11e3d4c9bbf7e3f4a01239f0f13e50f2c372632bd",
+    "bytes": 52600
+  },
+  "texto_sha256": "35914f06c47df308a9446f5a543ad723a9f6c0c04f15590ceb4192c691ccd5fb",
+  "estado": "descargado"
+}

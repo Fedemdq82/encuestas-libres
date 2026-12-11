@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351569",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1479/2026 - MINISTERIO PÚBLICO",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351569/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1479/2026",
+  "organismo": "MINISTERIO PÚBLICO",
+  "sumario_oficial": "DECTO-2026-1479-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga la Ley N° 27.148 y el artículo 99, inciso 1 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase FISCAL ANTE LOS JUZGADOS NACIONALES EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL, FISCALÍA N° 11, al doctor Sebastián Eduardo MARTÍNEZ (D.N.I. N° 28.010.608).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 10/12/2026 N° 92733/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1479-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351569",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:56:32+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351569.html.gz",
+    "sha256": "15e9e1afbf9666e6bb1174192b1afdbf15c4198c213e6264724564e94f8c89e2",
+    "bytes": 51167
+  },
+  "texto_sha256": "00be22d065a5f01fd11729bb4c4d1067c1ca2d1b011e80e44b2bd9a5a92d5d3f",
+  "estado": "descargado"
+}

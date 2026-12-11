@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351611",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1080/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351611/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1080/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1080-APN-ENACOM#JGM FECHA 04/12/2026\nEX-2026-81843572-APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- CANCELAR la Licencia y el Registro para la prestación del Servicio de Valor Agregado, oportunamente otorgados a la firma MARKETING & RESEARCH S.A. mediante Resolución N° 1844, de fecha 2 de septiembre de 1998 dictada por la Ex SECRETARIA DE COMUNICACIONES. 2.- Establecer que la medida adoptada en el Artículo 1° tendrá vigencia a partir del 25 de agosto de 2026. 3 . - Instruir a las dependencias competentes de este ENACOM a asentar la cancelación dispuesta en el Artículo 1° del presente acto en los registros pertinentes. 4. - Notifíquese, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y cumplido, archívese.- Firmado: Andres Michelazzo, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 10/12/2026 N° 92089/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1080-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351611",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:57:14+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351611.html.gz",
+    "sha256": "c192068d6c7e38d1045327b71b85f67b3e3b26ac967a6243d95076d6b61376f3",
+    "bytes": 51603
+  },
+  "texto_sha256": "2ba0a895881138a8a96e0894fe89c415467e9f71a371159449c6ad75f43e4859",
+  "estado": "descargado"
+}

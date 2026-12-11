@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351650",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351650/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+  "sumario_oficial": "",
+  "texto": "Se comunica a todos los agentes del MERCADO ELÉCTRICO MAYORISTA (MEM) que la empresa MSU GREEN ENERGY S.A. solicita su ingreso al MEM como Agente Generador para su Parque Solar Fotovoltaico PS MSU ANDALGALÁ con una potencia de 100 MW, ubicado en el Departamento de Andalgalá, Provincia de CATAMARCA, a vincularse al Sistema Argentino de Interconexión (SADI) en barras de 132 kV de la E.T. Andalgalá, jurisdicción de la EMPRESA DE TRANSPORTE DE ENERGÍA ELÉCTRICA POR DISTRIBUCIÓN TRONCAL DEL NOROESTE ARGENTINO SOCIEDAD ANÓNIMA (TRANSNOA S.A.).\nLa presente solicitud se tramita bajo el expediente EX-2024-33976521- -APN-SE#MEC. El plazo para la presentación de objeciones u oposiciones es de dos (2) días hábiles a partir de la fecha de la presente publicación.\nMarcelo Daniel Positino, Director Nacional, Dirección Nacional de Regulación y Desarrollo del Sector Eléctrico.\ne. 10/12/2026 N° 92073/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351650",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T03:07:55+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351650.html.gz",
+    "sha256": "873e4c801fe5b9ed8db7864dffc3103e8ea9bfd7e5d60e02033ed544de70d213",
+    "bytes": 52823
+  },
+  "texto_sha256": "c1a7bd97dcc7948742a8ac1abec2cf4401e6dcc093754723e73b7d07abf4aca8",
+  "estado": "descargado"
+}

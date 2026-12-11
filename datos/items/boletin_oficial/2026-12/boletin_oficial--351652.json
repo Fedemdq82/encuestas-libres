@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351652",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351652/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "sumario_oficial": "",
+  "texto": "SINTESIS: RESOL-2026-521-APN-SSN#MEC Fecha: 04/12/2026\nVisto el EX-2023-144896512-APN-GA#SSN ...Y CONSIDERANDO... EL SUPERINTENDENTE DE SEGUROS DE LA NACIÓN RESUELVE: Conceder el recurso de apelación interpuesto por AGROSALTA COOPERATIVA DE SEGUROS LIMITADA, respecto de la Resolución RESOL-2026-496-APN-SSN#MEC de fecha 17 de noviembre, en relación y en ambos efectos.\nFdo. Guillermo PLATE – Superintendente de Seguros de la Nación.\nNOTA: La versión completa de la presente Resolución puede ser consultada en https://kronos.ssn.gob.ar/ o personalmente en Avda. Julio A. Roca 721 de esta Ciudad de Buenos Aires.\nRamon Luis Conde, a cargo de Despacho, Gerencia Administrativa.\ne. 10/12/2026 N° 92076/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351652",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T03:07:57+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351652.html.gz",
+    "sha256": "34c265012abf709160b09c2ebccd81b2ad03f5b80e60bd2c3dc082fe8bd3a26c",
+    "bytes": 52454
+  },
+  "texto_sha256": "a603445b77f58ef00fee7ede39352c7f3c207000c9e3e242b10c65aeb920a06f",
+  "estado": "descargado"
+}

@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351546",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1466/2026 - JUSTICIA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351546/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1466/2026",
+  "organismo": "JUSTICIA",
+  "sumario_oficial": "DECTO-2026-1466-APN-PTE - Nombramientos.",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga el artículo 99, inciso 4 de la CONSTITUCIÓN NACIONAL y el artículo 8° de la Ley N° 27.439.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbranse CONJUECES DE LOS TRIBUNALES ORALES EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL a los doctores Martín José ADROGUÉ (D.N.I. N° 21.110.394), Guido Damián CRESTA (D.N.I. N° 23.261.624), David Gabriel MANGIAFICO (D.N.I. N° 25.620.462), Federico Martín MERCADER (D.N.I. N° 18.155.918) y Horacio Alfredo PEIX (D.N.I. N° 24.796.477) y a las doctoras Sofía CHIAMBRETTO (D.N.I. N° 29.931.763), Lucía Inés GALLAGHER CAMPOS (D.N.I. N° 26.836.353) y Andrea Paola SANTOS (D.N.I. N° 25.804.666).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 10/12/2026 N° 92721/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1466-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351546",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:56:07+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351546.html.gz",
+    "sha256": "a267d8f102515da4d0c334fa3c3fe719dec9145ddafbdf74d37faaa9e5743f64",
+    "bytes": 53003
+  },
+  "texto_sha256": "04e92d0b4bae84d473eb0cba4a89cdaf1f3a7b4fef8867b2e158d6e1435e1d27",
+  "estado": "descargado"
+}

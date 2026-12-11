@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-12-10",
+  "inicio": "2026-12-11T02:55:51+00:00",
+  "fuentes": {
+    "boletin_oficial": {
+      "desde": "2026-12-08",
+      "hasta": "2026-12-10",
+      "nuevos": 125,
+      "vistos": 125
+    },
+    "hcdn": {
+      "desde": "2026-11-24",
+      "hasta": "2026-12-10",
+      "nuevos": 0,
+      "vistos": 0,
+      "omitida": "https://datos.hcdn.gob.ar/api/3/action/package_show?id=proyectos-parlamentarios solo acepta conexiones desde Argentina. Correr la ingesta desde una máquina en Argentina."
+    },
+    "senado": {
+      "desde": "2026-12-02",
+      "hasta": "2026-12-10",
+      "nuevos": 1,
+      "vistos": 9
+    },
+    "boletin_tucuman": {
+      "desde": "2026-12-08",
+      "hasta": "2026-12-10",
+      "nuevos": 41,
+      "vistos": 41
+    },
+    "legislatura_tucuman": {
+      "desde": "2026-11-25",
+      "hasta": "2026-12-10",
+      "nuevos": 2,
+      "vistos": 2
+    },
+    "concejo_smt": {
+      "desde": "2026-11-25",
+      "hasta": "2026-12-10",
+      "nuevos": 0,
+      "vistos": 0,
+      "error": "ConnectionError: HTTPSConnectionPool(host='hcdtucuman.com.ar', port=443): Max retries exceeded with url: /wp-json/wp/v2/media?mime_type=application/pdf&per_page=50&page=1&after=2026-11-25T00:00:00&before=2026-12-10T23:59:59&orderby=date&order=desc&_fields=id,date,title,source_url,post (Caused by NameResolutionError(\"HTTPSConnection(host='hcdtucuman.com.ar', port=443): Failed to resolve 'hcdtucuman.com.ar' ([Errno 11001] getaddrinfo failed)\"))"
+    }
+  },
+  "fin": "2026-12-11T03:10:03+00:00"
+}

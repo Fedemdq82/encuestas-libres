@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351640",
+  "tipo": "norma_vigente",
+  "titulo": "Disposición Sintetizada 12354/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351640/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Disposición Sintetizada 12354/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "DI-2026-12354-APN-DNLAYR#ENACOM FECHA 30/11/2026\nEX-2026-89417800-APN-DNLAYR#ENACOM\nLA DIRECCIÓN NACIONAL DE LICENCIAS AUTORIZACIONES Y REGISTROS, DEL ENTE NACIONAL DE COMUNICACIONES ha dispuesto: 1.- Inscribir a la firma TAURO SOLUTIONS AR SOCIEDAD POR ACCIONES SIMPLIFICADA, como prestador de servicios postales bajo el número de Prestador Postal MIL CUATROCIENTOS SETENTA (P.P. N° 1.470), para la oferta y prestación de los servicios de ENCOMIENDA / PAQUETE POSTAL y ENVÍO COURIER con cobertura total en el ámbito nacional e internacional. 2.- Notifíquese, comuníquese a la AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO (ARCA), publíquese en extracto. Firmado: Sofia Angelica Fariña. Directora Nacional de la DIRECCION NACIONAL DE LICENCIAS, AUTORIZACIONES Y REGISTROS DEL ENTE NACIONAL DE COMUNICACIONES.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 10/12/2026 N° 92479/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "disposicion-sintetizada-12354-2026",
+    "rubro": "DISPOSICIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351640",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T03:07:45+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351640.html.gz",
+    "sha256": "92e023a931321fdaf0a3922ea18fd6aa3e82af92c6dfe5eb92c91c0c1fdc877a",
+    "bytes": 52985
+  },
+  "texto_sha256": "29660152887263a66fa875fef232061ec716d0195f4b320c80f6e5e321c4e419",
+  "estado": "descargado"
+}

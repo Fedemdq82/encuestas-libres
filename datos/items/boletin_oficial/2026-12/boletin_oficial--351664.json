@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351664",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351664/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "El Banco Central de la República Argentina, cita y emplaza al representante legal de Triecsa SRL (CUIT 30-71031039-0), a Carolina Mabel Puccio (DNI 23.859.595) y a Víctor César Chirico (DNI 22.344.743), para que en el plazo de 10 días hábiles bancarios comparezcan ante la Gerencia de Asuntos Contenciosos en lo Cambiario (“GACC”) del BCRA, sita en Reconquista 250, Piso 6°, Oficina “8601”, de la CABA (previa solicitud de turno a gerencia.cambiaria@bcra.gob.ar), a estar a derecho y con sus propios pen drive en el marco del Expediente Electrónico N° EX-2024-00128456--GDEBCRA-GFC#BCRA (vinculado al Sumario en lo Cambiario N° 8648), caratulado “Triecsa SRL y otros”, que se sustancia en esta Institución de acuerdo con el artículo 8° de la Ley del Régimen Penal Cambiario N° 19.359 (t.o. por Decreto N° 480/95), haciéndoles saber, a tal fin, la existencia de servicios jurídicos gratuitos, incluyendo dentro de ellos a las Defensorías y Unidad de Letrados Móviles correspondientes al Ministerio Público de la Defensa, bajo apercibimiento de declarar sus rebeldías. Publíquese por 5 (cinco) días en el Boletín Oficial.\nMariana Berta Bernetich, Jefa, Gerencia de Asuntos Contenciosos en lo Cambiario - María Suarez, Analista Sr., Gerencia de Asuntos Contenciosos en lo Cambiario.\ne. 02/12/2026 N° 90631/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES  - ANTERIOR",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351664",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T03:08:09+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351664.html.gz",
+    "sha256": "e4d5613fda95a498f4ee08b27bf1ae72cfcde54ebad416975bd9a8f4ddad49e0",
+    "bytes": 51507
+  },
+  "texto_sha256": "5e60ed74c4ca8f2db31759a5963b79b14c1799f38ae25834ff221859f84f4109",
+  "estado": "descargado"
+}

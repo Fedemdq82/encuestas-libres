@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646489",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2556/14 (MGyJ) del 19/10/2026",
+  "fecha": "2026-12-10",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646489/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2556/14",
+  "organismo": "MGyJ",
+  "sumario_oficial": "DECRETO N° 2.556/14 (MGyJ), del 19/10/2026.  \r\nEXPEDIENTE N° 1107/200-O-2026.- \r\nVISTO, la presentación efectuada por la organización social \"INTERIOR EN MOVIMIENTO\", mediante la cual solicitan se otorgue un subsidio a las 331 (trescientas treinta y un) personas que indican en el listado adjunto a la misma, y \r\nCONSIDERANDO: \r\nQue intervienen la Dirección General de Presupuesto de la Provincia y la Asesoría Letrada del Ministerio de Gobierno y Justicia. \r\nQue el Gobierno de la Provincia considera procedente brindar la asistencia económica solicitada, en la medida que las posibilidades del Estado así lo permitan. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1º.- Otórgase a las 331 (trescientas treinta y un) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerimiento de la organización social \"INTERIOR EN MOVIMIENTO\", un subsidio por los montos que en cada caso se indica, quedando facultada la ",
+  "texto": "DECRETO N° 2556/14 (MGyJ) del 19/10/2026\nBoletin n°: 31.339 - Aviso n°: 276.366 - Fecha Boletín: 10/12/2026\nDECRETO N° 2.556/14 (MGyJ), del 19/10/2026.  \r\nEXPEDIENTE N° 1107/200-O-2026.- \r\nVISTO, la presentación efectuada por la organización social \"INTERIOR EN MOVIMIENTO\", mediante la cual solicitan se otorgue un subsidio a las 331 (trescientas treinta y un) personas que indican en el listado adjunto a la misma, y \r\nCONSIDERANDO: \r\nQue intervienen la Dirección General de Presupuesto de la Provincia y la Asesoría Letrada del Ministerio de Gobierno y Justicia. \r\nQue el Gobierno de la Provincia considera procedente brindar la asistencia económica solicitada, en la medida que las posibilidades del Estado así lo permitan. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1º.- Otórgase a las 331 (trescientas treinta y un) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerimiento de la organización social \"INTERIOR EN MOVIMIENTO\", un subsidio por los montos que en cada caso se indica, quedando facultada la Dirección de Administración del Ministerio de Gobierno y Justicia, a emitir la correspondiente orden de pago, por la suma total de $ 49.650.000 (pesos cuarenta y nueve millones seiscientos cincuenta mil), con la finalidad señalada precedentemente. \r\nARTICULO 2º.- Impútase el gasto que demande el presente Decreto a la Jurisdicción 11 - SAF MGJ - DIR. ADM. MIN. GOB Y JUSTICIA - Programa 11 - Unidad de Organización 230 - Ministerio de Gobierno y Justicia - Finalidad/Función 131 - Subprograma 00 - Proyecto 00 - Actividad 01 - Financiamiento 10 - Recurso del Tesoro General de la Provincia – Subparcial 514 - Ayudas Sociales a Personas; la suma de $ 49.650.000 - Presupuesto General Vigente. \r\nARTICULO 3°.- Establécese que el pago se hará efectivo a través del Banco Macro S.A.- Cta. Cte. Bancaria N° 360000200983734 - Subsidios del Banco Macro S.A, conforme a la Solicitud de Adhesión al Servicio de Pago suscripta con el Banco Macro S.A. en virtud del Decreto N° 106/14 de fecha 18 de Enero 2024, no implicando erogación alguna, en concepto de comisión del servicio para la provincia. \r\nARTICULO 4°.- El presente decreto será refrendado por el señor Ministro de Gobierno y Justicia.\r\nARTICULO 5°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646489/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2556-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31339,
+    "numero_aviso": 276366,
+    "edicion": "Número 31.339 del jueves, 10 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646489",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-11T03:08:31+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646489.html.gz",
+    "sha256": "b29a5838389523cfb900ba668a2807f0a8068a39c4900e0d250d4d3202752a9d",
+    "bytes": 7306
+  },
+  "texto_sha256": "4cd7dc40f832d1e8c549c40f809cf796e01348010af82a2b3facb23a0ae255db",
+  "estado": "descargado"
+}

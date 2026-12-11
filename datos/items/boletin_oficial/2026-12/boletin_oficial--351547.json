@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351547",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1454/2026 - JUSTICIA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351547/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1454/2026",
+  "organismo": "JUSTICIA",
+  "sumario_oficial": "DECTO-2026-1454-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga el artículo 99, inciso 4 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase JUEZ DE CÁMARA DEL TRIBUNAL ORAL EN LO CRIMINAL Y CORRECCIONAL N° 30 DE LA CAPITAL FEDERAL al doctor Ariel Alejandro VILAR (D.N.I. Nº 28.078.034).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 10/12/2026 N° 92708/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1454-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351547",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:56:08+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351547.html.gz",
+    "sha256": "75d852fe4fc9ac8d85a81cf49ba7c03ff043e6dbf1e69d47d26d3e617823ece9",
+    "bytes": 52596
+  },
+  "texto_sha256": "cf88b67b9421dbf595f42b0631ceefbfff8aa3c5f5c147cca41b7005dc362505",
+  "estado": "descargado"
+}

@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646448",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 4783 (DGC) del 03/12/2026",
+  "fecha": "2026-12-10",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646448/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 4783",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 4783 (DGC) del 03/12/2026\nBoletin n°: 31.339 - Aviso n°: 276.364 - Fecha Boletín: 10/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646448/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-4783-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31339,
+    "numero_aviso": 276364,
+    "edicion": "Número 31.339 del jueves, 10 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646448",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-11T03:08:21+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646448.html.gz",
+    "sha256": "35387df50af4169b20924801338b4e4ddc6dafae92204650ae8a80bfa74b34c4",
+    "bytes": 4657
+  },
+  "texto_sha256": "a465a0267bf9a4e0e2a7a642941356c562b7fb782bcd3a6e3813b48025fd19eb",
+  "estado": "descargado"
+}

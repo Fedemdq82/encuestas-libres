@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351548",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1459/2026 - JUSTICIA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351548/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1459/2026",
+  "organismo": "JUSTICIA",
+  "sumario_oficial": "DECTO-2026-1459-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga el artículo 99, inciso 4 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase JUEZA DEL JUZGADO FEDERAL DE PRIMERA INSTANCIA DE LA SEGURIDAD SOCIAL N° 8 DE LA CAPITAL FEDERAL a la doctora María de los Ángeles SAPIN (D.N.I. Nº 24.656.568).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 10/12/2026 N° 92710/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1459-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351548",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:56:08+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351548.html.gz",
+    "sha256": "2acb96645256c638a5a11449590f13d0cf30d04788f8f57f104740be2302c2d5",
+    "bytes": 52611
+  },
+  "texto_sha256": "3e03a340f81355b64507cbb23119fe1f5f071f71ee5253f7cd2e24663825d4d0",
+  "estado": "descargado"
+}

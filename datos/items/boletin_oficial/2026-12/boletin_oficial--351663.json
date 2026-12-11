@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351663",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351663/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "EDICTO\nEl Banco Central de la República Argentina, cita y emplaza por el término de 10 (diez) días hábiles bancarios a la firma MG CAMBIO SRL (C.U.I.T. N° 30-71638029-3) y al señor Tomás Gonzalo Duarte (Documento Nacional de Identidad N° 35.630.219) para que comparezcan en la Gerencia de Asuntos Contenciosos en lo Cambiario, sita en Reconquista 266, Edificio Reconquista 250, Piso 6°, Oficina “8602”, Capital Federal, a estar a derecho en el Expediente N° EX-2024-00097154- -GDEBCRA-GSENF#BCRA, Sumario N° 8617, que se sustancia en esta Institución de acuerdo con el artículo 8° de la Ley del Régimen Penal Cambiario N° 19.359 (t.o. por Decreto N° 480/95), bajo apercibimiento de declarar sus rebeldías en caso de incomparecencia. Publíquese por 5 (cinco) días en el Boletín Oficial.\nLaura Vidal, Analista Sr., Gerencia de Asuntos Contenciosos en lo Cambiario - María Gabriela Bravo, Jefa, Gerencia de Asuntos Contenciosos en lo Cambiario.\ne. 02/12/2026 N° 90553/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES  - ANTERIOR",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351663",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T03:08:08+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351663.html.gz",
+    "sha256": "12eb7cbd83c16337c395f893600b71fda6d537bb7c2b56c7948beedbf8d80927",
+    "bytes": 52725
+  },
+  "texto_sha256": "b4d484b4623f9117e269cd3fae92592c19aa4d1dd0a673dec241a96b46c0d75d",
+  "estado": "descargado"
+}

@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351551",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1462/2026 - JUSTICIA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351551/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1462/2026",
+  "organismo": "JUSTICIA",
+  "sumario_oficial": "DECTO-2026-1462-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga el artículo 99, inciso 4 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase JUEZ DE CÁMARA DEL TRIBUNAL ORAL EN LO CRIMINAL Y CORRECCIONAL N° 5 DE LA CAPITAL FEDERAL al doctor Juan Carlos BERNIAL (D.N.I. Nº 28.642.816).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 10/12/2026 N° 92714/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1462-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351551",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:56:11+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351551.html.gz",
+    "sha256": "c8fd4079e164d3ca0b5e40875eddf8e8b012de812899dc0ebee7432b06d2df2d",
+    "bytes": 51034
+  },
+  "texto_sha256": "1db92865b873d632d13108ac796f1e33b00d091231ed4f1ea79812aefa1e7343",
+  "estado": "descargado"
+}

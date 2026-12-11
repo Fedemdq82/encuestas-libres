@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351561",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1451/2026 - JUSTICIA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351561/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1451/2026",
+  "organismo": "JUSTICIA",
+  "sumario_oficial": "DECTO-2026-1451-APN-PTE - Nombramiento.",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga el artículo 99, inciso 4 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbrase JUEZA DEL JUZGADO FEDERAL DE PRIMERA INSTANCIA DE LA SEGURIDAD SOCIAL N° 6 DE LA CAPITAL FEDERAL a la doctora Valeria Alicia BERTOLINI (D.N.I. Nº 25.670.329).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 10/12/2026 N° 92704/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1451-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351561",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:56:25+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351561.html.gz",
+    "sha256": "24a23e355f4db90bc755c0cb4575c39d49ed3fb9e078cb249059669b515e8819",
+    "bytes": 52607
+  },
+  "texto_sha256": "e24984857b3159f14bbadc3a23d76f4438d935922c5333fc993fc9201290b6c2",
+  "estado": "descargado"
+}

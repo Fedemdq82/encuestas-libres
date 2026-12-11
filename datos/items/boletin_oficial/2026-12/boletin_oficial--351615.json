@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351615",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1086/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351615/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1086/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1086-APN-ENACOM#JGM FECHA 4/12/2026\nEX-2026-63924234- -APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- CANCELAR la Licencia y el Registro para la prestación del Servicio de Valor Agregado- Acceso a Internet otorgados oportunamente a la empresa BROADBAND COMUNICACIONES S.A.S mediante Resolución Nº 2472 de fecha 29 de diciembre de 2022 dictada por este organismo. 2. –La medida adoptada en el Artículo 1° tendrá vigencia a partir del 29 de junio de 2026. 3.- Instruir a las dependencias competentes de este ENACOM a asentar la cancelación dispuesta en el Artículo 1° del presente acto en los registros pertinentes. 4.- Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y cumplido, archívese.- Firmado: Andres Michelazzo, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 10/12/2026 N° 92101/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1086-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351615",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:57:18+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351615.html.gz",
+    "sha256": "05eac2796fd585bdd10643770c5d300de33cd0448c989f71ea0e2bd7f8fffc5f",
+    "bytes": 53190
+  },
+  "texto_sha256": "226846f10a926e0d0f17fe3d0e6257c34bbeeeaa0d2f76d806af343bb8d41d24",
+  "estado": "descargado"
+}

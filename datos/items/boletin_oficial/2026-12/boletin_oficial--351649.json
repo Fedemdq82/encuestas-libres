@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351649",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351649/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+  "sumario_oficial": "",
+  "texto": "Se comunica a todos los agentes del MERCADO ELECTRICO MAYORISTA (MEM), que las Cooperativas listadas a continuación, de la PROVINCIA DE CÓRDOBA han presentado a la SUBSECRETARÍA DE ENERGÍA ELÉCTRICA la solicitud de conformidad para aplicar, a la Prestación Adicional de la Función Técnica de Transporte de Energía Eléctrica Firme, las tarifas de su cuadro tarifario según lo establecido en el Apartado 3.2 del ANEXO 27 REGLAMENTACIÓN APLICABLE A LA PRESTACIÓN ADICIONAL DE LA FUNCIÓN TÉCNICA DE TRANSPORTE DE ENERGÍA ELÉCTRICA FIRME EN EL MERCADO ELÉCTRICO MAYORISTA (MEM) de LOS PROCEDIMIENTOS dispuesto en la Resolución Ex - SECRETARÍA DE ENERGÍA N° 672 de fecha 15 de mayo de 2006.\n• COPERATIVA LIMITADA DE ELECTRICIDAD DE SANTA EUFEMIA\n• COPERATIVA DE SERVICIOS PÚBLICOS SAN AGUSTIN LIMITADA\n• COOPERATIVA DE OBRAS Y SERVICIOS PÚBLICOS EL ARAÑADO LIMITADA\n• COOPERATIVA DE OBRAS, SERVICIOS PÚBLICOS Y SOCIALES DE MANFREDI LIMITADA\n• COOPERATIVA DE OBRAS Y SERVICIOS PÚBLICOS DE LEONES LIMITADA\n• COOPERATIVA DE OBRAS Y SERVICIOS PÚBLICOS y SOCIALES DE ARROYO CABRAL LIMITADA\nLa presente solicitud se tramita bajo el expediente EX-2026-92545082- -APN-DGDA#MEC y los expedientes EX-2026-113877910- -APN-DGDA#MEC, EX-2026-93515053- -APN-DGDA#MEC, EX-2026-94554426- -APN-DGDA#MEC, EX-2025-37043183- -APN-DGDA#MEC, EX-2026-112780043- -APN-DGDA#MEC, EX-2026-113850445- -APN-DGDA#MEC, EX-2025-37110730- -APN-DGDA#MEC, EX-2026-101113289- -APN-DGDA#MEC, EX-2026-10166610- -APN-DGDA#MEC y EX-2026-113874100- -APN-DGDA#MEC en tramitación conjunta. El plazo para la presentación de objeciones u oposiciones es de diez (10) días corridos a partir de la fecha de la presente publicación.\nMarcelo Daniel Positino, Director Nacional, Dirección Nacional de Regulación y Desarrollo del Sector Eléctrico.\ne. 10/12/2026 N° 92498/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351649",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T03:07:54+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351649.html.gz",
+    "sha256": "f2aeb5a42ccd4a3ebece8cb6107be4117f4525fc9cbf4759decc102aa3078b9d",
+    "bytes": 53807
+  },
+  "texto_sha256": "cfef1322aa3bcc15f407608580553a2a4258bb75f56998c8c0a666e66de9c050",
+  "estado": "descargado"
+}

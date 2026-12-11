@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351659",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351659/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "El Banco Central de la República Argentina, comunica a la señora Stella Maris Lebrand (DNI 22.097.674) que el Subgerente General de Cumplimiento y Control mediante RESOL-2026-66-E-GDEBCRA-SGCYC#BCRA de fecha 1/12/26 resolvió declarar la prescripción de la acción penal cambiaria respecto de Stella Maris Lebrand (DNI 22.097.674) en el Expediente N° 100.372/04, Sumario Cambiario N° 3667, caratulado “BANCO DE SANTA CRUZ S.A. y Otros” que se sustancia en esta Institución de acuerdo con el artículo 8° de la Ley del Régimen Penal Cambiario N° 19.359 (TO por Decreto 480/95) por ante la Gerencia de Asuntos Contenciosos en lo Cambiario, sita en Reconquista 250, Piso 6°, Oficina “8601”, Capital Federal. Publíquese por 5 (cinco) días en el Boletín Oficial.\nDaniela Cia, Analista Sr., Gerencia de Asuntos Contenciosos en lo Cambiario - Paola Castelli, Analista Sr., Gerencia de Asuntos Contenciosos en lo Cambiario.\ne. 09/12/2026 N° 91896/26 v. 15/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES  - ANTERIOR",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351659",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T03:08:04+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351659.html.gz",
+    "sha256": "3786595773237e885a8d848ef6bbf577749b84f514022a6cab2b5d5564d3916d",
+    "bytes": 52685
+  },
+  "texto_sha256": "a3352cfe78f9ef643598f0624baf03c07bfe1f9a20d30e6d69e08bd9b6e65159",
+  "estado": "descargado"
+}

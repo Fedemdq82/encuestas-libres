@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351622",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1105/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351622/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1105/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1105-APN-ENACOM#JGM FECHA 04/12/2026\nEX-2026-27643120- -APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1. - CANCELAR la Licencia y la inscripción en el Registro de Servicios de TIC para la prestación del Servicio de Valor Agregado / Proveedor de Acceso a Internet y del Servicio de Radiodifusión por Suscripción oportunamente otorgados a FONEXA S.A. mediante Resolución ENACOM N° 2094 del 10 de noviembre de 2022. 2. - La medida adoptada en el Artículo 1°, tendrá vigencia a partir del 17 de marzo de 2026. 3. - Instruir a las dependencias competentes de este ENTE NACIONAL DE COMUNICACIONES a asentar la cancelación dispuesta en el Artículo 1° del presente acto en los registros pertinentes. 4. - Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL. - Firmado: Andrés MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 10/12/2026 N° 92159/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1105-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351622",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:57:25+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351622.html.gz",
+    "sha256": "e526ee02449fa8685719aace77ff2677e7e9f18d2c135cd3b57af8df0aea8878",
+    "bytes": 53246
+  },
+  "texto_sha256": "9b50a6e4c0c78ff3d5e34c344a298e36591c36fb383e0de4feb160fe3e1c7562",
+  "estado": "descargado"
+}

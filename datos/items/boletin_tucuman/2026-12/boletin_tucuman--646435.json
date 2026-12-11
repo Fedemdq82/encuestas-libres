@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646435",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 764 (FE) del 03/12/2026",
+  "fecha": "2026-12-10",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646435/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 764",
+  "organismo": "FE",
+  "sumario_oficial": "DIRECCION DE ADMINISTRACION Y DESPACHO DE FISCALIA DE ESTADO.  RESOLUCION: Nº 764/ DAyD. EXPEDIENTE Nº 1.693/170-DJ-2026.\r\nVISTO, la Resolución N° 454/FE del 1 de diciembre de 2026, dictada en el marco del Decreto Nº 277/3 MEyP-2024 que estableció las pautas para la Conservación de Documentos y Expedientes Administrativos de valor jurídico, contable, histórico y cultural, y el expurgo y destrucción de aquellos carentes de dichos valores, y\r\nCONSIDERANDO:\r\nQue a fs. 6/7 obra copia del mencionado instrumento, por el cual se autoriza el expurgo y destrucción de los documentos y/o expedientes incluidos en el listado provisorio que confeccionó la Comisión de Selección y Eliminación de Documentos en Fiscalía de Estado. \r\nQue el art 6 del Anexo I del Decreto N° 277/3 MEyP-2024, establece que las Direcciones de Despacho serán las responsables de la publicación de los edictos del listado provisorio de los expedientes y/o documentos que se consideran en condiciones de su expurgo y/o destrucción.",
+  "texto": "RESOLUCIONES N° 764 (FE) del 03/12/2026\nBoletin n°: 31.339 - Aviso n°: 276.349 - Fecha Boletín: 10/12/2026\nDIRECCION DE ADMINISTRACION Y DESPACHO DE FISCALIA DE ESTADO.  RESOLUCION: Nº 764/ DAyD. EXPEDIENTE Nº 1.693/170-DJ-2026.\r\nVISTO, la Resolución N° 454/FE del 1 de diciembre de 2026, dictada en el marco del Decreto Nº 277/3 MEyP-2024 que estableció las pautas para la Conservación de Documentos y Expedientes Administrativos de valor jurídico, contable, histórico y cultural, y el expurgo y destrucción de aquellos carentes de dichos valores, y\r\nCONSIDERANDO:\r\nQue a fs. 6/7 obra copia del mencionado instrumento, por el cual se autoriza el expurgo y destrucción de los documentos y/o expedientes incluidos en el listado provisorio que confeccionó la Comisión de Selección y Eliminación de Documentos en Fiscalía de Estado. \r\nQue el art 6 del Anexo I del Decreto N° 277/3 MEyP-2024, establece que las Direcciones de Despacho serán las responsables de la publicación de los edictos del listado provisorio de los expedientes y/o documentos que se consideran en condiciones de su expurgo y/o destrucción.\r\nPor ello, y en virtud del dictamen jurídico que obra a fs. 5,\r\n\r\nLA DIRECTORA DE ADMINISTRACIÓN Y DESPACHO DE FISCALIA DE ESTADO \r\nRESUELVE:\r\n\r\nARTICULO 1: Disponer la publicación por tres días en el Boletín Oficial de la Provincia y en la Página web de Fiscalía de Estado, del listado provisorio de documentación y expedientes para su expurgo, destrucción y/o digitalización, culminados y/o archivados en Fiscalía de Estado con una antigüedad mayor a 10 años, término computado desde la fecha del último trámite administrativo registrado bajo firma, que como Anexo Único forma parte de la presente, y cuyo expurgo y destrucción fue autorizado mediante Resolución N° 454/FE del 1 de diciembre de 2026, en virtud de lo considerado.  \r\nARTICULO 2: Cumplido el plazo de publicación, los interesados podrán formular las oposiciones que estimen pertinentes a la destrucción de un expediente determinado o solicitar el desglose y copia de la documentación, la que estará disponible en la Mesa de Entradas de la Dirección de Administración y Despacho de Fiscalía de Estado, por el término de 10 días hábiles.  En la petición deberá expresar el derecho o interés legítimo que le asiste, aportar las pruebas y constituir domicilio electrónico (casilla de correo / dirección de mail), sin cuya indicación se tendrá por no presentada la oposición.\r\nARTICULO 3: Comunicar a la Comisión de Selección y Eliminación de Documentos y oportunamente archivar.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646435/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-764-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31339,
+    "numero_aviso": 276349,
+    "edicion": "Número 31.339 del jueves, 10 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646435",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-11T03:08:20+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646435.html.gz",
+    "sha256": "c709a11ce999cd2ea2da584dc714c1f633abf45584952b640aa27c831727f54b",
+    "bytes": 7504
+  },
+  "texto_sha256": "95e185955498f184670c953e7a692b13a14bc3b4dd9aeeaed10c053418f3e871",
+  "estado": "descargado"
+}

@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351614",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1084/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351614/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1084/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1084-APN-ENACOM#JGM FECHA 04/12/2026\nEX-2026-63963404- -APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Cancelar los Registros para la prestación del Servicio de Valor Agregado -Llamadas Masivas y Servicio de Valor Agregado Alarma por Vínculo Físico, oportunamente otorgados a la firma AMAZON KUIPER ARGENTINA S.R.L. mediante Resolución N° 1356, de fecha 18 de octubre de 2023 otorgada por este ENACOM. 2.- Establecer que la medida adoptada en el Artículo 1° tendrá vigencia a partir del 29 de junio de 2026. 3. - Instruir a las dependencias competentes de este ENACOM a asentar la cancelación dispuesta en el Artículo 1° del presente acto en los registros pertinentes. 4. - Notifíquese, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL. - Firmado: Andrés MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 10/12/2026 N° 92069/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1084-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351614",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:57:17+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351614.html.gz",
+    "sha256": "108b48838f997ed4e45acf7fe8fd1d290afb0fd5f4422294d72751a2c9338fd2",
+    "bytes": 53186
+  },
+  "texto_sha256": "11fa37aad072636589f3d36622b026e5faebe87c5fe3de4921b0d36ab21ba760",
+  "estado": "descargado"
+}

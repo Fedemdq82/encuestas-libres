@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351654",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351654/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "SUPERINTENDENCIA DE SEGUROS DE LA NACIÓN",
+  "sumario_oficial": "",
+  "texto": "SINTESIS: RESOL-2026-520-APN-SSN#MEC  Fecha: 04/12/2026\nVisto el EX-2026-45819462-APN-GA#SSN ...Y CONSIDERANDO... EL SUPERINTENDENTE DE SEGUROS DE LA NACIÓN RESUELVE: Autorizar la fusión por absorción de GALICIA RETIRO COMPAÑÍA DE SEGUROS S.A.U., en calidad de sociedad absorbida, por parte de GALICIA SEGUROS DE RETIRO S.A.U., en calidad de sociedad absorbente, conforme el Acuerdo Definitivo de Fusión de fecha 29 de abril de 2026, protocolizado mediante Escritura Pública N° 155, pasada al Folio N° 413 del Registro Notarial N° 377 de la Ciudad de Buenos Aires. Conformar, a partir de la fecha en que se haga efectiva la fusión por absorción autorizada en el artículo 1° de la presente Resolución, el aumento de capital y la reforma de los artículos 4°, 12 y 14 del Estatuto Social de GALICIA SEGUROS DE RETIRO S.A.U. de acuerdo a lo resuelto en la Asamblea General Extraordinaria de fecha 3 diciembre de 2025. Revocar, a partir de la fecha en que se haga efectiva la fusión por absorción autorizada en el artículo 1° de la presente Resolución, la autorización para operar como entidad aseguradora oportunamente conferida a GALICIA RETIRO COMPAÑÍA DE SEGUROS S.A.U., entidad inscripta bajo el N° 0426 del Registro de Entidades de Seguros y Reaseguros, conforme lo previsto en el inciso d) del artículo 48 de la Ley N° 20.091.\nFdo. Guillermo PLATE – Superintendente de Seguros de la Nación.\nNOTA: La versión completa de la presente Resolución puede ser consultada en https://kronos.ssn.gob.ar/ o personalmente en Avda. Julio A. Roca 721 de esta Ciudad de Buenos Aires.\nRamon Luis Conde, a cargo de Despacho, Gerencia Administrativa.\ne. 10/12/2026 N° 92072/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351654",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T03:07:59+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351654.html.gz",
+    "sha256": "035fb10db4a285bf9e4fe10bc5dff6e0395ef3b9c31a4c58a53bc30ff3695839",
+    "bytes": 53442
+  },
+  "texto_sha256": "960d498a21d59f8e92509512ff48cc530afee714436d2ebde66e9fb79ae2f5ab",
+  "estado": "descargado"
+}

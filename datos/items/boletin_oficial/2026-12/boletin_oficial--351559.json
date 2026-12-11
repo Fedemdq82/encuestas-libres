@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351559",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1467/2026 - JUSTICIA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351559/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1467/2026",
+  "organismo": "JUSTICIA",
+  "sumario_oficial": "DECTO-2026-1467-APN-PTE - Nombramientos.",
+  "texto": "Ciudad de Buenos Aires, 09/12/2026\nVISTO el acuerdo prestado por el H. SENADO DE LA NACIÓN y en uso de las facultades que le otorga el artículo 99, inciso 4 de la CONSTITUCIÓN NACIONAL y el artículo 8° de la Ley N° 27.439.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1°.- Nómbranse CONJUECES DE LOS JUZGADOS NACIONALES DE PRIMERA INSTANCIA DEL TRABAJO DE LA JURISDICCIÓN DE LA CÁMARA NACIONAL DE APELACIONES DEL TRABAJO DE LA CAPITAL FEDERAL a los doctores Alejandro Esteban DANUSSI (D.N.I. N° 22.002.264), Juan Martín SEGURA (D.N.I. N° 30.664.276), Luciano VIDAL MAURIZ (D.N.I. N° 28.504.032), Lucas Hernán PALLA (D.N.I. N° 25.998.688), Federico Pablo AGÜERO URQUIZA (D.N.I. N° 16.894.939), Fernando GUZMÁN (D.N.I. N° 21.831.494) y Héctor David RODRÍGUEZ (D.N.I. N° 21.887.006) y a las doctoras Norma Alejandra BENÍTEZ (D.N.I. N° 20.230.319), María Virginia CHEDRESE (D.N.I. N° 23.671.116), María Victoria COSENTINO (D.N.I. N° 23.549.062), Gabriela Andrea DONADIO (D.N.I. N° 25.612.668), María Ximena FERNÁNDEZ BARONE (D.N.I. N° 22.278.064), Mirna Lorena MARTÍNEZ (D.N.I. N° 20.427.659) y María Roxana HENRÍQUES (D.N.I. N° 18.279.678).\nARTÍCULO 2°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Juan Bautista Mahiques\ne. 10/12/2026 N° 92717/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1467-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351559",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:56:21+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351559.html.gz",
+    "sha256": "77db78a0488918640c2b54320c5f69c705ac525a63f5f1ba915c5bcd63a5269a",
+    "bytes": 53389
+  },
+  "texto_sha256": "5478ce7bb34f537b09f53211515d03f7c8113720863f291bcbce3a2c06ca91a0",
+  "estado": "descargado"
+}

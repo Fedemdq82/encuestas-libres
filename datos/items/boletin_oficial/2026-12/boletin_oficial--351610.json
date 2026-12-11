@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351610",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1079/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351610/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1079/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1079-APN-ENACOM#JGM FECHA 04/12/2026\nEX-2026-77425404- -APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Tener por cancelada la Licencia y Registro para la prestación del Servicio de Valor Agregado- Acceso a Internet otorgado al señor Joel Ricardo CHRIPCZUK YASIUK conforme Resolución Nº 5162 de fecha 11 de diciembre de 2017 dictada por este ENTE NACIONAL DE COMUNICACIONES. 2.- La medida adoptada en el Artículo 1° tendrá vigencia a partir del 11 de Agosto de 2026. 3.- Instruir a las dependencias competentes de este ENACOM a asentar la cancelación dispuesta en el Artículo 1° del presente acto en los registros pertinentes. 4.- Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL. - Firmado: Andrés MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 10/12/2026 N° 92068/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1079-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351610",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:57:13+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351610.html.gz",
+    "sha256": "16a6eae66c8f945e2555f726006e67e117fc49e2985705a092158ce3e7e7bad1",
+    "bytes": 53180
+  },
+  "texto_sha256": "9d647012140e97fa053d67c0255c8d82d9d06110579dcd96708f12c8438cebbd",
+  "estado": "descargado"
+}

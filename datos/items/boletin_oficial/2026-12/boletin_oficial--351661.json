@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351661",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351661/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "En el marco del EX-2023-00180661- -GDEBCRA-GFC#BCRA, Sumario en lo Cambiario Nro. 8356, caratulado “Flowers Agro SRL”, se ha dictado la resolución de fecha 16/11/26 que en su parte pertinente reza: “… 1. Hacer saber al señor Martín Omar Leiva que los actuados han sido devueltos por el juzgado a los fines indicados en el auto de fecha 15/9/26. 2. Intimar al señor Martín Omar Leiva para que en el plazo de cinco (5) días hábiles bancarios presente su descargo en los términos del artículo 8 inciso a) de la Ley de Régimen Penal Cambiario N° 19.359, bajo apercibimiento de declarar su rebeldía en los términos del art. 288 del C.P.P.N. 3. Hacer saber al sumariado la existencia de servicios jurídicos gratuitos a través de los cuales podrá asesorarse para la presentación del descargo de ley ...”. Asimismo, se le hace saber que, entre ellos las defensorías que prestan asesoramiento jurídico gratuito, se encuentra de turno durante esta primer quincena de diciembre de 2026 la Defensoría Pública Oficial ante los Juzgados y Cámara Nacional de Apelaciones en lo Penal Económico N° 2, sita en Av. de los Inmigrantes 1950, 4° piso, oficina 424, de la C.A.B.A. (Tel.: 5368-5191, interno 4026). Publíquese por 5 (cinco) días en el Boletín Oficial.\nPaola Castelli, Analista Sr., Gerencia de Asuntos Contenciosos en lo Cambiario - Paula Lorena Castro, Analista Coordinadora, Gerencia de Asuntos Contenciosos en lo Cambiario.\ne. 02/12/2026 N° 90254/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES  - ANTERIOR",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351661",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T03:08:06+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351661.html.gz",
+    "sha256": "c2e3e02bdf248e65b3e7eaf1a9e7a872b8201b3d2a632e8cde3cd895ceb3cfcf",
+    "bytes": 51645
+  },
+  "texto_sha256": "9e9dd9b701b225612c7f344c69449331952e9260487840265cb456181562fa55",
+  "estado": "descargado"
+}

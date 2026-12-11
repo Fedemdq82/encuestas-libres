@@ -1,0 +1,33 @@
+{
+  "fuente": "legislatura_tucuman",
+  "id_externo": "pdf-3583",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Orden del día, Sesión ordinaria del 2026-12-10",
+  "fecha": "2026-12-10",
+  "url": "https://legislaturadetucuman.gob.ar/pdfs/sesiones/odeldia/Dcto.129-HL-2026-1796901905612.pdf",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": null,
+  "organismo": "Legislatura de Tucumán",
+  "sumario_oficial": null,
+  "texto": null,
+  "url_texto": "https://legislaturadetucuman.gob.ar/pdfs/sesiones/odeldia/Dcto.129-HL-2026-1796901905612.pdf",
+  "extra": {
+    "sesion_id": 2253,
+    "sesion_tipo": "ORDINARIA",
+    "documento": "ordendeldia",
+    "archivo": "Dcto.129-HL-2026-1796901905612.pdf"
+  },
+  "id": "legislatura_tucuman--pdf-3583",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-11T03:09:09+00:00",
+  "original": {
+    "ruta": "originales\\legislatura_tucuman\\2026-12\\legislatura_tucuman--pdf-3583.pdf.gz",
+    "sha256": "76a2cb3deb26fda12592503114990a1d49be27c1be5e87d665f7e37fd67cc2ab",
+    "bytes": 115371
+  },
+  "estado": "descargado"
+}

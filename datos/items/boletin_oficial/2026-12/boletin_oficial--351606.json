@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351606",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1075/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351606/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1075/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1075-APN-ENACOM#JGM FECHA 04/12/2026\nEX-2026-70618370- -APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Otorgar a la firma INTER SERVICE S. R. L. Licencia para la prestación de Servicios de Tecnologías de la Información y las Comunicaciones, sea fijo o móvil, alámbrico o inalámbrico, nacional o internacional, con o sin infraestructura propia. 2.- Inscribir a la firma INTER SERVICE S. R. L. en el Registro de Servicios TIC, los Servicios de Valor Agregado – Acceso a Internet y Radiodifusión por Suscripción. 3.- Establecer que la presente licencia no presupone la obligación del ESTADO NACIONAL, de garantizar la disponibilidad de frecuencias del espectro radioeléctrico, para la prestación del servicio registrado, debiendo la autorización, y/o el permiso de uso de frecuencias del espectro radioeléctrico, tramitarse ante este ENACOM. 4. - Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL. - Firmado: Andrés MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 10/12/2026 N° 92066/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1075-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351606",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T02:57:09+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351606.html.gz",
+    "sha256": "3cc0313b56ef78a1dbc867b949b8ff5e9c8998db1259e57d750dc1336debfcc2",
+    "bytes": 53398
+  },
+  "texto_sha256": "8e06fa483cea01b245f8d8128dab553219900a4ad718dcb2825ca0a13d10bf21",
+  "estado": "descargado"
+}

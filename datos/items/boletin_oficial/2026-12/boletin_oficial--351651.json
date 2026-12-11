@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351651",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DEL DERECHO DE AUTOR",
+  "fecha": "2026-12-10",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351651/20261210",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DEL DERECHO DE AUTOR",
+  "sumario_oficial": "",
+  "texto": "De conformidad a lo previsto por el artículo 59 de la ley 11.723 y sus modificatorias, se procede a la publicación del listado de Obras Publicadas presentadas a inscripción los días 30/11/2026, 01/12/2026, 02/12/2026, 03/12/2026 y 04/12/2026 a las cuales se accederá consultando los Anexos GDE IF-2026-117754106-APN-DNDA#MJ, GDE IF-2026-117754176-APN-DNDA#MJ, GDE IF-2026-117754237-APN-DNDA#MJ, GDE IF-2026-117754335-APN-DNDA#MJ, GDE IF-2026-117754404-APN-DNDA#MJ del presente.\nFirmado: Dr. Lucas Rizzo Arrivillaga -Director Nacional-Direccion Nacional del Derecho de Autor- Ministerio de Justicia.\nEl presente ha sido remitido por el debajo firmante.\nJorge Mario Viglianti, Asesor Técnico.\nNOTA: El/los Anexo/s que integra/n este(a) Aviso Oficial se publican en la edición web del BORA -www.boletinoficial.gob.ar-\ne. 10/12/2026 N° 92287/26 v. 10/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351651",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T03:07:56+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351651.html.gz",
+    "sha256": "79a74474ca6c9a23b28a5894b0e402a50e0d0b0d0a49b090c0e713a2a70564e1",
+    "bytes": 56064
+  },
+  "texto_sha256": "a4dfd657cf46cc3084d71e400bc33b6c6f1303aed35dba0a851a2c9b37101fa9",
+  "estado": "descargado"
+}
