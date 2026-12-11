@@ -6,6 +6,11 @@ name: Relevar sitios desde la PC
 # armadas. Solo se corre a mano.
 on:
   workflow_dispatch:
+    inputs:
+      urls:
+        description: "URL a relevar, separadas por espacios (vacío: las de config/relevar_pc.txt)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -39,4 +44,17 @@ jobs:
           py -3.12 -m venv "$RUNNER_TEMP/venv"
           echo "${RUNNER_TEMP}\\venv\\Scripts" >> "$GITHUB_PATH"
       - run: pip install -r requirements.txt
-      - run: python -m ingesta relevar $(grep -v "^#" config/relevar_pc.txt | tr -d '\r')
+      - name: Relevar
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          # Solo direcciones http(s): la entrada viene del formulario de GitHub.
+          if [ -n "$URLS" ]; then
+            set -f
+            for u in $URLS; do
+              case "$u" in https://*|http://*) ;; *) echo "Ignorada: $u"; continue ;; esac
+              python -m ingesta relevar "$u"
+            done
+          else
+            python -m ingesta relevar $(grep -v "^#" config/relevar_pc.txt | tr -d '\r')
+          fi
