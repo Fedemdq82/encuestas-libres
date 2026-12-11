@@ -1,0 +1,37 @@
+name: Relevar sitios desde la PC
+
+# Como "Relevar sitios", pero en la PC en Argentina (runner propio), para los
+# sitios que rechazan conexiones desde fuera del país, como Diputados.
+# Solo lee páginas públicas (config/relevar_pc.txt) y muestra cómo están
+# armadas. Solo se corre a mano.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  relevar:
+    runs-on: ${{ vars.RUNNER_INGESTA || 'ubuntu-latest' }}
+    timeout-minutes: 20
+    env:
+      PYTHONUTF8: "1"
+      PYTHONIOENCODING: utf-8
+    steps:
+      - name: Usar Git Bash en Windows
+        if: runner.os == 'Windows'
+        shell: cmd
+        run: echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        if: runner.os != 'Windows'
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Python de la máquina (Windows)
+        if: runner.os == 'Windows'
+        run: |
+          py -3.12 -m venv "$RUNNER_TEMP/venv"
+          echo "${RUNNER_TEMP}\\venv\\Scripts" >> "$GITHUB_PATH"
+      - run: pip install -r requirements.txt
+      - run: python -m ingesta relevar $(grep -v "^#" config/relevar_pc.txt | tr -d '\r')
