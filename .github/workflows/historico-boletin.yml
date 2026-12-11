@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       fuente:
-        description: "Fuente (por ejemplo boletin_oficial)"
+        description: "Fuente: boletin_oficial (Nación) o boletin_tucuman (Tucumán)"
         default: "boletin_oficial"
       desde:
         description: "Mes más viejo a traer (AAAA-MM)"

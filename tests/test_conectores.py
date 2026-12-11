@@ -263,3 +263,59 @@ def test_cargar_historico_no_atrasa_el_cursor():
     assert e["hasta"] == "2026-12-11" and e["ultimo_con_datos"] == "2026-12-11"
     e = cursor_nuevo({}, date(2026, 12, 12), date(2026, 12, 12), False)
     assert e["hasta"] == "2026-12-12" and e["ultimo_con_datos"] is None
+
+
+PORTADA_BIBLIOTECA = """<html><body><main><h1>Biblioteca de Boletines</h1><ul>
+<li><a class="link-formal" href="/Boletines/SearchBoletin?Clase=1&amp;BoletinFilter.Fecha=&amp;BoletinFilter.Numero=31339">&#9656;  Boletín del 10/12/2026 - N° 31,339</a></li>
+<li><a class="link-formal" href="/Boletines/SearchBoletin?Clase=1&amp;BoletinFilter.Fecha=&amp;BoletinFilter.Numero=31338">&#9656;  Boletín del 09/12/2026 - N° 31,338</a></li>
+</ul></main></body></html>"""
+
+
+def _edicion_html(numero, dia, avisos):
+    filas = "".join(f'<h5>{r}</h5><ul>' + "".join(
+        f'<li><a class="link-formal" href="/Aviso/Detalle/{i}/2?Q=abc">&#9656;   {t} -  -  -</a></li>' for i, t in lista) + "</ul>"
+        for r, lista in avisos)
+    return (f'<html><body><main><h1>Biblioteca de Boletines</h1><p>Resultados</p>'
+            f'<p>Boletín número {numero:,} del {dia}</p>'.replace(",", ".", 1) +
+            f'<a href="/Boletines/SearchBoletin?Clase=2&amp;BoletinFilter.Fecha=&amp;BoletinFilter.Numero={numero}">Ver avisos oficiales</a>'
+            f'<a href="/downloads/boletines/Signed/1">Ver boletín en PDF</a>{filas}</main></body></html>')
+
+
+def test_boletin_tucuman_historico_por_ediciones(monkeypatch):
+    from datetime import date
+    from ingesta.conectores import boletin_tucuman as bt
+    ediciones = {
+        31339: _edicion_html(31339, "jueves, 10 de diciembre de 2026", [("LEYES", [(646542, "LEY N° 10035 del 09/12/2026")])]),
+        31338: _edicion_html(31338, "miércoles, 9 de diciembre de 2026", [
+            ("DECRETOS", [(646528, "DECRETO N° 2933/3 (SH) del 18/11/2026")]),
+            ("RESOLUCIONES", [(646512, "RESOLUCIONES N° 764 (FE) del 03/12/2026"), (646521, "RESOLUCIONES N° 535 (DPJ) del 09/12/2026")])]),
+        31337: _edicion_html(31337, "viernes, 4 de diciembre de 2026", [("LEYES", [(646500, "LEY N° 10030")])]),
+    }
+    pedidos = []
+
+    class R:
+        def __init__(self, t):
+            self.text, self.content = t, t.encode()
+
+    def get(s, url, params=None, **kw):
+        pedidos.append((url, (params or {}).get("BoletinFilter.Numero")))
+        if "SearchBoletin" in url:
+            n = (params or {}).get("BoletinFilter.Numero")
+            return R(PORTADA_BIBLIOTECA if n is None else ediciones.get(n, "<html><body>No hay</body></html>"))
+        return R("<html><body><main>Texto del aviso " + url + "</main></body></html>")
+    monkeypatch.setattr(bt.http, "get", get)
+    monkeypatch.setattr(bt.BoletinTucuman, "ya_guardado", lambda self, i: False)
+    ed = bt.parsear_edicion(ediciones[31338])
+    assert ed["numero"] == 31338 and ed["fecha"] == "2026-12-09"
+    assert [(a["rubro"], a["id"]) for a in ed["avisos"]] == [("DECRETOS", "646528"), ("RESOLUCIONES", "646512"),
+                                                            ("RESOLUCIONES", "646521")]
+    assert ed["avisos"][0]["titulo"] == "DECRETO N° 2933/3 (SH) del 18/11/2026"
+    assert bt.parsear_edicion(PORTADA_BIBLIOTECA)["ultima"] == (31339, date(2026, 12, 10))
+    c = bt.BoletinTucuman()
+    c.historico = True
+    items = [d.item for d in c.descargar(date(2026, 12, 5), date(2026, 12, 9))]
+    assert [i.id_externo for i in items] == ["646528", "646512", "646521"]  # solo el 9/12: el 10 y el 4 quedan fuera
+    assert items[0].fecha == "2026-12-09" and items[0].norma == "Decreto 2933/3" and items[0].extra["rubro"] == "DECRETOS"
+    assert items[0].url == "https://boletin.tucuman.gob.ar/Aviso/Detalle/646528/2"
+    assert "Texto del aviso" in items[0].texto
+    assert bt.dias_habiles(date(2026, 12, 4), date(2026, 12, 10)) == 4

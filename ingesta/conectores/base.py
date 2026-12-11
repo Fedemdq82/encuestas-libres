@@ -34,6 +34,9 @@ class Conector:
     # Fecha más nueva que trae la fuente aunque quede fuera de la ventana
     # (la completa el conector si la conoce; se guarda en el reporte).
     ultima_fecha_fuente: str | None = None
+    # Carga de histórico (--historico): el conector puede usar otro camino
+    # para fechas viejas, si el de todos los días solo da lo último.
+    historico: bool = False
 
     def descargar(self, desde: date, hasta: date) -> Iterator[Descarga]:
         raise NotImplementedError
