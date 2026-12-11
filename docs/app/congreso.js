@@ -68,7 +68,9 @@
     return indice.legisladores.filter(function (l) { return l.prov === cod && (!cam || l.c === cam); });
   }
   function presencia(l) { return l.vt ? Math.round(100 * l.vp / l.vt) : null; }
-  function valor(l, metrica) { return metrica === 'presencia' ? presencia(l) : l.p; }
+  function valor(l, metrica) { return metrica === 'presencia' ? presencia(l) : l.pa; }
+  function ventana() { return indice.ventana || indice.desde; }
+  function enVentana() { return 'en los últimos 12 meses (desde el ' + L().fecha(ventana()) + ')'; }
   function promedio(lista, metrica) {
     var vals = lista.map(function (l) { return valor(l, metrica); }).filter(function (x) { return x != null; });
     if (!vals.length) return null;
@@ -90,14 +92,14 @@
   }
   function pieFuente() {
     return '<p class="chico muted">Datos oficiales del ' + fuenteCamara('S', 'votaciones') + ' y de la ' + fuenteCamara('D', 'votaciones') +
-      '. Desde el ' + L().fecha(indice.desde) + ', cuando empezó la composición actual del Congreso. Actualizado el ' +
+      '. Los números de cada legislador cuentan ' + enVentana() + ', igual para todos, así se comparan en las mismas condiciones. Actualizado el ' +
       L().fecha(indice.actualizado) + '.</p>';
   }
   function notaDiputados() {
     var h = indice.diputados_abiertos_hasta;
     if (!h) return '';
-    return '<p class="chico muted">En Diputados, hasta el ' + L().fecha(h) + ' contamos los proyectos donde figura como autor principal ' +
-      '(lo que publica la Cámara en datos abiertos). Desde ahí, todos los que firmó. Diputados no publica la lista completa de cofirmantes de antes.</p>';
+    return '<p class="chico muted">En Diputados, quién es el autor principal sale de los datos abiertos de la Cámara, que hoy llegan hasta el ' + L().fecha(h) +
+      '. Los proyectos más nuevos aparecen como «firmados, sin dato del autor todavía» hasta que la Cámara lo publique. Diputados tampoco publica completa la lista de los que acompañó antes de esa fecha.</p>';
   }
   function selector(opciones, actual) {
     return '<div class="segmento" role="group">' + opciones.map(function (o) {
@@ -157,7 +159,7 @@
     var hayDatos = indice.legisladores.some(function (l) { return l.c === cam; });
     var explica = metrica === 'presencia'
       ? 'El número es el promedio de <strong>presencia en las votaciones</strong>: de cada 100 votaciones, en cuántas estuvo y votó cada ' + (cam === 'S' ? 'senador' : 'diputado') + ' de esa provincia.'
-      : 'El número es el promedio de <strong>proyectos que firmó</strong> cada ' + (cam === 'S' ? 'senador' : 'diputado') + ' de esa provincia (como autor o acompañando a otro).';
+      : 'El número es el promedio de <strong>proyectos propios</strong> (los que presentó como autor principal, sin contar los que solo acompañó con su firma) de cada ' + (cam === 'S' ? 'senador' : 'diputado') + ' de esa provincia, ' + enVentana() + '.';
     var lista = cods.filter(function (c) { return proms[c] != null; }).sort(function (a, b) { return proms[b] - proms[a]; });
     var base = '#/congreso/' + cam.toLowerCase() + '/';
     u.pintar(u.barra({ volver: volver, volverTexto: 'Volver' }) +
@@ -165,12 +167,12 @@
       '<h1>¿Qué hace cada legislador?</h1>' +
       '<p>Tocá una provincia para ver a sus senadores y diputados: qué proyectos firmaron y cómo votaron cada ley.</p>' +
       selector([{ v: 'S', t: 'Senado', href: '#/congreso/s/' + metrica }, { v: 'D', t: 'Diputados', href: '#/congreso/d/' + metrica }], cam) +
-      selector([{ v: 'proyectos', t: 'Proyectos firmados', href: base + 'proyectos' }, { v: 'presencia', t: 'Presencia al votar', href: base + 'presencia' }], metrica) +
+      selector([{ v: 'proyectos', t: 'Proyectos propios', href: base + 'proyectos' }, { v: 'presencia', t: 'Presencia al votar', href: base + 'presencia' }], metrica) +
       (hayDatos ? mapa(tiles, function (c) { return '#/congreso/p/' + c; }, e.nivel === 'provincial' ? 'TUC' : '') +
         '<div class="leyenda-escala"><span>Menos</span>' + ESCALA.map(function (c) { return '<i style="background:' + c + '"></i>'; }).join('') + '<span>Más</span></div>' +
         '<p class="chico">' + explica + '</p>' + (cam === 'D' && metrica !== 'presencia' ? notaDiputados() : '')
         : '<div class="tarjeta alerta"><p>Todavía no tenemos los datos de' + (cam === 'S' ? 'l Senado' : ' Diputados') + '. El robot los está bajando: volvé a mirar en un rato.</p></div>') +
-      u.botonGrande('#/congreso/ranking/' + cam.toLowerCase() + '/' + (metrica === 'presencia' ? 'presencia' : 'ley'), '🏆', 'Ranking: quién trabajó más', 'Todos los ' + (cam === 'S' ? 'senadores' : 'diputados') + ' ordenados por proyectos de ley o por presencia al votar') +
+      u.botonGrande('#/congreso/ranking/' + cam.toLowerCase() + '/' + (metrica === 'presencia' ? 'presencia' : 'ley'), '🏆', 'Ranking: quién trabajó más', 'Todos los ' + (cam === 'S' ? 'senadores' : 'diputados') + ' ordenados por leyes propias o por presencia al votar, en los últimos 12 meses') +
       u.botonGrande('#/congreso/votaciones/' + cam.toLowerCase(), '🗳️', 'Cómo votó cada uno en cada ley', 'Las votaciones de' + (cam === 'S' ? 'l Senado' : ' Diputados') + ', con el voto de cada legislador') +
       (lista.length ? '<details class="tarjeta"><summary class="resumen-lista">Ver las provincias en orden</summary><ol class="lista-simple">' +
         lista.map(function (c) { return '<li><a href="#/congreso/p/' + c + '">' + u.esc(provincia(c)) + '</a>: ' + tiles[c].valor + '</li>'; }).join('') +
@@ -184,21 +186,21 @@
     var u = L(), pr = presencia(l);
     return '<li data-buscable><a class="norma-link fila-leg" href="#/congreso/l/' + u.esc(l.id) + '">' + foto(l, 56) +
       '<span class="textos"><span class="t">' + u.esc(nombre(l)) + '</span><span class="meta">' + u.esc(l.bloque) + '</span>' +
-      '<span class="cifras-leg"><span>📝 ' + plural(l.p, 'proyecto', 'proyectos') + '</span>' +
+      '<span class="cifras-leg"><span>📝 ' + plural(l.pa, 'proyecto propio', 'proyectos propios') + '</span>' +
       (pr != null ? '<span>🗳️ votó en ' + l.vp + ' de ' + l.vt + '</span>' : '') + '</span></span></a></li>';
   }
   function pantallaProvincia(cod) {
     var u = L();
     if (!indice.provincias[cod]) return u.noEncontrada();
     function seccion(cam, titulo) {
-      var ls = deProvincia(cod, cam).sort(function (a, b) { return b.p - a.p; });
+      var ls = deProvincia(cod, cam).sort(function (a, b) { return b.pa - a.pa || b.p - a.p; });
       if (!ls.length) return '';
       return '<h2 class="titulo-seccion">' + titulo + ' (' + ls.length + ')</h2><ul class="lista-normas">' + ls.map(filaLegislador).join('') + '</ul>';
     }
     var muchos = deProvincia(cod).length > 8;
     u.pintar(u.barra({ volver: '#/congreso', volverTexto: 'Mapa' }) +
       '<main><h1>' + u.esc(provincia(cod)) + '</h1>' +
-      '<p class="chico">Ordenados por cantidad de proyectos que firmaron desde el ' + u.fecha(indice.desde) + '. Tocá a cada uno para ver sus proyectos y cómo votó.</p>' +
+      '<p class="chico">Ordenados por cantidad de proyectos propios (los que presentó como autor), ' + enVentana() + '. Tocá a cada uno para ver sus proyectos y cómo votó.</p>' +
       (muchos ? u.buscadorHTML() : '') +
       seccion('S', 'Senadores') + seccion('D', 'Diputados') +
       pieFuente() + '</main>', provincia(cod));
@@ -213,7 +215,7 @@
     detalle('l', id).then(function (d) {
       var pr = presencia(l);
       var votos = Object.keys(d.votos).map(function (vid) { return { v: porId[vid], voto: d.votos[vid] }; })
-        .filter(function (x) { return x.v; })
+        .filter(function (x) { return x.v && x.v.fecha >= ventana(); })
         .sort(function (a, b) { return a.v.fecha < b.v.fecha ? 1 : a.v.fecha > b.v.fecha ? -1 : 0; });
       var generales = votos.filter(function (x) { return x.v.gen; });
       var otros = votos.filter(function (x) { return !x.v.gen; });
@@ -223,7 +225,7 @@
       }
       function filaProyecto(p, i) {
         return '<li' + (i >= 8 ? ' data-mas hidden' : '') + '><a class="fila-voto" href="' + u.esc(p.url) + '" target="_blank" rel="noopener">' +
-          '<span class="chips"><span class="chip">' + u.esc(tipoProyecto(p.tipo)) + '</span>' + (p.autor ? '<span class="chip ok">Autor principal</span>' : '') + '</span>' +
+          '<span class="chips"><span class="chip">' + u.esc(tipoProyecto(p.tipo)) + '</span></span>' +
           '<span class="t">' + u.esc(u.corto(u.legible(p.titulo), 160)) + '</span><span class="meta">' + u.esc(p.exp) + ' · ' + u.fecha(p.fecha) + ' · ver en el sitio oficial ↗</span></a></li>';
       }
       function lista(items, fila, cuantos) {
@@ -231,24 +233,35 @@
           (items.length > 8 ? '<button class="boton texto" data-ver-mas>Ver ' + (items.length - 8) + ' más</button>' : '') + (cuantos || '');
       }
       var cam = l.c === 'S' ? 'Senado' : 'Diputados';
+      var props = d.proyectos.filter(function (p) { return !p.fecha || p.fecha >= ventana(); });
+      var propios = props.filter(function (p) { return p.autor === true; });
+      // Primero los proyectos de ley, que son los que cambian normas; después el resto.
+      var esLey = function (p) { return /^(PL|LEY)$|DE LEY$/i.test(String(p.tipo || '').trim()); };
+      propios.sort(function (a, b) { return (esLey(b) - esLey(a)) || (a.fecha < b.fecha ? 1 : a.fecha > b.fecha ? -1 : 0); });
+      var acompano = props.filter(function (p) { return p.autor === false; });
+      var sinDato = props.filter(function (p) { return p.autor == null; });
       u.pintar(u.barra({ volver: '#/congreso/p/' + l.prov, volverTexto: provincia(l.prov) }) +
         '<main>' +
         '<div class="cabeza-leg">' + foto(l, 88) + '<div><h1>' + u.esc(nombre(l)) + '</h1>' +
           '<p>' + cam + ' · ' + u.esc(provincia(l.prov)) + '</p><p class="chico">' + u.esc(l.bloque) + (l.hasta ? ' · mandato hasta el ' + u.fecha(l.hasta) : '') + '</p></div></div>' +
         '<div class="indicadores dos">' +
-          '<div class="indicador"><span class="chico">Proyectos que firmó</span><b>' + l.p + '</b><span class="chico">' + plural(l.pl, 'de ley', 'de ley') +
-            (l.pa != null ? ' · ' + l.pa + ' como autor principal' : '') + '</span></div>' +
+          '<div class="indicador"><span class="chico">Proyectos propios</span><b>' + l.pa + '</b><span class="chico">' + l.pla + ' de ley · además acompañó ' + (l.p - l.pa - (l.ps || 0)) + '</span></div>' +
           '<div class="indicador"><span class="chico">Presencia al votar</span><b>' + (pr != null ? pr + '%' : '–') + '</b><span class="chico">' +
             (l.vt ? 'votó en ' + l.vp + ' de ' + l.vt : 'sin votaciones todavía') + '</span></div>' +
         '</div>' +
+        '<section class="tarjeta" data-lista><h2>Proyectos que presentó (autor principal)</h2>' +
+          '<p class="chico">Los que escribió y presentó, ' + enVentana() + '. Muestran su línea de trabajo. Primero los proyectos de ley.</p>' +
+          (propios.length ? lista(propios, filaProyecto) : '<p class="chico">No encontramos proyectos presentados como autor en ese período.</p>') +
+          (acompano.length ? '<details><summary class="resumen-lista">Ver ' + plural(acompano.length, 'proyecto', 'proyectos') + ' de otros que acompañó con su firma</summary>' +
+            '<ul class="lista-votos">' + acompano.map(function (p) { return filaProyecto(p, 0); }).join('') + '</ul></details>' : '') +
+          (sinDato.length ? '<details><summary class="resumen-lista">Ver ' + plural(sinDato.length, 'proyecto firmado', 'proyectos firmados') + ' sin dato del autor todavía</summary>' +
+            '<ul class="lista-votos">' + sinDato.map(function (p) { return filaProyecto(p, 0); }).join('') + '</ul></details>' : '') +
+          (l.c === 'D' ? notaDiputados() : '') +
+        '</section>' +
         '<section class="tarjeta" data-lista><h2>Cómo votó cada ley</h2>' +
           (generales.length ? lista(generales, filaVoto) : '<p class="chico">Todavía no hay votaciones en general desde que asumió.</p>') +
           (otros.length ? '<details><summary class="resumen-lista">Ver también ' + plural(otros.length, 'votación', 'votaciones') + ' de artículos, mociones y otros temas</summary>' +
             '<ul class="lista-votos">' + otros.map(function (x) { return filaVoto(x, 0); }).join('') + '</ul></details>' : '') +
-        '</section>' +
-        '<section class="tarjeta" data-lista><h2>Proyectos que firmó</h2>' +
-          (d.proyectos.length ? lista(d.proyectos, filaProyecto) : '<p class="chico">No encontramos proyectos firmados desde el ' + u.fecha(indice.desde) + '.</p>') +
-          (l.c === 'D' ? notaDiputados() : '<p class="chico muted">Incluye los que presentó y los que firmó acompañando a otro legislador.</p>') +
         '</section>' +
         '<a class="boton secundario" href="' + u.esc(l.url) + '" target="_blank" rel="noopener">Ver su ficha oficial en el sitio ' + (l.c === 'S' ? 'del Senado' : 'de Diputados') + ' ↗</a>' +
         pieFuente() + '</main>', nombre(l));
@@ -270,8 +283,9 @@
 
   // ---------- pantalla: ranking ----------
   var CRITERIOS = {
-    ley: { t: 'Proyectos de ley', f: function (l) { return l.pl; }, u: function (n) { return plural(n, 'proyecto de ley', 'proyectos de ley'); } },
-    todos: { t: 'Todos los proyectos', f: function (l) { return l.p; }, u: function (n) { return plural(n, 'proyecto', 'proyectos'); } },
+    ley: { t: 'Leyes propias', f: function (l) { return l.pla; }, u: function (n) { return plural(n, 'proyecto de ley propio', 'proyectos de ley propios'); } },
+    propios: { t: 'Todos los propios', f: function (l) { return l.pa; }, u: function (n) { return plural(n, 'proyecto propio', 'proyectos propios'); } },
+    todos: { t: 'Todo lo que firmó', f: function (l) { return l.p; }, u: function (n) { return plural(n, 'proyecto firmado', 'proyectos firmados') + ' (propios y de otros)'; } },
     presencia: { t: 'Presencia al votar', f: function (l) { return presencia(l); }, u: function (n, l) { return n + '% (votó en ' + l.vp + ' de ' + l.vt + ')'; } }
   };
   function pantallaRanking(cam, crit) {
@@ -289,14 +303,16 @@
         '<span class="cifras-leg"><b>' + c.u(val, l) + '</b></span></span></a></li>';
     }).join('');
     u.pintar(u.barra({ volver: '#/congreso/' + cam.toLowerCase(), volverTexto: 'Mapa' }) +
-      '<main><h1>Ranking de legisladores</h1>' +
+      '<main><h1>Ranking: ¿quién produce más?</h1>' +
+      '<p>Los legisladores trabajan para nosotros. Acá podés evaluarlos por lo que producen: las leyes que proponen y si están cuando hay que votar.</p>' +
       selector([{ v: 'S', t: 'Senado', href: base + 's/' + crit }, { v: 'D', t: 'Diputados', href: base + 'd/' + crit }], cam) +
-      '<div class="segmento tres" role="group">' + Object.keys(CRITERIOS).map(function (k) {
+      '<div class="segmento cuatro" role="group">' + Object.keys(CRITERIOS).map(function (k) {
         return '<a class="chip-boton" href="' + base + cam.toLowerCase() + '/' + k + '" aria-pressed="' + (k === crit) + '">' + CRITERIOS[k].t + '</a>';
       }).join('') + '</div>' +
-      '<p class="chico">Ordenados de más a menos desde el ' + u.fecha(indice.desde) + '. ' +
+      '<p class="chico">Ordenados de más a menos, ' + enVentana() + ': el mismo período para todos, tenga uno o muchos años en el cargo. ' +
       (crit === 'presencia' ? 'Presencia: de cada 100 votaciones, en cuántas estuvo y votó.'
-        : 'Firmar muchos proyectos no siempre es trabajar más: muchos son declaraciones o pedidos de informe. Por eso, de entrada, contamos solo los <strong>proyectos de ley</strong>.') + '</p>' +
+        : crit === 'todos' ? 'Acá suman también los proyectos de otros que solo acompañó con su firma.'
+        : 'Contamos solo los proyectos <strong>propios</strong>, los que presentó como autor principal, no los que acompañó.' + (crit === 'ley' ? ' Y solo proyectos de ley, no declaraciones ni pedidos de informe.' : '')) + '</p>' +
       (cam === 'D' && crit !== 'presencia' ? notaDiputados() : '') +
       u.buscadorHTML() +
       '<ol class="lista-normas">' + filas + '</ol>' +
