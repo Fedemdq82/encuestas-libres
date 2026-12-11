@@ -1,12 +1,9 @@
 # Sitios a relevar desde la PC en Argentina (workflow "Relevar sitios desde la
 # PC"). Una URL por línea; "--contexto" busca ese texto en los scripts.
-# Diciembre 2026: buscar de dónde leer los proyectos de Diputados al día,
-# porque el portal de datos abiertos llega solo hasta el 6/10/2026.
---contexto proyecto
---contexto buscador
-https://www.hcdn.gob.ar/proyectos/
-https://www.hcdn.gob.ar/proyectos/index.html
-https://www.hcdn.gob.ar/proyectos/buscador/
-https://www.hcdn.gob.ar/proyectos/buscador2016-99.html
-https://www.hcdn.gob.ar/secparl/dsecretaria/s_t_parlamentario/
-https://datos.hcdn.gob.ar/api/3/action/package_show?id=proyectos-parlamentarios
+# Diciembre 2026: el buscador nuevo de proyectos de Diputados
+# (www.hcdn.gob.ar/proyectos/buscador/) lee una API JSON. Se mira qué trae y
+# hasta qué fecha llega, para reemplazar al portal de datos abiertos, que
+# quedó en el 6/10/2026.
+https://www.hcdn.gob.ar/proyectos/buscador/api/v1/proyectos?pagina=1
+https://www.hcdn.gob.ar/proyectos/buscador/api/v1/proyectos?pagina=1&fecha_desde=2026-11-20
+https://www.hcdn.gob.ar/proyectos/buscador/api/v1/proyectos?pagina=2&fecha_desde=2026-11-20
