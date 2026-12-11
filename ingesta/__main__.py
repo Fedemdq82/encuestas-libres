@@ -85,11 +85,14 @@ def descargar(args) -> dict:
                 })
         except http.SoloDesdeArgentina as e:
             # Conocido y no se arregla con código: se informa sin hacer fallar la corrida.
-            res["omitida"] = f"{e}. Correr la ingesta desde una máquina en Argentina."
+            res["omitida"] = (f"{e}. Correr la ingesta desde una máquina en Argentina; si la PC "
+                              "tiene una VPN prendida, apagarla (con VPN el sitio también rechaza).")
             print(f"  OMITIDA: {res['omitida']}")
         except Exception as e:  # noqa: BLE001 - una fuente caída no frena a las demás
             res["error"] = f"{type(e).__name__}: {e}"
             traceback.print_exc()
+        if c.ultima_fecha_fuente:
+            res["ultima_en_fuente"] = c.ultima_fecha_fuente
         alerta = sin_novedades(c, res, hoy, desde)
         if alerta and "error" not in res:
             res["alerta"] = alerta

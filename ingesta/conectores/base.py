@@ -31,6 +31,9 @@ class Conector:
     # corrida avisa cuando pasan más de 5 días sin traer nada: suele
     # significar que el sitio bloquea el acceso o cambió de formato.
     minimo_esperado_dia_habil: int = 0
+    # Fecha más nueva que trae la fuente aunque quede fuera de la ventana
+    # (la completa el conector si la conoce; se guarda en el reporte).
+    ultima_fecha_fuente: str | None = None
 
     def descargar(self, desde: date, hasta: date) -> Iterator[Descarga]:
         raise NotImplementedError

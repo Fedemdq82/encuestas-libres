@@ -83,6 +83,7 @@ def test_revisar_datos(tmp_path):
         "hcdn": {"vistos": 0, "omitida": "solo desde Argentina"},
         "senado": {"vistos": 0, "alerta": "sin publicaciones desde 2026-12-01"},
         "concejo_smt": {"vistos": 0, "error": "ConnectionError: Failed to resolve"},
+        "hcdn_vieja": {"vistos": 0, "ultima_en_fuente": "2026-10-06"},
     }, {
         "boletin_oficial": {"ultimo_con_datos": "2026-12-04"},
         "concejo_smt": {"ultimo_con_datos": None},
@@ -93,7 +94,8 @@ def test_revisar_datos(tmp_path):
     assert h["error:boletin_oficial"].nivel == "problema"
     assert h["alerta:senado"].nivel == "problema"
     assert h["omitida:hcdn"].nivel == "aviso"
-    assert h["error:concejo_smt"].nivel == "aviso"  # fuente secundaria: no pone todo en rojo
+    assert h["error:concejo_smt"].nivel == "aviso"
+    assert h["fuente_atrasada:hcdn_vieja"].nivel == "aviso" and "6/10/2026" in h["fuente_atrasada:hcdn_vieja"].texto  # fuente secundaria: no pone todo en rojo
     assert h["nunca:concejo_smt"].nivel == "aviso"
     assert h["silencio:boletin_oficial"].nivel == "problema"  # viernes 4 -> jueves 10: 4 > 2
     assert "silencio:senado" not in h
