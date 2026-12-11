@@ -13,6 +13,7 @@ Hoja de ruta (etapas, hitos y responsables): [docs/ROADMAP.md](docs/ROADMAP.md).
 - **Paso 2, ingesta de fuentes oficiales:** en este repositorio. Descarga a diario normas y proyectos, los clasifica y genera borradores de ficha con cita textual al documento oficial. Ver [docs/INGESTA.md](docs/INGESTA.md).
 - **Paso 3, app del piloto de San Miguel de Tucumán:** fichas de normas reales con citas del Boletín Oficial, cuestionario, encuesta no validada y resultados. Ver [docs/PILOTO.md](docs/PILOTO.md).
 - **Auditoría ciudadana de compras (prototipo):** precio por unidad de compras de Tucumán, comparado con la compra anterior del mismo ítem en tres vistas (misma época, inflación, dólar oficial). Ver [docs/COMPRAS.md](docs/COMPRAS.md).
+- **Qué hace cada legislador:** mapa de provincias con los proyectos que firmó cada senador y diputado nacional y su presencia al votar; cómo votó cada uno en cada ley. Datos de los sitios oficiales del Senado y de Diputados (código en `congreso/`, robot `.github/workflows/congreso.yml`).
 - **Robots que actualizan la app** (qué hace cada uno, dónde corre, a qué hora y qué hacer si falla): [ROBOTS.md](ROBOTS.md).
 - Paso 4, identidad real y transparencia: pendiente.
 
