@@ -25,42 +25,113 @@ ALMACEN = RAIZ / "datos" / "compras" / "nacion" / "adjudicaciones.json"
 SALIDA = RAIZ / "docs" / "app" / "datos" / "compras_nacion.json"
 PARETO = 0.80
 
-RE_OBJETO = re.compile(r"OBJETO\s*:\s*(.+?)(?:\.\s+|\s+)(?=ADJUDICATARI|RENGL|EMPRESA|FIRMA|PROVEEDOR)", re.I | re.S)
-RE_ADJ = re.compile(
-    r"(?:ADJUDICATARIO|EMPRESA ADJUDICATARIA|FIRMA ADJUDICATARIA|PROVEEDOR)\s*:\s*(?P<quien>[^:]+?)[.,;]?\s+"
-    r"(?P<cita>(?:IMPORTE|MONTO|PRECIO)(?: TOTAL)?(?: ADJUDICADO)?\s*:?\s*(?P<moneda>\$|U\$S|USD|US\$)\s*(?P<monto>\d{1,3}(?:\.\d{3})*(?:,\d{1,2})?))",
-    re.I | re.S,
-)
+RE_OBJETO = re.compile(r"OBJETO(?: DE LA (?:CONTRATACI[OÓ]N|LICITACI[OÓ]N))?\s*:\s*(.+?)(?:\.\s+|\s+-\s+|\s+)(?=ADJUDICATARI|RENGL|EMPRESA|FIRMA|PROVEEDOR|TEXTO DEL AVISO|CLASE|LUGAR|CONSULTA|EXPEDIENTE|OBSERVACIONES|SE ENCUENTRA|PUESTA)", re.I | re.S)
+# Montos: "$ 207.116.559,21", "($ 259.546.000,00)", "U$D 374.376,62", "$8.327699,89"
+RE_MONTO = re.compile(r"(?P<moneda>U\$[SD]|USD|US\$|\$)\s*(?P<monto>\d[\d.]*(?:,\d{1,2})?)")
+# Frase que introduce el monto total, para la cita.
+RE_TOTAL = re.compile(r"(?:IMPORTE\s+TOTAL\s+ADJUDICADO|TOTAL\s+ADJUDICADO|MONTO\s+TOTAL(?:\s+ADJUDICADO)?|totalizando\s+la\s+suma)", re.I)
+RE_INTRO = re.compile(r"(?:por\s+(?:un|el)\s+(?:importe|monto)(?:\s+total)?(?:\s+de)?|por\s+la\s+suma(?:\s+total)?(?:\s+de)?|IMPORTE(?:\s+TOTAL)?\s+ADJUDICADO\s*:?|TOTAL\s+ADJUDICADO\s*:?|MONTO\s+TOTAL[^:$]{0,40}:?|totalizando\s+la\s+suma\s+de)", re.I)
+RE_QUIEN = [
+    re.compile(r"(?:ADJUDICATARIO|PROVEEDOR ADJUDICADO|EMPRESA ADJUDICATARIA)\s*:\s*(?:RENGL[OÓ]N[^a-z]{0,20}a favor de\s+)?(?P<q>[^:(\-–]+?)(?=\s*(?:\(|CUIT|\.\s|\s[-–]\s|,|IMPORTE|MONTO|TOTAL|$))", re.I),
+    re.compile(r"(?:a la firma(?: comercial)?|a favor de|firma comercial)\s*,?\s*(?P<q>[^,(]+?)(?=\s*(?:\(|,|CUIT|N[uú]mero de CUIT|por\s|el\s+[Rr]englón|$))"),
+    re.compile(r"Oferente Adjudicado Monto Total Adjudicado\s+\S+\s+(?P<q>.+?)\s+CUIT", re.I),
+]
+DESCARTE = re.compile(r"FRACASAD|DEJAR SIN EFECTO|SIN EFECTO el presente|AMPLIACI[OÓ]N|REDETERMINACI[OÓ]N|DECLARA DESIERT", re.I)
 
 
 def _numero(txt: str) -> float:
-    return float(txt.replace(".", "").replace(",", "."))
+    if "," in txt:
+        entero, dec = txt.rsplit(",", 1)
+        return float(entero.replace(".", "") + "." + dec)
+    return float(txt.replace(".", ""))
+
+
+def _cita_desde(plano: str, desde: int) -> int:
+    intro = list(RE_INTRO.finditer(plano, max(0, desde - 220), desde))
+    return intro[-1].start() if intro else desde
+
+
+def _monto(plano: str, una_firma: bool):
+    """Un único monto total con su cita, o None si no queda claro.
+
+    - Si el aviso dice un total ("IMPORTE TOTAL ADJUDICADO", "totalizando..."), se
+      toma el monto que sigue. Con varias firmas, solo si ese total aparece una vez.
+    - Si hay un solo monto, ese.
+    - Si hay una sola firma y varios renglones sin total, se suman y la cita
+      abarca todos los renglones (nota "suma de renglones").
+    """
+    montos = list(RE_MONTO.finditer(plano))
+    if not montos:
+        return None
+    elegido = None
+    tot = list(RE_TOTAL.finditer(plano))
+    if tot and (una_firma or len(tot) == 1):
+        despues = [m for m in montos if m.start() > tot[-1].start()]
+        elegido = despues[0] if despues else None
+    elif len({m.group("monto") for m in montos}) == 1:
+        elegido = montos[0]
+    elif una_firma and not tot and len({m.group("moneda") for m in montos}) == 1:
+        inicio = _cita_desde(plano, montos[0].start())
+        fin = montos[-1].end() + (1 if plano[montos[-1].end():montos[-1].end() + 1] == ")" else 0)
+        if fin - inicio > 1500:
+            return None
+        total = round(sum(_numero(m.group("monto")) for m in montos), 2)
+        moneda = "ARS" if montos[0].group("moneda") == "$" else "USD"
+        return total, moneda, plano[inicio:fin].strip(), f"Suma de los {len(montos)} renglones del aviso"
+    if not elegido:
+        return None
+    inicio = _cita_desde(plano, elegido.start())
+    fin = elegido.end() + (1 if plano[elegido.end():elegido.end() + 1] == ")" else 0)
+    moneda = "ARS" if elegido.group("moneda") == "$" else "USD"
+    return _numero(elegido.group("monto")), moneda, plano[inicio:fin].strip(), None
+
+
+def _quienes(plano: str) -> list[str]:
+    for r in RE_QUIEN:
+        nombres = []
+        for m in r.finditer(plano):
+            q = re.sub(r"\s+", " ", m.group("q")).strip(" ,;-–")
+            if q.endswith(".") and not re.search(r"\b[A-Z]\.[A-Z]\.$", q):
+                q = q.rstrip(".")
+            elif re.search(r"\b[A-Z]\.[A-Z]$", q):
+                q += "."
+            q = re.sub(r"^(?:la\s+)?firma(?:\s+comercial)?\s+", "", q, flags=re.I)
+            if re.search(r"a favor de", q, re.I):
+                continue
+            if 2 < len(q) < 90 and q.upper() not in {n.upper() for n in nombres}:
+                nombres.append(q)
+        if nombres:
+            return nombres
+    return []
 
 
 def leer_aviso(aviso: dict, texto: str, url: str) -> dict:
     """Arma una adjudicación a partir del listado y el texto del aviso."""
     plano = re.sub(r"\s+", " ", texto or "").strip()
     obj = RE_OBJETO.search(plano)
-    adj = RE_ADJ.findall(plano)
-    m = RE_ADJ.search(plano)
+    objeto = obj.group(1).strip().rstrip(".") if obj else (aviso.get("sumario") or "Sin descripción en el aviso")
+    if objeto.isupper():
+        objeto = objeto.capitalize()
     d = {
         "id": f"bo3-{aviso['id']}",
         "organismo": re.sub(r"\s+", " ", aviso.get("organismo") or "").strip(" -"),
         "procedimiento": re.sub(r"\s+", " ", aviso.get("norma") or "").strip(),
-        "objeto": (obj.group(1).strip().rstrip(".").capitalize() if obj else (aviso.get("sumario") or "Sin descripción en el aviso")),
+        "objeto": objeto[:300],
         "fecha_boletin": f"{aviso['fecha'][6:]}/{aviso['fecha'][4:6]}/{aviso['fecha'][:4]}",
         "fecha": f"{aviso['fecha'][:4]}-{aviso['fecha'][4:6]}-{aviso['fecha'][6:]}",
         "aviso": aviso["id"],
         "url": url,
         "texto": plano,
     }
-    if m and len(adj) == 1:
-        d.update({
-            "adjudicatarios": [m.group("quien").strip().rstrip(".,")],
-            "monto": _numero(m.group("monto")),
-            "moneda": "ARS" if m.group("moneda") == "$" else "USD",
-            "cita": m.group("cita").strip(),
-        })
+    if DESCARTE.search(plano):
+        d["descartado"] = True
+        return d
+    quienes = _quienes(plano)
+    m = _monto(plano, len(quienes) == 1) if quienes else None
+    if m:
+        d.update({"adjudicatarios": quienes, "monto": m[0], "moneda": m[1], "cita": m[2]})
+        if m[3]:
+            d["nota"] = m[3]
     return d
 
 
@@ -106,7 +177,21 @@ def descargar(dias: int = 30, hoy: date | None = None) -> int:
 def armar(almacen: Path = ALMACEN, anio: int | None = None) -> dict | None:
     if not almacen.exists():
         return None
-    todas = list(json.loads(almacen.read_text(encoding="utf-8")).values())
+    todas = []
+    for g in json.loads(almacen.read_text(encoding="utf-8")).values():
+        # Se vuelve a leer el texto guardado: las mejoras del lector valen también para lo ya bajado.
+        aviso = {"id": g["aviso"], "fecha": g["fecha"].replace("-", ""), "organismo": g["organismo"],
+                 "norma": g["procedimiento"], "sumario": None}
+        todas.append(leer_aviso(aviso, g["texto"], g["url"]))
+    # El mismo aviso suele publicarse varios días seguidos: queda el primero.
+    vistos, unicas = set(), []
+    for a in sorted(todas, key=lambda a: (a["fecha"], a["aviso"])):
+        clave = (a["organismo"], a["procedimiento"], a.get("monto"))
+        if clave in vistos:
+            continue
+        vistos.add(clave)
+        unicas.append(a)
+    todas = [a for a in unicas if not a.get("descartado")]
     if anio:
         todas = [a for a in todas if a["fecha"].startswith(str(anio))]
     for a in todas:

@@ -45,10 +45,43 @@ def test_armar_ordena_y_verifica_citas(tmp_path):
     assert len(d["adjudicaciones"]) == 1 and d["adjudicaciones"][0]["en_pareto"]
     assert "texto" not in d["adjudicaciones"][0]
     assert len(d["sin_monto_legible"]) == 1
+    # El resumen se rehace siempre desde el texto guardado: una cita vieja o tocada no pasa.
     a["cita"] = "IMPORTE ADJUDICADO: $ 999"
+    a["monto"] = 999
     f.write_text(json.dumps({a["id"]: a}), encoding="utf-8")
-    try:
-        bn.armar(f)
-        assert False, "debió rechazar una cita que no está en el texto"
-    except ValueError:
-        pass
+    d = bn.armar(f)
+    assert d["adjudicaciones"][0]["monto"] == 207116559.21
+    assert d["adjudicaciones"][0]["cita"] in ARCA
+
+
+# Textos reales de avisos de diciembre de 2026, recortados.
+VARIAS_FIRMAS = ("Adjudicatario: RENGLÓN N.º 1 a favor de COOPERATIVA DE TRABAJO DEL CENTRO LTDA. CUIT 30-70917623-0, "
+                 "por un importe total de PESOS ONCE MILLONES ($11.556.000,00); RENGLÓN N.º 2 a favor de MAINCAL SA "
+                 "CUIT 30-50393851-7, por un importe total de PESOS ($50.416.788,00). Total Adjudicado: PESOS "
+                 "SESENTA Y UN MILLONES ($61.972.788,00) La Dirección Regional informa.")
+
+
+def test_varias_firmas_con_total_toma_el_total():
+    a = bn.leer_aviso(AVISO, VARIAS_FIRMAS, "u")
+    assert a["adjudicatarios"] == ["COOPERATIVA DE TRABAJO DEL CENTRO LTDA", "MAINCAL SA"]
+    assert a["monto"] == 61972788.0
+    assert a["cita"] in a["texto"] and a["cita"].startswith("Total Adjudicado")
+
+
+def test_a_la_firma_por_un_importe():
+    texto = ("OBJETO: Adquisición de repuestos. Se adjudica a la firma INMECVIAL S.R.L. (CUIT 30-1) por un importe "
+             "total de PESOS CIEN MILLONES ($ 100.000.000,00).")
+    a = bn.leer_aviso(AVISO, texto, "u")
+    assert a["adjudicatarios"] == ["INMECVIAL S.R.L."]
+    assert a["monto"] == 100000000.0 and a["moneda"] == "ARS"
+
+
+def test_dolares():
+    texto = "PROVEEDOR ADJUDICADO: REDIMEC S.A. TOTAL ADJUDICADO: U$D 374.931,56."
+    a = bn.leer_aviso(AVISO, texto, "u")
+    assert a["moneda"] == "USD" and a["monto"] == 374931.56
+
+
+def test_fracasada_se_descarta():
+    a = bn.leer_aviso(AVISO, "Se declara FRACASADA la licitación por no haber ofertas admisibles.", "u")
+    assert a.get("descartado") and "monto" not in a
