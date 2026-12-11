@@ -317,7 +317,8 @@
   // Pantalla 2: ¿Qué querés ver?
   function pantallaMenu(e) {
     var decididas = normas.filter(function (n) { return pasaFiltro(n, e) && !esDNU(n); }).length;
-    var compras = e.nivel === 'provincial' ? 'Qué compra el Gobierno de Tucumán y a cuánto' : 'Por ahora solo tenemos las compras del Gobierno de Tucumán';
+    var compras = e.nivel === 'provincial' ? 'Qué compra el Gobierno de Tucumán y a cuánto'
+      : e.nivel === 'nacional' ? 'Qué compra el Gobierno nacional (todavía sin datos)' : 'Qué compra tu municipio (todavía sin datos)';
     pintar(barra({ volver: '#/donde', volverTexto: 'Cambiar lugar' }) +
       '<main>' +
       '<div class="lugar"><span class="chip">' + esc(nombreLugar(e)) + '</span> <a href="#/donde">Cambiar</a></div>' +
@@ -905,7 +906,21 @@
   }
 
   function sinAcentos(t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+  function sinDatosNivel(titulo, que, volver) {
+    var e = eleccion();
+    pintar(barra({ volver: volver || '#/', volverTexto: 'Volver' }) +
+      '<main><div class="lugar"><span class="chip">' + esc(nombreLugar(e)) + '</span> <a href="#/donde">Cambiar</a></div>' +
+      '<h1>' + titulo + '</h1>' +
+      '<div class="tarjeta alerta"><p>' + que + '</p></div>' +
+      '<p class="chico">Acá mostramos solo lo de ' + esc(nombreLugar(e).replace(/^El país$/, 'todo el país')) + '. No te mostramos datos de otro lugar para no confundir.</p>' +
+      '<a class="boton secundario" href="#/donde">Elegir otro lugar</a>' +
+      '</main>', titulo);
+  }
   function agendaInicio(despues) {
+    var eAg = eleccion();
+    if (!elegida(eAg)) return pantallaDonde();
+    if (eAg.nivel === 'municipal') return sinDatosNivel('Se está por decidir', 'Todavía no traemos los proyectos del Concejo Deliberante de ' + esc(eAg.municipio) + '. Los vamos a sumar.', '#/vivos');
+    agendaFiltro.jur = jurAgenda(eAg.nivel);
     if (!agenda) pintar(barra({ volver: '#/vivos', volverTexto: 'Volver' }) + '<main><p class="cargando">Cargando proyectos…</p></main>', 'Agenda');
     cargarAgenda().then(function () {
       var temas = misTemas();
@@ -923,18 +938,14 @@
       var resumen = temas.map(function (t) {
         return '<li>' + esc(agenda.temas[t]) + ': <strong>' + enMiTema(t).length + ' de ' + cupo + '</strong></li>';
       }).join('');
-      var jurs = ['', 'Tucumán', 'Nación'].map(function (j) {
-        return '<button class="chip-boton" data-jur="' + j + '" aria-pressed="' + (agendaFiltro.jur === j) + '">' + (j || 'Todos') + '</button>';
-      }).join('');
       var visibles = lista.slice(0, agendaFiltro.cuantos);
       pintar(barra({ volver: '#/vivos', volverTexto: 'Volver' }) +
         '<main>' +
         '<div class="chips"><span class="chip vivo">Todavía se puede cambiar</span><span class="chip">Agenda ciudadana</span><span class="chip aviso">Prueba</span></div>' +
         '<h1>¿Qué proyectos querés que se traten primero?</h1>' +
-        '<p>Son proyectos de ley que ya presentaron legisladores de Tucumán, diputados y senadores nacionales, y que todavía no se votaron. Elegí hasta ' + cupo + ' prioridades por tema. Tener pocas obliga a elegir, y eso hace que la lista diga algo.</p>' +
+        '<p>Son proyectos de ley que ya presentaron ' + (agendaFiltro.jur === 'Nación' ? 'diputados y senadores nacionales' : 'legisladores de Tucumán') + ' y que todavía no se votaron. Elegí hasta ' + cupo + ' prioridades por tema. Tener pocas obliga a elegir, y eso hace que la lista diga algo.</p>' +
         '<div class="tarjeta"><h2>Tus prioridades</h2><ul class="lista-simple">' + resumen + '</ul>' +
           '<a href="#/agenda/temas">Cambiar mis temas</a> · <a href="#/agenda/ranking">Ver la lista de prioridades</a></div>' +
-        '<div class="chips" role="group" aria-label="Dónde">' + jurs + '</div>' +
         '<label class="chico" for="buscar">Buscar por palabra, expediente o autor</label>' +
         '<input id="buscar" class="campo" type="search" value="' + esc(agendaFiltro.buscar) + '" placeholder="Por ejemplo: jubilación">' +
         '<p class="chico">' + lista.length + ' proyectos en tus temas, del más nuevo al más viejo.</p>' +
@@ -943,9 +954,6 @@
         '<a class="norma-link" href="#/agenda/iniciativa"><span class="t" style="font-size:16px">¿Y si el proyecto que querés no existe?</span><span class="meta">Cómo funciona la iniciativa popular y dónde se firma</span></a>' +
         avisoProvisorio() + avisoModo() +
         '</main>', 'Agenda');
-      app.querySelectorAll('[data-jur]').forEach(function (b) {
-        b.addEventListener('click', function () { agendaFiltro.jur = b.getAttribute('data-jur'); agendaFiltro.cuantos = 30; agendaInicio(); });
-      });
       var buscar = document.getElementById('buscar'), espera;
       buscar.addEventListener('input', function () {
         clearTimeout(espera);
@@ -1091,6 +1099,7 @@
   }
 
   function agendaRanking() {
+    if (eleccion().nivel === 'municipal') return sinDatosNivel('Lo que la gente quiere que se trate', 'Todavía no traemos los proyectos del Concejo Deliberante de ' + esc(eleccion().municipio) + '. Los vamos a sumar.', '#/vivos');
     pintar(barra({ volver: '#/agenda', volverTexto: 'Volver' }) + '<main><p class="cargando">Cargando…</p></main>', 'Prioridades');
     Promise.all([cargarAgenda(), MODO_PRUEBA ? Promise.resolve(null) : fetch(SERVIDOR + (SERVIDOR.indexOf('?') < 0 ? '?' : '&') + 'accion=agenda')
       .then(function (r) { return r.json(); }).catch(function () { return null; })]).then(function (res) {
@@ -1103,6 +1112,7 @@
       var porTema = {};
       Object.keys(conteos).forEach(function (id) {
         var p = agendaPorId[id]; if (!p) return;
+        if (jurAgenda(eleccion().nivel) && p.jurisdiccion !== jurAgenda(eleccion().nivel)) return;
         (porTema[p.tema] = porTema[p.tema] || []).push(p);
       });
       var bloques = Object.keys(porTema).map(function (t) {
@@ -1208,6 +1218,13 @@
     if (p[0] === 'como-funciona') return comoFunciona();
     if (p[0] === 'estado') return pantallaEstado();
     if (p[0] === 'agenda') { if (!p[1]) return agendaInicio(); if (p[1] === 'temas') return agendaTemas(); if (p[1] === 'ranking') return agendaRanking(); if (p[1] === 'iniciativa') return agendaIniciativa(); if (p[1] === 'p' && p[2]) return agendaProyecto(decodeURIComponent(p[2])); }
+    if (p[0] === 'compras' && eleccion().nivel !== 'provincial') {
+      var eC = eleccion();
+      if (!elegida(eC)) return pantallaDonde();
+      return sinDatosNivel('¿En qué gasta el Estado?', eC.nivel === 'nacional'
+        ? 'Todavía no tenemos las compras del Estado nacional. Estamos sumando la fuente oficial (las contrataciones publicadas por el Gobierno nacional), con la misma regla de siempre: cada monto con su cita del documento oficial.'
+        : 'Todavía no tenemos las compras de ' + esc(eC.municipio) + '. Todavía no encontramos una fuente oficial de compras de ese municipio que podamos leer de forma automática. La vamos a sumar cuando la haya.');
+    }
     if (p[0] === 'compras') { if (!p[1]) return comprasInicio(); if (p[1] === 'metodo') return comprasMetodo(); if (p[1] === 'anteriores') return comprasAnteriores(); if (p[1] === 'o' && p[2]) return comprasOrganismo(p[2]); return compraItem(p[1]); }
     if (p[0] === 'n' && porId[p[1]]) {
       var n = porId[p[1]];

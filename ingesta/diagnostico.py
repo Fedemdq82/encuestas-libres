@@ -78,6 +78,39 @@ def avisos_generales_tucuman(s) -> None:
             print(f"      {(a.get('titulo') or '')[:70]!r} | {sumario!r}{marca}")
 
 
+def compras_nacionales(s, hoy: date | None = None) -> None:
+    """Qué trae la tercera sección (contrataciones) del Boletín Oficial de la
+    Nación: rubros, cuántos avisos y un par de adjudicaciones de muestra. Sirve
+    para diseñar el lector de compras nacionales sin adivinar el formato."""
+    from .conectores import boletin_oficial as bo
+    hoy = hoy or date.today()
+    for atras in (1, 2, 3):
+        d = _habil(hoy, atras)
+        url = f"{bo.BASE}/seccion/tercera/{d:%Y%m%d}"
+        print(url)
+        try:
+            r = s.get(url, timeout=40)
+        except Exception as e:  # noqa: BLE001
+            print(f"  BO tercera EXCEPCIÓN {type(e).__name__}: {e}")
+            continue
+        avisos = bo.parsear_listado(r.text, seccion="tercera")
+        rubros: dict[str, int] = {}
+        for a in avisos:
+            rubros[a.get("rubro") or "?"] = rubros.get(a.get("rubro") or "?", 0) + 1
+        print(f"  HTTP {r.status_code}, {len(avisos)} avisos en la primera página; rubros: {rubros}")
+        muestras = 0
+        for a in avisos:
+            texto_lista = " ".join(str(a.get(k) or "") for k in ("organismo", "norma", "sumario"))
+            print(f"    [{a.get('rubro')}] {texto_lista[:150]!r}")
+            if muestras < 2 and re.search(r"adjudic", texto_lista, re.IGNORECASE):
+                det = s.get(f"{bo.BASE}/detalleAviso/tercera/{a['id']}/{a['fecha']}", timeout=40)
+                texto = bo.parsear_detalle(det.text) or ""
+                print("      TEXTO: " + re.sub(r"\s+", " ", texto)[:1200])
+                muestras += 1
+        if avisos:
+            return
+
+
 def main() -> int:
     s = http.sesion()
     s.mount("https://", http.HTTPAdapter())  # sin reintentos: queremos ver la primera respuesta
@@ -85,4 +118,5 @@ def main() -> int:
         print(url)
         probar(s, nombre, url)
     avisos_generales_tucuman(s)
+    compras_nacionales(s)
     return 0
