@@ -16,8 +16,10 @@ Se baja entero y se quedan las filas publicadas desde la última corrida.
 from __future__ import annotations
 
 import re
-from datetime import date
+from datetime import date, timedelta
 from typing import Iterator
+
+import requests
 
 from .. import http
 from ..modelo import Item, Jurisdiccion, fecha_iso
@@ -27,7 +29,8 @@ from .base import Conector, Descarga
 PORTAL = "https://datos.hcdn.gob.ar"
 API = "https://www.hcdn.gob.ar/proyectos/buscador/api/v1/proyectos"
 URL_BUSCADOR = "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto={clave}"
-MAX_PAGINAS = 80  # tope de seguridad: ~10 proyectos por página
+MAX_PAGINAS = 50  # el buscador no da más de 50 páginas (~20 proyectos c/u)
+VENTANA = 30  # días por consulta (~450 proyectos), para no llegar a ese tope
 PAQUETE = "proyectos-parlamentarios"
 URL_PROYECTO = "https://www.hcdn.gob.ar/proyectos/proyecto.jsp?exp={exp}"
 
@@ -121,6 +124,17 @@ def api_a_item(p: dict) -> Item | None:
     )
 
 
+
+def tramos(desde: date, hasta: date, dias: int) -> list[tuple[date, date]]:
+    """Parte [desde, hasta] en tramos consecutivos de a lo sumo `dias` días."""
+    out, d = [], desde
+    while d <= hasta:
+        h = min(hasta, d + timedelta(days=dias - 1))
+        out.append((d, h))
+        d = h + timedelta(days=1)
+    return out
+
+
 class Hcdn(Conector):
     nombre = "hcdn"
     descripcion = "Proyectos de ley, resolución y declaración (datos abiertos de Diputados)"
@@ -129,15 +143,19 @@ class Hcdn(Conector):
 
     def descargar(self, desde: date, hasta: date) -> Iterator[Descarga]:
         s = http.sesion()
+        partes = tramos(desde, hasta, VENTANA)
         try:
-            primera = self._pagina_api(s, desde, hasta, 1)
+            primera = self._pagina_api(s, *partes[0], 1)
         except http.SoloDesdeArgentina:
             raise
         except Exception as e:  # noqa: BLE001 - si el buscador cambia, queda el portal viejo
             print(f"  buscador de Diputados no disponible ({type(e).__name__}: {e}); se usa el portal de datos abiertos")
             yield from self._desde_ckan(s, desde, hasta)
             return
-        yield from self._desde_api(s, desde, hasta, primera)
+        # El buscador no da más de 50 páginas por consulta (la 51 responde
+        # 422). Para rangos largos se consulta por tramos de VENTANA días.
+        for i, (d, h) in enumerate(partes):
+            yield from self._desde_api(s, d, h, primera if i == 0 else self._pagina_api(s, d, h, 1))
 
     def _pagina_api(self, s, desde: date, hasta: date, pagina: int) -> dict:
         r = http.get(s, API, params={"pagina": pagina, "fecha_desde": desde.isoformat(),
@@ -168,7 +186,13 @@ class Hcdn(Conector):
             if pagina > MAX_PAGINAS:
                 print(f"  buscador de Diputados: se cortó en {MAX_PAGINAS} páginas")
                 break
-            datos = self._pagina_api(s, desde, hasta, pagina)
+            try:
+                datos = self._pagina_api(s, desde, hasta, pagina)
+            except requests.HTTPError as e:
+                if e.response is not None and e.response.status_code == 422:
+                    print(f"  buscador de Diputados: tope de páginas en {desde}..{hasta}")
+                    break
+                raise
 
     def _desde_ckan(self, s, desde: date, hasta: date) -> Iterator[Descarga]:
         recurso = ckan.elegir_recurso(ckan.recursos(s, PORTAL, PAQUETE), formatos=("CSV",))
