@@ -1,0 +1,68 @@
+name: Congreso
+
+# Qué hace cada legislador nacional (ver congreso/ y ROBOTS.md): baja
+# senadores, diputados, sus proyectos y cómo votó cada uno, y arma los datos de
+# la pantalla "Qué hace cada legislador". Corre en la PC en Argentina porque
+# Diputados solo responde desde el país. Solo baja lo nuevo: la primera corrida
+# tarda más (recorre los proyectos de los 329 legisladores).
+on:
+  schedule:
+    # 13:37 UTC = 10:37 en Argentina, de lunes a viernes, después de la lectura diaria.
+    - cron: "37 13 * * 1-5"
+  workflow_dispatch:
+  # Al cambiar el código desde una rama claude/** corre ahí mismo y guarda los
+  # datos en esa rama, para probar antes de fusionar.
+  push:
+    branches: ["claude/**"]
+    paths: [.github/workflows/congreso.yml, "congreso/**"]
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: ingesta
+  cancel-in-progress: false
+
+jobs:
+  congreso:
+    runs-on: ${{ vars.RUNNER_INGESTA || 'ubuntu-latest' }}
+    timeout-minutes: 180
+    env:
+      PYTHONUTF8: "1"
+      PYTHONIOENCODING: utf-8
+    steps:
+      - name: Usar Git Bash en Windows
+        if: runner.os == 'Windows'
+        shell: cmd
+        run: echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        if: runner.os != 'Windows'
+        with:
+          python-version: "3.12"
+      - name: Python de la máquina (Windows)
+        if: runner.os == 'Windows'
+        run: |
+          py -3.12 -m venv "$RUNNER_TEMP/venv"
+          echo "${RUNNER_TEMP}\\venv\\Scripts" >> "$GITHUB_PATH"
+      - run: pip install -r requirements.txt
+      - name: Bajar y armar
+        run: python -m congreso
+      # Se guarda lo bajado aunque una cámara haya fallado.
+      - name: Guardar datos
+        if: always()
+        run: |
+          git config user.name "lupa-ciudadana-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos/congreso/ docs/app/datos/congreso/
+          if git diff --cached --quiet; then echo "Sin novedades"; exit 0; fi
+          git commit -m "Congreso $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $((i * 15))
+          done
+          exit 1

@@ -1,11 +1,12 @@
 # Los robots de Lupa Ciudadana
 
-Tres programas mantienen la app al día solos. Este es el único lugar donde están
+Cuatro programas mantienen la app al día solos. Este es el único lugar donde están
 todos juntos. Los horarios son de Argentina.
 
 | Robot | Qué hace | Dónde corre | Cuándo | Archivo |
 |---|---|---|---|---|
 | Lectura diaria | Baja el Boletín Oficial de la Nación y de Tucumán, el Senado, Diputados, la Legislatura y el Concejo de San Miguel; arma las fichas de la app. | Tu PC en Argentina (runner propio) | Lunes a viernes, 8:17 | `.github/workflows/ingesta-diaria.yml` |
+| Congreso | Baja senadores y diputados, los proyectos que firmó cada uno y cómo votó cada uno en cada votación; arma "Qué hace cada legislador". Solo baja lo nuevo. | Tu PC en Argentina (runner propio) | Lunes a viernes, 10:37 | `.github/workflows/congreso.yml` |
 | Compras del país | Baja las adjudicaciones de la tercera sección del Boletín Oficial de la Nación y arma "En qué gasta el Estado" para el país. | Servidores de GitHub | Lunes a viernes, 9:00 | `.github/workflows/compras-nacion.yml` |
 | Guardián | Revisa a los otros dos y a sí mismo: que hayan arrancado, que no hayan fallado y que cada fuente siga trayendo datos. Escribe el estado que muestra la app y abre un aviso (issue) que te llega por mail. | Servidores de GitHub | Cada 2 horas y apenas termina cada uno de los otros dos | `.github/workflows/guardian.yml` |
 
@@ -42,6 +43,15 @@ porque el guardián tiene que poder avisar aunque tu PC esté apagada.
 2. Para correrla a mano: Actions → Compras nacionales → Run workflow. Podés
    elegir cuántos días hacia atrás buscar (por defecto 5). Lo que ya bajó se
    guarda día por día, así que si se corta no se pierde nada.
+
+**Congreso en rojo**
+
+1. Si dice "esperando en la cola": igual que la lectura diaria, la PC está
+   apagada o sin internet.
+2. Si terminó con error: abrí "ver" y buscá el paso en rojo. Si dice que el
+   sitio "solo acepta conexiones desde Argentina", fijate que la VPN de la PC
+   esté apagada. Lo ya bajado no se pierde y la app sigue mostrando lo último.
+3. Para correrlo a mano: Actions → Congreso → Run workflow.
 
 **Guardián en rojo**
 
