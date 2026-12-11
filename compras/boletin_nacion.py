@@ -64,6 +64,11 @@ def leer_aviso(aviso: dict, texto: str, url: str) -> dict:
     return d
 
 
+def _guardar(guardadas: dict) -> None:
+    ALMACEN.parent.mkdir(parents=True, exist_ok=True)
+    ALMACEN.write_text(json.dumps(guardadas, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+
+
 def descargar(dias: int = 30, hoy: date | None = None) -> int:
     from ingesta import http
     from ingesta.conectores.boletin_oficial import BASE, BoletinOficial, parsear_detalle
@@ -89,9 +94,11 @@ def descargar(dias: int = 30, hoy: date | None = None) -> int:
                 texto = parsear_detalle(http.get(s, url).text) or ""
                 guardadas[clave] = leer_aviso(a, texto, url)
                 nuevas += 1
+            # Se guarda día por día: si la corrida se corta, lo bajado no se pierde.
+            _guardar(guardadas)
+            print(f"  [compras nación] {dia}: {len(guardadas)} adjudicaciones guardadas", file=sys.stderr, flush=True)
         dia -= timedelta(days=1)
-    ALMACEN.parent.mkdir(parents=True, exist_ok=True)
-    ALMACEN.write_text(json.dumps(guardadas, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    _guardar(guardadas)
     print(f"{nuevas} adjudicaciones nacionales nuevas; {len(guardadas)} guardadas", file=sys.stderr)
     return nuevas
 

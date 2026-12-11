@@ -1,0 +1,51 @@
+# Compras del Estado nacional: adjudicaciones de la tercera sección del Boletín
+# Oficial de la Nación. Corre en los servidores de GitHub, que llegan rápido al
+# Boletín nacional (la corrida diaria usa un runner propio en Argentina, donde
+# ese sitio respondía muy lento). Guarda lo bajado día por día.
+name: Compras nacionales
+
+on:
+  schedule:
+    - cron: "0 12 * * 1-5"   # 9:00 de Argentina, de lunes a viernes
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Días hábiles hacia atrás a revisar"
+        default: "5"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compras-nacion
+  cancel-in-progress: false
+
+jobs:
+  compras:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Bajar adjudicaciones
+        continue-on-error: true
+        run: python -m compras nacion "${{ inputs.dias || '5' }}"
+      - name: Armar datos de la app y guardar
+        if: always()
+        run: |
+          python -m compras || echo "Compras sin actualizar: ver el error de arriba"
+          git config user.name "lupa-ciudadana-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos/compras/ docs/app/datos/
+          if git diff --cached --quiet; then
+            echo "Sin novedades"
+          else
+            git commit -m "Compras nacionales $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main
+            git push
+          fi
