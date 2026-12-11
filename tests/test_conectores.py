@@ -177,7 +177,54 @@ def test_hcdn_informa_hasta_que_fecha_llega(monkeypatch):
     monkeypatch.setattr(ckan, "elegir_recurso", lambda r, formatos: r[0])
     monkeypatch.setattr(ckan, "descargar_a_disco", lambda s, u: FIXTURES / "hcdn.csv")
     c = hcdn.Hcdn()
-    fechas = [x.item.fecha for x in c.descargar(date(2030, 1, 1), date(2030, 1, 31))]
+    fechas = [x.item.fecha for x in c._desde_ckan(None, date(2030, 1, 1), date(2030, 1, 31))]
     assert fechas == []  # nada en la ventana
     todas = [it.fecha for it in (hcdn.fila_a_item(f) for f in ckan.filas_csv(FIXTURES / "hcdn.csv")) if it]
     assert c.ultima_fecha_fuente == max(todas)
+
+
+class _Resp:
+    def __init__(self, datos):
+        self._d = datos
+
+    def json(self):
+        return self._d
+
+
+def test_hcdn_buscador_nuevo(monkeypatch):
+    """Respuestas reales de la API del buscador (relevadas el 11/12/2026, recortadas)."""
+    import json as _json
+    from datetime import date
+    fx = _json.loads((FIXTURES / "hcdn_buscador.json").read_text(encoding="utf-8"))
+    pedidos = []
+
+    def get(s, url, params=None, **kw):
+        pedidos.append(params)
+        return _Resp(fx[f"pagina{params['pagina']}"])
+    monkeypatch.setattr(hcdn.http, "get", get)
+    c = hcdn.Hcdn()
+    items = [x.item for x in c.descargar(date(2026, 11, 20), date(2026, 12, 10))]
+    assert len(items) == 3 and len(pedidos) == 3
+    assert pedidos[0]["fecha_desde"] == "2026-11-20" and pedidos[0]["fecha_hasta"] == "2026-12-10"
+    ley = [i for i in items if i.extra["expediente"] == "6526-D-2026"][0]
+    assert ley.id_externo == "296290" and ley.fecha == "2026-12-02"
+    assert ley.url == "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296290"
+    assert ley.norma == "Proyecto de ley 6526-D-2026"
+    assert ley.extra["autor_bloque"] == "PROVINCIAS UNIDAS" and ley.extra["autor_distrito"] == "SANTA FE"
+    assert "PRESUPUESTO Y HACIENDA" in ley.extra["comisiones"]
+    pe = [i for i in items if i.extra["expediente"] == "368-PE-2026"][0]
+    assert pe.organismo == "Honorable Senado de la Nación"
+    assert c.ultima_fecha_fuente == "2026-12-03"
+
+
+def test_hcdn_si_falla_el_buscador_usa_el_portal(monkeypatch):
+    from datetime import date
+
+    def get(*a, **k):
+        raise ValueError("cambió el formato")
+    monkeypatch.setattr(hcdn.http, "get", get)
+    monkeypatch.setattr(ckan, "recursos", lambda *a: [{"format": "CSV", "url": "u"}])
+    monkeypatch.setattr(ckan, "elegir_recurso", lambda r, formatos: r[0])
+    monkeypatch.setattr(ckan, "descargar_a_disco", lambda s, u: FIXTURES / "hcdn.csv")
+    items = list(hcdn.Hcdn().descargar(date(2000, 1, 1), date(2030, 1, 1)))
+    assert items and all(x.item.extra.get("recurso_ckan") == "u" for x in items)
