@@ -85,15 +85,6 @@ jobs:
           if [ "${{ inputs.forzar_semanales }}" = "true" ]; then ARGS="$ARGS --forzar-semanales"; fi
           python -m ingesta diaria $ARGS
 
-      # Compras del Estado nacional: adjudicaciones de la tercera sección del
-      # Boletín Oficial de la Nación. La primera vez baja 60 días hábiles; después, 5.
-      - name: Compras nacionales
-        if: always()
-        continue-on-error: true
-        run: |
-          if [ -f datos/compras/nacion/adjudicaciones.json ]; then DIAS=5; else DIAS=60; fi
-          python -m compras nacion $DIAS
-
       # Se guarda lo descargado aunque alguna fuente haya fallado.
       - name: Guardar datos en el repositorio
         if: always()
