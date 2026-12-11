@@ -1,5 +1,21 @@
 [
  {
+  "exp": "2054-S-2026",
+  "tipo": "PC",
+  "fecha": "2026-11-26",
+  "titulo": "PROYECTO DE COMUNICACIÓN QUE SOLICITA SE ESTABLEZCA EL TEXTO OFICIAL DE LA MARCHA DE MALVINAS - VERSION AÑO 1982- CON LETRA DE CARLOS OBLIGADO Y MUSICA DE JOSE TERI.",
+  "autor": false,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2054.26/S/PC"
+ },
+ {
+  "exp": "2043-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-11-24",
+  "titulo": "PROYECTO DE DECLARACIÓN QUE REPUDIA Y RECHAZA EL ACTO QUE SE LLEVARÁ A CABO EN LA FACULTAD DE CIENCIAS SOCIALES, DE LA UNIVERSIDAD DE BUENOS AIRES, COMO HOMENAJE Y RECONOCIMIENTO A MARIO ROBERTO SANTUCHO, EL 10 DE DICIEMBRE DE 2026.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2043.26/S/PD"
+ },
+ {
   "exp": "1868-S-2026",
   "tipo": "PL",
   "fecha": "2026-10-22",

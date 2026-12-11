@@ -1,5 +1,21 @@
 [
  {
+  "exp": "2061-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-11-27",
+  "titulo": "PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLACITO POR LA DISTINCIÓN OTORGADA A LA ARTISTA PLASTICA SANTAFESINA PAULA RESCHINI MENGONI, CON LA MEDALLA DE PLATA DE LA SOCIETE ACADEMIQUE D´ENCOURAGEMENT ET D´EDUCATION ARTS - SCIENCES - LETTRES, EN PARIS, FRANCIA, EL 26 DE OCTUBRE DE 2026.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2061.26/S/PD"
+ },
+ {
+  "exp": "2050-S-2026",
+  "tipo": "PL",
+  "fecha": "2026-11-26",
+  "titulo": "PROYECTO DE LEY SOBRE CONTROL DE LAS CUOTAS DE MEDICINA PREPAGA, REVISION EXTRAORDINARIAS DE AUMENTOS Y RESTITUCION DE IMPORTES.",
+  "autor": false,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2050.26/S/PL"
+ },
+ {
   "exp": "2031-S-2026",
   "tipo": "PL",
   "fecha": "2026-11-20",
