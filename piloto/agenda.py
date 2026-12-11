@@ -5,7 +5,9 @@ histórico oficial que ya descarga la ingesta (`historico/`), sin IA:
 
 - Diputados (Nación): proyectos de ley desde `desde` (config/agenda.yaml). Tema
   por la comisión del primer giro (config/comisiones.yaml); impacto fiscal si
-  algún giro va a Presupuesto y Hacienda.
+  algún giro va a Presupuesto y Hacienda. El histórico (datos abiertos) quedó
+  en el 6/10/2026; lo posterior sale de lo que la lectura diaria trae del
+  buscador de proyectos de Diputados (datos/items/hcdn/).
 - Senado: proyectos de ley ingresados por Mesa de Entradas desde `desde`;
   tema por palabras del título, porque el buscador no informa el giro.
 - Legislatura de Tucumán: proyectos de ley ingresados desde `desde` que siguen
@@ -32,6 +34,7 @@ import yaml
 
 RAIZ = Path(__file__).resolve().parent.parent
 HISTORICO = RAIZ / "historico"
+ITEMS_HCDN = RAIZ / "datos" / "items" / "hcdn"
 CONFIG = RAIZ / "config"
 SALIDA = RAIZ / "docs" / "app" / "datos" / "agenda.json"
 
@@ -129,6 +132,7 @@ def proyectos_nacion(r: Reglas) -> list[dict]:
         primera = lista[0][1] if lista else None
         exp = p["exp_diputados"]
         salida.append({
+            "_pid": p["proyecto_id"].removeprefix("HCDN").lstrip("0"),
             "id": "hcdn-" + exp.lower(),
             "jurisdiccion": "Nación",
             "expediente": exp,
@@ -141,6 +145,43 @@ def proyectos_nacion(r: Reglas) -> list[dict]:
             "impacto_fiscal": any(r.es_fiscal(c) for _, c in lista),
             "a_quien": r.grupos(titulo),
             "url": URL_HCDN.format(num=p["proyecto_id"].removeprefix("HCDN").lstrip("0") or "0"),
+        })
+    return salida
+
+
+TIPOS_LEY = ("LEY", "MENSAJE Y PROYECTO DE LEY")
+
+
+def proyectos_nacion_diarios(r: Reglas, ya: set[str]) -> list[dict]:
+    """Proyectos de ley de Diputados que trajo la lectura diaria desde el
+    buscador de la Cámara y que el histórico todavía no tiene."""
+    salida = []
+    for f in sorted(ITEMS_HCDN.glob("*/*.json")):
+        it = json.loads(f.read_text(encoding="utf-8"))
+        ex = it.get("extra") or {}
+        if ex.get("fuente_api") != "buscador" or (ex.get("tipo_proyecto") or "") not in TIPOS_LEY:
+            continue
+        if ex.get("camara_origen") != "Diputados" or it["id_externo"] in ya:
+            continue
+        fecha, titulo, exp = it["fecha"], limpiar(it["titulo"]), ex.get("expediente")
+        if fecha < r.desde or not titulo or not exp or r.es_ceremonial(titulo):
+            continue
+        coms = ex.get("comisiones") or []
+        primera = coms[0] if coms else None
+        ya.add(it["id_externo"])
+        salida.append({
+            "id": "hcdn-" + exp.lower(),
+            "jurisdiccion": "Nación",
+            "expediente": exp,
+            "titulo": titulo,
+            "autor": limpiar(ex.get("autor")).title(),
+            "ingreso": fecha,
+            "estado": "En comisión" if coms else "Presentado",
+            "comision": primera.title() if primera else None,
+            "tema": r.tema(primera) or "sin_tema",
+            "impacto_fiscal": any(r.es_fiscal(c) for c in coms),
+            "a_quien": r.grupos(titulo),
+            "url": it["url"],
         })
     return salida
 
@@ -235,7 +276,9 @@ def proyectos_tucuman(r: Reglas) -> list[dict]:
 
 def armar() -> dict:
     r = cargar_reglas()
-    proyectos = proyectos_tucuman(r) + proyectos_nacion(r) + proyectos_senado(r)
+    nacion = proyectos_nacion(r)
+    ya = {p.pop("_pid") for p in nacion}
+    proyectos = proyectos_tucuman(r) + nacion + proyectos_nacion_diarios(r, ya) + proyectos_senado(r)
     proyectos.sort(key=lambda p: p["ingreso"], reverse=True)
     usados = {p["tema"] for p in proyectos}
     temas = {k: v for k, v in r.categorias.items()

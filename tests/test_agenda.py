@@ -37,3 +37,24 @@ def test_tema_por_titulo_para_el_senado():
     assert reglas.tema_por_titulo("Modifica la Ley 24.241 sobre movilidad jubilatoria") == "trabajo_seguridad_social"
     assert reglas.tema_por_titulo("Régimen de protección de glaciares") == "ambiente"
     assert reglas.tema_por_titulo("Algo sin palabras conocidas") == "sin_tema"
+
+
+def test_diputados_diarios_completan_el_historico(tmp_path, monkeypatch):
+    def item(pid, exp, tipo="LEY", camara="Diputados", titulo="MODIFICACION DE LA LEY 24449, DE TRANSITO"):
+        return {"id_externo": pid, "fecha": "2026-12-02", "titulo": titulo,
+                "url": f"https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-{pid}",
+                "extra": {"fuente_api": "buscador", "tipo_proyecto": tipo, "camara_origen": camara,
+                          "expediente": exp, "autor": "SCAGLIA, GISELA",
+                          "comisiones": ["PRESUPUESTO Y HACIENDA", "JUSTICIA"]}}
+    d = tmp_path / "2026-12"
+    d.mkdir()
+    for i, it in enumerate([item("1", "6526-D-2026"), item("2", "6527-D-2026", tipo="RESOLUCION"),
+                            item("3", "6528-D-2026"), item("4", "10-S-2026", camara="Senado")]):
+        (d / f"{i}.json").write_text(json.dumps(it), encoding="utf-8")
+    monkeypatch.setattr(agenda, "ITEMS_HCDN", tmp_path)
+    r = agenda.cargar_reglas()
+    ps = agenda.proyectos_nacion_diarios(r, {"3"})  # el 3 ya está en el histórico
+    assert [p["expediente"] for p in ps] == ["6526-D-2026"]
+    p = ps[0]
+    assert p["id"] == "hcdn-6526-d-2026" and p["impacto_fiscal"] and p["autor"] == "Scaglia, Gisela"
+    assert p["url"].endswith("pap-1") and p["estado"] == "En comisión"
