@@ -7,7 +7,7 @@
   "problemas": [
     {
       "nivel": "problema",
-      "texto": "La última corrida de la ingesta (10/12 21:53) terminó con resultado «cancelled». Abrí el enlace y mirá el paso en rojo."
+      "texto": "La última corrida de la ingesta (10/12 23:25) terminó con resultado «failure». Abrí el enlace y mirá el paso en rojo."
     },
     {
       "nivel": "problema",
@@ -27,7 +27,7 @@
     }
   ],
   "issue": "https://github.com/Fedemdq82/lupa-ciudadana/issues/45",
-  "generado": "2026-12-11T02:06:17+00:00",
+  "generado": "2026-12-11T02:41:59+00:00",
   "robots": [
     {
       "id": "ingesta",
