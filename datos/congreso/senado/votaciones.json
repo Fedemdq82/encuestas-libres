@@ -1,0 +1,5248 @@
+[
+ {
+  "id": "s2605",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "1",
+  "titulo": "Aprobación del Acta de Labor Parlamentaria del 16 de diciembre de 2025.",
+  "tipo": "Otra",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2605"
+ },
+ {
+  "id": "s2606",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "2",
+  "titulo": "Aprobación del Acta de Labor Parlamentaria del 26 de diciembre de 2025.",
+  "tipo": "Otra",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2606"
+ },
+ {
+  "id": "s2607",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "3",
+  "titulo": "Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2026.",
+  "tipo": "En general",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-30/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 702/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/702"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2607"
+ },
+ {
+  "id": "s2608",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "4",
+  "titulo": "Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2026. Artículos 1° a 10.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-30/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 702/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/702"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2608"
+ },
+ {
+  "id": "s2611",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "7",
+  "titulo": "Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2026. Artículos 35 a 39.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-30/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 702/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/702"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2611"
+ },
+ {
+  "id": "s2612",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "8",
+  "titulo": "Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2026. Artículos 40 y 41.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-30/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 702/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/702"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2612"
+ },
+ {
+  "id": "s2614",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "10",
+  "titulo": "Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2026. Artículos 44 a 58.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-30/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 702/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/702"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2614"
+ },
+ {
+  "id": "s2616",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "12",
+  "titulo": "Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2026. Artículos 61 y 62.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-30/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 702/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/702"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2616"
+ },
+ {
+  "id": "s2619",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "15",
+  "titulo": "Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2026. Artículo 68.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-30/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 702/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/702"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2619"
+ },
+ {
+  "id": "s2620",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "16",
+  "titulo": "Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2026 Artículos 69 a 71.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-30/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 702/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/702"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2620"
+ },
+ {
+  "id": "s2621",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "17",
+  "titulo": "Moción de orden a fin de establecer la vuelta a comisión del OD 701/25.",
+  "tipo": "Moción de orden",
+  "resultado": "NEGATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-31/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/31.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 701/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/701"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2621"
+ },
+ {
+  "id": "s2609",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "5",
+  "titulo": "Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2026. Artículos 11 al 31.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-30/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 702/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/702"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2609"
+ },
+ {
+  "id": "s2613",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "9",
+  "titulo": "Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2026. Artículos 42 y 43.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-30/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 702/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/702"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2613"
+ },
+ {
+  "id": "s2617",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "13",
+  "titulo": "Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2026. Artículos 63 a 66.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-30/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 702/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/702"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2617"
+ },
+ {
+  "id": "s2618",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "14",
+  "titulo": "Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2026. Artículo 67.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-30/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 702/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/702"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2618"
+ },
+ {
+  "id": "s2622",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "18",
+  "titulo": "Ley de Inocencia Fiscal.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-31/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/31.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 701/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/701"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2622"
+ },
+ {
+  "id": "s2610",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "6",
+  "titulo": "Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2026. Artículos 32 a 34.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-30/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 702/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/702"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2610"
+ },
+ {
+  "id": "s2615",
+  "camara": "Senado",
+  "fecha": "2025-12-26",
+  "numero": "11",
+  "titulo": "Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2026. Artículos 59 y 60.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-30/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 702/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/702"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2615"
+ },
+ {
+  "id": "s2623",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "1",
+  "titulo": "Modernización Laboral.",
+  "tipo": "En general",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2623"
+ },
+ {
+  "id": "s2624",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "2",
+  "titulo": "Modernización Laboral. Titulo I.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2624"
+ },
+ {
+  "id": "s2625",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "3",
+  "titulo": "Modernización Laboral. Título II.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2625"
+ },
+ {
+  "id": "s2627",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "5",
+  "titulo": "Modernización Laboral. Título IV.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2627"
+ },
+ {
+  "id": "s2628",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "6",
+  "titulo": "Modernización Laboral. Título V.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2628"
+ },
+ {
+  "id": "s2630",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "8",
+  "titulo": "Modernización Laboral. Título VII.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2630"
+ },
+ {
+  "id": "s2631",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "9",
+  "titulo": "Modernización Laboral. Título VIII.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2631"
+ },
+ {
+  "id": "s2632",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "10",
+  "titulo": "Modernización Laboral. Título IX.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2632"
+ },
+ {
+  "id": "s2634",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "12",
+  "titulo": "Modernización Laboral. Título XI.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2634"
+ },
+ {
+  "id": "s2635",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "13",
+  "titulo": "Modernización Laboral. Título XII.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2635"
+ },
+ {
+  "id": "s2636",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "14",
+  "titulo": "Modernización Laboral. Título XIII.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2636"
+ },
+ {
+  "id": "s2637",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "15",
+  "titulo": "Modernización Laboral. Título XIV.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2637"
+ },
+ {
+  "id": "s2638",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "16",
+  "titulo": "Modernización Laboral. Título XV.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2638"
+ },
+ {
+  "id": "s2639",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "17",
+  "titulo": "Modernización Laboral. Título XVI.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2639"
+ },
+ {
+  "id": "s2640",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "18",
+  "titulo": "Modernización Laboral. Título XVII.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2640"
+ },
+ {
+  "id": "s2641",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "19",
+  "titulo": "Modernización Laboral. Título XVIII.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2641"
+ },
+ {
+  "id": "s2642",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "20",
+  "titulo": "Modernización Laboral. Título XIX.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2642"
+ },
+ {
+  "id": "s2643",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "21",
+  "titulo": "Modernización Laboral. Título XX.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2643"
+ },
+ {
+  "id": "s2644",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "22",
+  "titulo": "Modernización Laboral. Título XXI.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2644"
+ },
+ {
+  "id": "s2645",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "23",
+  "titulo": "Modernización Laboral. Título XXII.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2645"
+ },
+ {
+  "id": "s2646",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "24",
+  "titulo": "Modernización Laboral. Título XXIII.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2646"
+ },
+ {
+  "id": "s2647",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "25",
+  "titulo": "Modernización Laboral. Título XXIV.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2647"
+ },
+ {
+  "id": "s2648",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "26",
+  "titulo": "Modernización Laboral. Título XXV.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2648"
+ },
+ {
+  "id": "s2650",
+  "camara": "Senado",
+  "fecha": "2026-02-24",
+  "numero": "1",
+  "titulo": "Designación de la senadora Carolina Moisés en la Vicepresidencia.",
+  "tipo": "Otra",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2650"
+ },
+ {
+  "id": "s2651",
+  "camara": "Senado",
+  "fecha": "2026-02-24",
+  "numero": "2",
+  "titulo": "Ratificación de secretarios y prosecretarios.",
+  "tipo": "Otra",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2651"
+ },
+ {
+  "id": "s2654",
+  "camara": "Senado",
+  "fecha": "2026-02-24",
+  "numero": "1",
+  "titulo": "Designación de auditores para la Auditoría General de la Nación.",
+  "tipo": "Otra",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2654"
+ },
+ {
+  "id": "s2659",
+  "camara": "Senado",
+  "fecha": "2026-02-26",
+  "numero": "5",
+  "titulo": "Modificación de la Ley 26.639 de Presupuestos Mínimos para la Protección de Glaciares y del Ambiente Periglacial. Art. 2°.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-161/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/161.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 700/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/700"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2659"
+ },
+ {
+  "id": "s2658",
+  "camara": "Senado",
+  "fecha": "2026-02-26",
+  "numero": "4",
+  "titulo": "Modificación de la Ley 26.639 de Presupuestos Mínimos para la Protección de Glaciares y del Ambiente Periglacial. Art. 1°.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-161/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/161.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 700/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/700"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2658"
+ },
+ {
+  "id": "s2660",
+  "camara": "Senado",
+  "fecha": "2026-02-26",
+  "numero": "6",
+  "titulo": "Modificación de la Ley 26.639 de Presupuestos Mínimos para la Protección de Glaciares y del Ambiente Periglacial. Art. 3°.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-161/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/161.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 700/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/700"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2660"
+ },
+ {
+  "id": "s2661",
+  "camara": "Senado",
+  "fecha": "2026-02-26",
+  "numero": "7",
+  "titulo": "Modificación de la Ley 26.639 de Presupuestos Mínimos para la Protección de Glaciares y del Ambiente Periglacial. Art. 4°.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-161/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/161.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 700/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/700"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2661"
+ },
+ {
+  "id": "s2663",
+  "camara": "Senado",
+  "fecha": "2026-02-26",
+  "numero": "9",
+  "titulo": "Modificación de la Ley 26.639 de Presupuestos Mínimos para la Protección de Glaciares y del Ambiente Periglacial. Art. 6°.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-161/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/161.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 700/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/700"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2663"
+ },
+ {
+  "id": "s2665",
+  "camara": "Senado",
+  "fecha": "2026-02-27",
+  "numero": "1",
+  "titulo": "Régimen Penal Juvenil.",
+  "tipo": "En general",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-33/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/33.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 705/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/705"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2665"
+ },
+ {
+  "id": "s2666",
+  "camara": "Senado",
+  "fecha": "2026-02-27",
+  "numero": "2",
+  "titulo": "Régimen Penal Juvenil. Capítulo I.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-33/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/33.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 705/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/705"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2666"
+ },
+ {
+  "id": "s2667",
+  "camara": "Senado",
+  "fecha": "2026-02-27",
+  "numero": "3",
+  "titulo": "Régimen Penal Juvenil. Capítulo II.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-33/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/33.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 705/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/705"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2667"
+ },
+ {
+  "id": "s2668",
+  "camara": "Senado",
+  "fecha": "2026-02-27",
+  "numero": "4",
+  "titulo": "Régimen Penal Juvenil. Capítulo III.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-33/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/33.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 705/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/705"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2668"
+ },
+ {
+  "id": "s2669",
+  "camara": "Senado",
+  "fecha": "2026-02-27",
+  "numero": "5",
+  "titulo": "Régimen Penal Juvenil. Capítulo IV.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-33/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/33.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 705/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/705"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2669"
+ },
+ {
+  "id": "s2670",
+  "camara": "Senado",
+  "fecha": "2026-02-27",
+  "numero": "6",
+  "titulo": "Régimen Penal Juvenil. Capítulo V.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-33/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/33.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 705/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/705"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2670"
+ },
+ {
+  "id": "s2674",
+  "camara": "Senado",
+  "fecha": "2026-02-27",
+  "numero": "10",
+  "titulo": "Régimen Penal Juvenil. Capítulo IX.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-33/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/33.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 705/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/705"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2674"
+ },
+ {
+  "id": "s2676",
+  "camara": "Senado",
+  "fecha": "2026-02-27",
+  "numero": "12",
+  "titulo": "Régimen Penal Juvenil. Capítulo XI.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-33/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/33.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 705/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/705"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2676"
+ },
+ {
+  "id": "s2677",
+  "camara": "Senado",
+  "fecha": "2026-02-27",
+  "numero": "13",
+  "titulo": "Moción de orden del senador Recalde para el retorno a comisión del expediente PE-159/25.",
+  "tipo": "Moción de orden",
+  "resultado": "NEGATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2677"
+ },
+ {
+  "id": "s2678",
+  "camara": "Senado",
+  "fecha": "2026-02-27",
+  "numero": "14",
+  "titulo": "Aceptación de las modificaciones introducidas por la Cámara de Diputados al proyecto de Modernización Laboral.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 706/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/706"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2678"
+ },
+ {
+  "id": "s2679",
+  "camara": "Senado",
+  "fecha": "2026-03-18",
+  "numero": "1",
+  "titulo": "Acuerdo con la República de Austria para eliminar la doble imposición y prevenir la evasión y elusión fiscal en impuestos sobre la renta y el patrimonio.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2679"
+ },
+ {
+  "id": "s2681",
+  "camara": "Senado",
+  "fecha": "2026-03-18",
+  "numero": "3",
+  "titulo": "Acuerdo de Roma, sobre medidas destinadas a prevenir, desalentar y eliminar la pesca ilegal, no declarada y no reglamentada.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-8/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/8.26/PE/PL"
+   },
+   {
+    "texto": "O.D. 3/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/3"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2681"
+ },
+ {
+  "id": "s2682",
+  "camara": "Senado",
+  "fecha": "2026-03-18",
+  "numero": "4",
+  "titulo": "Modificación de los artículos 22 bis y 123 bis del Reglamento del Senado.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Dos tercios de miembros del cuerpo",
+  "expedientes": [
+   {
+    "texto": "S-112/26-PR",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/112.26/S/PR"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2682"
+ },
+ {
+  "id": "s2684",
+  "camara": "Senado",
+  "fecha": "2026-04-09",
+  "numero": "1",
+  "titulo": "Acuerdo para promover a grado inmediato superior a personal de las Fuerzas Armadas. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 6/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/6"
+   },
+   {
+    "texto": "O.D. 7/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/7"
+   },
+   {
+    "texto": "O.D. 9/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/9"
+   },
+   {
+    "texto": "O.D. 10/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/10"
+   },
+   {
+    "texto": "O.D. 11/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/11"
+   },
+   {
+    "texto": "O.D. 12/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/12"
+   },
+   {
+    "texto": "O.D. 13/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/13"
+   },
+   {
+    "texto": "O.D. 14/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/14"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2684"
+ },
+ {
+  "id": "s2685",
+  "camara": "Senado",
+  "fecha": "2026-04-09",
+  "numero": "2",
+  "titulo": "Acuerdo para la designación de cargos en la Autoridad Nacional de la Competencia.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-152/25-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/152.25/PE/AC"
+   },
+   {
+    "texto": "O.D. 8/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/8"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2685"
+ },
+ {
+  "id": "s2686",
+  "camara": "Senado",
+  "fecha": "2026-04-09",
+  "numero": "3",
+  "titulo": "Acuerdo para designar embajadora extraordinaria y plenipotenciaria en Canadá a Carmen Lucila Crexell.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-9/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/9.26/PE/AC"
+   },
+   {
+    "texto": "O.D. 15/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/15"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2686"
+ },
+ {
+  "id": "s2688",
+  "camara": "Senado",
+  "fecha": "2026-05-14",
+  "numero": "1",
+  "titulo": "Designación de Patricio Finochietto como prosecretario de Coordinación Operativa.",
+  "tipo": "Otra",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2688"
+ },
+ {
+  "id": "s2689",
+  "camara": "Senado",
+  "fecha": "2026-05-14",
+  "numero": "2",
+  "titulo": "Reconocimiento a la labor del Equipo Argentino de Antropología Forense, al Instituto de Medicina Forense del Poder Judicial de Córdoba y al Equipo de Geología de la Universidad Nacional de Río Cuarto.",
+  "tipo": "Habilitación trat sobre tablas",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Dos tercios de votos emitidos",
+  "expedientes": [
+   {
+    "texto": "S-725/26-PD",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/725.26/S/PD"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2689"
+ },
+ {
+  "id": "s2691",
+  "camara": "Senado",
+  "fecha": "2026-05-14",
+  "numero": "4",
+  "titulo": "Prórroga por cinco años del mandato de Carlos Alberto Mahiques como vocal de la Cámara Federal de Casación Penal.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-176/25-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/176.25/PE/AC"
+   },
+   {
+    "texto": "O.D. 17/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/17"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2691"
+ },
+ {
+  "id": "s2692",
+  "camara": "Senado",
+  "fecha": "2026-05-14",
+  "numero": "5",
+  "titulo": "Tratados Internacionales con Singapur, Suiza y la República de San Marino que refieren al Tratado de Libre Comercio entre el Mercosur. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-74/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/74.26/PE/PL"
+   },
+   {
+    "texto": "PE-94/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/94.26/PE/PL"
+   },
+   {
+    "texto": "PE-95/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/95.26/PE/PL"
+   },
+   {
+    "texto": "O.D. 18/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/18"
+   },
+   {
+    "texto": "O.D. 19/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/19"
+   },
+   {
+    "texto": "O.D. 20/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/20"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2692"
+ },
+ {
+  "id": "s2693",
+  "camara": "Senado",
+  "fecha": "2026-05-14",
+  "numero": "6",
+  "titulo": "Regularización de armas de fuego y prórroga del Programa Nacional de Entrega Voluntaria de Armas de Fuego.",
+  "tipo": "En general",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-20/24-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/20.24/CD/PL"
+   },
+   {
+    "texto": "O.D. 21/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/21"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2693"
+ },
+ {
+  "id": "s2695",
+  "camara": "Senado",
+  "fecha": "2026-05-14",
+  "numero": "8",
+  "titulo": "Regularización de armas de fuego y prórroga del Programa Nacional de Entrega Voluntaria de Armas de Fuego.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-20/24-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/20.24/CD/PL"
+   },
+   {
+    "texto": "O.D. 21/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/21"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2695"
+ },
+ {
+  "id": "s2696",
+  "camara": "Senado",
+  "fecha": "2026-05-14",
+  "numero": "9",
+  "titulo": "Regularización de armas de fuego y prórroga del Programa Nacional de Entrega Voluntaria de Armas de Fuego.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-20/24-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/20.24/CD/PL"
+   },
+   {
+    "texto": "O.D. 21/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/21"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2696"
+ },
+ {
+  "id": "s2626",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "4",
+  "titulo": "Modernización Laboral. Título III.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2626"
+ },
+ {
+  "id": "s2629",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "7",
+  "titulo": "Modernización Laboral. Título VI.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2629"
+ },
+ {
+  "id": "s2633",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "11",
+  "titulo": "Modernización Laboral. Título X.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2633"
+ },
+ {
+  "id": "s2649",
+  "camara": "Senado",
+  "fecha": "2026-02-11",
+  "numero": "27",
+  "titulo": "Modernización Laboral. Título XXVI.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-159/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 699/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/699"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2649"
+ },
+ {
+  "id": "s2655",
+  "camara": "Senado",
+  "fecha": "2026-02-26",
+  "numero": "1",
+  "titulo": "Pliego de Fernando Iglesias como embajador argentino ante Bélgica y la Unión Europea.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-175/25-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/175.25/PE/AC"
+   },
+   {
+    "texto": "O.D. 704/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/704"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2655"
+ },
+ {
+  "id": "s2656",
+  "camara": "Senado",
+  "fecha": "2026-02-26",
+  "numero": "2",
+  "titulo": "Acuerdo de Libre Comercio entre el Mercosur y la Unión Europea.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-34/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/34.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 703/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/703"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2656"
+ },
+ {
+  "id": "s2657",
+  "camara": "Senado",
+  "fecha": "2026-02-26",
+  "numero": "3",
+  "titulo": "Modificación de la Ley 26.639 de Presupuestos Mínimos para la Protección de Glaciares y del Ambiente Periglacial.",
+  "tipo": "En general",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-161/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/161.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 700/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/700"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2657"
+ },
+ {
+  "id": "s2662",
+  "camara": "Senado",
+  "fecha": "2026-02-26",
+  "numero": "8",
+  "titulo": "Modificación de la Ley 26.639 de Presupuestos Mínimos para la Protección de Glaciares y del Ambiente Periglacial. Art. 5°.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-161/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/161.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 700/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/700"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2662"
+ },
+ {
+  "id": "s2664",
+  "camara": "Senado",
+  "fecha": "2026-02-26",
+  "numero": "10",
+  "titulo": "Modificación de la Ley 26.639 de Presupuestos Mínimos para la Protección de Glaciares y del Ambiente Periglacial. Art. 7° y 8°.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-161/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/161.25/PE/PL"
+   },
+   {
+    "texto": "O.D. 700/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/700"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2664"
+ },
+ {
+  "id": "s2671",
+  "camara": "Senado",
+  "fecha": "2026-02-27",
+  "numero": "7",
+  "titulo": "Régimen Penal Juvenil. Capítulo VI.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-33/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/33.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 705/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/705"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2671"
+ },
+ {
+  "id": "s2672",
+  "camara": "Senado",
+  "fecha": "2026-02-27",
+  "numero": "8",
+  "titulo": "Régimen Penal Juvenil. Capítulo VII.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-33/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/33.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 705/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/705"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2672"
+ },
+ {
+  "id": "s2673",
+  "camara": "Senado",
+  "fecha": "2026-02-27",
+  "numero": "9",
+  "titulo": "Régimen Penal Juvenil. Capítulo VIII.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-33/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/33.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 705/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/705"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2673"
+ },
+ {
+  "id": "s2675",
+  "camara": "Senado",
+  "fecha": "2026-02-27",
+  "numero": "11",
+  "titulo": "Régimen Penal Juvenil. Capítulo X.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-33/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/33.25/CD/PL"
+   },
+   {
+    "texto": "O.D. 705/2025",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2025/705"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2675"
+ },
+ {
+  "id": "s2680",
+  "camara": "Senado",
+  "fecha": "2026-03-18",
+  "numero": "2",
+  "titulo": "Protocolo de enmienda al convenio con Francia para eliminar la doble imposición y prevenir la evasión y elusión fiscal en impuestos sobre la renta y el patrimonio.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-46/24-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/46.24/PE/PL"
+   },
+   {
+    "texto": "O.D. 2/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/2"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2680"
+ },
+ {
+  "id": "s2683",
+  "camara": "Senado",
+  "fecha": "2026-03-18",
+  "numero": "5",
+  "titulo": "Declaración con motivo del 50º aniversario del golpe de Estado que dio inicio a la última dictadura cívico-militar a conmemorarse el próximo 24 de marzo.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2683"
+ },
+ {
+  "id": "s2690",
+  "camara": "Senado",
+  "fecha": "2026-05-14",
+  "numero": "3",
+  "titulo": "Moción de preferencia para el tratamieto del proyecto S-1287/25-PL.",
+  "tipo": "Otra",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "S-1287/25-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/1287.25/S/PL"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2690"
+ },
+ {
+  "id": "s2694",
+  "camara": "Senado",
+  "fecha": "2026-05-14",
+  "numero": "7",
+  "titulo": "Regularización de armas de fuego y prórroga del Programa Nacional de Entrega Voluntaria de Armas de Fuego.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-20/24-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/20.24/CD/PL"
+   },
+   {
+    "texto": "O.D. 21/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/21"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2694"
+ },
+ {
+  "id": "s2763",
+  "camara": "Senado",
+  "fecha": "2026-06-04",
+  "numero": "1",
+  "titulo": "Habilitación de tratamiento sobre tablas de los dictámenes de la Comisión de Acuerdos.",
+  "tipo": "Habilitación trat sobre tablas",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Dos tercios de miembros presentes",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2763"
+ },
+ {
+  "id": "s2764",
+  "camara": "Senado",
+  "fecha": "2026-06-04",
+  "numero": "2",
+  "titulo": "Acuerdo para designaciones en el Poder Judicial, Ministerio Público Fiscal y Ministerio Público de la Defensa de la Nación. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 29/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/29"
+   },
+   {
+    "texto": "O.D. 30/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/30"
+   },
+   {
+    "texto": "O.D. 31/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/31"
+   },
+   {
+    "texto": "O.D. 32/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/32"
+   },
+   {
+    "texto": "O.D. 33/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/33"
+   },
+   {
+    "texto": "O.D. 34/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/34"
+   },
+   {
+    "texto": "O.D. 35/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/35"
+   },
+   {
+    "texto": "O.D. 36/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/36"
+   },
+   {
+    "texto": "O.D. 37/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/37"
+   },
+   {
+    "texto": "O.D. 38/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/38"
+   },
+   {
+    "texto": "O.D. 39/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/39"
+   },
+   {
+    "texto": "O.D. 40/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/40"
+   },
+   {
+    "texto": "O.D. 41/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/41"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2764"
+ },
+ {
+  "id": "s2765",
+  "camara": "Senado",
+  "fecha": "2026-06-04",
+  "numero": "3",
+  "titulo": "Acuerdo para designar a la Jueza de Cámara del Tribunal Oral en lo Criminal Federal N°3 de La Plata María Julia Sosa.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 42/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/42"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2765"
+ },
+ {
+  "id": "s2766",
+  "camara": "Senado",
+  "fecha": "2026-06-04",
+  "numero": "4",
+  "titulo": "Acuerdo para designaciones en el Poder Judicial, Ministerio Público Fiscal y Ministerio Público de la Defensa de la Nación. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 43/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/43"
+   },
+   {
+    "texto": "O.D. 44/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/44"
+   },
+   {
+    "texto": "O.D. 45/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/45"
+   },
+   {
+    "texto": "O.D. 46/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/46"
+   },
+   {
+    "texto": "O.D. 47/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/47"
+   },
+   {
+    "texto": "O.D. 48/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/48"
+   },
+   {
+    "texto": "O.D. 49/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/49"
+   },
+   {
+    "texto": "O.D. 50/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/50"
+   },
+   {
+    "texto": "O.D. 51/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/51"
+   },
+   {
+    "texto": "O.D. 52/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/52"
+   },
+   {
+    "texto": "O.D. 53/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/53"
+   },
+   {
+    "texto": "O.D. 54/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/54"
+   },
+   {
+    "texto": "O.D. 55/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/55"
+   },
+   {
+    "texto": "O.D. 56/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/56"
+   },
+   {
+    "texto": "O.D. 57/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/57"
+   },
+   {
+    "texto": "O.D. 58/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/58"
+   },
+   {
+    "texto": "O.D. 59/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/59"
+   },
+   {
+    "texto": "O.D. 60/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/60"
+   },
+   {
+    "texto": "O.D. 61/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/61"
+   },
+   {
+    "texto": "O.D. 62/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/62"
+   },
+   {
+    "texto": "O.D. 63/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/63"
+   },
+   {
+    "texto": "O.D. 64/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/64"
+   },
+   {
+    "texto": "O.D. 65/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/65"
+   },
+   {
+    "texto": "O.D. 66/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/66"
+   },
+   {
+    "texto": "O.D. 67/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/67"
+   },
+   {
+    "texto": "O.D. 68/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/68"
+   },
+   {
+    "texto": "O.D. 69/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/69"
+   },
+   {
+    "texto": "O.D. 70/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/70"
+   },
+   {
+    "texto": "O.D. 71/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/71"
+   },
+   {
+    "texto": "O.D. 72/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/72"
+   },
+   {
+    "texto": "O.D. 73/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/73"
+   },
+   {
+    "texto": "O.D. 74/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/74"
+   },
+   {
+    "texto": "O.D. 75/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/75"
+   },
+   {
+    "texto": "O.D. 76/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/76"
+   },
+   {
+    "texto": "O.D. 77/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/77"
+   },
+   {
+    "texto": "O.D. 78/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/78"
+   },
+   {
+    "texto": "O.D. 79/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/79"
+   },
+   {
+    "texto": "O.D. 80/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/80"
+   },
+   {
+    "texto": "O.D. 81/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/81"
+   },
+   {
+    "texto": "O.D. 82/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/82"
+   },
+   {
+    "texto": "O.D. 83/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/83"
+   },
+   {
+    "texto": "O.D. 84/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/84"
+   },
+   {
+    "texto": "O.D. 85/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/85"
+   },
+   {
+    "texto": "O.D. 86/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/86"
+   },
+   {
+    "texto": "O.D. 87/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/87"
+   },
+   {
+    "texto": "O.D. 88/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/88"
+   },
+   {
+    "texto": "O.D. 89/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/89"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2766"
+ },
+ {
+  "id": "s2767",
+  "camara": "Senado",
+  "fecha": "2026-06-04",
+  "numero": "5",
+  "titulo": "Acuerdo para designar a la Juez del Tribunal Federal de Juicio de Santa Fe a Emilio Rosatti.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 90/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/90"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2767"
+ },
+ {
+  "id": "s2768",
+  "camara": "Senado",
+  "fecha": "2026-06-04",
+  "numero": "6",
+  "titulo": "Acuerdo para designaciones en el Poder Judicial, Ministerio Público Fiscal y Ministerio Público de la Defensa de la Nación. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 91/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/91"
+   },
+   {
+    "texto": "O.D. 92/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/92"
+   },
+   {
+    "texto": "O.D. 93/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/93"
+   },
+   {
+    "texto": "O.D. 94/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/94"
+   },
+   {
+    "texto": "O.D. 95/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/95"
+   },
+   {
+    "texto": "O.D. 96/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/96"
+   },
+   {
+    "texto": "O.D. 97/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/97"
+   },
+   {
+    "texto": "O.D. 98/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/98"
+   },
+   {
+    "texto": "O.D. 99/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/99"
+   },
+   {
+    "texto": "O.D. 100/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/100"
+   },
+   {
+    "texto": "O.D. 101/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/101"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2768"
+ },
+ {
+  "id": "s2769",
+  "camara": "Senado",
+  "fecha": "2026-06-04",
+  "numero": "7",
+  "titulo": "Acuerdo para designar a la Jueza de Cámara del Tribunal Oral en lo Criminal Federal N°3 de La Plata a María Verónica Michelli.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 112/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/112"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2769"
+ },
+ {
+  "id": "s2770",
+  "camara": "Senado",
+  "fecha": "2026-06-04",
+  "numero": "8",
+  "titulo": "Acuerdo de conciliación con acreedores de títulos de deuda.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 102/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/102"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2770"
+ },
+ {
+  "id": "s2771",
+  "camara": "Senado",
+  "fecha": "2026-06-04",
+  "numero": "9",
+  "titulo": "Creación de una nueva sala en la Cámara Federal de Apelaciones de Mar del Plata. Reorganización y ampliación de la Cámara Federal de Apelaciones de Tucumán. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 103/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/103"
+   },
+   {
+    "texto": "O.D. 105/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/105"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2771"
+ },
+ {
+  "id": "s2797",
+  "camara": "Senado",
+  "fecha": "2026-08-06",
+  "numero": "9",
+  "titulo": "Inviolabilidad de la Propiedad Privada. Capítulo I.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-13/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/13.26/PE/PL"
+   },
+   {
+    "texto": "O.D. 104/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/104"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2797"
+ },
+ {
+  "id": "s2799",
+  "camara": "Senado",
+  "fecha": "2026-08-06",
+  "numero": "11",
+  "titulo": "Inviolabilidad de la Propiedad Privada. Capítulo V.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "S-13/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/13.26/S/PL"
+   },
+   {
+    "texto": "O.D. 104/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/104"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2799"
+ },
+ {
+  "id": "s2807",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "3",
+  "titulo": "Traspaso de la Justicia Nacional a la Ciudad Autónoma de Buenos Aires. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 360/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/360"
+   },
+   {
+    "texto": "O.D. 361/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/361"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2807"
+ },
+ {
+  "id": "s2808",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "4",
+  "titulo": "Inocencia Fiscal II.",
+  "tipo": "En general",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 372/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/372"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2808"
+ },
+ {
+  "id": "s2810",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "6",
+  "titulo": "Inocencia Fiscal II. Título II.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 372/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/372"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2810"
+ },
+ {
+  "id": "s2826",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "22",
+  "titulo": "Marco Regulatorio de Biocombustibles. Título I, capítulos VII a X.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 362/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/362"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2826"
+ },
+ {
+  "id": "s2827",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "23",
+  "titulo": "Marco Regulatorio de Biocombustibles. Título II.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 362/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/362"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2827"
+ },
+ {
+  "id": "s2832",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "5",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículo 3.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2832"
+ },
+ {
+  "id": "s2838",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "11",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículo 13.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2838"
+ },
+ {
+  "id": "s2846",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "21",
+  "titulo": "Modificación del Régimen de Zonas Frías.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 402/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/402"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2846"
+ },
+ {
+  "id": "s2854",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "7",
+  "titulo": "Régimen de Incentivo para Inversiones Relevantes. Artículo 7.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 413/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/413"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2854"
+ },
+ {
+  "id": "s2860",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "13",
+  "titulo": "Régimen de Incentivo para Inversiones Relevantes. Artículos 13 y 14.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 413/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/413"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2860"
+ },
+ {
+  "id": "s2863",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "16",
+  "titulo": "Marco regulatorio del mercado de carbono.",
+  "tipo": "En general",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 366/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/366"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2863"
+ },
+ {
+  "id": "s2870",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "23",
+  "titulo": "Modificaciones a la Ley Nacional de Salud Mental. Artículos 25 al 34.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 409/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/409"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2870"
+ },
+ {
+  "id": "s2875",
+  "camara": "Senado",
+  "fecha": "2026-11-19",
+  "numero": "2",
+  "titulo": "Moción de preferencia para el tratamiento con o sin dictamen del expediente CD-26/24.",
+  "tipo": "Otra",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Dos tercios de miembros presentes",
+  "expedientes": [
+   {
+    "texto": "CD-26/24-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/26.24/CD/PL"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2875"
+ },
+ {
+  "id": "s2881",
+  "camara": "Senado",
+  "fecha": "2026-11-19",
+  "numero": "8",
+  "titulo": "Ley Joaquín de seguridad en el deporte.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 419/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/419"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2881"
+ },
+ {
+  "id": "s2883",
+  "camara": "Senado",
+  "fecha": "2026-11-19",
+  "numero": "10",
+  "titulo": "Régimen de Cabotaje, Marina Mercante y Admisión Temporaria.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 425/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/425"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2883"
+ },
+ {
+  "id": "s2886",
+  "camara": "Senado",
+  "fecha": "2026-11-19",
+  "numero": "13",
+  "titulo": "Tratados internacionales. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 411/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/411"
+   },
+   {
+    "texto": "O.D. 414/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/414"
+   },
+   {
+    "texto": "O.D. 416/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/416"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2886"
+ },
+ {
+  "id": "s2908",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "19",
+  "titulo": "Declaraciones de fiestas nacionales, de bien histórico nacional y de monumentos históricos nacionales. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "S-1102/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/1102.26/S/PL"
+   },
+   {
+    "texto": "O.D. 432/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/432"
+   },
+   {
+    "texto": "O.D. 369/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/369"
+   },
+   {
+    "texto": "O.D. 452/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/452"
+   },
+   {
+    "texto": "O.D. 457/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/457"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2908"
+ },
+ {
+  "id": "s2897",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "8",
+  "titulo": "Reforma electoral. Artículos 8 y 9.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Absoluta",
+  "expedientes": [
+   {
+    "texto": "O.D. 434/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/434"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2897"
+ },
+ {
+  "id": "s2900",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "11",
+  "titulo": "Reforma electoral. Artículo 13.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Absoluta",
+  "expedientes": [
+   {
+    "texto": "O.D. 434/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/434"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2900"
+ },
+ {
+  "id": "s2910",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "21",
+  "titulo": "Reducción del IVA para productos derivados de la mandioca.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-9/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/9.26/CD/PL"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2910"
+ },
+ {
+  "id": "s2912",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "23",
+  "titulo": "Creación del Registro Nacional Único de Alimentantes Morosos.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 417/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/417"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2912"
+ },
+ {
+  "id": "s2806",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "2",
+  "titulo": "Acuerdo para designaciones en el Poder Judicial. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 338/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/338"
+   },
+   {
+    "texto": "O.D. 353/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/353"
+   },
+   {
+    "texto": "O.D. 354/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/354"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2806"
+ },
+ {
+  "id": "s2821",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "17",
+  "titulo": "Marco Regulatorio de Biocombustibles. Título I, capítulo II.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 362/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/362"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2821"
+ },
+ {
+  "id": "s2822",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "18",
+  "titulo": "Marco Regulatorio de Biocombustibles. Título I, capítulo III.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 362/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/362"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2822"
+ },
+ {
+  "id": "s2824",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "20",
+  "titulo": "Marco Regulatorio de Biocombustibles. Título I, capítulo V.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 362/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/362"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2824"
+ },
+ {
+  "id": "s2828",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "24",
+  "titulo": "Marco Regulatorio de Biocombustibles. Título III.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 362/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/362"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2828"
+ },
+ {
+  "id": "s2859",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "12",
+  "titulo": "Régimen de Incentivo para Inversiones Relevantes. Artículo 12.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 413/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/413"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2859"
+ },
+ {
+  "id": "s2868",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "21",
+  "titulo": "Modificaciones a la Ley Nacional de Salud Mental. Artículos 1 al 22.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 409/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/409"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2868"
+ },
+ {
+  "id": "s2872",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "25",
+  "titulo": "Transferencia de inmueble a favor de la Municipalidad de Puerto Madryn, provincia de Chubut.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 132/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/132"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2872"
+ },
+ {
+  "id": "s2874",
+  "camara": "Senado",
+  "fecha": "2026-11-19",
+  "numero": "1",
+  "titulo": "Moción de tratamiento sobre tablas del expediente CD-26/24.",
+  "tipo": "Habilitación trat sobre tablas",
+  "resultado": "NEGATIVO",
+  "mayoria": "Dos tercios de miembros presentes",
+  "expedientes": [
+   {
+    "texto": "CD-26/24-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/26.24/CD/PL"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2874"
+ },
+ {
+  "id": "s2882",
+  "camara": "Senado",
+  "fecha": "2026-11-19",
+  "numero": "9",
+  "titulo": "Moción vuelta a comisión del expediente S-1844/26.",
+  "tipo": "Moción vuelta a comisión",
+  "resultado": "NEGATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 425/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/425"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2882"
+ },
+ {
+  "id": "s2889",
+  "camara": "Senado",
+  "fecha": "2026-11-19",
+  "numero": "15",
+  "titulo": "Transferencias de inmuebles del Estado Nacional. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 130/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/130"
+   },
+   {
+    "texto": "O.D. 131/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/131"
+   },
+   {
+    "texto": "O.D. 133/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/133"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2889"
+ },
+ {
+  "id": "s2890",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "1",
+  "titulo": "Moción de tratamiento sobre tablas del expediente S-70/26.",
+  "tipo": "Habilitación trat sobre tablas",
+  "resultado": "NEGATIVO",
+  "mayoria": "Dos tercios de miembros presentes",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2890"
+ },
+ {
+  "id": "s2892",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "3",
+  "titulo": "Reforma electoral.",
+  "tipo": "En general",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Absoluta",
+  "expedientes": [
+   {
+    "texto": "O.D. 434/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/434"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2892"
+ },
+ {
+  "id": "s2894",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "5",
+  "titulo": "Reforma electoral. Artículo 7.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Absoluta",
+  "expedientes": [
+   {
+    "texto": "O.D. 434/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/434"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2894"
+ },
+ {
+  "id": "s2895",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "6",
+  "titulo": "Reforma electoral. Artículo 7 bis.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Absoluta",
+  "expedientes": [
+   {
+    "texto": "O.D. 434/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/434"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2895"
+ },
+ {
+  "id": "s2896",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "7",
+  "titulo": "Reforma electoral. Artículo 7 ter.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Absoluta",
+  "expedientes": [
+   {
+    "texto": "O.D. 434/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/434"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2896"
+ },
+ {
+  "id": "s2899",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "10",
+  "titulo": "Reforma electoral. Artículos 11 y 12.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Absoluta",
+  "expedientes": [
+   {
+    "texto": "O.D. 434/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/434"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2899"
+ },
+ {
+  "id": "s2913",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "24",
+  "titulo": "Transferencia de un inmueble a la provincia de Chaco.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 433/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/433"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2913"
+ },
+ {
+  "id": "s2915",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "26",
+  "titulo": "Modificación del Código Penal sobre vandalismo rural.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 430/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/430"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2915"
+ },
+ {
+  "id": "s2790",
+  "camara": "Senado",
+  "fecha": "2026-07-16",
+  "numero": "2",
+  "titulo": "Acuerdo para designaciones en el Poder Judicial, Ministerio Público Fiscal y Ministerio Público de la Defensa de la Nación. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-136/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/136.26/PE/AC"
+   },
+   {
+    "texto": "PE-138/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/138.26/PE/AC"
+   },
+   {
+    "texto": "PE-139/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/139.26/PE/AC"
+   },
+   {
+    "texto": "PE-140/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/140.26/PE/AC"
+   },
+   {
+    "texto": "PE-141/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/141.26/PE/AC"
+   },
+   {
+    "texto": "PE-142/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/142.26/PE/AC"
+   },
+   {
+    "texto": "PE-121/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/121.26/PE/AC"
+   },
+   {
+    "texto": "PE-128/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/128.26/PE/AC"
+   },
+   {
+    "texto": "PE-143/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/143.26/PE/AC"
+   },
+   {
+    "texto": "PE-144/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/144.26/PE/AC"
+   },
+   {
+    "texto": "PE-145/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/145.26/PE/AC"
+   },
+   {
+    "texto": "PE-146/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/146.26/PE/AC"
+   },
+   {
+    "texto": "PE-147/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/147.26/PE/AC"
+   },
+   {
+    "texto": "PE-148/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/148.26/PE/AC"
+   },
+   {
+    "texto": "PE-150/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/150.26/PE/AC"
+   },
+   {
+    "texto": "PE-152/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/152.26/PE/AC"
+   },
+   {
+    "texto": "PE-153/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/153.26/PE/AC"
+   },
+   {
+    "texto": "PE-105/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/105.26/PE/AC"
+   },
+   {
+    "texto": "PE-158/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/158.26/PE/AC"
+   },
+   {
+    "texto": "PE-159/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/159.26/PE/AC"
+   },
+   {
+    "texto": "PE-160/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/160.26/PE/AC"
+   },
+   {
+    "texto": "PE-161/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/161.26/PE/AC"
+   },
+   {
+    "texto": "PE-163/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/163.26/PE/AC"
+   },
+   {
+    "texto": "PE-168/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/168.26/PE/AC"
+   },
+   {
+    "texto": "PE-183/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/183.26/PE/AC"
+   },
+   {
+    "texto": "PE-188/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/188.26/PE/AC"
+   },
+   {
+    "texto": "PE-190/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/190.26/PE/AC"
+   },
+   {
+    "texto": "O.D. 123/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/123"
+   },
+   {
+    "texto": "O.D. 125/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/125"
+   },
+   {
+    "texto": "O.D. 126/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/126"
+   },
+   {
+    "texto": "O.D. 127/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/127"
+   },
+   {
+    "texto": "O.D. 128/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/128"
+   },
+   {
+    "texto": "O.D. 129/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/129"
+   },
+   {
+    "texto": "O.D. 198/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/198"
+   },
+   {
+    "texto": "O.D. 199/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/199"
+   },
+   {
+    "texto": "O.D. 200/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/200"
+   },
+   {
+    "texto": "O.D. 201/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/201"
+   },
+   {
+    "texto": "O.D. 202/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/202"
+   },
+   {
+    "texto": "O.D. 203/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/203"
+   },
+   {
+    "texto": "O.D. 204/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/204"
+   },
+   {
+    "texto": "O.D. 205/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/205"
+   },
+   {
+    "texto": "O.D. 206/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/206"
+   },
+   {
+    "texto": "O.D. 207/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/207"
+   },
+   {
+    "texto": "O.D. 208/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/208"
+   },
+   {
+    "texto": "O.D. 209/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/209"
+   },
+   {
+    "texto": "O.D. 210/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/210"
+   },
+   {
+    "texto": "O.D. 211/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/211"
+   },
+   {
+    "texto": "O.D. 212/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/212"
+   },
+   {
+    "texto": "O.D. 213/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/213"
+   },
+   {
+    "texto": "O.D. 214/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/214"
+   },
+   {
+    "texto": "O.D. 215/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/215"
+   },
+   {
+    "texto": "O.D. 217/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/217"
+   },
+   {
+    "texto": "O.D. 218/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/218"
+   },
+   {
+    "texto": "O.D. 219/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/219"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2790"
+ },
+ {
+  "id": "s2795",
+  "camara": "Senado",
+  "fecha": "2026-08-06",
+  "numero": "7",
+  "titulo": "Moción de orden para el retorno a comisión del expediente PE-13/26-PL.",
+  "tipo": "Moción vuelta a comisión",
+  "resultado": "NEGATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 104/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/104"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2795"
+ },
+ {
+  "id": "s2815",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "11",
+  "titulo": "Declaración de Héroe Nacional al Brigadier Estanislao López.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 363/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/363"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2815"
+ },
+ {
+  "id": "s2820",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "16",
+  "titulo": "Marco Regulatorio de Biocombustibles. Título I, capítulo I.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 362/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/362"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2820"
+ },
+ {
+  "id": "s2825",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "21",
+  "titulo": "Marco Regulatorio de Biocombustibles. Título I, capítulo VI.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 362/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/362"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2825"
+ },
+ {
+  "id": "s2831",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "4",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículo 2.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2831"
+ },
+ {
+  "id": "s2844",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "18",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículo 21.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2844"
+ },
+ {
+  "id": "s2856",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "9",
+  "titulo": "Régimen de Incentivo para Inversiones Relevantes. Artículo 9.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 413/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/413"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2856"
+ },
+ {
+  "id": "s2857",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "10",
+  "titulo": "Régimen de Incentivo para Inversiones Relevantes. Artículo 10.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 413/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/413"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2857"
+ },
+ {
+  "id": "s2858",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "11",
+  "titulo": "Régimen de Incentivo para Inversiones Relevantes. Artículo 11.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 413/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/413"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2858"
+ },
+ {
+  "id": "s2879",
+  "camara": "Senado",
+  "fecha": "2026-11-19",
+  "numero": "6",
+  "titulo": "Tratado de Cooperación en materia de Patentes.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 408/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/408"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2879"
+ },
+ {
+  "id": "s2880",
+  "camara": "Senado",
+  "fecha": "2026-11-19",
+  "numero": "7",
+  "titulo": "Inviolabilidad de la Propiedad Privada.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 424/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/424"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2880"
+ },
+ {
+  "id": "s2901",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "12",
+  "titulo": "Reforma electoral. Artículo 16.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Absoluta",
+  "expedientes": [
+   {
+    "texto": "O.D. 434/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/434"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2901"
+ },
+ {
+  "id": "s2789",
+  "camara": "Senado",
+  "fecha": "2026-07-16",
+  "numero": "1",
+  "titulo": "Acuerdos para el ascenso de diplomáticos pertenecientes al Ministerio de Relaciones Exteriores, Comercio Internacional y Culto. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-105/25-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/105.25/PE/AC"
+   },
+   {
+    "texto": "PE-106/25-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/106.25/PE/AC"
+   },
+   {
+    "texto": "PE-107/25-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/107.25/PE/AC"
+   },
+   {
+    "texto": "PE-108/25-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/108.25/PE/AC"
+   },
+   {
+    "texto": "PE-109/25-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/109.25/PE/AC"
+   },
+   {
+    "texto": "PE-110/25-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/110.25/PE/AC"
+   },
+   {
+    "texto": "O.D. 22/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/22"
+   },
+   {
+    "texto": "O.D. 23/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/23"
+   },
+   {
+    "texto": "O.D. 24/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/24"
+   },
+   {
+    "texto": "O.D. 25/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/25"
+   },
+   {
+    "texto": "O.D. 26/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/26"
+   },
+   {
+    "texto": "O.D. 27/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/27"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2789"
+ },
+ {
+  "id": "s2796",
+  "camara": "Senado",
+  "fecha": "2026-08-06",
+  "numero": "8",
+  "titulo": "Inviolabilidad de la Propiedad Privada.",
+  "tipo": "En general",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-13/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/13.26/PE/PL"
+   },
+   {
+    "texto": "O.D. 104/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/104"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2796"
+ },
+ {
+  "id": "s2800",
+  "camara": "Senado",
+  "fecha": "2026-08-06",
+  "numero": "12",
+  "titulo": "Inviolabilidad de la Propiedad Privada. Capítulo VI.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-13/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/13.26/PE/PL"
+   },
+   {
+    "texto": "O.D. 104/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/104"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2800"
+ },
+ {
+  "id": "s2804",
+  "camara": "Senado",
+  "fecha": "2026-08-27",
+  "numero": "4",
+  "titulo": "Declaración como Fiesta Nacional al Festival del Membrillo, Departamento Ambato, provincia de Catamarca. Declaración de Fiesta Nacional del Mate y la Amistad, a realizarse en Virasoro, provincia de Corrientes. Declaración a Bernabé Araóz como Héroe Nacional. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 136/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/136"
+   },
+   {
+    "texto": "O.D. 139/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/139"
+   },
+   {
+    "texto": "O.D. 275/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/275"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2804"
+ },
+ {
+  "id": "s2809",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "5",
+  "titulo": "Inocencia Fiscal II. Título I.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 372/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/372"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2809"
+ },
+ {
+  "id": "s2813",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "9",
+  "titulo": "Designación de cónsules y vicecónsules honorarios. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 340/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/340"
+   },
+   {
+    "texto": "O.D. 341/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/341"
+   },
+   {
+    "texto": "O.D. 342/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/342"
+   },
+   {
+    "texto": "O.D. 344/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/344"
+   },
+   {
+    "texto": "O.D. 345/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/345"
+   },
+   {
+    "texto": "O.D. 346/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/346"
+   },
+   {
+    "texto": "O.D. 347/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/347"
+   },
+   {
+    "texto": "O.D. 348/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/348"
+   },
+   {
+    "texto": "O.D. 349/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/349"
+   },
+   {
+    "texto": "O.D. 350/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/350"
+   },
+   {
+    "texto": "O.D. 351/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/351"
+   },
+   {
+    "texto": "O.D. 352/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/352"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2813"
+ },
+ {
+  "id": "s2816",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "12",
+  "titulo": "Institución de Día Nacional en Honor al Almirante Guillermo Brown.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 365/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/365"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2816"
+ },
+ {
+  "id": "s2829",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "2",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central.",
+  "tipo": "En general",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2829"
+ },
+ {
+  "id": "s2839",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "12",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículo 14.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2839"
+ },
+ {
+  "id": "s2840",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "13",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículo 15.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2840"
+ },
+ {
+  "id": "s2845",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "19",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículo 22.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2845"
+ },
+ {
+  "id": "s2855",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "8",
+  "titulo": "Régimen de Incentivo para Inversiones Relevantes. Artículo 8.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 413/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/413"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2855"
+ },
+ {
+  "id": "s2861",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "14",
+  "titulo": "Régimen de Incentivo para Inversiones Relevantes. Artículo 15.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 413/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/413"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2861"
+ },
+ {
+  "id": "s2876",
+  "camara": "Senado",
+  "fecha": "2026-11-19",
+  "numero": "3",
+  "titulo": "Moción de preferencia para el tratamiento con o sin dictamen del expediente S-1472/26.",
+  "tipo": "Otra",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Dos tercios de miembros presentes",
+  "expedientes": [
+   {
+    "texto": "S-1472/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/1472.26/S/PL"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2876"
+ },
+ {
+  "id": "s2888",
+  "camara": "Senado",
+  "fecha": "2026-11-19",
+  "numero": "14",
+  "titulo": "Tratados internacionales. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 410/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/410"
+   },
+   {
+    "texto": "O.D. 412/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/412"
+   },
+   {
+    "texto": "O.D. 415/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/415"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2888"
+ },
+ {
+  "id": "s2902",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "13",
+  "titulo": "Reforma electoral. Artículos 17 al 22.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Absoluta",
+  "expedientes": [
+   {
+    "texto": "O.D. 434/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/434"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2902"
+ },
+ {
+  "id": "s2905",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "16",
+  "titulo": "Prevención de la ludopatía y regulación de los juegos de azar y apuestas en línea.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "CD-26/24-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/26.24/CD/PL"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2905"
+ },
+ {
+  "id": "s2791",
+  "camara": "Senado",
+  "fecha": "2026-07-16",
+  "numero": "3",
+  "titulo": "Acuerdo para posibilitar un nuevo nombramiento del Vocal de la Cámara Nacional de Apelaciones del Trabajo de la Capital Federal, Sala VIII, al Dr. Víctor Arturo Pesino.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-137/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/137.26/PE/AC"
+   },
+   {
+    "texto": "O.D. 124/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/124"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2791"
+ },
+ {
+  "id": "s2792",
+  "camara": "Senado",
+  "fecha": "2026-07-16",
+  "numero": "4",
+  "titulo": "Acuerdo para designar Vocal de la Cámara Nacional de Apelaciones en lo Comercial de la Capital Federal, Sala C, al Dr. Javier Jorge Cosentino.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-173/26-AC",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/173.26/PE/AC"
+   },
+   {
+    "texto": "O.D. 216/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/216"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2792"
+ },
+ {
+  "id": "s2793",
+  "camara": "Senado",
+  "fecha": "2026-07-16",
+  "numero": "5",
+  "titulo": "Declaración de la ciudad de San Miguel de Tucumán como capital simbólica de la República Argentina, el 9 de julio de cada año. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "S-320/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/320.26/S/PL"
+   },
+   {
+    "texto": "S-564/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/564.26/S/PL"
+   },
+   {
+    "texto": "O.D. 152/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/152"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2793"
+ },
+ {
+  "id": "s2794",
+  "camara": "Senado",
+  "fecha": "2026-07-16",
+  "numero": "6",
+  "titulo": "Moción para pasar a un cuarto intermedio hasta el 6 de agosto para el tratamiento del proyecto de Ley de Inviolabilidad de la Propiedad Privada.",
+  "tipo": "Otra",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2794"
+ },
+ {
+  "id": "s2798",
+  "camara": "Senado",
+  "fecha": "2026-08-06",
+  "numero": "10",
+  "titulo": "Inviolabilidad de la Propiedad Privada. Capítulo II.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "PE-13/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/13.26/PE/PL"
+   },
+   {
+    "texto": "O.D. 104/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/104"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2798"
+ },
+ {
+  "id": "s2819",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "15",
+  "titulo": "Marco Regulatorio de Biocombustibles.",
+  "tipo": "En general",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 362/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/362"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2819"
+ },
+ {
+  "id": "s2830",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "3",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículo 1.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2830"
+ },
+ {
+  "id": "s2834",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "7",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículos 5 y 6.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2834"
+ },
+ {
+  "id": "s2842",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "15",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículo 18.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2842"
+ },
+ {
+  "id": "s2848",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "1",
+  "titulo": "Régimen de Incentivo para Inversiones Relevantes.",
+  "tipo": "En general",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 413/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/413"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2848"
+ },
+ {
+  "id": "s2852",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "5",
+  "titulo": "Régimen de Incentivo para Inversiones Relevantes. Artículo 5.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 413/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/413"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2852"
+ },
+ {
+  "id": "s2877",
+  "camara": "Senado",
+  "fecha": "2026-11-19",
+  "numero": "4",
+  "titulo": "Acuerdo para promover al grado inmediato superior al General de Brigada Sebastián Ignacio Ibáñez.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 407/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/407"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2877"
+ },
+ {
+  "id": "s2891",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "2",
+  "titulo": "Acuerdo para la designación de jueces, conjueces, fiscales y defensores públicos; y para ascensos de funcionarios del Servicio Exterior de la Nación. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 477/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/477"
+   },
+   {
+    "texto": "O.D. 478/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/478"
+   },
+   {
+    "texto": "O.D. 479/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/479"
+   },
+   {
+    "texto": "O.D. 480/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/480"
+   },
+   {
+    "texto": "O.D. 481/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/481"
+   },
+   {
+    "texto": "O.D. 482/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/482"
+   },
+   {
+    "texto": "O.D. 483/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/483"
+   },
+   {
+    "texto": "O.D. 484/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/484"
+   },
+   {
+    "texto": "O.D. 485/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/485"
+   },
+   {
+    "texto": "O.D. 486/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/486"
+   },
+   {
+    "texto": "O.D. 487/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/487"
+   },
+   {
+    "texto": "O.D. 488/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/488"
+   },
+   {
+    "texto": "O.D. 489/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/489"
+   },
+   {
+    "texto": "O.D. 490/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/490"
+   },
+   {
+    "texto": "O.D. 491/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/491"
+   },
+   {
+    "texto": "O.D. 492/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/492"
+   },
+   {
+    "texto": "O.D. 493/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/493"
+   },
+   {
+    "texto": "O.D. 494/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/494"
+   },
+   {
+    "texto": "O.D. 495/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/495"
+   },
+   {
+    "texto": "O.D. 496/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/496"
+   },
+   {
+    "texto": "O.D. 497/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/497"
+   },
+   {
+    "texto": "O.D. 498/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/498"
+   },
+   {
+    "texto": "O.D. 499/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/499"
+   },
+   {
+    "texto": "O.D. 500/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/500"
+   },
+   {
+    "texto": "O.D. 501/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/501"
+   },
+   {
+    "texto": "O.D. 502/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/502"
+   },
+   {
+    "texto": "O.D. 503/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/503"
+   },
+   {
+    "texto": "O.D. 504/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/504"
+   },
+   {
+    "texto": "O.D. 505/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/505"
+   },
+   {
+    "texto": "O.D. 506/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/506"
+   },
+   {
+    "texto": "O.D. 507/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/507"
+   },
+   {
+    "texto": "O.D. 508/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/508"
+   },
+   {
+    "texto": "O.D. 509/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/509"
+   },
+   {
+    "texto": "O.D. 510/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/510"
+   },
+   {
+    "texto": "O.D. 511/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/511"
+   },
+   {
+    "texto": "O.D. 512/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/512"
+   },
+   {
+    "texto": "O.D. 513/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/513"
+   },
+   {
+    "texto": "O.D. 514/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/514"
+   },
+   {
+    "texto": "O.D. 515/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/515"
+   },
+   {
+    "texto": "O.D. 516/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/516"
+   },
+   {
+    "texto": "O.D. 517/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/517"
+   },
+   {
+    "texto": "O.D. 518/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/518"
+   },
+   {
+    "texto": "O.D. 519/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/519"
+   },
+   {
+    "texto": "O.D. 520/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/520"
+   },
+   {
+    "texto": "O.D. 521/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/521"
+   },
+   {
+    "texto": "O.D. 522/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/522"
+   },
+   {
+    "texto": "O.D. 523/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/523"
+   },
+   {
+    "texto": "O.D. 524/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/524"
+   },
+   {
+    "texto": "O.D. 525/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/525"
+   },
+   {
+    "texto": "O.D. 526/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/526"
+   },
+   {
+    "texto": "O.D. 527/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/527"
+   },
+   {
+    "texto": "O.D. 528/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/528"
+   },
+   {
+    "texto": "O.D. 529/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/529"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2891"
+ },
+ {
+  "id": "s2906",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "17",
+  "titulo": "Combate contra el juego ilegal.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "S-2044/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2044.26/S/PL"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2906"
+ },
+ {
+  "id": "s2909",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "20",
+  "titulo": "Prórroga por un año de la vigencia del Estatuto del Periodista.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "S-1472/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/1472.26/S/PL"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2909"
+ },
+ {
+  "id": "s2811",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "7",
+  "titulo": "Inocencia Fiscal II. Título III.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 372/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/372"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2811"
+ },
+ {
+  "id": "s2812",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "8",
+  "titulo": "Inocencia Fiscal II. Título IV.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2812"
+ },
+ {
+  "id": "s2817",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "13",
+  "titulo": "Creación del Parque Interjurisdiccional Marino Monte León.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 339/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/339"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2817"
+ },
+ {
+  "id": "s2823",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "19",
+  "titulo": "Marco Regulatorio de Biocombustibles. Título I, capítulo IV.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 362/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/362"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2823"
+ },
+ {
+  "id": "s2833",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "6",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículo 4.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2833"
+ },
+ {
+  "id": "s2836",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "9",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículos 8, 9, 10 y 11.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2836"
+ },
+ {
+  "id": "s2841",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "14",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículos 16 y 17.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2841"
+ },
+ {
+  "id": "s2843",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "16",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículo 19.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2843"
+ },
+ {
+  "id": "s2849",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "2",
+  "titulo": "Régimen de Incentivo para Inversiones Relevantes. Artículos 1 y 2.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 413/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/413"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2849"
+ },
+ {
+  "id": "s2850",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "3",
+  "titulo": "Régimen de Incentivo para Inversiones Relevantes. Artículo 3.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 413/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/413"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2850"
+ },
+ {
+  "id": "s2851",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "4",
+  "titulo": "Régimen de Incentivo para Inversiones Relevantes. Artículo 4.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 413/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/413"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2851"
+ },
+ {
+  "id": "s2853",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "6",
+  "titulo": "Régimen de Incentivo para Inversiones Relevantes. Artículos 6 y 6 Bis.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 413/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/413"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2853"
+ },
+ {
+  "id": "s2862",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "15",
+  "titulo": "Régimen de Incentivo para Inversiones Relevantes. Artículos 16 al 20.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "",
+  "expedientes": [
+   {
+    "texto": "O.D. 413/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/413"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2862"
+ },
+ {
+  "id": "s2866",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "19",
+  "titulo": "Marco regulatorio del mercado de carbono. Artículos 15 al 29.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 366/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/366"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2866"
+ },
+ {
+  "id": "s2878",
+  "camara": "Senado",
+  "fecha": "2026-11-19",
+  "numero": "5",
+  "titulo": "Fortalecimiento, sostenibilidad y eficiencia permanente del sistema de Discapacidad.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 420/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/420"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2878"
+ },
+ {
+  "id": "s2893",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "4",
+  "titulo": "Reforma electoral. Artículos 1º a 6.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Absoluta",
+  "expedientes": [
+   {
+    "texto": "O.D. 434/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/434"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2893"
+ },
+ {
+  "id": "s2898",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "9",
+  "titulo": "Reforma electoral. Artículo 10.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Absoluta",
+  "expedientes": [
+   {
+    "texto": "O.D. 434/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/434"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2898"
+ },
+ {
+  "id": "s2903",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "14",
+  "titulo": "Artículo nuevo.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Absoluta",
+  "expedientes": [
+   {
+    "texto": "O.D. 434/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/434"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2903"
+ },
+ {
+  "id": "s2904",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "15",
+  "titulo": "Reforma electoral. Artículos 23 al 25.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Absoluta",
+  "expedientes": [
+   {
+    "texto": "O.D. 434/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/434"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2904"
+ },
+ {
+  "id": "s2907",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "18",
+  "titulo": "Institución del 26 de agosto como Día Nacional del Veterano y de los Caídos Indígenas en la Guerra de Malvinas.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 429/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/429"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2907"
+ },
+ {
+  "id": "s2911",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "22",
+  "titulo": "Moción de tratamiento sobre tablas del expediente S-611/26.",
+  "tipo": "Habilitación trat sobre tablas",
+  "resultado": "NEGATIVO",
+  "mayoria": "Dos tercios de miembros presentes",
+  "expedientes": [
+   {
+    "texto": "S-611/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/611.26/S/PL"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2911"
+ },
+ {
+  "id": "s2801",
+  "camara": "Senado",
+  "fecha": "2026-08-27",
+  "numero": "1",
+  "titulo": "Acuerdo para designaciones en el Poder Judicial y el Ministerio Público Fiscal (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 243/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/243"
+   },
+   {
+    "texto": "O.D. 244/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/244"
+   },
+   {
+    "texto": "O.D. 245/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/245"
+   },
+   {
+    "texto": "O.D. 246/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/246"
+   },
+   {
+    "texto": "O.D. 247/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/247"
+   },
+   {
+    "texto": "O.D. 248/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/248"
+   },
+   {
+    "texto": "O.D. 249/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/249"
+   },
+   {
+    "texto": "O.D. 250/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/250"
+   },
+   {
+    "texto": "O.D. 251/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/251"
+   },
+   {
+    "texto": "O.D. 252/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/252"
+   },
+   {
+    "texto": "O.D. 253/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/253"
+   },
+   {
+    "texto": "O.D. 254/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/254"
+   },
+   {
+    "texto": "O.D. 258/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/258"
+   },
+   {
+    "texto": "O.D. 259/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/259"
+   },
+   {
+    "texto": "O.D. 260/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/260"
+   },
+   {
+    "texto": "O.D. 261/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/261"
+   },
+   {
+    "texto": "O.D. 262/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/262"
+   },
+   {
+    "texto": "O.D. 263/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/263"
+   },
+   {
+    "texto": "O.D. 264/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/264"
+   },
+   {
+    "texto": "O.D. 265/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/265"
+   },
+   {
+    "texto": "O.D. 266/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/266"
+   },
+   {
+    "texto": "O.D. 267/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/267"
+   },
+   {
+    "texto": "O.D. 268/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/268"
+   },
+   {
+    "texto": "O.D. 269/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/269"
+   },
+   {
+    "texto": "O.D. 270/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/270"
+   },
+   {
+    "texto": "O.D. 279/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/279"
+   },
+   {
+    "texto": "O.D. 280/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/280"
+   },
+   {
+    "texto": "O.D. 281/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/281"
+   },
+   {
+    "texto": "O.D. 282/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/282"
+   },
+   {
+    "texto": "O.D. 283/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/283"
+   },
+   {
+    "texto": "O.D. 284/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/284"
+   },
+   {
+    "texto": "O.D. 285/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/285"
+   },
+   {
+    "texto": "O.D. 286/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/286"
+   },
+   {
+    "texto": "O.D. 287/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/287"
+   },
+   {
+    "texto": "O.D. 288/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/288"
+   },
+   {
+    "texto": "O.D. 289/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/289"
+   },
+   {
+    "texto": "O.D. 290/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/290"
+   },
+   {
+    "texto": "O.D. 291/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/291"
+   },
+   {
+    "texto": "O.D. 293/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/293"
+   },
+   {
+    "texto": "O.D. 294/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/294"
+   },
+   {
+    "texto": "O.D. 295/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/295"
+   },
+   {
+    "texto": "O.D. 296/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/296"
+   },
+   {
+    "texto": "O.D. 297/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/297"
+   },
+   {
+    "texto": "O.D. 298/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/298"
+   },
+   {
+    "texto": "O.D. 299/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/299"
+   },
+   {
+    "texto": "O.D. 300/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/300"
+   },
+   {
+    "texto": "O.D. 301/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/301"
+   },
+   {
+    "texto": "O.D. 302/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/302"
+   },
+   {
+    "texto": "O.D. 303/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/303"
+   },
+   {
+    "texto": "O.D. 304/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/304"
+   },
+   {
+    "texto": "O.D. 305/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/305"
+   },
+   {
+    "texto": "O.D. 306/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/306"
+   },
+   {
+    "texto": "O.D. 307/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/307"
+   },
+   {
+    "texto": "O.D. 308/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/308"
+   },
+   {
+    "texto": "O.D. 309/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/309"
+   },
+   {
+    "texto": "O.D. 310/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/310"
+   },
+   {
+    "texto": "O.D. 311/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/311"
+   },
+   {
+    "texto": "O.D. 312/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/312"
+   },
+   {
+    "texto": "O.D. 313/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/313"
+   },
+   {
+    "texto": "O.D. 314/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/314"
+   },
+   {
+    "texto": "O.D. 315/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/315"
+   },
+   {
+    "texto": "O.D. 316/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/316"
+   },
+   {
+    "texto": "O.D. 317/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/317"
+   },
+   {
+    "texto": "O.D. 318/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/318"
+   },
+   {
+    "texto": "O.D. 319/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/319"
+   },
+   {
+    "texto": "O.D. 320/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/320"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2801"
+ },
+ {
+  "id": "s2802",
+  "camara": "Senado",
+  "fecha": "2026-08-27",
+  "numero": "2",
+  "titulo": "Acuerdo para designar Vocal de la Cámara Nacional de Apelaciones en lo Criminal y Correccional Federal de la Capital Federal, Sala I, a Pablo Daniel Bertuzzi.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 292/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/292"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2802"
+ },
+ {
+  "id": "s2803",
+  "camara": "Senado",
+  "fecha": "2026-08-27",
+  "numero": "3",
+  "titulo": "Tratado con Ucrania sobre Traslado de Personas Sentenciadas. Enmienda al Protocolo de Montevideo sobre el Comercio de Servicios del Mercosur. Tratado de Extradición con la República de Chile. Tratado de Medellín. Acuerdo de Libre Comercio entre los Estados de la Asociación Europea de Libre Comercio (AELC) y el Mercosur. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 114/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/114"
+   },
+   {
+    "texto": "O.D. 115/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/115"
+   },
+   {
+    "texto": "O.D. 120/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/120"
+   },
+   {
+    "texto": "O.D. 121/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/121"
+   },
+   {
+    "texto": "O.D. 257/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/257"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2803"
+ },
+ {
+  "id": "s2805",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "1",
+  "titulo": "Moción para el tratamiento sobre tablas del expediente S-1563/26.",
+  "tipo": "Habilitación trat sobre tablas",
+  "resultado": "NEGATIVO",
+  "mayoria": "Dos tercios de miembros presentes",
+  "expedientes": [
+   {
+    "texto": "S-1563/26-PL",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/1563.26/S/PL"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2805"
+ },
+ {
+  "id": "s2814",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "10",
+  "titulo": "Reconocimiento a Héroes Nacionales.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 337/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/337"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2814"
+ },
+ {
+  "id": "s2818",
+  "camara": "Senado",
+  "fecha": "2026-09-17",
+  "numero": "14",
+  "titulo": "Moción de cuarto intermedio.",
+  "tipo": "Otra",
+  "resultado": "NEGATIVO",
+  "mayoria": "Simple",
+  "expedientes": [],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2818"
+ },
+ {
+  "id": "s2835",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "8",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículo 7.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2835"
+ },
+ {
+  "id": "s2837",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "10",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículo 12.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2837"
+ },
+ {
+  "id": "s2847",
+  "camara": "Senado",
+  "fecha": "2026-09-24",
+  "numero": "17",
+  "titulo": "Modificación de la Carta Orgánica del Banco Central. Artículo 20.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 367/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/367"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2847"
+ },
+ {
+  "id": "s2864",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "17",
+  "titulo": "Marco regulatorio del mercado de carbono. Artículos 1 al 13.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "",
+  "expedientes": [
+   {
+    "texto": "O.D. 366/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/366"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2864"
+ },
+ {
+  "id": "s2865",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "18",
+  "titulo": "Marco regulatorio del mercado de carbono. Artículo 14.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 366/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/366"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2865"
+ },
+ {
+  "id": "s2867",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "20",
+  "titulo": "Modificaciones a la Ley Nacional de Salud Mental.",
+  "tipo": "En general",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 409/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/409"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2867"
+ },
+ {
+  "id": "s2869",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "22",
+  "titulo": "Modificaciones a la Ley Nacional de Salud Mental. Artículos 23 y 24.",
+  "tipo": "En particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 409/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/409"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2869"
+ },
+ {
+  "id": "s2871",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "24",
+  "titulo": "Cartas gastronómicas adaptadas con pictogramas.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 241/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/241"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2871"
+ },
+ {
+  "id": "s2873",
+  "camara": "Senado",
+  "fecha": "2026-10-29",
+  "numero": "26",
+  "titulo": "Promoción de la Educación Emocional.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 370/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/370"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2873"
+ },
+ {
+  "id": "s2884",
+  "camara": "Senado",
+  "fecha": "2026-11-19",
+  "numero": "11",
+  "titulo": "Designación de integrantes del Comité Nacional para la Prevención de la Tortura.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 421/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/421"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2884"
+ },
+ {
+  "id": "s2885",
+  "camara": "Senado",
+  "fecha": "2026-11-19",
+  "numero": "12",
+  "titulo": "Promoción de los Derechos de las niñas, niños y adolescentes.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 418/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/418"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2885"
+ },
+ {
+  "id": "s2914",
+  "camara": "Senado",
+  "fecha": "2026-11-26",
+  "numero": "25",
+  "titulo": "Establecimiento del 2 de mayo como Día Nacional para la Prevención del Bullying y otras formas de violencia y acoso escolar. Realización anual de la jornada \"Argentina contra el bullying: por una escuela libre de acoso y discriminación\" en los establecimientos educativos del país. (.",
+  "tipo": "En general y en particular",
+  "resultado": "AFIRMATIVO",
+  "mayoria": "Simple",
+  "expedientes": [
+   {
+    "texto": "O.D. 138/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/138"
+   },
+   {
+    "texto": "O.D. 357/2026",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/357"
+   }
+  ],
+  "url": "https://www.senado.gob.ar/votaciones/detalleActa/2914"
+ }
+]
