@@ -357,6 +357,8 @@
         botonGrande('#/vivos', '🗳️', 'Se está por decidir', 'Todavía no se votó. <strong>Tu opinión puede influir.</strong>', ' style="border-color:var(--verde)"') +
         botonGrande('#/decidido', '📜', 'Ya decidido', (decididas ? decididas + (decididas === 1 ? ' norma que ya rige' : ' normas que ya rigen') : 'Normas que ya rigen') + '. Opiná igual.') +
         botonGrande('#/compras', '🧾', '¿En qué gasta el Estado?', compras) +
+        (e.nivel !== 'municipal' ? botonGrande(e.nivel === 'provincial' ? '#/congreso/p/TUC' : '#/congreso', '🏛️', 'Qué hace cada legislador',
+          e.nivel === 'provincial' ? 'Los senadores y diputados nacionales de Tucumán: qué proyectos firmaron y cómo votaron' : 'Mapa del país: qué proyectos firmó y cómo votó cada senador y diputado') : '') +
       '</div>' +
       pieNota() +
       '</main>', nombreLugar(e));
@@ -1275,6 +1277,12 @@
     pintar(barra() + '<main><h1>No encontramos esa página</h1><a class="boton secundario" href="#/">Ir al inicio</a></main>');
   }
 
+  // Utilidades que usan otras pantallas (congreso.js).
+  window.Lupa = {
+    barra: barra, pintar: pintar, esc: esc, fecha: fecha, botonGrande: botonGrande, legible: legible, corto: corto,
+    eleccion: eleccion, buscadorHTML: buscadorHTML, activarBuscador: activarBuscador, noEncontrada: function () { noEncontrada(); }
+  };
+
   // ---------- navegación ----------
   function ruta() {
     var h = location.hash.replace(/^#\/?/, '');
@@ -1286,6 +1294,7 @@
     if (p[0] === 'decidido') return pantallaDecidido();
     if (p[0] === 'como-funciona') return comoFunciona();
     if (p[0] === 'estado') return pantallaEstado();
+    if (p[0] === 'congreso' && window.LupaCongreso) return window.LupaCongreso(p.slice(1));
     if (p[0] === 'agenda') { if (!p[1]) return agendaInicio(); if (p[1] === 'temas') return agendaTemas(); if (p[1] === 'ranking') return agendaRanking(); if (p[1] === 'iniciativa') return agendaIniciativa(); if (p[1] === 'p' && p[2]) return agendaProyecto(decodeURIComponent(p[2])); }
     if (p[0] === 'compras' && eleccion().nivel === 'nacional' && !p[1]) return comprasInicio();
     if (p[0] === 'compras' && eleccion().nivel !== 'provincial') {
