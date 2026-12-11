@@ -153,6 +153,38 @@
     var h = app.querySelector('h1'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
   }
 
+  // ---------- buscador simple: un cuadro, filtra mientras escribís ----------
+  // Busca en lo que ya está en pantalla (que es solo lo del lugar elegido), sin
+  // distinguir acentos ni mayúsculas. Los renglones con data-buscable se filtran;
+  // los que tienen data-extra están ocultos hasta que una búsqueda los encuentra.
+  function buscadorHTML() {
+    return '<div class="buscador"><input id="busca" class="campo grande" type="search" inputmode="search" autocomplete="off" placeholder="Buscá una palabra" aria-label="Buscá una palabra">' +
+      '<p id="busca-res" class="chico" aria-live="polite"></p></div>';
+  }
+  function activarBuscador() {
+    var campo = document.getElementById('busca'), res = document.getElementById('busca-res'), espera;
+    if (!campo) return;
+    function filtrar() {
+      var q = sinAcentos(campo.value.trim()), n = 0;
+      app.querySelectorAll('[data-buscable]').forEach(function (el) {
+        var ok = q ? sinAcentos(el.textContent).indexOf(q) >= 0 : !el.hasAttribute('data-extra');
+        el.hidden = !ok; if (ok && q) n++;
+      });
+      // Títulos y desplegables sin resultados se ocultan; con resultados se abren.
+      app.querySelectorAll('[data-grupo]').forEach(function (g) {
+        var hay = g.querySelector('[data-buscable]:not([hidden])');
+        g.hidden = !!q && !hay;
+        if (g.tagName === 'DETAILS') g.open = !!q && !!hay;
+        var t = g.previousElementSibling;
+        if (t && t.hasAttribute('data-titulo')) t.hidden = g.hidden;
+      });
+      app.querySelectorAll('[data-sin-busqueda]').forEach(function (el) { el.hidden = !!q; });
+      res.textContent = !q ? '' : n ? (n === 1 ? 'Encontramos 1.' : 'Encontramos ' + n + '.') : 'No encontramos nada con esa palabra. Probá con otra.';
+    }
+    campo.addEventListener('input', function () { clearTimeout(espera); espera = setTimeout(filtrar, 150); });
+    campo.addEventListener('search', filtrar);
+  }
+
   // ---------- pantallas ----------
   // ---------- selector de jurisdicción (Nación · Provincia · Mi municipio) ----------
   var MUNICIPIOS = ['San Miguel de Tucumán', 'Yerba Buena', 'Tafí Viejo', 'Las Talitas', 'Banda del Río Salí',
@@ -224,15 +256,15 @@
     }
     if (!agenda) return '<p class="cargando chico">Cargando proyectos…</p>';
     var lista = proyectosVivos(e);
-    var filas = lista.slice(0, 3).map(function (p) {
-      return '<li><a class="norma-link" href="#/agenda/p/' + esc(p.id) + '"><div class="chips"><span class="chip vivo">Sin votar</span><span class="chip">' +
+    var filas = lista.map(function (p, i) {
+      return '<li data-buscable' + (i >= 3 ? ' data-extra hidden' : '') + '><a class="norma-link" href="#/agenda/p/' + esc(p.id) + '"><div class="chips"><span class="chip vivo">Sin votar</span><span class="chip">' +
         esc(p.jurisdiccion === 'Nación' ? 'Nación · ' + (p.camara === 'Senado' ? 'Senado' : 'Diputados') : 'Legislatura de Tucumán') + '</span><span class="chip">' + esc(p.estado) + '</span></div>' +
         '<span class="t" style="font-size:16px">' + esc(corto(legible(p.titulo), 120)) + '</span>' +
         '<span class="meta">Expte. ' + esc(p.expediente) + ' · ingresó el ' + esc(fecha(p.ingreso)) + '</span></a></li>';
     }).join('');
-    return '<ul class="lista-normas">' + filas + '</ul>' +
-      '<a class="boton principal" href="#/agenda">Ver los ' + lista.length + ' proyectos sin votar y elegir prioridades</a>' +
-      '<a class="boton secundario" href="#/agenda/ranking">Ver qué temas quiere la gente y cuántas firmas faltan</a>';
+    return '<ul class="lista-normas" data-grupo>' + filas + '</ul>' +
+      '<a class="boton principal" data-sin-busqueda href="#/agenda">Ver los ' + lista.length + ' proyectos sin votar y elegir prioridades</a>' +
+      '<a class="boton secundario" data-sin-busqueda href="#/agenda/ranking">Ver qué temas quiere la gente y cuántas firmas faltan</a>';
   }
 
   // ---------- navegación para "Doña Rosa": 1) ¿de dónde? 2) ¿qué querés ver? ----------
@@ -247,7 +279,7 @@
   }
   function filaNorma(n) {
     var r = local().respuestas[n.id];
-    return '<li><a class="norma-link" href="#/n/' + esc(n.id) + '">' +
+    return '<li data-buscable><a class="norma-link" href="#/n/' + esc(n.id) + '">' +
       '<div class="chips">' + estadoNorma(n).chip + '<span class="chip">' + esc(n.fuente.jurisdiccion) + '</span><span class="chip">' + esc(n.tema) + '</span>' +
       (r ? '<span class="chip ok">Ya opinaste ✓</span>' : '') + '</div>' +
       '<span class="t">' + esc(n.titulo) + '</span>' +
@@ -341,12 +373,17 @@
       '<div class="lugar"><span class="chip">' + esc(nombreLugar(e)) + '</span> <span class="chip vivo">Todavía se puede cambiar</span></div>' +
       '<h1>Se está por decidir</h1>' +
       '<p>Son proyectos que todavía no se votaron. Si opinás ahora, tu opinión llega <strong>antes</strong> de que decidan.</p>' +
-      (dnus.length ? '<h2>Decretos que ya rigen pero el Congreso puede rechazar</h2><ul class="lista-normas">' + dnus.map(filaNorma).join('') + '</ul><h2>Proyectos sin votar</h2>' : '') +
+      (e.nivel !== 'municipal' ? buscadorHTML() : '') +
+      (dnus.length ? '<h2 data-titulo>Decretos que ya rigen pero el Congreso puede rechazar</h2><ul class="lista-normas" data-grupo>' + dnus.map(filaNorma).join('') + '</ul><h2 data-sin-busqueda>Proyectos sin votar</h2>' : '') +
       '<div id="vivos">' + vivosHTML(e) + '</div>' +
       '</main>', 'Se está por decidir');
+    activarBuscador();
     if (!agenda && e.nivel !== 'municipal') cargarAgenda().then(function () {
       var el = document.getElementById('vivos');
-      if (el && /^#\/vivos/.test(location.hash)) el.innerHTML = vivosHTML(eleccion());
+      if (el && /^#\/vivos/.test(location.hash)) {
+        el.innerHTML = vivosHTML(eleccion());
+        var c = document.getElementById('busca'); if (c && c.value) c.dispatchEvent(new Event('search'));
+      }
     }).catch(function () {
       var el = document.getElementById('vivos');
       if (el) el.innerHTML = '<a class="boton principal" href="#/agenda">Ver los proyectos sin votar</a>';
@@ -367,8 +404,9 @@
       '<p>Estas normas ya se aprobaron y se publicaron en el Boletín Oficial. Ya rigen. Tu opinión no las cambia, pero muestra qué piensa la gente.</p>' +
       '<p class="chico">En cada una te contamos qué dice en palabras simples, respondés 3 preguntas cortas y das tu opinión.</p>' +
       avisoModo() +
-      (lista.length ? '<p class="chico">' + hechas + ' de ' + lista.length + ' respondidas en este celular.</p><ul class="lista-normas">' + lista.map(filaNorma).join('') + '</ul>' : vacioHTML(e)) +
+      (lista.length ? buscadorHTML() + '<p class="chico" data-sin-busqueda>' + hechas + ' de ' + lista.length + ' respondidas en este celular.</p><ul class="lista-normas" data-grupo>' + lista.map(filaNorma).join('') + '</ul>' : vacioHTML(e)) +
       '</main>', 'Ya decidido');
+    activarBuscador();
     app.querySelectorAll('[data-nivel]').forEach(function (b) {
       b.addEventListener('click', function () { location.hash = '#/donde'; });
     });
@@ -683,7 +721,7 @@
       var p = u.moneda === 'USD' ? dolares(u.precio) : pesos(u.precio);
       return '<p class="precio chico">' + esc(u.descripcion) + ': <strong>' + esc(p) + '</strong> por ' + esc(u.unidad) + '</p>';
     }).join('');
-    return '<li class="tarjeta">' +
+    return '<li class="tarjeta" data-buscable>' +
       '<p class="chico muted">' + esc(a.organismo) + ' · ' + esc(a.procedimiento) + '</p>' +
       '<h3>' + esc(a.objeto) + '</h3>' +
       '<p><strong>' + esc(monto) + '</strong>' + (a.participacion != null ? ' <span class="muted chico">(' + String(a.participacion).replace('.', ',') + ' % de lo publicado)</span>' : '') + '</p>' +
@@ -699,11 +737,11 @@
       var grandes = d.adjudicaciones.filter(function (a) { return a.en_pareto; });
       var resto = d.adjudicaciones.filter(function (a) { return !a.en_pareto; });
       var pend = (d.sin_adjudicacion_publicada || []).map(function (p) {
-        return '<li>' + esc(p.organismo) + ', ' + esc(p.procedimiento) + ': ' + esc(p.objeto) + ', presupuesto oficial ' + esc(pesos(p.presupuesto_oficial)) +
+        return '<li data-buscable>' + esc(p.organismo) + ', ' + esc(p.procedimiento) + ': ' + esc(p.objeto) + ', presupuesto oficial ' + esc(pesos(p.presupuesto_oficial)) +
           ' (apertura ' + esc(p.apertura) + '). <a href="' + esc(p.url) + '" target="_blank" rel="noopener">Llamado en el portal</a> · <a href="' + esc(p.boletin_llamado) + '" target="_blank" rel="noopener">aviso en el Boletín</a></li>';
       }).join('');
       var sinMonto = (d.sin_monto_legible || []).map(function (p) {
-        return '<li>' + esc(p.organismo) + ', ' + esc(p.procedimiento) + ': ' + esc(p.objeto) + ' (' + esc(p.fecha_boletin) + '). <a href="' + esc(p.url) + '" target="_blank" rel="noopener">Ver el aviso</a></li>';
+        return '<li data-buscable>' + esc(p.organismo) + ', ' + esc(p.procedimiento) + ': ' + esc(p.objeto) + ' (' + esc(p.fecha_boletin) + '). <a href="' + esc(p.url) + '" target="_blank" rel="noopener">Ver el aviso</a></li>';
       }).join('');
       var intro = nacion
         ? '<p>Adjudicaciones del Gobierno nacional publicadas en el Boletín Oficial de la Nación (sección contrataciones): qué se contrató, a quién y por cuánto. Cada monto tiene la cita textual del aviso.</p>'
@@ -714,16 +752,17 @@
       pintar(barra({ volver: '#/menu', volverTexto: 'Volver' }) +
         '<main>' +
         '<div class="chips"><span class="chip">Auditoría ciudadana</span><span class="chip">' + esc(nacion ? 'El país' : d.jurisdiccion) + '</span><span class="chip aviso">Prototipo</span></div>' +
-        '<h1>¿Qué está comprando el Estado y a cuánto?</h1>' + intro +
+        '<h1>¿Qué está comprando el Estado y a cuánto?</h1>' + intro + buscadorHTML() +
         '<div class="tarjeta nota"><p class="chico"><strong>' + d.adjudicaciones.length + ' adjudicaciones en pesos, ' + esc(pesos(d.total_ars)) + ' en total.</strong>' +
           (grandes.length ? ' Las ' + grandes.length + ' más grandes suman el ' + Math.round(100 * d.pareto) + ' %.' : '') + (nacion ? '' : ' Buscado el ' + esc(fecha(d.buscado)) + '.') + '</p>' + nota + '</div>' +
-        (grandes.length ? '<h2>Las más grandes</h2><ul class="lista-adj">' + grandes.map(function (a) { return filaAdjudicacion(a, 'ARS'); }).join('') + '</ul>' : '') +
-        (resto.length ? '<details class="tarjeta"><summary>Ver las otras ' + resto.length + '</summary><ul class="lista-adj">' + resto.map(function (a) { return filaAdjudicacion(a, 'ARS'); }).join('') + '</ul></details>' : '') +
-        (d.en_dolares.length ? '<h2>Adjudicadas en dólares</h2><p class="chico">No se suman a los pesos.</p><ul class="lista-adj">' + d.en_dolares.map(function (a) { return filaAdjudicacion(a, 'USD'); }).join('') + '</ul>' : '') +
-        (sinMonto ? '<details class="tarjeta"><summary>Otras ' + (d.sin_monto_legible || []).length + ' adjudicaciones con el monto en otro formato</summary><p class="chico">No pudimos leer un único monto con su cita (por ejemplo, varias empresas por renglón). Están acá con el enlace al aviso oficial y no se suman.</p><ul>' + sinMonto + '</ul></details>' : '') +
-        (pend ? '<section class="tarjeta"><h2>Llamados grandes sin adjudicación publicada</h2><p class="chico">Están en el portal con su presupuesto oficial, pero no encontramos su decreto de adjudicación en el Boletín. No quiere decir que no se hayan adjudicado.</p><ul>' + pend + '</ul></section>' : '') +
+        (grandes.length ? '<h2 data-titulo>Las más grandes</h2><ul class="lista-adj" data-grupo>' + grandes.map(function (a) { return filaAdjudicacion(a, 'ARS'); }).join('') + '</ul>' : '') +
+        (resto.length ? '<details class="tarjeta" data-grupo><summary>Ver las otras ' + resto.length + '</summary><ul class="lista-adj">' + resto.map(function (a) { return filaAdjudicacion(a, 'ARS'); }).join('') + '</ul></details>' : '') +
+        (d.en_dolares.length ? '<h2 data-sin-busqueda>Adjudicadas en dólares</h2><p class="chico" data-sin-busqueda>No se suman a los pesos.</p><ul class="lista-adj" data-grupo>' + d.en_dolares.map(function (a) { return filaAdjudicacion(a, 'USD'); }).join('') + '</ul>' : '') +
+        (sinMonto ? '<details class="tarjeta" data-grupo><summary>Otras ' + (d.sin_monto_legible || []).length + ' adjudicaciones con el monto en otro formato</summary><p class="chico">No pudimos leer un único monto con su cita. Están acá con el enlace al aviso oficial y no se suman.</p><ul>' + sinMonto + '</ul></details>' : '') +
+        (pend ? '<section class="tarjeta" data-grupo><h2>Llamados grandes sin adjudicación publicada</h2><p class="chico">Están en el portal con su presupuesto oficial, pero no encontramos su decreto de adjudicación en el Boletín. No quiere decir que no se hayan adjudicado.</p><ul>' + pend + '</ul></section>' : '') +
         (nacion ? '' : '<a class="boton secundario" href="#/compras/anteriores">Prototipo: precios por unidad en compras anteriores</a>') +
         '</main>', 'Compras');
+      activarBuscador();
     }).catch(function () {
       if (nacion) return sinDatosNivel('¿En qué gasta el Estado?', 'Todavía no tenemos las compras del Estado nacional. El robot diario las empieza a bajar del Boletín Oficial de la Nación; en cuanto haya datos aparecen acá, cada monto con su cita.');
       pintar(barra({ volver: '#/menu', volverTexto: 'Volver' }) + '<main><p class="cargando">No se pudieron cargar las compras.</p></main>');
@@ -1193,6 +1232,21 @@
       (e.ultima_ingesta ? 'Datos oficiales revisados el ' + esc(horaAr(e.ultima_ingesta)) : 'Todavía no hay una revisión de datos') + '. ' +
       (mal ? '<strong>Hay demoras o fallas en la actualización.</strong>' : 'La actualización automática funciona.') + '</span></a>';
   }
+  var RESULTADO = { success: 'salió bien', failure: 'falló', cancelled: 'se canceló', timed_out: 'tardó demasiado y se cortó' };
+  function robotsHTML(robots) {
+    if (!robots || !robots.length) return '';
+    return '<section class="tarjeta"><h2>Los robots</h2><p class="chico">Verde: anda bien. Rojo: hay que mirarlo.</p><ul class="robots">' +
+      robots.map(function (r) {
+        var mal = r.estado === 'problema';
+        return '<li class="robot ' + (mal ? 'mal' : 'bien') + '"><span class="punto" aria-hidden="true"></span><div>' +
+          '<strong>' + esc(r.nombre) + '</strong> <span class="chico">' + (mal ? 'Con problemas' : 'Anda bien') + '</span>' +
+          '<p class="chico">' + esc(r.donde) + (r.cuando ? ' · ' + esc(r.cuando) : '') + '</p>' +
+          (r.ultima ? '<p class="chico">Última vez: ' + esc(horaAr(r.ultima)) + ', ' + esc(RESULTADO[r.resultado] || r.resultado || 'sin resultado') +
+            (r.enlace ? ' · <a href="' + esc(r.enlace) + '" target="_blank" rel="noopener">ver ↗</a>' : '') + '.</p>' : '<p class="chico">Todavía no corrió.</p>') +
+          (mal && r.detalle ? '<p class="chico">' + esc(r.detalle) + '</p>' : '') +
+          '</div></li>';
+      }).join('') + '</ul></section>';
+  }
   function pantallaEstado() {
     cargarEstado().then(function (e) {
       var cuerpo;
@@ -1207,8 +1261,9 @@
         cuerpo = lineaEstado(e).replace('<a ', '<div ').replace('</a>', '</div>').replace(/ href="[^"]*"/, '') +
           '<section class="tarjeta"><h2>Problemas</h2>' + (prob ? '<ul class="lista-simple">' + prob + '</ul>' : '<p>Ninguno.</p>') +
           (e.issue ? '<p class="chico"><a href="' + esc(e.issue) + '" target="_blank" rel="noopener">Seguimiento público del problema ↗</a></p>' : '') + '</section>' +
+          robotsHTML(e.robots) +
           (avisos ? '<section class="tarjeta"><h2>Avisos</h2><p class="chico">Cosas a mirar que no frenan la actualización.</p><ul class="lista-simple chico">' + avisos + '</ul></section>' : '') +
-          '<section class="tarjeta"><h2>Cómo funciona</h2><p>Todos los días hábiles a la mañana un programa descarga los boletines y los sitios oficiales. Un segundo programa, el guardián, revisa cada dos horas que esa descarga haya corrido, que no haya fallado y que cada fuente siga trayendo publicaciones. Si algo anda mal, lo avisa acá y abre un aviso público en el repositorio.</p>' +
+          '<section class="tarjeta"><h2>Cómo funciona</h2><p>Todos los días hábiles a la mañana dos programas traen los datos: uno descarga los boletines y los sitios oficiales, y otro las compras del país. Un tercero, el guardián, revisa cada dos horas que los dos hayan corrido, que no hayan fallado y que cada fuente siga trayendo publicaciones. Si algo anda mal, lo avisa acá y abre un aviso público en el repositorio.</p>' +
           (e.proxima_programada ? '<p class="chico">Próxima descarga programada: ' + esc(horaAr(e.proxima_programada)) + '.</p>' : '') +
           (e.generado ? '<p class="chico">Este estado cambió por última vez el ' + esc(horaAr(e.generado)) + '.</p>' : '') + '</section>';
       }
