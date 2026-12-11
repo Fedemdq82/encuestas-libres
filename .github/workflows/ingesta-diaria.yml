@@ -113,6 +113,8 @@ jobs:
           python -m piloto || echo "Fichas de la app sin actualizar: ver el error de arriba"
           # "Se está por decidir": suma los proyectos nuevos de Diputados.
           python -m piloto.agenda || echo "Agenda de la app sin actualizar: ver el error de arriba"
+          # "Ya decidido": las normas del Boletín que todavía no tienen ficha.
+          python -m piloto.boletin || echo "Lista del Boletín sin actualizar: ver el error de arriba"
           git add datos/ docs/app/datos/
           if git diff --cached --quiet; then
             echo "Sin novedades"

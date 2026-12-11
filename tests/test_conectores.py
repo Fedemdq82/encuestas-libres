@@ -228,3 +228,28 @@ def test_hcdn_si_falla_el_buscador_usa_el_portal(monkeypatch):
     monkeypatch.setattr(ckan, "descargar_a_disco", lambda s, u: FIXTURES / "hcdn.csv")
     items = list(hcdn.Hcdn().descargar(date(2000, 1, 1), date(2030, 1, 1)))
     assert items and all(x.item.extra.get("recurso_ckan") == "u" for x in items)
+
+
+def test_hcdn_rango_largo_por_tramos_y_tope_de_paginas(monkeypatch):
+    """El buscador corta en 50 páginas (la 51 da 422): se consulta por tramos."""
+    import json as _json
+    from datetime import date
+    import requests
+    fx = _json.loads((FIXTURES / "hcdn_buscador.json").read_text(encoding="utf-8"))
+    pedidos = []
+
+    def get(s, url, params=None, **kw):
+        pedidos.append(params)
+        if params["pagina"] == 2 and params["fecha_desde"] == "2026-10-06":
+            r = requests.Response()
+            r.status_code = 422
+            raise requests.HTTPError("422", response=r)
+        return _Resp(fx[f"pagina{params['pagina']}"])
+    monkeypatch.setattr(hcdn.http, "get", get)
+    assert hcdn.tramos(date(2026, 10, 6), date(2026, 12, 11), 30) == [
+        (date(2026, 10, 6), date(2026, 11, 4)), (date(2026, 11, 5), date(2026, 12, 4)),
+        (date(2026, 12, 5), date(2026, 12, 11))]
+    list(hcdn.Hcdn().descargar(date(2026, 10, 6), date(2026, 12, 11)))
+    rangos = {(p["fecha_desde"], p["fecha_hasta"]) for p in pedidos}
+    assert rangos == {("2026-10-06", "2026-11-04"), ("2026-11-05", "2026-12-04"),
+                      ("2026-12-05", "2026-12-11")}
