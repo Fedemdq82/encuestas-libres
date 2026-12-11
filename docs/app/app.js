@@ -231,7 +231,8 @@
         '<span class="meta">Expte. ' + esc(p.expediente) + ' · ingresó el ' + esc(fecha(p.ingreso)) + '</span></a></li>';
     }).join('');
     return '<ul class="lista-normas">' + filas + '</ul>' +
-      '<a class="boton principal" href="#/agenda">Ver los ' + lista.length + ' proyectos sin votar y elegir prioridades</a>';
+      '<a class="boton principal" href="#/agenda">Ver los ' + lista.length + ' proyectos sin votar y elegir prioridades</a>' +
+      '<a class="boton secundario" href="#/agenda/ranking">Ver qué temas quiere la gente y cuántas firmas faltan</a>';
   }
 
   // ---------- navegación para "Doña Rosa": 1) ¿de dónde? 2) ¿qué querés ver? ----------
@@ -833,6 +834,36 @@
     agendaFiltro.jur = nv === 'nacional' ? 'Nación' : nv === 'provincial' ? 'Tucumán' : '';
   })();
   var CNE = 'https://www.electoral.gob.ar/';
+  // Iniciativa popular nacional (art. 39 CN y Ley 24.747, art. 4): 1,5 % del padrón usado en la última elección de diputados nacionales.
+  // Padrón del 26/10/2025 según la Cámara Nacional Electoral: 35.987.634 en el país + residentes en el exterior = 36.478.360.
+  // Actualizar después de cada elección nacional.
+  var PADRON = { total: 36478360, eleccion: 'elecciones nacionales del 26/10/2025',
+    fuente: 'https://www.todojujuy.com/elecciones-2025-casi-36-millones-argentinos-habilitados-votar-el-26-octubre-n280440' };
+  // Temas que la Ley 24.747 (art. 3) excluye en todo o en parte de la iniciativa popular.
+  var TEMAS_CON_LIMITES = { economia_finanzas: 'impuestos ni presupuesto', relaciones_exteriores_defensa: 'tratados internacionales',
+    justicia_seguridad: 'temas penales', instituciones_estado: 'reformas de la Constitución' };
+  var META_FIRMAS = Math.ceil(PADRON.total * 0.015);
+  function miles(x) { return String(x).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
+  function barraMeta(apoyos, etiqueta) {
+    var falta = Math.max(0, META_FIRMAS - apoyos);
+    var pct = Math.min(100, apoyos / META_FIRMAS * 100);
+    return '<div class="meta-firmas">' +
+      '<div class="eti"><span>' + esc(etiqueta) + '</span><b>' + miles(apoyos) + ' de ' + miles(META_FIRMAS) + '</b></div>' +
+      '<div class="pista" role="img" aria-label="' + miles(apoyos) + ' de ' + miles(META_FIRMAS) + '"><i style="width:' + Math.max(pct, 1).toFixed(2) + '%"></i></div>' +
+      '<p class="falta">' + (falta ? 'Faltan <strong>' + miles(falta) + '</strong> para el 1,5 % del padrón' : '<strong>Se llegó al número</strong> del 1,5 % del padrón') + '</p>' +
+      '<p class="chico aviso-intencion">Son apoyos en esta app: <strong>muestran intención, no son firmas legales.</strong></p></div>';
+  }
+  function botonFirmar() {
+    return '<a class="boton-grande firmar" href="' + CNE + '" target="_blank" rel="noopener"><span class="icono" aria-hidden="true">✍️</span>' +
+      '<span class="textos"><span class="titulo">Firmar de verdad</span><span class="frase">En el sitio oficial de la Cámara Nacional Electoral. Ahí vale la firma.</span></span>' +
+      '<span class="flecha" aria-hidden="true">↗</span></a>';
+  }
+  function cajaMeta() {
+    return '<section class="tarjeta"><h2>¿Cuántas firmas hacen falta?</h2>' +
+      '<p>Para que el Congreso tenga que tratar un proyecto que propone la gente, hacen falta <strong>' + miles(META_FIRMAS) + ' firmas</strong>: el 1,5 % de las ' + miles(PADRON.total) + ' personas del padrón, repartidas en al menos 6 distritos (provincias o la Ciudad de Buenos Aires).</p>' +
+      '<p class="chico">Padrón de las ' + PADRON.eleccion + ', según la Cámara Nacional Electoral (<a href="' + PADRON.fuente + '" target="_blank" rel="noopener">nota con los datos</a>). Regla: Ley 24.747, artículo 4.</p>' +
+      botonFirmar() + '</section>';
+  }
   function cargarAgenda() {
     if (agenda) return Promise.resolve(agenda);
     return fetch('datos/agenda.json', { cache: 'no-cache' })
@@ -1079,7 +1110,9 @@
           var ca = conteos[a.id], cb = conteos[b.id];
           return (cb.pago - ca.pago) || (cb.quiero - ca.quiero);
         }).slice(0, 10);
-        return '<section class="tarjeta"><h2>' + esc(agenda.temas[t]) + '</h2><ol class="lista-simple">' + lista.map(function (p) {
+        var totalTema = porTema[t].reduce(function (acc, p) { return acc + conteos[p.id].quiero + conteos[p.id].pago; }, 0);
+        return '<section class="tarjeta"><h2>' + esc(agenda.temas[t]) + '</h2>' + barraMeta(totalTema, 'Apoyos en este tema') +
+          (TEMAS_CON_LIMITES[t] ? '<p class="chico aviso-intencion">Ojo: una iniciativa popular no puede tratar ' + TEMAS_CON_LIMITES[t] + ' (Ley 24.747, art. 3).</p>' : '') + '<ol class="lista-simple">' + lista.map(function (p) {
           var c = conteos[p.id];
           return '<li><a href="#/agenda/p/' + esc(p.id) + '">' + esc(corto(legible(p.titulo), 110)) + '</a><br><span class="chico">' +
             c.pago + ' con propuesta de pago · ' + c.quiero + ' "lo quiero"</span></li>';
@@ -1090,6 +1123,7 @@
         '<h1>Lo que la gente quiere que se trate</h1>' +
         '<p>Por tema, ordenado por cuántas personas lo marcaron como prioridad <strong>y propusieron cómo pagarlo</strong>. Al lado se ve cuántas lo quieren sin decir cómo pagarlo.</p>' +
         (MODO_PRUEBA ? avisoModo() + '<p class="chico">Por ahora ves solo tus prioridades. Cuando se conecte la planilla, acá van a aparecer las de todos.</p>' : '') +
+        cajaMeta() +
         (bloques || '<div class="tarjeta"><p>Todavía no hay prioridades marcadas.</p></div>') +
         '<div class="tarjeta"><p class="chico">Esto muestra lo que eligieron quienes usan la app, no lo que opina todo Tucumán ni todo el país. Cada persona tiene las mismas ' + agenda.prioridades_por_tema + ' prioridades por tema.</p></div>' +
         avisoProvisorio() + '</main>', 'Prioridades');
@@ -1102,12 +1136,14 @@
       '<h1>Iniciativa popular: cuando el proyecto lo propone la gente</h1>' +
       '<section class="tarjeta"><h2>Qué es</h2><p>La Constitución Nacional (artículo 39) y la Ley 24.747 permiten que la ciudadanía presente un proyecto de ley al Congreso. Si junta las firmas necesarias, el Congreso está obligado a tratarlo dentro de los 12 meses.</p></section>' +
       '<section class="tarjeta"><h2>Qué hace falta</h2><ul class="lista-simple">' +
-        '<li>Firmas del 1,5 % del padrón electoral nacional.</li>' +
+        '<li>Firmas del 1,5 % del padrón electoral nacional: hoy son <strong>' + miles(META_FIRMAS) + '</strong>.</li>' +
         '<li>Repartidas en al menos 6 provincias o distritos.</li>' +
         '<li>No puede tratar sobre reforma de la Constitución, tratados internacionales, impuestos, presupuesto ni temas penales.</li></ul></section>' +
+      '<section class="tarjeta"><h2>¿Y los proyectos de la lista?</h2><p>Los proyectos que ves en la Agenda ya los presentaron legisladores: <strong>no necesitan firmas</strong>. Ahí tu apoyo sirve para mostrar qué querés que se trate primero. La firma es para cuando la gente propone un proyecto propio.</p></section>' +
       '<section class="tarjeta"><h2>Dónde se firma</h2><p>La Cámara Nacional Electoral aprobó en octubre de 2026 una plataforma oficial para firmar de forma electrónica, además del papel. La administra la propia Cámara.</p>' +
-        '<p><strong>Lupa Ciudadana no junta firmas.</strong> Cuando una propuesta tenga apoyo amplio en varias provincias, te vamos a mandar a firmar a la plataforma oficial.</p>' +
-        '<a class="boton secundario" href="' + CNE + '" target="_blank" rel="noopener">Ir al sitio de la Cámara Nacional Electoral ↗</a></section>' +
+        '<p><strong>Lupa Ciudadana no junta firmas.</strong> Los apoyos de la app muestran intención; la firma que vale es la oficial.</p>' +
+        botonFirmar() + '</section>' +
+      '<section class="tarjeta"><h2>¿Y en Tucumán?</h2><p>La Constitución de Tucumán no prevé que la gente presente proyectos de ley con firmas: según su artículo 69, los proyectos los presentan los legisladores, el vicegobernador o el Poder Ejecutivo. Lo que sí podés hacer es apoyar en la Agenda los proyectos de la Legislatura que ya existen.</p></section>' +
       '<section class="tarjeta"><h2>Qué hace esta app</h2><p>Muestra qué temas quiere la gente que se traten. Eso sirve como antesala: si un tema junta prioridades en muchas provincias, se puede redactar el proyecto con especialistas y llevarlo a la firma oficial.</p></section>' +
       avisoProvisorio() + '</main>', 'Iniciativa popular');
   }

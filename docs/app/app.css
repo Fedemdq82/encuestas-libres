@@ -184,3 +184,13 @@ h1:focus { outline: none; }
 .lugar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 16px; }
 .etiqueta-grande { display: block; font-size: 18px; font-weight: 700; margin-bottom: 8px; }
 .campo.grande { font-size: 18px; min-height: 52px; width: 100%; margin-bottom: 10px; }
+
+/* Meta de firmas para iniciativa popular */
+.meta-firmas { display: flex; flex-direction: column; gap: 6px; padding: 12px; border-radius: 12px; background: var(--fondo); border: 1px dashed var(--borde-2); margin: 8px 0; }
+.meta-firmas .eti { display: flex; justify-content: space-between; gap: 8px; font-size: 15px; flex-wrap: wrap; }
+.meta-firmas .pista { height: 18px; border-radius: 9px; }
+.meta-firmas .pista i { background: var(--verde); }
+.meta-firmas p { margin: 0; }
+.meta-firmas .falta { font-size: 17px; }
+.aviso-intencion { color: var(--ocre); }
+.boton-grande.firmar { border-color: var(--verde); margin-top: 8px; }
