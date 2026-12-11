@@ -152,12 +152,16 @@ def armar(datos: Path, desde: str, salida: Path = SALIDA, hoy: date | None = Non
                 "pl": sum(1 for p in proyectos if es_ley(p)),
                 "pla": sum(1 for p in autor if es_ley(p)),
                 "ps": sum(1 for p in proyectos if p.get("autor") is None),
+                # pp: propios que van a la Comisión de Presupuesto (cuestan plata);
+                # None si la cámara no publica los giros.
+                "pp": (sum(1 for p in autor if p.get("presupuesto")) if any(p.get("presupuesto") is not None for p in autor)
+                       else None),
                 "vt": len(en_ventana),
                 "vp": sum(1 for x in en_ventana if x in PRESENTE),
             })
             _escribir(salida / "l" / f"{l['id']}.json", {
                 "id": l["id"],
-                "proyectos": [{k: p.get(k) for k in ("exp", "tipo", "fecha", "titulo", "autor", "url")}
+                "proyectos": [{k: p.get(k) for k in ("exp", "tipo", "fecha", "titulo", "autor", "url", "presupuesto")}
                               for p in proyectos],
                 "votos": votos,
             })

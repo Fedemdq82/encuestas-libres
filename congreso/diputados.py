@@ -159,7 +159,26 @@ def leer_proyectos(html: str, url_pagina: str) -> tuple[list[dict], str | None]:
     return out, siguiente
 
 
-def leer_datos_abiertos(filas, desde: str) -> list[dict]:
+# Si un proyecto va a la Comisión de Presupuesto, la Cámara considera que
+# cuesta plata (gasto o recursos del Estado): es la marca oficial más simple.
+COMISIONES_PRESUPUESTO = ("PRESUPUESTO Y HACIENDA", "HACIENDA Y PRESUPUESTO")
+
+
+def va_a_presupuesto(comisiones) -> bool:
+    return any(plano(c) in COMISIONES_PRESUPUESTO for c in comisiones or [])
+
+
+def leer_giros(filas) -> dict[str, list[str]]:
+    """proyecto_id -> comisiones a las que se giró (datos abiertos)."""
+    out: dict[str, list[str]] = {}
+    for f in filas:
+        pid, com = (f.get("proyecto_id") or "").strip(), (f.get("comision") or "").strip()
+        if pid and com:
+            out.setdefault(pid, []).append(com)
+    return out
+
+
+def leer_datos_abiertos(filas, desde: str, giros: dict[str, list[str]] | None = None) -> list[dict]:
     """Proyectos de Diputados del portal de datos abiertos (columna AUTOR: el
     autor principal). El portal llega con meses de atraso; lo más nuevo sale
     del listado de cada diputado."""
@@ -180,6 +199,7 @@ def leer_datos_abiertos(filas, desde: str) -> list[dict]:
             "autor_ap": ap,
             "autor_no": no,
             "url": URL_PROYECTO.format(exp=exp),
+            "presupuesto": va_a_presupuesto(giros.get(f.get("proyecto_id") or "")) if giros is not None else None,
         })
     return out
 
@@ -203,6 +223,7 @@ def leer_items_buscador(items, desde: str) -> list[dict]:
             "autor_ap": ap,
             "autor_no": no,
             "url": it.get("url") or URL_PROYECTO.format(exp=exp),
+            "presupuesto": va_a_presupuesto(ex["comisiones"]) if ex.get("comisiones") else None,
         })
     return out
 
@@ -213,7 +234,7 @@ def unir_proyectos(listado: list[dict], abiertos: list[dict]) -> list[dict]:
     from ingesta.conectores.hcdn import normalizar_expediente
     por_exp: dict[str, dict] = {}
     for p in abiertos:
-        por_exp[p["exp"]] = {k: p[k] for k in ("exp", "tipo", "fecha", "titulo", "url")} | {"autor": True}
+        por_exp[p["exp"]] = {k: p.get(k) for k in ("exp", "tipo", "fecha", "titulo", "url", "presupuesto")} | {"autor": True}
     for p in listado:
         exp = normalizar_expediente(p["exp"]) or p["exp"]
         if exp in por_exp:
@@ -227,8 +248,14 @@ def unir_proyectos(listado: list[dict], abiertos: list[dict]) -> list[dict]:
 def descargar_datos_abiertos(s, desde: str) -> list[dict]:
     from ingesta.conectores import ckan
     from ingesta.conectores.hcdn import PAQUETE, PORTAL
-    recurso = ckan.elegir_recurso(ckan.recursos(s, PORTAL, PAQUETE), formatos=("CSV",))
-    return leer_datos_abiertos(ckan.filas_csv(ckan.descargar_a_disco(s, recurso["url"])), desde)
+    def filas(paquete):
+        recurso = ckan.elegir_recurso(ckan.recursos(s, PORTAL, paquete), formatos=("CSV",))
+        return ckan.filas_csv(ckan.descargar_a_disco(s, recurso["url"]))
+    try:
+        giros = leer_giros(filas("giro-a-comisiones"))
+    except Exception:  # sin giros igual sirve para saber el autor
+        giros = None
+    return leer_datos_abiertos(filas(PAQUETE), desde, giros)
 
 
 def _utf8(r):

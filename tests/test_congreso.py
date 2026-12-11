@@ -173,3 +173,26 @@ def test_diputados_datos_abiertos_y_union():
 def test_ventana_ultimos_12_meses():
     assert armar.ventana("2025-12-10", date(2026, 6, 1)) == "2025-12-10"
     assert armar.ventana("2025-12-10", date(2027, 8, 1)) == "2026-08-01"
+
+
+def test_diputados_presupuesto():
+    giros = diputados.leer_giros([
+        {"proyecto_id": "HCDN1", "comision": "PRESUPUESTO Y HACIENDA"},
+        {"proyecto_id": "HCDN1", "comision": "SALUD"},
+        {"proyecto_id": "HCDN2", "comision": "CULTURA"},
+    ])
+    filas = [
+        {"proyecto_id": "HCDN1", "publicacion_fecha": "2026-03-01", "exp_diputados": "10-D-2026", "tipo": "LEY",
+         "titulo": "CREA UN SUBSIDIO", "autor": "AGUIRRE, HILDA"},
+        {"proyecto_id": "HCDN2", "publicacion_fecha": "2026-03-01", "exp_diputados": "11-D-2026", "tipo": "LEY",
+         "titulo": "DIA DE ALGO", "autor": "AGUIRRE, HILDA"},
+    ]
+    ab = diputados.leer_datos_abiertos(filas, "2025-12-10", giros)
+    assert [p["presupuesto"] for p in ab] == [True, False]
+    assert diputados.leer_datos_abiertos(filas, "2025-12-10")[0]["presupuesto"] is None
+    it = {"fecha": "2026-11-01", "titulo": "X", "url": "u",
+          "extra": {"expediente": "12-D-2026", "autor": "AGUIRRE, HILDA", "tipo_proyecto": "LEY",
+                    "comisiones": ["Presupuesto y Hacienda"]}}
+    assert diputados.leer_items_buscador([it], "2025-12-10")[0]["presupuesto"] is True
+    u = diputados.unir_proyectos([], ab)
+    assert {p["exp"]: p["presupuesto"] for p in u} == {"10-D-2026": True, "11-D-2026": False}
