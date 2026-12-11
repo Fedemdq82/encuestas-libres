@@ -1,0 +1,1801 @@
+[
+ {
+  "apellido": "",
+  "nombre": "",
+  "bloque": "",
+  "provincia": "CBA",
+  "voto": "?"
+ },
+ {
+  "apellido": "Aguero",
+  "nombre": "Guillermo Cesar",
+  "bloque": "Ucr - Union Civica Radical",
+  "provincia": "CHA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Aguirre",
+  "nombre": "Hilda",
+  "bloque": "Union Por La Patria",
+  "provincia": "LRJ",
+  "voto": "A"
+ },
+ {
+  "apellido": "Ajmechet",
+  "nombre": "Sabrina",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Ali",
+  "nombre": "Ernesto \"pipi",
+  "bloque": "Union Por La Patria",
+  "provincia": "SLU",
+  "voto": "A"
+ },
+ {
+  "apellido": "Almena",
+  "nombre": "Carlos Alberto",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SLU",
+  "voto": "A"
+ },
+ {
+  "apellido": "Almiron",
+  "nombre": "Lisandro",
+  "bloque": "La Libertad Avanza",
+  "provincia": "COR",
+  "voto": "A"
+ },
+ {
+  "apellido": "Alvarez",
+  "nombre": "Claudio",
+  "bloque": "Pais Federal",
+  "provincia": "SLU",
+  "voto": "X"
+ },
+ {
+  "apellido": "Andino",
+  "nombre": "Cristian",
+  "bloque": "Union Por La Patria",
+  "provincia": "SJU",
+  "voto": "A"
+ },
+ {
+  "apellido": "Andrade",
+  "nombre": "Javier",
+  "bloque": "Union Por La Patria",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Andreussi",
+  "nombre": "Barbara",
+  "bloque": "La Libertad Avanza",
+  "provincia": "JUJ",
+  "voto": "A"
+ },
+ {
+  "apellido": "Ansaloni",
+  "nombre": "Pablo",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Arabia",
+  "nombre": "Damian",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Araujo Hernandez",
+  "nombre": "Jorge Neri",
+  "bloque": "Union Por La Patria",
+  "provincia": "TDF",
+  "voto": "A"
+ },
+ {
+  "apellido": "Ardohain",
+  "nombre": "Martin",
+  "bloque": "Pro",
+  "provincia": "LPA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Arrieta",
+  "nombre": "Lourdes Micaela",
+  "bloque": "Provincias Unidas",
+  "provincia": "MZA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Arrua",
+  "nombre": "Alberto",
+  "bloque": "Innovacion Federal",
+  "provincia": "MIS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Aveiro",
+  "nombre": "Martin",
+  "bloque": "Union Por La Patria",
+  "provincia": "MZA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Avico",
+  "nombre": "Belen",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CBA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Avila",
+  "nombre": "Fernanda",
+  "bloque": "Elijo Catamarca",
+  "provincia": "CAT",
+  "voto": "A"
+ },
+ {
+  "apellido": "Avila",
+  "nombre": "Jorge Antonio",
+  "bloque": "Provincias Unidas",
+  "provincia": "CHU",
+  "voto": "X"
+ },
+ {
+  "apellido": "Banfi",
+  "nombre": "Karina",
+  "bloque": "Adelante Buenos Aires",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Barbur",
+  "nombre": "Marcelo",
+  "bloque": "Union Por La Patria",
+  "provincia": "SDE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Basterra",
+  "nombre": "Luis Eugenio",
+  "bloque": "Union Por La Patria",
+  "provincia": "FOR",
+  "voto": "A"
+ },
+ {
+  "apellido": "Basualdo",
+  "nombre": "Atilio",
+  "bloque": "La Libertad Avanza",
+  "provincia": "FOR",
+  "voto": "A"
+ },
+ {
+  "apellido": "Basualdo",
+  "nombre": "Carolina",
+  "bloque": "Provincias Unidas",
+  "provincia": "CBA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Becerra",
+  "nombre": "Monica",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SLU",
+  "voto": "A"
+ },
+ {
+  "apellido": "Benedit",
+  "nombre": "Beltran",
+  "bloque": "La Libertad Avanza",
+  "provincia": "ERI",
+  "voto": "A"
+ },
+ {
+  "apellido": "Benegas Lynch",
+  "nombre": "Bertie",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Bianchetti",
+  "nombre": "Emmanuel",
+  "bloque": "Pro",
+  "provincia": "MIS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Biella",
+  "nombre": "Bernardo",
+  "bloque": "Innovacion Federal",
+  "provincia": "SAL",
+  "voto": "A"
+ },
+ {
+  "apellido": "Bonacci",
+  "nombre": "Rocio",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Bongiovanni",
+  "nombre": "Alejandro",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Bordet",
+  "nombre": "Gustavo",
+  "bloque": "Union Por La Patria",
+  "provincia": "ERI",
+  "voto": "A"
+ },
+ {
+  "apellido": "Borgatta",
+  "nombre": "Alejandrina",
+  "bloque": "Union Por La Patria",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Bornoroni",
+  "nombre": "Gabriel",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CBA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Bregman",
+  "nombre": "Myriam",
+  "bloque": "Frente De Izquierda Y De Trabajadores Unidad",
+  "provincia": "CABA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Brizuela",
+  "nombre": "Adrian",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CAT",
+  "voto": "A"
+ },
+ {
+  "apellido": "Brugge",
+  "nombre": "Juan Fernando",
+  "bloque": "Provincias Unidas",
+  "provincia": "CBA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Bruno",
+  "nombre": "Eliana",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SAL",
+  "voto": "X"
+ },
+ {
+  "apellido": "Cafiero",
+  "nombre": "Santiago",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Campero",
+  "nombre": "Mariano",
+  "bloque": "La Libertad Avanza",
+  "provincia": "TUC",
+  "voto": "A"
+ },
+ {
+  "apellido": "Campitelli",
+  "nombre": "Celia",
+  "bloque": "Union Por La Patria",
+  "provincia": "SDE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Campo",
+  "nombre": "Julieta Marisol",
+  "bloque": "Union Por La Patria",
+  "provincia": "CHA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Campora",
+  "nombre": "Lucia",
+  "bloque": "Union Por La Patria",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Capozzi",
+  "nombre": "Sergio Eduardo",
+  "bloque": "Provincias Unidas",
+  "provincia": "RNE",
+  "voto": "X"
+ },
+ {
+  "apellido": "Carignano",
+  "nombre": "Florencia",
+  "bloque": "Union Por La Patria",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Carrancio",
+  "nombre": "Alejandro",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Casas",
+  "nombre": "Sergio Guillermo",
+  "bloque": "Union Por La Patria",
+  "provincia": "LRJ",
+  "voto": "A"
+ },
+ {
+  "apellido": "Castagneto",
+  "nombre": "Carlos Daniel",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Castelnuovo",
+  "nombre": "Giselle",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Chica",
+  "nombre": "Jorge",
+  "bloque": "Union Por La Patria",
+  "provincia": "SJU",
+  "voto": "A"
+ },
+ {
+  "apellido": "Chiconi",
+  "nombre": "Abel",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SJU",
+  "voto": "A"
+ },
+ {
+  "apellido": "Cipolini",
+  "nombre": "Gerardo",
+  "bloque": "Ucr - Union Civica Radical",
+  "provincia": "CHA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Cisneros",
+  "nombre": "Carlos",
+  "bloque": "Union Por La Patria",
+  "provincia": "TUC",
+  "voto": "A"
+ },
+ {
+  "apellido": "Coletta",
+  "nombre": "Mariela",
+  "bloque": "Provincias Unidas",
+  "provincia": "CABA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Correa Llano",
+  "nombre": "Facundo",
+  "bloque": "La Libertad Avanza",
+  "provincia": "MZA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Daives",
+  "nombre": "Ricardo",
+  "bloque": "Union Por La Patria",
+  "provincia": "SDE",
+  "voto": "X"
+ },
+ {
+  "apellido": "De Andreis",
+  "nombre": "Fernando",
+  "bloque": "Pro",
+  "provincia": "CABA",
+  "voto": "X"
+ },
+ {
+  "apellido": "De La Rosa",
+  "nombre": "Maria Graciela",
+  "bloque": "Union Por La Patria",
+  "provincia": "FOR",
+  "voto": "A"
+ },
+ {
+  "apellido": "De La Sota",
+  "nombre": "Natalia",
+  "bloque": "Defendamos Cordoba",
+  "provincia": "CBA",
+  "voto": "X"
+ },
+ {
+  "apellido": "De Sensi",
+  "nombre": "Maria Florencia",
+  "bloque": "Pro",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Del Caño",
+  "nombre": "Nicolas",
+  "bloque": "Frente De Izquierda Y De Trabajadores Unidad",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Del Pla",
+  "nombre": "Romina",
+  "bloque": "Frente De Izquierda Y De Trabajadores Unidad",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Diaz",
+  "nombre": "Fernanda",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Diez",
+  "nombre": "Romina",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Dolce",
+  "nombre": "Sergio",
+  "bloque": "Union Por La Patria",
+  "provincia": "CHA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Emma",
+  "nombre": "Nicolas",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Estevez",
+  "nombre": "Gabriela Beatriz",
+  "bloque": "Union Por La Patria",
+  "provincia": "CBA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Falcone",
+  "nombre": "Eduardo",
+  "bloque": "Mid - Movimiento De Integracion Y Desarrollo",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Fargosi",
+  "nombre": "Alejandro",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Farias",
+  "nombre": "Pablo",
+  "bloque": "Provincias Unidas",
+  "provincia": "SFE",
+  "voto": "X"
+ },
+ {
+  "apellido": "Felix",
+  "nombre": "Emir",
+  "bloque": "Union Por La Patria",
+  "provincia": "MZA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Fernandez Molero",
+  "nombre": "Daiana",
+  "bloque": "Pro",
+  "provincia": "CABA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Fernandez",
+  "nombre": "Elia Marina",
+  "bloque": "Independencia",
+  "provincia": "TUC",
+  "voto": "A"
+ },
+ {
+  "apellido": "Fernandez",
+  "nombre": "Jorge",
+  "bloque": "Primero San Luis",
+  "provincia": "SLU",
+  "voto": "X"
+ },
+ {
+  "apellido": "Ferran",
+  "nombre": "Abelardo",
+  "bloque": "Union Por La Patria",
+  "provincia": "LPA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Ferraro",
+  "nombre": "Maximiliano",
+  "bloque": "Coalicion Civica",
+  "provincia": "CABA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Ferreyra",
+  "nombre": "Alida",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CABA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Figliuolo",
+  "nombre": "Sergio",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Finocchiaro",
+  "nombre": "Alejandro",
+  "bloque": "Pro",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Flores",
+  "nombre": "Maria Gabriela",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SAL",
+  "voto": "X"
+ },
+ {
+  "apellido": "Frade",
+  "nombre": "Monica",
+  "bloque": "Coalicion Civica",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Fregonese",
+  "nombre": "Alicia",
+  "bloque": "Pro",
+  "provincia": "ERI",
+  "voto": "X"
+ },
+ {
+  "apellido": "Freites",
+  "nombre": "Andrea",
+  "bloque": "Union Por La Patria",
+  "provincia": "TDF",
+  "voto": "A"
+ },
+ {
+  "apellido": "Frias",
+  "nombre": "Maira",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CHU",
+  "voto": "A"
+ },
+ {
+  "apellido": "Gallardo",
+  "nombre": "Maria Virginia",
+  "bloque": "La Libertad Avanza",
+  "provincia": "COR",
+  "voto": "A"
+ },
+ {
+  "apellido": "Galmarini",
+  "nombre": "Sebastian",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Garcia Aresca",
+  "nombre": "Ignacio",
+  "bloque": "Provincias Unidas",
+  "provincia": "CBA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Garcia",
+  "nombre": "Alvaro",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Garcia",
+  "nombre": "Carlos",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CHA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Garcia",
+  "nombre": "Maria Teresa",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Garrido",
+  "nombre": "Jose Luis",
+  "bloque": "Por Santa Cruz",
+  "provincia": "SCR",
+  "voto": "A"
+ },
+ {
+  "apellido": "Giampieri",
+  "nombre": "Antonela",
+  "bloque": "Pro",
+  "provincia": "CABA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Giudici",
+  "nombre": "Silvana",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Giuliano",
+  "nombre": "Diego A.",
+  "bloque": "Union Por La Patria",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Glinski",
+  "nombre": "Jose",
+  "bloque": "Union Por La Patria",
+  "provincia": "CHU",
+  "voto": "A"
+ },
+ {
+  "apellido": "Goitia",
+  "nombre": "Rosario",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CHA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Gomez",
+  "nombre": "Jose",
+  "bloque": "Union Por La Patria",
+  "provincia": "SDE",
+  "voto": "X"
+ },
+ {
+  "apellido": "Gonzales",
+  "nombre": "Alfredo",
+  "bloque": "La Libertad Avanza",
+  "provincia": "JUJ",
+  "voto": "A"
+ },
+ {
+  "apellido": "Gonzalez Estevarena",
+  "nombre": "Maria Luisa",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Gonzalez",
+  "nombre": "Alvaro",
+  "bloque": "Pro",
+  "provincia": "CABA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Gonzalez",
+  "nombre": "Diogenes Ignacio",
+  "bloque": "Ucr - Union Civica Radical",
+  "provincia": "COR",
+  "voto": "X"
+ },
+ {
+  "apellido": "Gonzalez",
+  "nombre": "Gerardo Gustavo",
+  "bloque": "Pais Federal",
+  "provincia": "FOR",
+  "voto": "X"
+ },
+ {
+  "apellido": "Grabois",
+  "nombre": "Juan",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Gruber",
+  "nombre": "Maura",
+  "bloque": "La Libertad Avanza",
+  "provincia": "MIS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Gutierrez",
+  "nombre": "Carlos",
+  "bloque": "Provincias Unidas",
+  "provincia": "CBA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Gutierrez",
+  "nombre": "Ramiro",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Guzman",
+  "nombre": "Jairo",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SCR",
+  "voto": "A"
+ },
+ {
+  "apellido": "Hadad",
+  "nombre": "Raul",
+  "bloque": "Union Por La Patria",
+  "provincia": "COR",
+  "voto": "A"
+ },
+ {
+  "apellido": "Hagman",
+  "nombre": "Itai",
+  "bloque": "Union Por La Patria",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Hartfield",
+  "nombre": "Diego",
+  "bloque": "La Libertad Avanza",
+  "provincia": "MIS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Herrera Ahuad",
+  "nombre": "Oscar A.",
+  "bloque": "Innovacion Federal",
+  "provincia": "MIS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Holzman",
+  "nombre": "Patricia",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Huesen",
+  "nombre": "Gerardo",
+  "bloque": "La Libertad Avanza",
+  "provincia": "TUC",
+  "voto": "A"
+ },
+ {
+  "apellido": "Humenuk",
+  "nombre": "Gladys",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Ianni",
+  "nombre": "Ana Maria",
+  "bloque": "Union Por La Patria",
+  "provincia": "SCR",
+  "voto": "A"
+ },
+ {
+  "apellido": "Ibañez",
+  "nombre": "Maria Cecilia",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CBA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Jaime Quiroga",
+  "nombre": "Carlos Gustavo",
+  "bloque": "Produccion Y Trabajo",
+  "provincia": "SJU",
+  "voto": "B"
+ },
+ {
+  "apellido": "Juliano",
+  "nombre": "Pablo",
+  "bloque": "Provincias Unidas",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Kirchner",
+  "nombre": "Maximo Carlos",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Lanesan Sancho",
+  "nombre": "Moira",
+  "bloque": "Union Por La Patria",
+  "provincia": "SCR",
+  "voto": "A"
+ },
+ {
+  "apellido": "Laumann",
+  "nombre": "Andres Ariel",
+  "bloque": "La Libertad Avanza",
+  "provincia": "ERI",
+  "voto": "A"
+ },
+ {
+  "apellido": "Leiva",
+  "nombre": "Aldo",
+  "bloque": "Union Por La Patria",
+  "provincia": "CHA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Lemoine",
+  "nombre": "Lilia",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Leone",
+  "nombre": "Andres",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Llano",
+  "nombre": "Mercedes",
+  "bloque": "La Libertad Avanza",
+  "provincia": "MZA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Lluch",
+  "nombre": "Enrique",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CBA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Longo",
+  "nombre": "Johanna Sabrina",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Lopez Pasquali",
+  "nombre": "Cecilia",
+  "bloque": "Union Por La Patria",
+  "provincia": "SDE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Lopez",
+  "nombre": "Jimena",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Lousteau",
+  "nombre": "Martin",
+  "bloque": "Provincias Unidas",
+  "provincia": "CABA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Luque",
+  "nombre": "Juan Pablo",
+  "bloque": "Union Por La Patria",
+  "provincia": "CHU",
+  "voto": "A"
+ },
+ {
+  "apellido": "Macyszyn",
+  "nombre": "Lorena",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Mango",
+  "nombre": "Marcelo",
+  "bloque": "Union Por La Patria",
+  "provincia": "RNE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Manrique",
+  "nombre": "Mario",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Marclay",
+  "nombre": "Marianela",
+  "bloque": "Union Por La Patria",
+  "provincia": "ERI",
+  "voto": "A"
+ },
+ {
+  "apellido": "Marin",
+  "nombre": "Varinia Lis",
+  "bloque": "Union Por La Patria",
+  "provincia": "LPA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Marino",
+  "nombre": "Juan",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Martinez",
+  "nombre": "Alvaro",
+  "bloque": "La Libertad Avanza",
+  "provincia": "MZA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Martinez",
+  "nombre": "German Pedro",
+  "bloque": "Union Por La Patria",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Massot",
+  "nombre": "Nicolas",
+  "bloque": "Encuentro Federal",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Maureira",
+  "nombre": "Karina",
+  "bloque": "La Neuquinidad",
+  "provincia": "NQN",
+  "voto": "A"
+ },
+ {
+  "apellido": "Mayoraz",
+  "nombre": "Nicolas",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Medina",
+  "nombre": "Gladys",
+  "bloque": "Independencia",
+  "provincia": "TUC",
+  "voto": "A"
+ },
+ {
+  "apellido": "Menem",
+  "nombre": "Martin",
+  "bloque": "La Libertad Avanza",
+  "provincia": "LRJ",
+  "voto": "P"
+ },
+ {
+  "apellido": "Metral Asensio",
+  "nombre": "Julieta",
+  "bloque": "La Libertad Avanza",
+  "provincia": "MZA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Michel",
+  "nombre": "Guillermo",
+  "bloque": "Union Por La Patria",
+  "provincia": "ERI",
+  "voto": "A"
+ },
+ {
+  "apellido": "Miño",
+  "nombre": "Fernanda",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Molina",
+  "nombre": "Juan Carlos",
+  "bloque": "Union Por La Patria",
+  "provincia": "SCR",
+  "voto": "A"
+ },
+ {
+  "apellido": "Molinuevo",
+  "nombre": "Soledad",
+  "bloque": "La Libertad Avanza",
+  "provincia": "TUC",
+  "voto": "A"
+ },
+ {
+  "apellido": "Molle",
+  "nombre": "Matias",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Mondaca",
+  "nombre": "Soledad",
+  "bloque": "La Libertad Avanza",
+  "provincia": "NQN",
+  "voto": "A"
+ },
+ {
+  "apellido": "Monguillot",
+  "nombre": "Fernando",
+  "bloque": "Elijo Catamarca",
+  "provincia": "CAT",
+  "voto": "A"
+ },
+ {
+  "apellido": "Montenegro",
+  "nombre": "Guillermo",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Montenegro",
+  "nombre": "Juan Pablo",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Monzon",
+  "nombre": "Roxana",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Morchio",
+  "nombre": "Francisco",
+  "bloque": "La Libertad Avanza",
+  "provincia": "ERI",
+  "voto": "B"
+ },
+ {
+  "apellido": "Moreau",
+  "nombre": "Cecilia",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Moreno Ovalle",
+  "nombre": "Julio",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SAL",
+  "voto": "X"
+ },
+ {
+  "apellido": "Moyano",
+  "nombre": "Hugo Antonio",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Mukdise",
+  "nombre": "Jorge",
+  "bloque": "Union Por La Patria",
+  "provincia": "SDE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Muñoz",
+  "nombre": "Gabriela Luciana",
+  "bloque": "La Libertad Avanza",
+  "provincia": "NQN",
+  "voto": "A"
+ },
+ {
+  "apellido": "Neder",
+  "nombre": "Estela Mary",
+  "bloque": "Union Por La Patria",
+  "provincia": "SDE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Nieri",
+  "nombre": "Lisandro",
+  "bloque": "Ucr - Union Civica Radical",
+  "provincia": "MZA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Niveyro",
+  "nombre": "Miriam",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Noblega",
+  "nombre": "Sebastian",
+  "bloque": "Elijo Catamarca",
+  "provincia": "CAT",
+  "voto": "A"
+ },
+ {
+  "apellido": "Noguera",
+  "nombre": "Javier",
+  "bloque": "Independencia",
+  "provincia": "TUC",
+  "voto": "X"
+ },
+ {
+  "apellido": "Nuñez",
+  "nombre": "Jose",
+  "bloque": "Provincias Unidas",
+  "provincia": "SFE",
+  "voto": "X"
+ },
+ {
+  "apellido": "Ojeda",
+  "nombre": "Joaquin",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Olmos",
+  "nombre": "Kelly",
+  "bloque": "Union Por La Patria",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Osuna",
+  "nombre": "Blanca Ines",
+  "bloque": "Union Por La Patria",
+  "provincia": "ERI",
+  "voto": "A"
+ },
+ {
+  "apellido": "Outes",
+  "nombre": "Pablo",
+  "bloque": "Innovacion Federal",
+  "provincia": "SAL",
+  "voto": "A"
+ },
+ {
+  "apellido": "Pagano",
+  "nombre": "Marcela Marina",
+  "bloque": "Pais Federal",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Palazzo",
+  "nombre": "Sergio Omar",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Palladino",
+  "nombre": "Claudia Maria",
+  "bloque": "Union Por La Patria",
+  "provincia": "CAT",
+  "voto": "A"
+ },
+ {
+  "apellido": "Pareja",
+  "nombre": "Sebastian",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Parola",
+  "nombre": "Maria Graciela",
+  "bloque": "Union Por La Patria",
+  "provincia": "FOR",
+  "voto": "A"
+ },
+ {
+  "apellido": "Patiño Brizuela",
+  "nombre": "Marcos",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CBA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Pauli",
+  "nombre": "Santiago",
+  "bloque": "La Libertad Avanza",
+  "provincia": "TDF",
+  "voto": "A"
+ },
+ {
+  "apellido": "Paulon",
+  "nombre": "Esteban",
+  "bloque": "Provincias Unidas",
+  "provincia": "SFE",
+  "voto": "X"
+ },
+ {
+  "apellido": "Pedrali",
+  "nombre": "Gabriela",
+  "bloque": "Union Por La Patria",
+  "provincia": "LRJ",
+  "voto": "A"
+ },
+ {
+  "apellido": "Pellegrini",
+  "nombre": "Agustin",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Pelli",
+  "nombre": "Federico Agustin",
+  "bloque": "La Libertad Avanza",
+  "provincia": "TUC",
+  "voto": "A"
+ },
+ {
+  "apellido": "Peluc",
+  "nombre": "Jose",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SJU",
+  "voto": "A"
+ },
+ {
+  "apellido": "Penacca",
+  "nombre": "Paula Andrea",
+  "bloque": "Union Por La Patria",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Petri",
+  "nombre": "Luis",
+  "bloque": "La Libertad Avanza",
+  "provincia": "MZA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Petrovich",
+  "nombre": "Maria Lorena",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Picat",
+  "nombre": "Luis Albino",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CBA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Pichetto",
+  "nombre": "Miguel Angel",
+  "bloque": "Encuentro Federal",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Picon Martinez",
+  "nombre": "Nancy Viviana",
+  "bloque": "Produccion Y Trabajo",
+  "provincia": "SJU",
+  "voto": "B"
+ },
+ {
+  "apellido": "Pietragalla Corti",
+  "nombre": "Horacio",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Pitrola",
+  "nombre": "Nestor",
+  "bloque": "Frente De Izquierda Y De Trabajadores Unidad",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Pokoik",
+  "nombre": "Lorena",
+  "bloque": "Union Por La Patria",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Ponce",
+  "nombre": "Maria Celeste",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CBA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Potenza",
+  "nombre": "Luciana",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Propato",
+  "nombre": "Agustina Lucrecia",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Quintar",
+  "nombre": "Manuel",
+  "bloque": "La Libertad Avanza",
+  "provincia": "JUJ",
+  "voto": "A"
+ },
+ {
+  "apellido": "Rauschenberger",
+  "nombre": "Ariel",
+  "bloque": "Union Por La Patria",
+  "provincia": "LPA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Ravera",
+  "nombre": "Valentina",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Ravier",
+  "nombre": "Adrian",
+  "bloque": "La Libertad Avanza",
+  "provincia": "LPA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Razzini",
+  "nombre": "Veronica",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Reichardt",
+  "nombre": "Karen",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Riesco",
+  "nombre": "Gaston",
+  "bloque": "La Libertad Avanza",
+  "provincia": "NQN",
+  "voto": "A"
+ },
+ {
+  "apellido": "Ritondo",
+  "nombre": "Cristian A.",
+  "bloque": "Pro",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Rizzotti",
+  "nombre": "Jorge",
+  "bloque": "Provincias Unidas",
+  "provincia": "JUJ",
+  "voto": "X"
+ },
+ {
+  "apellido": "Roberto",
+  "nombre": "Santiago Luis",
+  "bloque": "Union Por La Patria",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Roca",
+  "nombre": "Gonzalo",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CBA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Rodriguez Machado",
+  "nombre": "Laura Elena",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CBA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Rodriguez",
+  "nombre": "Miguel",
+  "bloque": "La Libertad Avanza",
+  "provincia": "TDF",
+  "voto": "A"
+ },
+ {
+  "apellido": "Rossi",
+  "nombre": "Agustin Oscar",
+  "bloque": "Union Por La Patria",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Ruiz",
+  "nombre": "Yamila",
+  "bloque": "Innovacion Federal",
+  "provincia": "MIS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Salzmann",
+  "nombre": "Marina Dorotea",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Sanchez Wrba",
+  "nombre": "Javier",
+  "bloque": "Pro",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Sand",
+  "nombre": "Nancy",
+  "bloque": "Union Por La Patria",
+  "provincia": "COR",
+  "voto": "A"
+ },
+ {
+  "apellido": "Santillan Juarez Brahim",
+  "nombre": "Juliana",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Santurio",
+  "nombre": "Santiago",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Scaglia",
+  "nombre": "Gisela",
+  "bloque": "Provincias Unidas",
+  "provincia": "SFE",
+  "voto": "X"
+ },
+ {
+  "apellido": "Schneider",
+  "nombre": "Dario",
+  "bloque": "Ucr - Union Civica Radical",
+  "provincia": "ERI",
+  "voto": "X"
+ },
+ {
+  "apellido": "Selva",
+  "nombre": "Sabrina",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Serquis",
+  "nombre": "Adriana Cristina",
+  "bloque": "Union Por La Patria",
+  "provincia": "RNE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Siley",
+  "nombre": "Vanesa Raquel",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Snopek",
+  "nombre": "Guillermo",
+  "bloque": "Union Por La Patria",
+  "provincia": "JUJ",
+  "voto": "X"
+ },
+ {
+  "apellido": "Soldano",
+  "nombre": "Laura",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CBA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Strada",
+  "nombre": "Julia",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Taiana",
+  "nombre": "Jorge",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Tailhade",
+  "nombre": "Rodolfo",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Tepp",
+  "nombre": "Caren",
+  "bloque": "Union Por La Patria",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Tita",
+  "nombre": "Paulo Agustin",
+  "bloque": "Union Por La Patria",
+  "provincia": "TDF",
+  "voto": "X"
+ },
+ {
+  "apellido": "Todero",
+  "nombre": "Pablo",
+  "bloque": "Union Por La Patria",
+  "provincia": "NQN",
+  "voto": "A"
+ },
+ {
+  "apellido": "Tolosa Paz",
+  "nombre": "Victoria",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Tomassoni",
+  "nombre": "Yamile",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Torres",
+  "nombre": "Alejandra",
+  "bloque": "Provincias Unidas",
+  "provincia": "CBA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Torres",
+  "nombre": "Ruben Dario",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Tortoriello",
+  "nombre": "Anibal",
+  "bloque": "La Libertad Avanza",
+  "provincia": "RNE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Tournier",
+  "nombre": "Jose Federico",
+  "bloque": "La Libertad Avanza",
+  "provincia": "COR",
+  "voto": "A"
+ },
+ {
+  "apellido": "Treffinger",
+  "nombre": "Cesar",
+  "bloque": "La Libertad Avanza",
+  "provincia": "CHU",
+  "voto": "A"
+ },
+ {
+  "apellido": "Trotta",
+  "nombre": "Nicolas Alfredo",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Urien",
+  "nombre": "Hernan",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Valdes",
+  "nombre": "Eduardo Felix",
+  "bloque": "Union Por La Patria",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "apellido": "Vancsik",
+  "nombre": "Daniel",
+  "bloque": "Innovacion Federal",
+  "provincia": "MIS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Vasquez",
+  "nombre": "Patricia",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Vega",
+  "nombre": "Yolanda",
+  "bloque": "Innovacion Federal",
+  "provincia": "SAL",
+  "voto": "A"
+ },
+ {
+  "apellido": "Velazquez",
+  "nombre": "M. Elena",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Vera",
+  "nombre": "Andrea Fernanda",
+  "bloque": "La Libertad Avanza",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Verasay",
+  "nombre": "Pamela Fernanda",
+  "bloque": "Ucr - Union Civica Radical",
+  "provincia": "MZA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Villaverde",
+  "nombre": "Lorena",
+  "bloque": "La Libertad Avanza",
+  "provincia": "RNE",
+  "voto": "A"
+ },
+ {
+  "apellido": "Visconti",
+  "nombre": "Gino",
+  "bloque": "La Libertad Avanza",
+  "provincia": "LRJ",
+  "voto": "A"
+ },
+ {
+  "apellido": "Volnovich",
+  "nombre": "Luana",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Yasky",
+  "nombre": "Hugo",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Yedlin",
+  "nombre": "Pablo Raul",
+  "bloque": "Union Por La Patria",
+  "provincia": "TUC",
+  "voto": "A"
+ },
+ {
+  "apellido": "Yeza",
+  "nombre": "Martin",
+  "bloque": "Pro",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "apellido": "Zago",
+  "nombre": "Oscar",
+  "bloque": "Mid - Movimiento De Integracion Y Desarrollo",
+  "provincia": "CABA",
+  "voto": "X"
+ },
+ {
+  "apellido": "Zapata",
+  "nombre": "Carlos Raul",
+  "bloque": "La Libertad Avanza",
+  "provincia": "SAL",
+  "voto": "X"
+ },
+ {
+  "apellido": "Zaracho",
+  "nombre": "Natalia",
+  "bloque": "Union Por La Patria",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "apellido": "Zigaran",
+  "nombre": "Maria Ines",
+  "bloque": "Provincias Unidas",
+  "provincia": "JUJ",
+  "voto": "X"
+ },
+ {
+  "apellido": "Zulli",
+  "nombre": "Christian Alejandro",
+  "bloque": "Union Por La Patria",
+  "provincia": "COR",
+  "voto": "A"
+ }
+]

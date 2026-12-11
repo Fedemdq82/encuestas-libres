@@ -1,0 +1,506 @@
+[
+ {
+  "id": "s540",
+  "nombre": "MENDOZA, SANDRA MARIELA",
+  "bloque": "CONVICCIÓN FEDERAL",
+  "provincia": "TUC",
+  "voto": "A"
+ },
+ {
+  "id": "s554",
+  "nombre": "MOISES, MARÍA CAROLINA",
+  "bloque": "CONVICCIÓN FEDERAL",
+  "provincia": "JUJ",
+  "voto": "A"
+ },
+ {
+  "id": "s519",
+  "nombre": "ANDRADA, GUILLERMO EDUARDO",
+  "bloque": "CONVICCIÓN FEDERAL",
+  "provincia": "CAT",
+  "voto": "X"
+ },
+ {
+  "id": "s528",
+  "nombre": "TERENZI, EDITH ELIZABETH",
+  "bloque": "DESPIERTA CHUBUT",
+  "provincia": "CHU",
+  "voto": "A"
+ },
+ {
+  "id": "s594",
+  "nombre": "MORENO, ELIA ESTHER DEL CARMEN",
+  "bloque": "FRENTE CÍVICO POR SANTIAGO",
+  "provincia": "SDE",
+  "voto": "A"
+ },
+ {
+  "id": "s450",
+  "nombre": "ZAMORA, GERARDO",
+  "bloque": "FRENTE CÍVICO POR SANTIAGO",
+  "provincia": "SDE",
+  "voto": "X"
+ },
+ {
+  "id": "s560",
+  "nombre": "GOERLING LARA, ENRIQUE MARTÍN",
+  "bloque": "FRENTE PRO",
+  "provincia": "MIS",
+  "voto": "A"
+ },
+ {
+  "id": "s531",
+  "nombre": "HUALA, MARÍA VICTORIA",
+  "bloque": "FRENTE PRO",
+  "provincia": "LPA",
+  "voto": "A"
+ },
+ {
+  "id": "s570",
+  "nombre": "CRISTINA, ANDREA MARCELA",
+  "bloque": "FRENTE PRO",
+  "provincia": "CHU",
+  "voto": "A"
+ },
+ {
+  "id": "s541",
+  "nombre": "AVILA, BEATRIZ LUISA",
+  "bloque": "INDEPENDENCIA",
+  "provincia": "TUC",
+  "voto": "X"
+ },
+ {
+  "id": "s566",
+  "nombre": "SALINO, FERNANDO ALDO",
+  "bloque": "JUSTICIA SOCIAL FEDERAL",
+  "provincia": "SLU",
+  "voto": "A"
+ },
+ {
+  "id": "s576",
+  "nombre": "MANZUR, JUAN LUIS",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "TUC",
+  "voto": "N"
+ },
+ {
+  "id": "s584",
+  "nombre": "BAHL, ADÁN HUMBERTO",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "ERI",
+  "voto": "A"
+ },
+ {
+  "id": "s538",
+  "nombre": "LEWANDOWSKI, MARCELO NÉSTOR",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "id": "s498",
+  "nombre": "RECALDE, MARIANO",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "CABA",
+  "voto": "N"
+ },
+ {
+  "id": "s532",
+  "nombre": "BENSUSÁN, DANIEL PABLO",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "LPA",
+  "voto": "A"
+ },
+ {
+  "id": "s294",
+  "nombre": "MAYANS, JOSÉ MIGUEL ÁNGEL",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "FOR",
+  "voto": "N"
+ },
+ {
+  "id": "s477",
+  "nombre": "GONZÁLEZ, MARÍA TERESA MARGARITA",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "FOR",
+  "voto": "N"
+ },
+ {
+  "id": "s285",
+  "nombre": "CAPITANICH, JORGE MILTON",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "CHA",
+  "voto": "N"
+ },
+ {
+  "id": "s561",
+  "nombre": "UÑAC, SERGIO MAURICIO",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "SJU",
+  "voto": "A"
+ },
+ {
+  "id": "s562",
+  "nombre": "GIMÉNEZ NAVARRO, MARÍA CELESTE",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "SJU",
+  "voto": "N"
+ },
+ {
+  "id": "s555",
+  "nombre": "LÓPEZ, MARÍA FLORENCIA",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "LRJ",
+  "voto": "N"
+ },
+ {
+  "id": "s556",
+  "nombre": "REJAL, JESÚS FERNANDO",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "LRJ",
+  "voto": "X"
+ },
+ {
+  "id": "s366",
+  "nombre": "KIRCHNER, ALICIA MARGARITA ANTONIA",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "SCR",
+  "voto": "N"
+ },
+ {
+  "id": "s529",
+  "nombre": "LINARES, CARLOS ALBERTO",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "CHU",
+  "voto": "A"
+ },
+ {
+  "id": "s589",
+  "nombre": "MARKS, ANA INÉS",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "RNE",
+  "voto": "N"
+ },
+ {
+  "id": "s588",
+  "nombre": "SORIA, MARTIN IGNACIO",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "RNE",
+  "voto": "X"
+ },
+ {
+  "id": "s574",
+  "nombre": "LÓPEZ, CÁNDIDA CRISTINA",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "TDF",
+  "voto": "A"
+ },
+ {
+  "id": "s398",
+  "nombre": "CORPACCI, LUCÍA BENIGNA",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "CAT",
+  "voto": "X"
+ },
+ {
+  "id": "s517",
+  "nombre": "DI TULLIO, JULIANA",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "id": "s545",
+  "nombre": "DE PEDRO, EDUARDO ENRIQUE",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "BAS",
+  "voto": "X"
+ },
+ {
+  "id": "s510",
+  "nombre": "NEDER, JOSÉ EMILIO",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "SDE",
+  "voto": "X"
+ },
+ {
+  "id": "s468",
+  "nombre": "FERNÁNDEZ SAGASTI, ANABEL",
+  "bloque": "JUSTICIALISTA",
+  "provincia": "MZA",
+  "voto": "X"
+ },
+ {
+  "id": "s400",
+  "nombre": "JUEZ, LUIS ALFREDO",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "CBA",
+  "voto": "A"
+ },
+ {
+  "id": "s522",
+  "nombre": "ALVAREZ RIVERO, CARMEN",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "CBA",
+  "voto": "A"
+ },
+ {
+  "id": "s552",
+  "nombre": "ATAUCHE, EZEQUIEL",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "JUJ",
+  "voto": "A"
+ },
+ {
+  "id": "s553",
+  "nombre": "BEDIA, VILMA FACUNDA",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "JUJ",
+  "voto": "A"
+ },
+ {
+  "id": "s582",
+  "nombre": "BENEGAS LYNCH, JOAQUÍN ALBERTO",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "ERI",
+  "voto": "A"
+ },
+ {
+  "id": "s583",
+  "nombre": "ALMEIDA, ROMINA MARÍA",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "ERI",
+  "voto": "A"
+ },
+ {
+  "id": "s580",
+  "nombre": "BULLRICH, PATRICIA",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "id": "s581",
+  "nombre": "MONTEVERDE, AGUSTÍN ANÍBAL",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "CABA",
+  "voto": "A"
+ },
+ {
+  "id": "s592",
+  "nombre": "GUZMÁN CORAITA, GONZALO",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "SAL",
+  "voto": "A"
+ },
+ {
+  "id": "s591",
+  "nombre": "OROZCO, MARÍA EMILIA",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "SAL",
+  "voto": "A"
+ },
+ {
+  "id": "s551",
+  "nombre": "PAOLTRONI, FRANCISCO MANUEL",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "FOR",
+  "voto": "A"
+ },
+ {
+  "id": "s578",
+  "nombre": "GODOY, JUAN CRUZ",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "CHA",
+  "voto": "A"
+ },
+ {
+  "id": "s563",
+  "nombre": "OLIVERA LUCERO, BRUNO ANTONIO",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "SJU",
+  "voto": "A"
+ },
+ {
+  "id": "s597",
+  "nombre": "LÓPEZ, CLAUDIA CECILIA",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "LRJ",
+  "voto": "X"
+ },
+ {
+  "id": "s590",
+  "nombre": "FULLONE, ENZO PAOLO",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "RNE",
+  "voto": "A"
+ },
+ {
+  "id": "s585",
+  "nombre": "MÁRQUEZ, NADIA JUDITH",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "NQN",
+  "voto": "A"
+ },
+ {
+  "id": "s586",
+  "nombre": "CERVI, MARIO PABLO",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "NQN",
+  "voto": "A"
+ },
+ {
+  "id": "s595",
+  "nombre": "COTO, AGUSTÍN PEDRO",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "TDF",
+  "voto": "A"
+ },
+ {
+  "id": "s596",
+  "nombre": "MONTE DE OCA, MARÍA BELÉN",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "TDF",
+  "voto": "A"
+ },
+ {
+  "id": "s564",
+  "nombre": "ABDALA, BARTOLOMÉ ESTEBAN",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "SLU",
+  "voto": "A"
+ },
+ {
+  "id": "s565",
+  "nombre": "ARRASCAETA, IVANNA MARCELA",
+  "bloque": "LA LIBERTAD AVANZA",
+  "provincia": "SLU",
+  "voto": "A"
+ },
+ {
+  "id": "s587",
+  "nombre": "CORROZA, JULIETA",
+  "bloque": "LA NEUQUINIDAD",
+  "provincia": "NQN",
+  "voto": "A"
+ },
+ {
+  "id": "s567",
+  "nombre": "CARAMBIA, JOSÉ MARÍA",
+  "bloque": "MOVERE SANTA CRUZ",
+  "provincia": "SCR",
+  "voto": "X"
+ },
+ {
+  "id": "s568",
+  "nombre": "GADANO, NATALIA ELENA",
+  "bloque": "MOVERE SANTA CRUZ",
+  "provincia": "SCR",
+  "voto": "X"
+ },
+ {
+  "id": "s558",
+  "nombre": "ARCE, CARLOS OMAR",
+  "bloque": "MOVIMIENTO POR MISIONES",
+  "provincia": "MIS",
+  "voto": "A"
+ },
+ {
+  "id": "s559",
+  "nombre": "ROJAS DECUT, SONIA ELIZABETH",
+  "bloque": "MOVIMIENTO POR MISIONES",
+  "provincia": "MIS",
+  "voto": "A"
+ },
+ {
+  "id": "s593",
+  "nombre": "ROYON, FLAVIA GABRIELA",
+  "bloque": "PRIMERO LOS SALTEÑOS",
+  "provincia": "SAL",
+  "voto": "A"
+ },
+ {
+  "id": "s523",
+  "nombre": "VIGO, ALEJANDRA MARÍA",
+  "bloque": "PROVINCIAS UNIDAS",
+  "provincia": "CBA",
+  "voto": "X"
+ },
+ {
+  "id": "s461",
+  "nombre": "ESPÍNOLA, CARLOS MAURICIO",
+  "bloque": "PROVINCIAS UNIDAS",
+  "provincia": "COR",
+  "voto": "A"
+ },
+ {
+  "id": "s573",
+  "nombre": "GALARETTO, EDUARDO HORACIO",
+  "bloque": "UCR - UNIÓN CÍVICA RADICAL",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "id": "s536",
+  "nombre": "LOSADA, CAROLINA",
+  "bloque": "UCR - UNIÓN CÍVICA RADICAL",
+  "provincia": "SFE",
+  "voto": "A"
+ },
+ {
+  "id": "s524",
+  "nombre": "VISCHI, EDUARDO ALEJANDRO",
+  "bloque": "UCR - UNIÓN CÍVICA RADICAL",
+  "provincia": "COR",
+  "voto": "A"
+ },
+ {
+  "id": "s525",
+  "nombre": "VALENZUELA, MERCEDES GABRIELA",
+  "bloque": "UCR - UNIÓN CÍVICA RADICAL",
+  "provincia": "COR",
+  "voto": "A"
+ },
+ {
+  "id": "s530",
+  "nombre": "KRONEBERGER, DANIEL RICARDO",
+  "bloque": "UCR - UNIÓN CÍVICA RADICAL",
+  "provincia": "LPA",
+  "voto": "A"
+ },
+ {
+  "id": "s579",
+  "nombre": "SCHNEIDER, SILVANA LORENA",
+  "bloque": "UCR - UNIÓN CÍVICA RADICAL",
+  "provincia": "CHA",
+  "voto": "A"
+ },
+ {
+  "id": "s520",
+  "nombre": "FAMA, FLAVIO SERGIO",
+  "bloque": "UCR - UNIÓN CÍVICA RADICAL",
+  "provincia": "CAT",
+  "voto": "A"
+ },
+ {
+  "id": "s546",
+  "nombre": "ABAD, MAXIMILIANO",
+  "bloque": "UCR - UNIÓN CÍVICA RADICAL",
+  "provincia": "BAS",
+  "voto": "A"
+ },
+ {
+  "id": "s534",
+  "nombre": "JURI, MARIANA",
+  "bloque": "UCR - UNIÓN CÍVICA RADICAL",
+  "provincia": "MZA",
+  "voto": "A"
+ },
+ {
+  "id": "s571",
+  "nombre": "SUÁREZ, RODOLFO ALEJANDRO",
+  "bloque": "UCR - UNIÓN CÍVICA RADICAL",
+  "provincia": "MZA",
+  "voto": "A"
+ }
+]
