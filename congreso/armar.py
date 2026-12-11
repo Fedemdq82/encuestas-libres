@@ -63,7 +63,8 @@ def ventana(desde: str, hoy: date | None = None) -> str:
     return max(desde, hace_un_anio)
 
 
-def armar(datos: Path, desde: str, salida: Path = SALIDA, hoy: date | None = None) -> dict:
+def armar(datos: Path, desde: str, salida: Path = SALIDA, hoy: date | None = None,
+          items_hcdn: Path | None = Path("datos/items/hcdn")) -> dict:
     inicio = ventana(desde, hoy)
     fecha_votacion: dict[str, str] = {}
     legisladores: list[dict] = []
@@ -86,6 +87,12 @@ def armar(datos: Path, desde: str, salida: Path = SALIDA, hoy: date | None = Non
         # Diputados: autor principal según datos abiertos (por apellido y nombre).
         abiertos: dict[str, list[dict]] = {}
         lista_abiertos = _leer(base / "datos_abiertos.json", [])
+        if camara == "Diputados" and items_hcdn is not None and items_hcdn.exists():
+            # Lo más nuevo, con autor, sale del buscador de Diputados que lee la
+            # lectura diaria. Se suma a los datos abiertos sin repetir expedientes.
+            vistos = {p["exp"] for p in lista_abiertos}
+            items = (_leer(f, {}) for f in items_hcdn.glob("*/*.json"))
+            lista_abiertos += [p for p in dip.leer_items_buscador(items, desde) if p["exp"] not in vistos]
         if lista_abiertos:
             hasta_abiertos = max(p["fecha"] for p in lista_abiertos)
         for p in lista_abiertos:

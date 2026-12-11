@@ -98,7 +98,7 @@
   function notaDiputados() {
     var h = indice.diputados_abiertos_hasta;
     if (!h) return '';
-    return '<p class="chico muted">En Diputados, quién es el autor principal sale de los datos abiertos de la Cámara, que hoy llegan hasta el ' + L().fecha(h) +
+    return '<p class="chico muted">En Diputados, quién es el autor principal sale de los datos abiertos y del buscador de proyectos de la Cámara, que hoy llegan hasta el ' + L().fecha(h) +
       '. Los proyectos más nuevos aparecen como «firmados, sin dato del autor todavía» hasta que la Cámara lo publique. Diputados tampoco publica completa la lista de los que acompañó antes de esa fecha.</p>';
   }
   function selector(opciones, actual) {

@@ -113,7 +113,7 @@ def test_armar(tmp_path):
     (salida / "l").mkdir(parents=True)
     (salida / "l" / "s1.json").write_text("{}")
 
-    r = armar.armar(datos, "2025-12-10", salida, hoy=date(2026, 12, 11))
+    r = armar.armar(datos, "2025-12-10", salida, hoy=date(2026, 12, 11), items_hcdn=None)
     assert r["Senado"] == {"legisladores": 2, "votaciones": 1, "proyectos": 3}
     assert not (salida / "l" / "s1.json").exists()
 

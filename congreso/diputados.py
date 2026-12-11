@@ -184,6 +184,29 @@ def leer_datos_abiertos(filas, desde: str) -> list[dict]:
     return out
 
 
+def leer_items_buscador(items, desde: str) -> list[dict]:
+    """Proyectos que guarda la lectura diaria (datos/items/hcdn), leídos del
+    buscador nuevo de Diputados: está al día y trae el autor principal."""
+    out = []
+    for it in items:
+        ex = it.get("extra") or {}
+        exp = ex.get("expediente") or ""
+        autor = (ex.get("autor") or "").strip()
+        if "-D-" not in exp or "," not in autor or (it.get("fecha") or "") < desde:
+            continue
+        ap, no = separar_nombre(autor)
+        out.append({
+            "exp": exp,
+            "tipo": (ex.get("tipo_proyecto") or "").capitalize(),
+            "fecha": it["fecha"],
+            "titulo": (it.get("titulo") or "").strip(),
+            "autor_ap": ap,
+            "autor_no": no,
+            "url": it.get("url") or URL_PROYECTO.format(exp=exp),
+        })
+    return out
+
+
 def unir_proyectos(listado: list[dict], abiertos: list[dict]) -> list[dict]:
     """Une el listado del diputado (firmados, sin decir si es autor) con los
     proyectos donde figura como autor principal en datos abiertos."""
