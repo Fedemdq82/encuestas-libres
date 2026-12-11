@@ -6,86 +6,340 @@
  "desde": "2026-11-30",
  "buscado": "2026-12-10",
  "pareto": 0.8,
- "total_ars": 207116559.21,
+ "total_ars": 2375399562.1,
  "adjudicaciones": [
   {
+   "id": "bo3-2421726",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL SUR",
+   "procedimiento": "Licitación Pública 11/26",
+   "objeto": "Locacion de inmueble para Agencia N° 100",
+   "fecha_boletin": "04/12/2026",
+   "fecha": "2026-12-04",
+   "aviso": "2421726",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421726/20261204",
    "adjudicatarios": [
-    "BETAZZA MATIAS EZEQUIEL"
+    "TEODOSINA S.A."
    ],
-   "aviso": "2421947",
-   "cita": "IMPORTE ADJUDICADO: $ 207.116.559,21",
-   "fecha": "2026-12-10",
-   "fecha_boletin": "10/12/2026",
-   "id": "bo3-2421947",
+   "monto": 579600000.0,
    "moneda": "ARS",
-   "monto": 207116559.21,
-   "objeto": "Servicio de limpieza integral para los edificios sede y lavado de automotores pertenecientes a la arca – dirección regional junín",
-   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL JUNÍN",
-   "procedimiento": "Licitación Pública 0000013/2026",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421947/20261210",
-   "decreto": "Licitación Pública 0000013/2026",
+   "cita": "Importe Total Adjudicado: $ 579.600.000",
+   "decreto": "Licitación Pública 11/26",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 100.0
-  }
- ],
- "en_dolares": [],
- "organismos": [],
- "sin_adjudicacion_publicada": [],
- "sin_monto_legible": [
-  {
-   "id": "bo3-2421363",
-   "organismo": "EMPRESA ARGENTINA DE NAVEGACIÓN AÉREA S.E.",
-   "procedimiento": "Licitación Pública (Modo IV) 11/2026",
-   "objeto": "Sin descripción en el aviso",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421363/20261130",
-   "fecha_boletin": "30/11/2026"
-  },
-  {
-   "id": "bo3-2421364",
-   "organismo": "MINISTERIO PÚBLICO DE LA DEFENSA - DEFENSORÍA GENERAL DE LA NACIÓN",
-   "procedimiento": "Contratación Directa 14/2026",
-   "objeto": "Contratación del servicio de mantenimiento semi-integral de conservación correctivo y preventivo, atención de reclamos y urgencias, de un (1) equipo de transporte vertical sito en el edificio de la calle 42 nº 773 de la ciudad de la plata. lugar y horario de consulta del expediente: departamento de compras y contrataciones- de lunes a viernes de 9.30 a 16:00 hs. – sito en tacuarí nº 139/147, piso 5°, caba, previa coordinación al correo electrónico contrataciones@mpd.gov.ar",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421364/20261130",
-   "fecha_boletin": "30/11/2026"
-  },
-  {
-   "id": "bo3-2421365",
-   "organismo": "MINISTERIO PÚBLICO FISCAL - PROCURACIÓN GENERAL DE LA NACIÓN",
-   "procedimiento": "Licitación Pública 23/26",
-   "objeto": "Sin descripción en el aviso",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421365/20261130",
-   "fecha_boletin": "30/11/2026"
+   "participacion": 24.4
   },
   {
    "id": "bo3-2421366",
    "organismo": "EJÉRCITO ARGENTINO",
    "procedimiento": "Licitación Pública 693/2026",
-   "objeto": "Mantenimiento y reparacion de techos, alojamiento, pintado de tanque y pisos de quirofano - hmrp texto del aviso: adjudíquese los",
+   "objeto": "Mantenimiento y reparacion de techos, alojamiento, pintado de tanque y pisos de quirofano - hmrp",
+   "fecha_boletin": "30/11/2026",
+   "fecha": "2026-11-30",
+   "aviso": "2421366",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421366/20261130",
-   "fecha_boletin": "30/11/2026"
+   "adjudicatarios": [
+    "INMECVIAL S.R.L."
+   ],
+   "monto": 349991000.0,
+   "moneda": "ARS",
+   "cita": "por un monto total de PESOS TRESCIENTOS CUARENTA Y NUEVE MILLONES NOVECIENTOS NOVENTA Y UN MIL CON 00/100 ($ 349.991.000,00)",
+   "decreto": "Licitación Pública 693/2026",
+   "boletin": "",
+   "en_pareto": true,
+   "participacion": 14.7
+  },
+  {
+   "id": "bo3-2421729",
+   "organismo": "GENDARMERÍA NACIONAL ARGENTINA",
+   "procedimiento": "Licitación Pública 33/2026",
+   "objeto": "Servicio para la reparación y mantenimiento integral de ascensores",
+   "fecha_boletin": "04/12/2026",
+   "fecha": "2026-12-04",
+   "aviso": "2421729",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421729/20261204",
+   "adjudicatarios": [
+    "SERVICIOS COTON SRL"
+   ],
+   "monto": 345456475.0,
+   "moneda": "ARS",
+   "cita": "por un Importe Total de PESOS VEINTE MILLONES QUINIENTOS VEINTE MIL CON 00/100 ($ 20.520.000,00), Renglón número 2 por un Importe Total de PESOS DOSCIENTOS OCHENTA Y NUEVE MILLONES TRESCIENTOS TREINTA Y DOS MIL NOVECIENTOS VEINTICUATRO CON 00/100 ($ 289.332.924,00) y en el Renglón número 3 por un Importe Total de PESOS TREINTA Y CINCO MILLONES SEISCIENTOS TRES MIL QUINIENTOS CINCUENTA Y UNO CON 00/100 ($ 35.603.551,00)",
+   "nota": "Suma de los 3 renglones del aviso",
+   "decreto": "Licitación Pública 33/2026",
+   "boletin": "",
+   "en_pareto": true,
+   "participacion": 14.5
+  },
+  {
+   "id": "bo3-2421949",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+   "procedimiento": "Licitación Pública A0KJ000000-0021-LPU24",
+   "objeto": "Servicio de suministro de comidas para el jardín materno infantil perteneciente a la arca",
+   "fecha_boletin": "10/12/2026",
+   "fecha": "2026-12-10",
+   "aviso": "2421949",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421949/20261210",
+   "adjudicatarios": [
+    "BETTER CATERING S.A."
+   ],
+   "monto": 296736000.0,
+   "moneda": "ARS",
+   "cita": "por un importe total de hasta PESOS DOSCIENTOS NOVENTA Y SEIS MILLONES SETECIENTOS TREINTA Y SEIS MIL ($ 296.736.000,00)",
+   "decreto": "Licitación Pública A0KJ000000-0021-LPU24",
+   "boletin": "",
+   "en_pareto": true,
+   "participacion": 12.5
+  },
+  {
+   "id": "bo3-2421711",
+   "organismo": "SERVICIO PENITENCIARIO FEDERAL",
+   "procedimiento": "Licitación Pública de Etapa Única Nacional 31-0043-LPU24",
+   "objeto": "Adquisición de sillas y mesas plásticas para los establecimientos Penitenciarios de la Ciudad Autónoma de Buenos Aires, Gran Buenos Aires e Interior del País",
+   "fecha_boletin": "03/12/2026",
+   "fecha": "2026-12-03",
+   "aviso": "2421711",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421711/20261203",
+   "adjudicatarios": [
+    "PRS S.A.S."
+   ],
+   "monto": 259546000.0,
+   "moneda": "ARS",
+   "cita": "por un importe total de PESOS DOSCIENTOS CINCUENTA Y NUEVE MILLONES QUINIENTOS CUARENTA Y SEIS MIL CON 00/100 ($ 259.546.000,00)",
+   "decreto": "Licitación Pública de Etapa Única Nacional 31-0043-LPU24",
+   "boletin": "",
+   "en_pareto": true,
+   "participacion": 10.9
+  },
+  {
+   "id": "bo3-2421947",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL JUNÍN",
+   "procedimiento": "Licitación Pública 0000013/2026",
+   "objeto": "Servicio de limpieza integral para los edificios sede y lavado de automotores pertenecientes a la arca – dirección regional junín",
+   "fecha_boletin": "10/12/2026",
+   "fecha": "2026-12-10",
+   "aviso": "2421947",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421947/20261210",
+   "adjudicatarios": [
+    "BETAZZA MATIAS EZEQUIEL"
+   ],
+   "monto": 207116559.21,
+   "moneda": "ARS",
+   "cita": "IMPORTE ADJUDICADO: $ 207.116.559,21",
+   "decreto": "Licitación Pública 0000013/2026",
+   "boletin": "",
+   "en_pareto": true,
+   "participacion": 8.7
+  },
+  {
+   "id": "bo3-2421727",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL ADUANERA CUYO",
+   "procedimiento": "Licitación Pública 12/26",
+   "objeto": "Adquisición de indumentaria de trabajo para la dirección regional aduanera cuyo y sus dependencias",
+   "fecha_boletin": "04/12/2026",
+   "fecha": "2026-12-04",
+   "aviso": "2421727",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421727/20261204",
+   "adjudicatarios": [
+    "COOPERATIVA DE TRABAJO DEL CENTRO LTDA",
+    "CONFECCIONES JOSE CONTARTESE Y CIA SRL",
+    "LEONARDO MARTIRE",
+    "MAINCAL SA"
+   ],
+   "monto": 108185288.0,
+   "moneda": "ARS",
+   "cita": "Total Adjudicado: PESOS CIENTO OCHO MILLONES CIENTO OCHENTA Y CINCO MIL DOSCIENTOS OCHENTA Y OCHO CON 00/100 ($108.185.288,00)",
+   "decreto": "Licitación Pública 12/26",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 4.6
+  },
+  {
+   "id": "bo3-2421853",
+   "organismo": "MINISTERIO PÚBLICO FISCAL - PROCURACIÓN GENERAL DE LA NACIÓN",
+   "procedimiento": "Contratación Directa Por exclusividad 25/26",
+   "objeto": "Sin descripción en el aviso",
+   "fecha_boletin": "09/12/2026",
+   "fecha": "2026-12-09",
+   "aviso": "2421853",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421853/20261209",
+   "adjudicatarios": [
+    "ALBREMATICA S.A."
+   ],
+   "monto": 87500000.0,
+   "moneda": "ARS",
+   "cita": "por un monto de pesos ochenta y siete millones quinientos mil ($ 87.500.000,00)",
+   "decreto": "Contratación Directa Por exclusividad 25/26",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 3.7
+  },
+  {
+   "id": "bo3-2421708",
+   "organismo": "MINISTERIO PÚBLICO FISCAL - PROCURACIÓN GENERAL DE LA NACIÓN",
+   "procedimiento": "Licitación Pública 24/2026",
+   "objeto": "Sin descripción en el aviso",
+   "fecha_boletin": "03/12/2026",
+   "fecha": "2026-12-03",
+   "aviso": "2421708",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421708/20261203",
+   "adjudicatarios": [
+    "TELECOM ARGENTINA S.A."
+   ],
+   "monto": 69979140.0,
+   "moneda": "ARS",
+   "cita": "por la suma total de pesos sesenta y nueve millones novecientos setenta y nueve mil ciento cuarenta ($ 69.979.140,00)",
+   "decreto": "Licitación Pública 24/2026",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 2.9
   },
   {
    "id": "bo3-2421367",
    "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
    "procedimiento": "Licitación Pública A0PC000000-0017-LPU25",
-   "objeto": "Serv. integral de control de plagas para av. h.yrigoyen 370, h.primo 110 y av. p.colón 635, c.a.b.a. se encuentra publicada en el portal de compras arca la disposición n° di-2026-33-e-arca-decomp#sdgadm, mediante la cual se resolvió: artículo 1°.- aprobar el proceso de compra n° a0pc000000-0017-lpu25, de acuerdo con lo dispuesto en el artículo 21, inciso a), del régimen general para contrataciones de bienes, servicios y obras públicas aprobado por la disposición n° 247/22 (afip). artículo 2°.- declarar inadmisibles las ofertas presentadas por los oferentes copicha s.r.l., compañía argentina de saneamiento ambiental s.r.l y nelly esther montenegro. artículo 3°.- rechazar por inconveniente la oferta presentada por la",
+   "objeto": "SERV. INTEGRAL DE CONTROL DE PLAGAS PARA AV. H.YRIGOYEN 370, H.PRIMO 110 y AV. P.COLÓN 635, C.A.B.A",
+   "fecha_boletin": "30/11/2026",
+   "fecha": "2026-11-30",
+   "aviso": "2421367",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421367/20261130",
-   "fecha_boletin": "30/11/2026"
+   "adjudicatarios": [
+    "MAXIMILIANO AVELLANEDA Y SEBASTIAN AVELLANEDA"
+   ],
+   "monto": 45171000.0,
+   "moneda": "ARS",
+   "cita": "por un importe total de PESOS CUARENTA Y CINCO MILLONES CIENTO SETENTA Y UN MIL ($ 45.171.000,00)",
+   "decreto": "Licitación Pública A0PC000000-0017-LPU25",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 1.9
   },
   {
-   "id": "bo3-2421368",
-   "organismo": "CASA DE MONEDA SOCIEDAD ANÓNIMA UNIPERSONAL",
-   "procedimiento": "Licitación Abreviada 758",
-   "objeto": "Sin descripción en el aviso",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421368/20261130",
-   "fecha_boletin": "30/11/2026"
+   "id": "bo3-2421712",
+   "organismo": "SERVICIO PENITENCIARIO FEDERAL",
+   "procedimiento": "Licitación Pública de Etapa Única Nacional 31-0088-LPU24",
+   "objeto": "Adquisición de materiales deportivos con destino a los distintos complejos, unidades y organismos emplazados en la Ciudad Autónoma de Buenos Aires, Gran Buenos Aires e interior del país",
+   "fecha_boletin": "03/12/2026",
+   "fecha": "2026-12-03",
+   "aviso": "2421712",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421712/20261203",
+   "adjudicatarios": [
+    "ROBERTO OSCAR SCHVARZ"
+   ],
+   "monto": 12690400.0,
+   "moneda": "ARS",
+   "cita": "por un importe total de PESOS DOCE MILLONES SEISCIENTOS NOVENTA MIL CUATROCIENTOS CON 00/100 ($ 12.690.400,00)",
+   "decreto": "Licitación Pública de Etapa Única Nacional 31-0088-LPU24",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 0.5
   },
+  {
+   "id": "bo3-2421713",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL OESTE",
+   "procedimiento": "Contratación Directa por Trámite Simplificado 16/2026",
+   "objeto": "Provisión de insumos sanitarios para la Dirección Regional Oeste y Agencias N° 4, N° 14, N° 15, N° 54 y N° 64 (DI ROES) – ARCA-DGI",
+   "fecha_boletin": "03/12/2026",
+   "fecha": "2026-12-03",
+   "aviso": "2421713",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421713/20261203",
+   "adjudicatarios": [
+    "BIGTIS S.A."
+   ],
+   "monto": 8327699.89,
+   "moneda": "ARS",
+   "cita": "Monto Total Adjudicado ÚNICO BIGTIS S.A CUIT: 30-71809015-2 $8.327699,89",
+   "decreto": "Contratación Directa por Trámite Simplificado 16/2026",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 0.4
+  },
+  {
+   "id": "bo3-2421364",
+   "organismo": "MINISTERIO PÚBLICO DE LA DEFENSA - DEFENSORÍA GENERAL DE LA NACIÓN",
+   "procedimiento": "Contratación Directa 14/2026",
+   "objeto": "Contratación del Servicio de mantenimiento semi-integral de conservación correctivo y preventivo, atención de reclamos y urgencias, de un (1) equipo de transporte vertical sito en el edificio de la Calle 42 Nº 773 de la ciudad de La Plata",
+   "fecha_boletin": "30/11/2026",
+   "fecha": "2026-11-30",
+   "aviso": "2421364",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421364/20261130",
+   "adjudicatarios": [
+    "ASCENSORES SERVAS SA"
+   ],
+   "monto": 2790000.0,
+   "moneda": "ARS",
+   "cita": "MONTO TOTAL ADJUDICADO: PESOS DOS MILLONES SETECIENTOS NOVENTA MIL ($ 2.790.000,00",
+   "decreto": "Contratación Directa 14/2026",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 0.1
+  },
+  {
+   "id": "bo3-2421731",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCION REGIONAL JUNIN",
+   "procedimiento": "Contratación Directa 0000018/2026",
+   "objeto": "Servicio de limpieza de tanques de agua, cisternas y cañerías para los edificios propios de esta agencia de recaudacion y control aduanero - dirección regional junín",
+   "fecha_boletin": "04/12/2026",
+   "fecha": "2026-12-04",
+   "aviso": "2421731",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421731/20261204",
+   "adjudicatarios": [
+    "VIDELA CARLOS DAVID",
+    "CARRIPILON MARIO GERMAN"
+   ],
+   "monto": 2310000.0,
+   "moneda": "ARS",
+   "cita": "IMPORTE TOTAL ADJUDICADO: $2.310.000,00",
+   "decreto": "Contratación Directa 0000018/2026",
+   "boletin": "",
+   "en_pareto": false,
+   "participacion": 0.1
+  }
+ ],
+ "en_dolares": [
+  {
+   "id": "bo3-2421435",
+   "organismo": "ARMADA ARGENTINA",
+   "procedimiento": "Licitación Pública 506/2026",
+   "objeto": "imprescindible contar con dichos repuestos constituyendo un requisito excluyente para la ejecución de tareas de Special Depot Level Maintenance (SDLM) en helicóptero UH-3H matrícula 2-H-242 BuNo 149902",
+   "fecha_boletin": "01/12/2026",
+   "fecha": "2026-12-01",
+   "aviso": "2421435",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421435/20261201",
+   "adjudicatarios": [
+    "REDIMEC S.A."
+   ],
+   "monto": 374931.56,
+   "moneda": "USD",
+   "cita": "MONTO TOTAL ADJUDICADO: U$D 374.931,56",
+   "decreto": "Licitación Pública 506/2026",
+   "boletin": ""
+  },
+  {
+   "id": "bo3-2421644",
+   "organismo": "ARMADA ARGENTINA",
+   "procedimiento": "Licitación Pública 508/2026",
+   "objeto": "Imprescindible contar con dichos repuestos constituyendo un requisito excluyente para la ejecución de tareas de Special Depot Level Maintenance (SDLM) en Helicóptero H-3/S-61",
+   "fecha_boletin": "02/12/2026",
+   "fecha": "2026-12-02",
+   "aviso": "2421644",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421644/20261202",
+   "adjudicatarios": [
+    "REDIMEC S.A."
+   ],
+   "monto": 374376.62,
+   "moneda": "USD",
+   "cita": "TOTAL ADJUDICADO: U$D 374.376,62",
+   "decreto": "Licitación Pública 508/2026",
+   "boletin": ""
+  }
+ ],
+ "organismos": [],
+ "sin_adjudicacion_publicada": [],
+ "sin_monto_legible": [
   {
    "id": "bo3-2421433",
    "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL MERCEDES",
    "procedimiento": "Licitación Pública 05/2026",
-   "objeto": "Acta de adjudicación - locación de inmueble para el funcionamiento de la agencia zárate (di rmer). puesta a disposición del acta de adjudicación n° 05/2026: dirección regional mercedes, sito en avenida 29 n° 684 - mercedes (b) o en la dirección de correo electrónico",
+   "objeto": "ACTA DE ADJUDICACIÓN - Locación de Inmueble para el funcionamiento de la Agencia Zárate (DI RMER)",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421433/20261201",
    "fecha_boletin": "01/12/2026"
   },
@@ -93,168 +347,32 @@
    "id": "bo3-2421434",
    "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL MERCEDES",
    "procedimiento": "Licitación Pública 06/2026",
-   "objeto": "Acta de adjudicación - locación de inmueble para el funcionamiento del sector bragado (ag sems). puesta a disposición del acta de adjudicación n° 04/2026: dirección regional mercedes, sito en avenida 29 n° 684 - mercedes (b) o en la dirección de correo electrónico",
+   "objeto": "ACTA DE ADJUDICACIÓN - Locación de Inmueble para el funcionamiento del Sector Bragado (AG SEMS)",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421434/20261201",
    "fecha_boletin": "01/12/2026"
-  },
-  {
-   "id": "bo3-2421435",
-   "organismo": "ARMADA ARGENTINA",
-   "procedimiento": "Licitación Pública 506/2026",
-   "objeto": "Imprescindible contar con dichos repuestos constituyendo un requisito excluyente para la ejecución de tareas de special depot level maintenance (sdlm) en helicóptero uh-3h matrícula 2-h-242 buno 149902. texto del aviso: 38/25-0506-lpu26 - ejercicio: 2026 - rubro: 58 – servicios profesionales y comerciales - clase: etapa única y nacional - modalidad: sin modalidad - nº de expte.: ex-2026-98669300- -apn-daa#ara - objeto: adq. de kit de controles de vuelo, transmision y rotor de cola -",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421435/20261201",
-   "fecha_boletin": "01/12/2026"
-  },
-  {
-   "id": "bo3-2421643",
-   "organismo": "ARMADA ARGENTINA",
-   "procedimiento": "Licitación Pública 506/2026",
-   "objeto": "Imprescindible contar con dichos repuestos constituyendo un requisito excluyente para la ejecución de tareas de special depot level maintenance (sdlm) en helicóptero uh-3h matrícula 2-h-242 buno 149902. texto del aviso: 38/25-0506-lpu26 - ejercicio: 2026 - rubro: 58 – servicios profesionales y comerciales - clase: etapa única y nacional - modalidad: sin modalidad - nº de expte.: ex-2026-98669300- -apn-daa#ara - objeto: adq. de kit de controles de vuelo, transmision y rotor de cola -",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421643/20261202",
-   "fecha_boletin": "02/12/2026"
-  },
-  {
-   "id": "bo3-2421644",
-   "organismo": "ARMADA ARGENTINA",
-   "procedimiento": "Licitación Pública 508/2026",
-   "objeto": "Imprescindible contar con dichos repuestos constituyendo un requisito excluyente para la ejecución de tareas de special depot level maintenance (sdlm) en helicóptero h-3/s-61 texto del aviso: 38/25-0508-lpu26 - ejercicio: 2026 - rubro: 58 – servicios profesionales y comerciales - clase: etapa única y nacional - modalidad: sin modalidad - nº de expte.: ex-2026-98713913--apn-daa#ara - objeto: adq. de kit de sistemas de fluidos y mangueras -",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421644/20261202",
-   "fecha_boletin": "02/12/2026"
-  },
-  {
-   "id": "bo3-2421704",
-   "organismo": "EMPRESA ARGENTINA DE NAVEGACIÓN AÉREA S.E.",
-   "procedimiento": "Licitación Pública (Modo IV) 03/2026",
-   "objeto": "Sin descripción en el aviso",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421704/20261203",
-   "fecha_boletin": "03/12/2026"
-  },
-  {
-   "id": "bo3-2421705",
-   "organismo": "EMPRESA ARGENTINA DE NAVEGACIÓN AÉREA S.E.",
-   "procedimiento": "Licitación Pública (Modo IV) 10/2025",
-   "objeto": "Sin descripción en el aviso",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421705/20261203",
-   "fecha_boletin": "03/12/2026"
-  },
-  {
-   "id": "bo3-2421706",
-   "organismo": "EMPRESA ARGENTINA DE NAVEGACIÓN AÉREA S.E.",
-   "procedimiento": "Licitación Pública (Modo IV) 8/2025",
-   "objeto": "Sin descripción en el aviso",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421706/20261203",
-   "fecha_boletin": "03/12/2026"
   },
   {
    "id": "bo3-2421707",
    "organismo": "ARMADA ARGENTINA",
    "procedimiento": "Licitación Pública 173/2026",
-   "objeto": "Sin descripción en el aviso",
+   "objeto": "Adquisición de evaporadores por vacio para corbetas tipo meko 140",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421707/20261203",
-   "fecha_boletin": "03/12/2026"
-  },
-  {
-   "id": "bo3-2421708",
-   "organismo": "MINISTERIO PÚBLICO FISCAL - PROCURACIÓN GENERAL DE LA NACIÓN",
-   "procedimiento": "Licitación Pública 24/2026",
-   "objeto": "Sin descripción en el aviso",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421708/20261203",
    "fecha_boletin": "03/12/2026"
   },
   {
    "id": "bo3-2421709",
    "organismo": "ARMADA ARGENTINA",
    "procedimiento": "Licitación Pública 270/2026",
-   "objeto": "Sin descripción en el aviso",
+   "objeto": "Adquisición de defensas neumáticas flotantes a efectos de optimizar las presentaciones de los servicios de puerto y lograr el marco de seguridad pertinente durante el amarre de unidades de superficie de tipo OPV, en la dársena de la Base Naval Mar del Plata",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421709/20261203",
    "fecha_boletin": "03/12/2026"
-  },
-  {
-   "id": "bo3-2421710",
-   "organismo": "ARMADA ARGENTINA",
-   "procedimiento": "Licitación Pública 508/2026",
-   "objeto": "Imprescindible contar con dichos repuestos constituyendo un requisito excluyente para la ejecución de tareas de special depot level maintenance (sdlm) en helicóptero h-3/s-61 texto del aviso: 38/25-0508-lpu26 - ejercicio: 2026 - rubro: 58 – servicios profesionales y comerciales - clase: etapa única y nacional - modalidad: sin modalidad - nº de expte.: ex-2026-98713913--apn-daa#ara - objeto: adq. de kit de sistemas de fluidos y mangueras -",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421710/20261203",
-   "fecha_boletin": "03/12/2026"
-  },
-  {
-   "id": "bo3-2421711",
-   "organismo": "SERVICIO PENITENCIARIO FEDERAL",
-   "procedimiento": "Licitación Pública de Etapa Única Nacional 31-0043-LPU24",
-   "objeto": "Adquisición de sillas y mesas plásticas para los establecimientos penitenciarios de la ciudad autónoma de buenos aires, gran buenos aires e interior del país. expediente nº: ex-2024-52207510- -apn-dc#spf observaciones: los",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421711/20261203",
-   "fecha_boletin": "03/12/2026"
-  },
-  {
-   "id": "bo3-2421712",
-   "organismo": "SERVICIO PENITENCIARIO FEDERAL",
-   "procedimiento": "Licitación Pública de Etapa Única Nacional 31-0088-LPU24",
-   "objeto": "Adquisición de materiales deportivos con destino a los distintos complejos, unidades y organismos emplazados en la ciudad autónoma de buenos aires, gran buenos aires e interior del país. expediente nº: ex-2024-134202602- -apn-dc#spf observaciones: el",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421712/20261203",
-   "fecha_boletin": "03/12/2026"
-  },
-  {
-   "id": "bo3-2421713",
-   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL OESTE",
-   "procedimiento": "Contratación Directa por Trámite Simplificado 16/2026",
-   "objeto": "Sin descripción en el aviso",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421713/20261203",
-   "fecha_boletin": "03/12/2026"
-  },
-  {
-   "id": "bo3-2421726",
-   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL SUR",
-   "procedimiento": "Licitación Pública 11/26",
-   "objeto": "Locacion de inmueble para agencia n° 100. clase: etapa única nacional . modalidad: sin modalidad",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421726/20261204",
-   "fecha_boletin": "04/12/2026"
-  },
-  {
-   "id": "bo3-2421727",
-   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL ADUANERA CUYO",
-   "procedimiento": "Licitación Pública 12/26",
-   "objeto": "Sin descripción en el aviso",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421727/20261204",
-   "fecha_boletin": "04/12/2026"
-  },
-  {
-   "id": "bo3-2421728",
-   "organismo": "ARMADA ARGENTINA",
-   "procedimiento": "Licitación Pública 173/2026",
-   "objeto": "Sin descripción en el aviso",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421728/20261204",
-   "fecha_boletin": "04/12/2026"
-  },
-  {
-   "id": "bo3-2421729",
-   "organismo": "GENDARMERÍA NACIONAL ARGENTINA",
-   "procedimiento": "Licitación Pública 33/2026",
-   "objeto": "Servicio para la reparación y mantenimiento integral de ascensores texto del aviso: conforme lo recomendado por la comisión evaluadora de ofertas, se adjudica el procedimiento de compras a la",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421729/20261204",
-   "fecha_boletin": "04/12/2026"
   },
   {
    "id": "bo3-2421730",
    "organismo": "EJÉRCITO ARGENTINO",
    "procedimiento": "Licitación Pública 455/2026",
-   "objeto": "Contratación de servicio de mantenimiento y gestión integral de impresiones digitales, para la dge y elementos dependientes texto del aviso: otorgar el orden de mérito 1, para el",
+   "objeto": "Contratación de servicio de mantenimiento y gestión integral de impresiones digitales, para la DGE y elementos dependientes",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421730/20261204",
-   "fecha_boletin": "04/12/2026"
-  },
-  {
-   "id": "bo3-2421731",
-   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCION REGIONAL JUNIN",
-   "procedimiento": "Contratación Directa 0000018/2026",
-   "objeto": "Servicio de limpieza de tanques de agua, cisternas y cañerías para los edificios propios de esta agencia de recaudacion y control aduanero - dirección regional junín",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421731/20261204",
-   "fecha_boletin": "04/12/2026"
-  },
-  {
-   "id": "bo3-2421732",
-   "organismo": "SERVICIO PENITENCIARIO FEDERAL",
-   "procedimiento": "Licitación Pública de Etapa Única Nacional 31-0088-LPU24",
-   "objeto": "Adquisición de materiales deportivos con destino a los distintos complejos, unidades y organismos emplazados en la ciudad autónoma de buenos aires, gran buenos aires e interior del país. expediente n°: ex-2024-134202602- -apn-dc#spf. observaciones: adjudicar la licitación referida en el artículo 1° a la",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421732/20261204",
    "fecha_boletin": "04/12/2026"
   },
   {
@@ -264,54 +382,6 @@
    "objeto": "Sin descripción en el aviso",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421733/20261204",
    "fecha_boletin": "04/12/2026"
-  },
-  {
-   "id": "bo3-2421850",
-   "organismo": "MINISTERIO PÚBLICO FISCAL - PROCURACIÓN GENERAL DE LA NACIÓN",
-   "procedimiento": "Licitación Pública 25/2026",
-   "objeto": "Sin descripción en el aviso",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421850/20261209",
-   "fecha_boletin": "09/12/2026"
-  },
-  {
-   "id": "bo3-2421851",
-   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO - DIRECCIÓN REGIONAL ADUANERA RÍO COLORADO",
-   "procedimiento": "Licitación Pública 25/26",
-   "objeto": "Sin descripción en el aviso",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421851/20261209",
-   "fecha_boletin": "09/12/2026"
-  },
-  {
-   "id": "bo3-2421852",
-   "organismo": "GENDARMERÍA NACIONAL ARGENTINA",
-   "procedimiento": "Licitación Pública 33/2026",
-   "objeto": "Servicio para la reparación y mantenimiento integral de ascensores texto del aviso: conforme lo recomendado por la comisión evaluadora de ofertas, se adjudica el procedimiento de compras a la",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421852/20261209",
-   "fecha_boletin": "09/12/2026"
-  },
-  {
-   "id": "bo3-2421853",
-   "organismo": "MINISTERIO PÚBLICO FISCAL - PROCURACIÓN GENERAL DE LA NACIÓN",
-   "procedimiento": "Contratación Directa Por exclusividad 25/26",
-   "objeto": "Sin descripción en el aviso",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421853/20261209",
-   "fecha_boletin": "09/12/2026"
-  },
-  {
-   "id": "bo3-2421948",
-   "organismo": "GENDARMERÍA NACIONAL ARGENTINA",
-   "procedimiento": "Licitación Pública 33/2026",
-   "objeto": "Servicio para la reparación y mantenimiento integral de ascensores texto del aviso: conforme lo recomendado por la comisión evaluadora de ofertas, se adjudica el procedimiento de compras a la",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421948/20261210",
-   "fecha_boletin": "10/12/2026"
-  },
-  {
-   "id": "bo3-2421949",
-   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
-   "procedimiento": "Licitación Pública A0KJ000000-0021-LPU24",
-   "objeto": "Servicio de suministro de comidas para el jardín materno infantil perteneciente a la arca. se encuentra publicada en el portal de compras arca la disposición n° di-2026-35-e-arcadecomp#sdgadm mediante la cual se resolvió: artículo 1°.- aprobar el proceso de compra n° a0kj000000-0021-lpu24 de acuerdo con lo dispuesto en el artículo 21, inciso a), del régimen general para contrataciones de bienes, servicios y obras públicas aprobado por la disposición n° 247/22 (afip). artículo 2°.- declarar inadmisibles las ofertas íntegras presentadas por las",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421949/20261210",
-   "fecha_boletin": "10/12/2026"
   }
  ]
 }
