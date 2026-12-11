@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296076",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGLAMENTO DE LA H. CAMARA MODIFICACION DE LOS ARTICULOS 57 Y 105 SOBRE CAMBIOS DE BLOQUES Y PROPORCION DE LA REPRESENTACION DE LOS SECTORES POLITICOS EN LAS COMISIONES.",
+  "fecha": "2026-11-24",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296076",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6370-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGLAMENTO DE LA H. CAMARA MODIFICACION DE LOS ARTICULOS 57 Y 105 SOBRE CAMBIOS DE BLOQUES Y PROPORCION DE LA REPRESENTACION DE LOS SECTORES POLITICOS EN LAS COMISIONES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6370-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FIGLIUOLO, SERGIO",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 15,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PETICIONES, PODERES Y REGLAMENTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 180",
+    "texto_pdf": "6b06067a178c1.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296076",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:56+00:00",
+  "estado": "descargado"
+}

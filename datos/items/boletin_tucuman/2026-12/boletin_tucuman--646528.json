@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646528",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2933/3 (SH) del 18/11/2026",
+  "fecha": "2026-12-11",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646528/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2933/3",
+  "organismo": "SH",
+  "sumario_oficial": "DECRETO Nº 2.933/3 (SH), del 18/11/2026.\r\nEXPEDIENTE Nº 2901/329-I-2026.\r\nVISTO las presentes actuaciones mediante las cuales el Servicio Provincial de Agua Potable y Saneamiento - Se.PAP.yS. - solicita la provisión de fondos en carácter de Aporte Financiero No Reintegrable, para atender gastos de funcionamiento del organismo previstos para septiembre/2026, y\r\nCONSIDERANDO:\r\nQue en consecuencia, resulta menester proceder de conformidad a lo gestionado, y asimismo autorizar a la Dirección de Administración del Ministerio de Economía y Producción a emitir la respectiva orden de pago.\r\nQue a tal fin, resulta necesario dictar la pertinente medida administrativa teniendo en cuenta los informes emitidos por Contaduría General de la Provincia a foja 5, Dirección General de Presupuesto a foja 6 y Tesorería General de la Provincia a foja 7.\r\nPor ello, y atento al pronunciamiento legal de la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a foja 8, y al Dictamen Fiscal N° 1",
+  "texto": "DECRETO N° 2933/3 (SH) del 18/11/2026\nBoletin n°: 31.340 - Aviso n°: 276.378 - Fecha Boletín: 11/12/2026\nDECRETO Nº 2.933/3 (SH), del 18/11/2026.\r\nEXPEDIENTE Nº 2901/329-I-2026.\r\nVISTO las presentes actuaciones mediante las cuales el Servicio Provincial de Agua Potable y Saneamiento - Se.PAP.yS. - solicita la provisión de fondos en carácter de Aporte Financiero No Reintegrable, para atender gastos de funcionamiento del organismo previstos para septiembre/2026, y\r\nCONSIDERANDO:\r\nQue en consecuencia, resulta menester proceder de conformidad a lo gestionado, y asimismo autorizar a la Dirección de Administración del Ministerio de Economía y Producción a emitir la respectiva orden de pago.\r\nQue a tal fin, resulta necesario dictar la pertinente medida administrativa teniendo en cuenta los informes emitidos por Contaduría General de la Provincia a foja 5, Dirección General de Presupuesto a foja 6 y Tesorería General de la Provincia a foja 7.\r\nPor ello, y atento al pronunciamiento legal de la Dirección de Asuntos Jurídicos de la Secretaría de Estado de Hacienda a foja 8, y al Dictamen Fiscal N° 1548 del 8 de septiembre de 2026, adjunto a foja 10, de estos actuados,\r\n\r\nEL GOBERNADOR DE LA PROVINCIA\r\nDECRETA:\r\n\r\nARTICULO 1°.- Otórgase al Servicio Provincial de Agua Potable y Saneamiento - Se.P.APyS.- un Aporte Financiero No Reintegrable por la suma de PESOS CUARENTA MILLONES ($40.000.000.-), de acuerdo a las disponibilidades del Tesoro Provincial, para atender gastos de funcionamiento del organismo durante SEPTIEMBRE/2026.\r\nARTICULO 2°.- Autorízase a la Dirección de Administración del Ministerio de Economía y Producción a emitir la respectiva orden de pago a favor del Se.PAP.yS., con imputación a la Jurisdicción 50 SAF OBLIGACIONES A CARGO DEL TESORO -Programa 97- Transferencias a Organismos Descentralizados y Autárquicos que Consolidan, Finalidad/Función 199, Subprograma 00, Proyecto 00, Actividad 09 - Transferencias figurativas al SEPAPYS, Partida Subparcial 912 - Contribuciones a Inst. Desc. y Autarq. que Consolidan, Financiamiento 10 - Recursos Tesoro General de la Provincia, del Presupuesto General 2026.\r\nARTICULO 3°.- El presente decreto será refrendado por el señor Ministro de Economía y Producción y firmado por el señor Secretario de Estado de Hacienda.\r\nARTICULO 4°.- Dese al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646528/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2933-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31340,
+    "numero_aviso": 276378,
+    "edicion": "Número 31.340 del viernes, 11 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646528",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-11T14:47:12+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646528.html.gz",
+    "sha256": "81b001e1c07ba2752e56144ba054048106e589d4fed9d34acd2a14a974f8c0ae",
+    "bytes": 6940
+  },
+  "texto_sha256": "d33a0a37e3e294954a6b115008bfd160048c273ff66ead8cfd5695dff27b7397",
+  "estado": "descargado"
+}

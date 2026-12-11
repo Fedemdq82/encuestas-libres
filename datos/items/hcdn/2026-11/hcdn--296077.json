@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296077",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS ACTIVIDADES DE MODIFICACION ARTIFICIAL DEL TIEMPO ATMOSFERICO Y LA SIEMBRA DE NUBES APROBADA POR LA RESOLUCION ANAC 313/2026.",
+  "fecha": "2026-11-24",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296077",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6359-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS ACTIVIDADES DE MODIFICACION ARTIFICIAL DEL TIEMPO ATMOSFERICO Y LA SIEMBRA DE NUBES APROBADA POR LA RESOLUCION ANAC 313/2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6359-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FRADE, MONICA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "COALICION CIVICA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES",
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 180",
+    "texto_pdf": "6b05d96b8e85a.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296077",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:56+00:00",
+  "estado": "descargado"
+}

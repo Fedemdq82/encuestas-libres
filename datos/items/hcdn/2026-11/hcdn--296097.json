@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296097",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LOS ANTICIPOS FINANCIEROS OTORGADOS A LAS PROVINCIAS Y A LOS CONVENIOS CELEBRADOS EN EL MARCO DEL REGIMEN DE EXTINCION DE OBLIGACIONES RECIPROCAS (REOR) ESTABLECIDO POR EL DECRETO 969/2024.",
+  "fecha": "2026-11-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296097",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6410-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LOS ANTICIPOS FINANCIEROS OTORGADOS A LAS PROVINCIAS Y A LOS CONVENIOS CELEBRADOS EN EL MARCO DEL REGIMEN DE EXTINCION DE OBLIGACIONES RECIPROCAS (REOR) ESTABLECIDO POR EL DECRETO 969/2024.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6410-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "CAMPO, JULIETA MARISOL",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 182",
+    "texto_pdf": "6b0837464b613.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296097",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:54+00:00",
+  "estado": "descargado"
+}

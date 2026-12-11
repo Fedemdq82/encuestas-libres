@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296279",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL DOCUMENTAL ARGENTINO \"RECEN POR MI: LA HISTORIA DE FRANCISCO\", DIRIGIDO POR FACUNDO BARTUCCI.",
+  "fecha": "2026-12-01",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296279",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6515-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL DOCUMENTAL ARGENTINO \"RECEN POR MI: LA HISTORIA DE FRANCISCO\", DIRIGIDO POR FACUNDO BARTUCCI.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6515-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "MOLINA, JUAN CARLOS",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 21,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 185",
+    "texto_pdf": "6b0f2a471129c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296279",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:52+00:00",
+  "estado": "descargado"
+}

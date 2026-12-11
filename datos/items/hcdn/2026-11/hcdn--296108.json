@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296108",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "CODIGO PROCESAL CIVIL Y COMERCIAL DE LA NACION. MODIFICACIONES SOBRE PLAZO COMUN PARA ALEGAR EN EL PROCESO CIVIL Y COMERCIAL.",
+  "fecha": "2026-11-27",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296108",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6439-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "CODIGO PROCESAL CIVIL Y COMERCIAL DE LA NACION. MODIFICACIONES SOBRE PLAZO COMUN PARA ALEGAR EN EL PROCESO CIVIL Y COMERCIAL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6439-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "GIUDICI, SILVANA",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "JUSTICIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 183",
+    "texto_pdf": "6b09b99fd7299.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296108",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:53+00:00",
+  "estado": "descargado"
+}

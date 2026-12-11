@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296274",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL ESTADO DEL PROYECTO TUNEL INTERNACIONAL PASO LAS LEÑAS, DESTINADO A VINCULAR EL SUR DE LA PROVINCIA DE MENDOZA CON LA REGION DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS, REPUBLICA DE CHILE.",
+  "fecha": "2026-12-01",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296274",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6522-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON EL ESTADO DEL PROYECTO TUNEL INTERNACIONAL PASO LAS LEÑAS, DESTINADO A VINCULAR EL SUR DE LA PROVINCIA DE MENDOZA CON LA REGION DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS, REPUBLICA DE CHILE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6522-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "BRÜGGE, JUAN FERNANDO",
+    "autor_distrito": "CORDOBA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES",
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 185",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296274",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:52+00:00",
+  "estado": "descargado"
+}

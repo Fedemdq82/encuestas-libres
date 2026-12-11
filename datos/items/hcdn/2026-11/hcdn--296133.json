@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296133",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL 142º ANIVERSARIO DE LA FUNDACION DE LA LOCALIDAD PRESIDENCIA ROCA, DE LA PROVINCIA DEL CHACO, A CONMEMORARSE EL 5 DE DICIEMBRE DE 2026.",
+  "fecha": "2026-11-30",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296133",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6464-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL 142º ANIVERSARIO DE LA FUNDACION DE LA LOCALIDAD PRESIDENCIA ROCA, DE LA PROVINCIA DEL CHACO, A CONMEMORARSE EL 5 DE DICIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6464-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "AGUERO, GUILLERMO CESAR",
+    "autor_distrito": "CHACO",
+    "autor_bloque": "UCR - UNIÓN CÍVICA RADICAL",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "POBLACION Y DESARROLLO HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 184",
+    "texto_pdf": "6b0dc3437e194.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296133",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:53+00:00",
+  "estado": "descargado"
+}

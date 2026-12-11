@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296125",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LA RESOLUCION DEL CONSEJO DIRECTIVO DE LA FACULTAD DE CIENCIAS SOCIALES DE LA UNIVERSIDAD DE BUENOS AIRES, SOBRE DECLARAR DE INTERES INSTITUCIONAL EL HOMENAJE A MARIO ROBERTO SANTUCHO.",
+  "fecha": "2026-11-27",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296125",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6429-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LA RESOLUCION DEL CONSEJO DIRECTIVO DE LA FACULTAD DE CIENCIAS SOCIALES DE LA UNIVERSIDAD DE BUENOS AIRES, SOBRE DECLARAR DE INTERES INSTITUCIONAL EL HOMENAJE A MARIO ROBERTO SANTUCHO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6429-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "ANDREUSSI, BARBARA",
+    "autor_distrito": "JUJUY",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "EDUCACION"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 183",
+    "texto_pdf": "6b09668c17502.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296125",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:53+00:00",
+  "estado": "descargado"
+}

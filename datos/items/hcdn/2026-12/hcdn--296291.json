@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296291",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "IMPUESTO AL VALOR AGREGADO. -LEY 23349-. MODIFICACION DEL ARTICULO 7, SOBRE EXENCION DEL GRAVAMEN A LOS ALIMENTOS LIBRES DE GLUTEN ROTULADOS \"SIN T.A.C.C.\"",
+  "fecha": "2026-12-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296291",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6531-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "IMPUESTO AL VALOR AGREGADO. -LEY 23349-. MODIFICACION DEL ARTICULO 7, SOBRE EXENCION DEL GRAVAMEN A LOS ALIMENTOS LIBRES DE GLUTEN ROTULADOS \"SIN T.A.C.C.\"",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6531-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "AVILA, FERNANDA",
+    "autor_distrito": "CATAMARCA",
+    "autor_bloque": "ELIJO CATAMARCA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 186",
+    "texto_pdf": "6b103d6212959.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296291",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:51+00:00",
+  "estado": "descargado"
+}

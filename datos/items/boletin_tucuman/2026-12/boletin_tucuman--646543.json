@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646543",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 3060/3 (MEyP) del 10/12/2026",
+  "fecha": "2026-12-11",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646543/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 3060/3",
+  "organismo": "MEyP",
+  "sumario_oficial": "DECRETO N° 3.060/3 (MEyP), del 10/12/2026.  \r\nVISTO que el Gobierno de la Provincia viene realizando trabajos para el mejoramiento de la situación económica de los agentes de la provincia, en conjunto con las distintas agrupaciones gremiales que los nuclean en cada sector, a fin de procurar la mejora de los ingresos de los agentes de la Administración Pública Provincial. \r\nCONSIDERANDO: \r\nQue analizada la situación financiera de la Provincia y las necesidades de los agentes, se considera pertinente disponer al respecto. \r\nQue, por ello, resulta oportuno otorgar una Ayuda Social por única vez, de carácter no remunerativo y no bonificable, de $200.000,00.- por agente, pagadero en el mes de diciembre 2026. \r\nQue por tal motivo resulta necesario adoptar la medida administrativa tendiente a proveer de conformidad a lo tramitado. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°: Otórgase, por única vez y por agente, al personal de la Administración Pública Centralizad",
+  "texto": "DECRETO N° 3060/3 (MEyP) del 10/12/2026\nBoletin n°: 31.340 - Aviso n°: 276.388 - Fecha Boletín: 11/12/2026\nDECRETO N° 3.060/3 (MEyP), del 10/12/2026.  \r\nVISTO que el Gobierno de la Provincia viene realizando trabajos para el mejoramiento de la situación económica de los agentes de la provincia, en conjunto con las distintas agrupaciones gremiales que los nuclean en cada sector, a fin de procurar la mejora de los ingresos de los agentes de la Administración Pública Provincial. \r\nCONSIDERANDO: \r\nQue analizada la situación financiera de la Provincia y las necesidades de los agentes, se considera pertinente disponer al respecto. \r\nQue, por ello, resulta oportuno otorgar una Ayuda Social por única vez, de carácter no remunerativo y no bonificable, de $200.000,00.- por agente, pagadero en el mes de diciembre 2026. \r\nQue por tal motivo resulta necesario adoptar la medida administrativa tendiente a proveer de conformidad a lo tramitado. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°: Otórgase, por única vez y por agente, al personal de la Administración Pública Centralizada, Organismos descentralizados y de las Comunas Rurales, que presta servicios en Diciembre 2026, una Ayuda Social por única vez, de carácter no remunerativo y no bonificable, de PESOS DOSCIENTOS MIL ($200.000,00.-) por agente, pagadero en el mes mencionado. \r\nARTICULO 2°: Dispónese, para el personal del Escalafón Docente, el pago de la Ayuda Social del Artículo 1° será total en aquellos cargos de 145 puntos o los de mayor puntaje. En caso de no alcanzar el puntaje mencionado, dicha Ayuda Social será liquidada en forma proporcional a la cantidad total de puntos del agente. \r\nARTICULO 3°: Inclúyese, en las disposiciones del presente instrumento legal, a los beneficiarios de Renta Vitalicia Héroes de Malvinas, a los incluidos en la Ley N° 6639 (ex Dipos) y al personal del Decreto Acuerdo N° 125/3-SH-09/10/1995 y modificatorias. \r\nARTICULO 4°: Exclúyese de las disposiciones del Artículo 1° al personal de la Administración Pública Provincial que se hubiera acogido al Sistema de Retiro Voluntario Programado establecido por la Ley 9.764. \r\nARTICULO 5°: Facúltase a la Secretaría de Estado de Hacienda a efectuar las adecuaciones presupuestarias pertinentes. \r\nARTICULO 6°: Invítase a los Poderes Legislativo y Judicial, Tribunal de Cuentas, Defensoría del Pueblo, Organismos Autárquicos y a los Municipios de la provincia, a adherir a las disposiciones del presente instrumento legal. \r\nARTICULO 7°: La presente Ayuda Social deberá abonarse, en los casos previstos en el Artículo 9° de la Constitución de la Provincia de Tucumán, en el organismo donde el agente perciba el mayor haber. \r\nARTICULO 8°: El presente decreto será refrendado por el Sr. Ministro Economía y Producción. \r\nARTICULO 9°: Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646543/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-3060-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31340,
+    "numero_aviso": 276388,
+    "edicion": "Número 31.340 del viernes, 11 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646543",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-11T14:47:16+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646543.html.gz",
+    "sha256": "81b9f3ac77100d4d6c7ff51db6bdc3edd84f1f5d95f1ec1b04886ccbe2fed39b",
+    "bytes": 7585
+  },
+  "texto_sha256": "97beddc8f75936dacb4b020901f8c52f97eb3f84be15b5b0aaf242e622b4525e",
+  "estado": "descargado"
+}

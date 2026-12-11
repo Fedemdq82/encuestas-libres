@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296081",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA FESTIVIDAD DE NUESTRA SEÑORA DE LORETO A CELEBRARSE EL 10 DE DICIEMBRE EN LA PROVINCIA DE SANTIAGO DEL ESTERO.",
+  "fecha": "2026-11-24",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296081",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6347-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA FESTIVIDAD DE NUESTRA SEÑORA DE LORETO A CELEBRARSE EL 10 DE DICIEMBRE EN LA PROVINCIA DE SANTIAGO DEL ESTERO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6347-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "NEDER, ESTELA MARY",
+    "autor_distrito": "SANTIAGO DEL ESTERO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 180",
+    "texto_pdf": "6b05768d66bbc.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296081",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:55+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646544",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 4790 (DGC) del 04/12/2026",
+  "fecha": "2026-12-11",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646544/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 4790",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 4790 (DGC) del 04/12/2026\nBoletin n°: 31.340 - Aviso n°: 276.372 - Fecha Boletín: 11/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646544/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-4790-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31340,
+    "numero_aviso": 276372,
+    "edicion": "Número 31.340 del viernes, 11 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646544",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-11T14:47:08+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646544.html.gz",
+    "sha256": "f11a7a6d0fa37e32c80179b4696bfcb8584b517d29ef574847f0d1f66d402afd",
+    "bytes": 4657
+  },
+  "texto_sha256": "86364e482aadf79d5f2cc8d356d359cd1979fdc3f010906ecb83af838d281f73",
+  "estado": "descargado"
+}

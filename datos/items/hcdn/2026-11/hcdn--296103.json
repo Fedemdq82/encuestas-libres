@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296103",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PRORROGUENSE LAS SESIONES ORDINARIAS DEL 144° PERIODO LEGISLATIVO DEL HONORABLE CONGRESO DE LA NACION HASTA EL 31 DE DICIEMBRE DE 2026.",
+  "fecha": "2026-11-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296103",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6419-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PRORROGUENSE LAS SESIONES ORDINARIAS DEL 144° PERIODO LEGISLATIVO DEL HONORABLE CONGRESO DE LA NACION HASTA EL 31 DE DICIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6419-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "FERRARO, MAXIMILIANO",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "COALICION CIVICA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "PETICIONES, PODERES Y REGLAMENTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 182",
+    "texto_pdf": "6b08557a59be3.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296103",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:54+00:00",
+  "estado": "descargado"
+}

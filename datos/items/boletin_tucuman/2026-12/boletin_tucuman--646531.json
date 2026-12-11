@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646531",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2875/14 (MGyJ) del 17/11/2026",
+  "fecha": "2026-12-11",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646531/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2875/14",
+  "organismo": "MGyJ",
+  "sumario_oficial": "DECRETO N° 2.875/14 (MGyJ), del 17/11/2026.  \r\nEXPEDIENTE Nº 1.236/200-O-2026. \r\nVISTO, la presentación efectuada por la organización social \"EL MALON\", mediante la cual solicitan se otorgue un subsidio a las 120 (ciento veinte) personas que indican en el listado adjunto a la misma, y \r\nCONSIDERANDO: \r\nQue intervienen la Dirección General de Presupuesto de la Provincia y la Asesoría Letrada del Ministerio de Gobierno y Justicia. \r\nQue el Gobierno de la Provincia considera procedente brindar la asistencia económica solicitada, en la medida que las posibilidades del Estado así lo permitan. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Otórgase a las 120 (ciento veinte) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerimiento de la organización social \"EL MALON\", un subsidio por los montos que en cada caso se indica, quedando facultada la Dirección de Administración del Ministerio de Gobi",
+  "texto": "DECRETO N° 2875/14 (MGyJ) del 17/11/2026\nBoletin n°: 31.340 - Aviso n°: 276.382 - Fecha Boletín: 11/12/2026\nDECRETO N° 2.875/14 (MGyJ), del 17/11/2026.  \r\nEXPEDIENTE Nº 1.236/200-O-2026. \r\nVISTO, la presentación efectuada por la organización social \"EL MALON\", mediante la cual solicitan se otorgue un subsidio a las 120 (ciento veinte) personas que indican en el listado adjunto a la misma, y \r\nCONSIDERANDO: \r\nQue intervienen la Dirección General de Presupuesto de la Provincia y la Asesoría Letrada del Ministerio de Gobierno y Justicia. \r\nQue el Gobierno de la Provincia considera procedente brindar la asistencia económica solicitada, en la medida que las posibilidades del Estado así lo permitan. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Otórgase a las 120 (ciento veinte) personas que se detallan en el listado, que como Anexo Único pasa a formar parte integrante del presente Decreto, a requerimiento de la organización social \"EL MALON\", un subsidio por los montos que en cada caso se indica, quedando facultada la Dirección de Administración del Ministerio de Gobierno y Justicia, a emitir la correspondiente orden de pago, por la suma total de $ 18.000.000 (pesos dieciocho millones), con la finalidad señalada precedentemente.  \r\nARTICULO 2°.- Impútase el gasto que demande lo dispuesto en el presente Decreto a la Jurisdicción 11 - SAF MGJ - DIR. ADM. MIN. GOB Y JUSTICIA - Unidad de Organización 230 - Ministerio de Gobierno y Justicia - Finalidad/Función 131 - Programa 11 - Subprograma 00 - Proyecto 00 - Actividad 01 - Partida Principal 500 - Subparcial 514 ($ 18.000.000) Ayudas Sociales a Personas - Fuente de Financiamiento 10 - Recurso del Tesoro General de la Provincia del Presupuesto General vigente.- \r\nARTICULO 3°.- Establécese que el pago se hará efectivo a través del Banco Macro S.A.- Cta. Cte. Bancaria N° 360000200983734 - Subsidios del Banco Macro S.A, conforme a la Solicitud de Adhesión al Servicio de Pago suscripta con el Banco Macro S.A. en virtud del Decreto N° 106/14 de fecha 18 de Enero 2024, no implicando erogación alguna, en concepto de comisión del servicio para la provincia.\r\nARTICULO 4°.- El presente decreto será refrendado por el señor Ministro de Gobierno y Justicia. \r\nARTICULO 5°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646531/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2875-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31340,
+    "numero_aviso": 276382,
+    "edicion": "Número 31.340 del viernes, 11 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646531",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-11T14:47:15+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646531.html.gz",
+    "sha256": "9fefc7fb4827690f6861cd48d327a7a0c9d81683b4feeb085f8d33f1bbfd404c",
+    "bytes": 7269
+  },
+  "texto_sha256": "844c5d22cf68ca4d42e33dbdc65400481a4fe4555b2baef13f483e6dfa25e246",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296296",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "COMUNICA EL DICTADO DEL DECRETO Nº 1442/26, POR EL CUAL SE AMPLIA EL TEMARIO DE SESIONES EXTRAORDINARIAS.",
+  "fecha": "2026-12-03",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296296",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de mensaje 368-PE-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "COMUNICA EL DICTADO DEL DECRETO Nº 1442/26, POR EL CUAL SE AMPLIA EL TEMARIO DE SESIONES EXTRAORDINARIAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "368-PE-2026",
+    "tipo_proyecto": "MENSAJE",
+    "autor": "MILEI, JAVIER GERARDO",
+    "autor_distrito": null,
+    "autor_bloque": "PODER EJECUTIVO",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "A LA PRESIDENCIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 96",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296296",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:51+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296276",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LA DECISION DE LAS AUTORIDADES TALIBANAS DE AFGANISTAN DE PROHIBIR LA INCLUSION DE LOS NOMBRES PROPIOS DE LAS MUJERES EN DOCUMENTOS OFICIALES, Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-12-01",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296276",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6481-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LA DECISION DE LAS AUTORIDADES TALIBANAS DE AFGANISTAN DE PROHIBIR LA INCLUSION DE LOS NOMBRES PROPIOS DE LAS MUJERES EN DOCUMENTOS OFICIALES, Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6481-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAULON, ESTEBAN",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 185",
+    "texto_pdf": "6b0ef693365b7.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296276",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:51+00:00",
+  "estado": "descargado"
+}

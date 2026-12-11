@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296113",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECONOCIMIENTO A JEREMIAS JAMES PERONJA GANADOR DE LA MEDALLA DE ORO EN SALTO EN ALTO EN LA XXXIII EDICION DE LOS JUEGOS BINACIONALES DE LA ARAUCANIA.",
+  "fecha": "2026-11-27",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296113",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6445-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECONOCIMIENTO A JEREMIAS JAMES PERONJA GANADOR DE LA MEDALLA DE ORO EN SALTO EN ALTO EN LA XXXIII EDICION DE LOS JUEGOS BINACIONALES DE LA ARAUCANIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6445-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "LANESAN SANCHO, MOIRA",
+    "autor_distrito": "SANTA CRUZ",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DEPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 183",
+    "texto_pdf": "6b0a13ea4e635.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296113",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:54+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296095",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DEROGACION DEL DECRETO 1366/26 MODIFICATORIO DEL DECRETO 749/24.",
+  "fecha": "2026-11-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296095",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6423-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DEROGACION DEL DECRETO 1366/26 MODIFICATORIO DEL DECRETO 749/24.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6423-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "TODERO, PABLO",
+    "autor_distrito": "NEUQUEN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 21,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "INDUSTRIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 182",
+    "texto_pdf": "6b087e7884a2b.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296095",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:54+00:00",
+  "estado": "descargado"
+}

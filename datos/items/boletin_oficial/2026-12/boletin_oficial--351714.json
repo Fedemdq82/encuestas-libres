@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351714",
+  "tipo": "norma_vigente",
+  "titulo": "Aviso Oficial - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-11",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351714/20261211",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Aviso Oficial",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "EDICTO\nEl Banco Central de la República Argentina, intima por el término de 5 (cinco) días hábiles bancarios al señor Laerton Aurelio Bronstrup Kohl (Documento Nacional de Identidad N° 94.868.419) en el marco del Expediente N° EX-2023-00150284- -GDEBCRA-GFC#BCRA, Sumario N° 8398, a fin de que designe abogado defensor o, en su defecto, manifieste si habrá de ejercer su derecho de defensa en los términos del artículo 104 del CPPN, constituya domicilio electrónico en los términos de la Comunicación “A” 5818, conforme al procedimiento descripto en el Anexo de la Comunicación “B” 11158, y presente su descargo, bajo apercibimiento de mantener la rebeldía declarada. Publíquese por 5 (cinco) días en el Boletín Oficial.\nHernán Javier Clark, Analista Sr., Gerencia de Asuntos Contenciosos en lo Cambiario - María Gabriela Bravo, Jefa, Gerencia de Asuntos Contenciosos en lo Cambiario.\ne. 09/12/2026 N° 91883/26 v. 15/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": null,
+    "rubro": "AVISOS OFICIALES  - ANTERIOR",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351714",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:46+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351714.html.gz",
+    "sha256": "5216514edb437cad16f63720064fc9977fa87a0204da86363034ca57d5850e6a",
+    "bytes": 52677
+  },
+  "texto_sha256": "e3634df7d0ccc9cf330606fc9405f161ba8aa0cbaf38bf39766d83de4274e30c",
+  "estado": "descargado"
+}

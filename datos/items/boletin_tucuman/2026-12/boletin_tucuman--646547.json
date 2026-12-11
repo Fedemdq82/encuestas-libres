@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646547",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2918/21 (MSP) del 18/11/2026",
+  "fecha": "2026-12-11",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646547/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2918/21",
+  "organismo": "MSP",
+  "sumario_oficial": "DECRETO N° 2.918/21 (MSP), del 18/11/2026.\r\nVISTO: que resulta necesario autorizar al Señor Ministro de Salud Pública, Dr. Luis Antonio MEDINA RUIZ, a trasladarse en Misión Oficial a la Ciudad Autónoma de Buenos Aires -vía aérea-, el día 19 de noviembre del corriente año, y\r\nCONSIDERANDO:\r\nQue dicho traslado es con el fin de acompañar al Titular del Poder Ejecutivo de esta Provincia.\r\nQue resulta procedente designar al funcionario que se hará cargo del citado Ministerio, mientras dure la ausencia de su titular.\r\nQue en consecuencia corresponde dictar la pertinente medida administrativa que disponga al respecto, de conformidad al Decreto Acuerdo N° 9/3 (ME) de fecha 30 de Enero de 2007 y sus modificatorias.\r\nPor ello,\r\n\r\nEL GOBERNADOR DE LA PROVINCIA\r\nDECRETA:\r\n\r\nARTICULO 1°.- Autorízase, por los motivos arriba señalados, al MINISTRO DE SALUD PÚBLICA, Dr. Luis Antonio MEDINA RUIZ, a trasladarse en Misión Oficial, -vía aérea- a la ciudad Autónoma de Buenos Aires, el día 19 de noviembre d",
+  "texto": "DECRETO N° 2918/21 (MSP) del 18/11/2026\nBoletin n°: 31.340 - Aviso n°: 276.381 - Fecha Boletín: 11/12/2026\nDECRETO N° 2.918/21 (MSP), del 18/11/2026.\r\nVISTO: que resulta necesario autorizar al Señor Ministro de Salud Pública, Dr. Luis Antonio MEDINA RUIZ, a trasladarse en Misión Oficial a la Ciudad Autónoma de Buenos Aires -vía aérea-, el día 19 de noviembre del corriente año, y\r\nCONSIDERANDO:\r\nQue dicho traslado es con el fin de acompañar al Titular del Poder Ejecutivo de esta Provincia.\r\nQue resulta procedente designar al funcionario que se hará cargo del citado Ministerio, mientras dure la ausencia de su titular.\r\nQue en consecuencia corresponde dictar la pertinente medida administrativa que disponga al respecto, de conformidad al Decreto Acuerdo N° 9/3 (ME) de fecha 30 de Enero de 2007 y sus modificatorias.\r\nPor ello,\r\n\r\nEL GOBERNADOR DE LA PROVINCIA\r\nDECRETA:\r\n\r\nARTICULO 1°.- Autorízase, por los motivos arriba señalados, al MINISTRO DE SALUD PÚBLICA, Dr. Luis Antonio MEDINA RUIZ, a trasladarse en Misión Oficial, -vía aérea- a la ciudad Autónoma de Buenos Aires, el día 19 de noviembre del corriente año, con regreso el mismo día.\r\nARTICULO 2°.- Autorízase a la Subdirección de Contabilidad del Ministerio de Salud Pública a abonar los gastos de pasajes y viáticos que demande la Misión Oficial que se autoriza por el Artículo anterior, gasto que será imputado a las partidas específicas con que a tales efectos cuenta la Unidad de Organización N° 710, Ministerio de Salud Pública, del Presupuesto General Vigente.\r\nARTICULO 3°.- Encomiéndase la atención del Ministerio de Salud Pública, mientras dure la ausencia de su Titular, al Señor Ministro de Economía y Producción.\r\nARTICULO 4°.- El presente Decreto será refrendado por el Señor Ministro de Gobierno y Justicia.\r\nARTICULO 5°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646547/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2918-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31340,
+    "numero_aviso": 276381,
+    "edicion": "Número 31.340 del viernes, 11 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646547",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-11T14:47:17+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646547.html.gz",
+    "sha256": "50676cbc4a52d4830cce44fc2bd405a8305d6d6bf4b55fa792bae91873a805fd",
+    "bytes": 6521
+  },
+  "texto_sha256": "443cabe7b243c377eb4989185c49ec3b232ca184d8f4a0f40aa8f664ab0c45af",
+  "estado": "descargado"
+}

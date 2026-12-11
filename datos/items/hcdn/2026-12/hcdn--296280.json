@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296280",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA LA CONMEMORACION DEL 113° ANIVERSARIO DE LA CREACION DEL DEPARTAMENTO CHIMBAS, PROVINCIA DE SAN JUAN, A CELEBRARSE EL 11 DE DICIEMBRE DE 2026.",
+  "fecha": "2026-12-01",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296280",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6520-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA LA CONMEMORACION DEL 113° ANIVERSARIO DE LA CREACION DEL DEPARTAMENTO CHIMBAS, PROVINCIA DE SAN JUAN, A CELEBRARSE EL 11 DE DICIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6520-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "ANDINO, CRISTIAN",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "POBLACION Y DESARROLLO HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 185",
+    "texto_pdf": "6b0f3a1d6157c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296280",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:52+00:00",
+  "estado": "descargado"
+}

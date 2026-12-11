@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296144",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PROTEGER LAS ASIGNACIONES ESPECIFICAS PARA EL FOMENTO CINEMATOGRAFICO Y LA COMUNICACION AUDIOVISUAL PUBLICA",
+  "fecha": "2026-11-29",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296144",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 1920-S-2026",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "OBJETO: PRESERVAR EL FINANCIAMIENTO DEL INSTITUTO NACIONAL DE CINE Y ARTES AUDIOVISUALES Y DE RADIO Y TELEVISION ARGENTINA ANTE LAS DEROGACIONES DISPUESTAS POR LA REFORMA LABORAL A PARTIR DEL 1 DE ENERO DE 2028, ASEGURANDO SU PREVISIBILIDAD Y SU DESTINO LEGAL; LEY 27802: DEROGACION DE LOS ARTICULOS 214 (FINANCIAMIENTO DEL INCAA) Y 215 (FINANCIAMIENTO AUDIOVISUAL PUBLICO); CONTINUIDAD Y RESTABLECIMIENTO DE ASIGNACIONES; PARTIDAS PRESUPUESTARIAS COMPLEMENTARIAS; LEY 17741 (T.O. 2001): SUSTITUCION DEL ARTICULO 25 (INVERSION DE DISPONIBILIDADES); PROHIBICIONES SOBRE RECURSOS AFECTADOS; TRAZABILIDAD DE RECURSOS; PUBLICIDAD TRIMESTRAL Y CONCILIACION; VIGENCIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "1920-S-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "RECALDE, MARIANO",
+    "autor_distrito": "CIUDAD de BUENOS AIRES",
+    "autor_bloque": "JUSTICIALISTA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Senado",
+    "comisiones": [
+      "TRABAJO Y PREVISION SOCIAL",
+      "EDUCACION Y CULTURA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "DAE 87",
+    "texto_pdf": null,
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296144",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:53+00:00",
+  "estado": "descargado"
+}

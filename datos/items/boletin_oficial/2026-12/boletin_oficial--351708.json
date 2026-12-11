@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351708",
+  "tipo": "norma_vigente",
+  "titulo": "Comunicación \"A\" 8514/2026 - BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "fecha": "2026-12-11",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351708/20261211",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Comunicación \"A\" 8514/2026",
+  "organismo": "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA",
+  "sumario_oficial": "",
+  "texto": "27/11/2026\nA LAS ENTIDADES FINANCIERAS:\nRef.: Circular CONAU 1-1750: Fondo de Asistencia Laboral. Adecuaciones al Plan de Cuentas.\nNos dirigimos a Uds. a efectos de comunicar las adecuaciones efectuadas en el plan de cuentas mínimo para entidades financieras, en el marco de lo dispuesto por la Comunicación A 8490.\nEn este sentido, se incorporaron las siguientes partidas:\n• 171148 – Fondo de Asistencia Laboral (FAL) – Fondos Comunes de Inversión\n• 171149 – Fondo de Asistencia Laboral (FAL) – Fideicomisos Financieros\n• 331149 – Fondo de Asistencia Laboral (FAL) a pagar\n• 570037 – Ganancia por medición a valor razonable del FAL\n• 580053 – Pérdida por medición a valor razonable del FAL\nAdicionalmente, se realizaron las modificaciones pertinentes en las tablas de correspondencia de cuentas del R.I. Estados Financieros para Publicación Trimestral / Anual y del Estado de Consolidación de Entidades Locales con Filiales y Otros Entes del País y en el Exterior del R.I. para Supervisión. Respecto del primer caso, para la información al 31/12/26 (previo a vigencia de Comunicación A 8500) se deberá observar la correspondencia indicada en el Anexo.\nFinalmente, cabe aclarar que la información correspondiente a los saldos de las partidas contables 171148 y 171149 deberá ser incluida en el Régimen Informativo Títulos Valores, identificando las cuotapartes de FCI FAL o los certificados de participación de los FF FAL -según corresponda- mediante el código asignado por la Caja de Valores S.A. Se acompañan las hojas a reemplazar en los textos ordenados respectivos.\nSaludamos a Uds. atentamente.\nBANCO CENTRAL DE LA REPUBLICA ARGENTINA\nMariana A. Díaz, Gerenta de Régimen Informativo - Rodrigo J. Danessa, Subgerente General de Régimen Informativo y Protección al Usuario de Servicios Financieros a/c.\nANEXO\nEl/Los Anexo/s no se publican. La documentación no publicada puede ser consultada en la Biblioteca Prebisch del Banco Central de la República Argentina (Reconquista 250 - Ciudad Autónoma de Buenos Aires) o en el sitio www.bcra.gob.ar (Opción “Marco Legal y Normativo”).\ne. 11/12/2026 N° 92588/26 v. 11/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "comunicacion-a-8514-2026",
+    "rubro": "AVISOS OFICIALES",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351708",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:40+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351708.html.gz",
+    "sha256": "6d2dbc44f133561e9918848e201d919718ddca2139e1b0fd02396e9fe26f50f7",
+    "bytes": 54365
+  },
+  "texto_sha256": "d9ccf96bb7b3ed55cecb9cf99afb3b58187de6a14a9a8a08e11af84cddb70013",
+  "estado": "descargado"
+}

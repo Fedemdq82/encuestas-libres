@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646548",
+  "tipo": "norma_vigente",
+  "titulo": "DECRETO N° 2919/14 (MGyJ) del 18/11/2026",
+  "fecha": "2026-12-11",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646548/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Decreto 2919/14",
+  "organismo": "MGyJ",
+  "sumario_oficial": "DECRETO N° 2.919/14 (MGyJ), del 18/11/2026.  \r\nVISTO que se hace necesario autorizar al Ministro de Gobierno y Justicia, a trasladarse en misión oficial a la Ciudad Autónoma de Buenos Aires - a partir del día 18/11/2026; y \r\nCONSIDERANDO: \r\nQue, el funcionario participará el día 19 de noviembre en el evento denominado \"Por Malvinas\", organizado por la Provincia con colaboración de la Representación Oficial de la Provincia en la Ciudad Autónoma de Buenos Aires. \r\nQue en consecuencia se hace necesario otorgar la correspondiente autorización de conformidad con las disposiciones del Decreto Acuerdo N° 9/3-MH del 30/01/07 y sus modificatorios. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase al Ministro de Gobierno y Justicia, Sr. Regino Néstor Amado a trasladarse en misión oficial a la Ciudad Autónoma de Buenos Aires, vía aérea, el día 18/11/2026, regresando a la provincia de Tucumán el día 20/11/2026.\r\nARTICULO 2°.- Facúltase a la Dirección de Administ",
+  "texto": "DECRETO N° 2919/14 (MGyJ) del 18/11/2026\nBoletin n°: 31.340 - Aviso n°: 276.383 - Fecha Boletín: 11/12/2026\nDECRETO N° 2.919/14 (MGyJ), del 18/11/2026.  \r\nVISTO que se hace necesario autorizar al Ministro de Gobierno y Justicia, a trasladarse en misión oficial a la Ciudad Autónoma de Buenos Aires - a partir del día 18/11/2026; y \r\nCONSIDERANDO: \r\nQue, el funcionario participará el día 19 de noviembre en el evento denominado \"Por Malvinas\", organizado por la Provincia con colaboración de la Representación Oficial de la Provincia en la Ciudad Autónoma de Buenos Aires. \r\nQue en consecuencia se hace necesario otorgar la correspondiente autorización de conformidad con las disposiciones del Decreto Acuerdo N° 9/3-MH del 30/01/07 y sus modificatorios. \r\nPor ello, \r\n\r\nEL GOBERNADOR DE LA PROVINCIA \r\nDECRETA: \r\n\r\nARTICULO 1°.- Autorízase al Ministro de Gobierno y Justicia, Sr. Regino Néstor Amado a trasladarse en misión oficial a la Ciudad Autónoma de Buenos Aires, vía aérea, el día 18/11/2026, regresando a la provincia de Tucumán el día 20/11/2026.\r\nARTICULO 2°.- Facúltase a la Dirección de Administración del Ministerio de Gobierno y Justicia, a proveer al Ministro de Gobierno y Justicia los fondos correspondientes para gastos de viáticos y los pasajes vía aérea, (Tuc - Bs As - Tuc.), para el cumplimiento del artículo 1° del presente Decreto. \r\nARTICULO 3°.- Encárgase la atención del Despacho del Ministerio de Gobierno y Justicia, mientras dure la ausencia de su titular, al señor Ministro de Economía y Producción. \r\nARTICULO 4°.- Imputase la erogación que demande el cumplimiento de lo dispuesto precedentemente, a las partidas presupuestarias específicas con que al efecto cuenta la Unidad de Organización N° 230 en el Presupuesto General Vigente.\r\nARTICULO 5°.- El presente Decreto será refrendado por el señor Ministro de Salud Pública. \r\nARTICULO 6°.- Dése al Registro Oficial de Leyes y Decretos, comuníquese, publíquese en el Boletín Oficial y archívese.-",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646548/2",
+  "extra": {
+    "clave_norma": "tucuman/decreto-2919-2026",
+    "rubro": "DECRETO",
+    "seccion": "normas",
+    "numero_boletin": 31340,
+    "numero_aviso": 276383,
+    "edicion": "Número 31.340 del viernes, 11 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646548",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-11T14:47:18+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646548.html.gz",
+    "sha256": "22fd6e598ccef0fe77210d60b7e1ee9f812df5f38efe8f82a45c5d44a88038c6",
+    "bytes": 6602
+  },
+  "texto_sha256": "719aaed078fe8e3acb89a4568760eeeea15f3a60f592970e70f56d07fd138baa",
+  "estado": "descargado"
+}

@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296105",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR PREOCUPACION POR EL DETERIORO DE LAS RELACIONES DIPLOMATICAS BILATERALES ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA FEDERATIVA DEL BRASIL.",
+  "fecha": "2026-11-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296105",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6420-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR PREOCUPACION POR EL DETERIORO DE LAS RELACIONES DIPLOMATICAS BILATERALES ENTRE LA REPUBLICA ARGENTINA Y LA REPUBLICA FEDERATIVA DEL BRASIL.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6420-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "FERRAN, ABELARDO",
+    "autor_distrito": "LA PAMPA",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 9,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 182",
+    "texto_pdf": "6b0857730eddd.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296105",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:54+00:00",
+  "estado": "descargado"
+}

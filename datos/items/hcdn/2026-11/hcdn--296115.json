@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296115",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR AL 2027 COMO \"AÑO DEL CENTENARIO DEL NACIMIENTO DEL PRESIDENTE DR. RAUL RICARDO ALFONSIN.",
+  "fecha": "2026-11-27",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296115",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6432-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR AL 2027 COMO \"AÑO DEL CENTENARIO DEL NACIMIENTO DEL PRESIDENTE DR. RAUL RICARDO ALFONSIN.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6432-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ZIGARAN, MARIA INES",
+    "autor_distrito": "JUJUY",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 6,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LEGISLACION GENERAL",
+      "PETICIONES, PODERES Y REGLAMENTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 183",
+    "texto_pdf": "6b099c85e3242.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296115",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:53+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296116",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR RECHAZO AL POSICIONAMIENTO ASUMIDO POR LA DELEGACION ARGENTINA EN LA 31ª CONFERENCIA DE LAS PARTES DE LA CONVENCION MARCO DE LAS NACIONES UNIDAS SOBRE EL CAMBIO CLIMATICO (COP31), CELEBRADA EN ANTALYA, REPUBLICA DE TURQUIA.",
+  "fecha": "2026-11-27",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296116",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6437-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR RECHAZO AL POSICIONAMIENTO ASUMIDO POR LA DELEGACION ARGENTINA EN LA 31ª CONFERENCIA DE LAS PARTES DE LA CONVENCION MARCO DE LAS NACIONES UNIDAS SOBRE EL CAMBIO CLIMATICO (COP31), CELEBRADA EN ANTALYA, REPUBLICA DE TURQUIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6437-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ZIGARAN, MARIA INES",
+    "autor_distrito": "JUJUY",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO",
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 183",
+    "texto_pdf": "6b099dac14795.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296116",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:53+00:00",
+  "estado": "descargado"
+}

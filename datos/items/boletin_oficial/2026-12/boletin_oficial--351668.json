@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351668",
+  "tipo": "norma_vigente",
+  "titulo": "Decreto 1489/2026 - SECRETARÍA LEGAL Y TÉCNICA",
+  "fecha": "2026-12-11",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351668/20261211",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Decreto 1489/2026",
+  "organismo": "SECRETARÍA LEGAL Y TÉCNICA",
+  "sumario_oficial": "DECTO-2026-1489-APN-PTE - Designaciones.",
+  "texto": "Ciudad de Buenos Aires, 11/12/2026\nVISTO el artículo 99, inciso 7 de la CONSTITUCIÓN NACIONAL.\nEL PRESIDENTE DE LA NACIÓN ARGENTINA\nDECRETA:\nARTÍCULO 1º.- Acéptase, a partir del 10 de diciembre de 2026, la renuncia de la abogada María Paula TADDEI FARFÁN (D.N.I. N° 38.461.495) al cargo de Subsecretaria de Planeamiento Estratégico de la SECRETARÍA LEGAL Y TÉCNICA de la PRESIDENCIA DE LA NACIÓN.\nARTÍCULO 2°.- Agradécense a la funcionaria renunciante los servicios prestados en el desempeño de dicho cargo.\nARTÍCULO 3°.- Desígnase, a partir del 10 de diciembre de 2026, en el cargo de Subsecretaria de Coordinación de Asuntos Legales de Gobierno de la SECRETARÍA LEGAL Y TÉCNICA de la PRESIDENCIA DE LA NACIÓN a la abogada María Paula TADDEI FARFÁN (D.N.I. N° 38.461.495).\nARTÍCULO 4º.- Desígnase, a partir del 14 de diciembre de 2026, en el cargo de Subsecretaria de Planeamiento Estratégico de la SECRETARÍA LEGAL Y TÉCNICA de la PRESIDENCIA DE LA NACIÓN a la abogada Ángeles MARTÍNEZ ZUVIRÍA (D.N.I. N° 35.161.068).\nARTÍCULO 5º.- Desígnase, a partir del 14 de diciembre de 2026, en el cargo de Subsecretario de Asuntos Institucionales Prioritarios de la SECRETARÍA LEGAL Y TÉCNICA de la PRESIDENCIA DE LA NACIÓN al abogado Eric KELLER (D.N.I. N° 28.908.287).\nARTÍCULO 6°.- Comuníquese, publíquese, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y archívese.\nMILEI - Diego César Santilli\ne. 11/12/2026 N° 93205/26 v. 11/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "decreto-1489-2026",
+    "rubro": "DECRETOS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351668",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:00+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351668.html.gz",
+    "sha256": "69c64ab4d1f32c8d763dc9b0df7fa8457251ebaba241a34cf0165a0f73413729",
+    "bytes": 53692
+  },
+  "texto_sha256": "687b8aeb5c1788e9cd9f7550ff458969eca483349f885b067c26793fe3b5d9bc",
+  "estado": "descargado"
+}

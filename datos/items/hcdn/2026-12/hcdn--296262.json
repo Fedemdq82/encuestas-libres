@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296262",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR COMO PARTE INTEGRANTE DEL PATRIMONIO CULTURAL INMATERIAL DE LA REPUBLICA ARGENTINA, A LA \"FIESTA NACIONAL DEL SOL\", QUE SE CELEBRA CADA AÑO EN LA PROVINCIA DE SAN JUAN.",
+  "fecha": "2026-12-01",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296262",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6486-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR COMO PARTE INTEGRANTE DEL PATRIMONIO CULTURAL INMATERIAL DE LA REPUBLICA ARGENTINA, A LA \"FIESTA NACIONAL DEL SOL\", QUE SE CELEBRA CADA AÑO EN LA PROVINCIA DE SAN JUAN.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6486-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ANDINO, CRISTIAN",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 185",
+    "texto_pdf": "6b0f017ad196b.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296262",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:51+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296092",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO POR LA DETENCION Y PERSECUCION PENAL CONTRA MILTON TOLOMEO Y ENEAS GALLO, ENCARCELADOS POR EJERCER EL DERECHO A LA PROTESTA Y OTRAS CUESTIONES CONEXAS.",
+  "fecha": "2026-11-25",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296092",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6405-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO POR LA DETENCION Y PERSECUCION PENAL CONTRA MILTON TOLOMEO Y ENEAS GALLO, ENCARCELADOS POR EJERCER EL DERECHO A LA PROTESTA Y OTRAS CUESTIONES CONEXAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6405-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "GIORDANO, JUAN CARLOS",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "IZQUIERDA SOCIALISTA - FRENTE DE IZQUIERDA UNIDAD",
+    "cantidad_firmantes": 4,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "DERECHOS HUMANOS Y GARANTIAS",
+      "SEGURIDAD INTERIOR"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 181",
+    "texto_pdf": "6b07349b2554d.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296092",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:55+00:00",
+  "estado": "descargado"
+}

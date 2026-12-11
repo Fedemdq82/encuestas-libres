@@ -1,0 +1,33 @@
+{
+  "fuente": "legislatura_tucuman",
+  "id_externo": "pdf-3585",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Nómina de asuntos entrados, Sesión ordinaria del 2026-12-10",
+  "fecha": "2026-12-11",
+  "url": "https://legislaturadetucuman.gob.ar/pdfs/sesiones/nominas/Nomina%2010-12-26-1796989166554.pdf",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": null,
+  "organismo": "Legislatura de Tucumán",
+  "sumario_oficial": null,
+  "texto": null,
+  "url_texto": "https://legislaturadetucuman.gob.ar/pdfs/sesiones/nominas/Nomina%2010-12-26-1796989166554.pdf",
+  "extra": {
+    "sesion_id": 2253,
+    "sesion_tipo": "ORDINARIA",
+    "documento": "nomina",
+    "archivo": "Nomina 10-12-26-1796989166554.pdf"
+  },
+  "id": "legislatura_tucuman--pdf-3585",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-11T14:47:24+00:00",
+  "original": {
+    "ruta": "originales\\legislatura_tucuman\\2026-12\\legislatura_tucuman--pdf-3585.pdf.gz",
+    "sha256": "254a3f74a6efcc9bf25cb3439d4e165ed9957d6e52035691cc13ffcd776a7134",
+    "bytes": 236919
+  },
+  "estado": "descargado"
+}

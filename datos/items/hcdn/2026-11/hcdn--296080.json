@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296080",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS DECLARACIONES DEL CANCILLER PABLO QUIRNO RESPECTO DEL PROCESO ELECTORAL DE LA REPUBLICA FEDERATIVA DEL BRASIL Y EL DETERIORO DE LAS RELACIONES DIPLOMATICAS ENTRE AMBOS PAISES.",
+  "fecha": "2026-11-24",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296080",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6368-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS DECLARACIONES DEL CANCILLER PABLO QUIRNO RESPECTO DEL PROCESO ELECTORAL DE LA REPUBLICA FEDERATIVA DEL BRASIL Y EL DETERIORO DE LAS RELACIONES DIPLOMATICAS ENTRE AMBOS PAISES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6368-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "VALDES, EDUARDO FELIX",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 180",
+    "texto_pdf": "6b05f6bdb832f.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296080",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:56+00:00",
+  "estado": "descargado"
+}

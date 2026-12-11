@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351695",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1082/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-11",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351695/20261211",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1082/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1082-APN-ENACOM#JGM FECHA 4/12/2026\nEX-2026-79221741-APN-ALYAT#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- INSCRIBIR a la firma ARTIFICIAL INTELLIGENCE RANDOM ACCESS LABORATORY S.A.S en el Registro de Servicios TIC, el servicio de Reventa de Servicio de Telecomunicaciones. 2.- Establecer que el presente registro no presupone la obligación del ESTADO NACIONAL de garantizar la disponibilidad de frecuencias del espectro radioeléctrico para la prestación del servicio registrado, debiendo la autorización y/o el permiso de uso de frecuencias del espectro radioeléctrico tramitarse ante este ENACOM. 3. - Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL y cumplido, archívese. - Firmado: Andrés MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 11/12/2026 N° 93026/26 v. 11/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1082-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351695",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:27+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351695.html.gz",
+    "sha256": "8a63c6644211c0eb52bc04c61c3c752c2799000c8c9ea8ac591212dcc081e79b",
+    "bytes": 53174
+  },
+  "texto_sha256": "737352ca89ecc4767197b48685832c369248a6512d91dd8b84709c96b7adcae7",
+  "estado": "descargado"
+}

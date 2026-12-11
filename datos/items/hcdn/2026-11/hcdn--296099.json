@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296099",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES DE LA H. CAMARA EL LIBRO \"EL MUNDO QUE NOS QUEDA. EL LEGADO POLITICO Y SOCIAL DEL PAPA FRANCISCO\", DEL PERIODISTA GUSTAVO SYLVESTRE.",
+  "fecha": "2026-11-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296099",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6413-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES DE LA H. CAMARA EL LIBRO \"EL MUNDO QUE NOS QUEDA. EL LEGADO POLITICO Y SOCIAL DEL PAPA FRANCISCO\", DEL PERIODISTA GUSTAVO SYLVESTRE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6413-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "VALDES, EDUARDO FELIX",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 182",
+    "texto_pdf": "6b084a1130b99.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296099",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:54+00:00",
+  "estado": "descargado"
+}

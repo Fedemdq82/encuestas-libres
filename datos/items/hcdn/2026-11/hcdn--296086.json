@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296086",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARASE COMO MONUMENTO NATURAL NACIONAL AL GATO DEL PAJONAL (LEOPARDUS PAJEROS O LEOPARDUS COLOCOLO), FELINO SILVESTRE NATIVO DE SUDAMERICA.",
+  "fecha": "2026-11-25",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296086",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6380-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARASE COMO MONUMENTO NATURAL NACIONAL AL GATO DEL PAJONAL (LEOPARDUS PAJEROS O LEOPARDUS COLOCOLO), FELINO SILVESTRE NATIVO DE SUDAMERICA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6380-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ZIGARAN, MARIA INES",
+    "autor_distrito": "JUJUY",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 181",
+    "texto_pdf": "6b09b0664a6a2.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296086",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:55+00:00",
+  "estado": "descargado"
+}

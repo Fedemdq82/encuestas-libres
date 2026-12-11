@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296074",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DEROGANSE LAS RESOLUCIONES 04/26 Y 69/26 DE LA AGENCIA NACIONAL DE PUERTOS Y NAVEGACION, POR LAS CUALES SE DISPONE LA INTERVENCION ADMINISTRATIVA DEL PUERTO DE USHUAIA, PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR. MODIFICACION DE LA LEY 24093.",
+  "fecha": "2026-11-24",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296074",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6355-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DEROGANSE LAS RESOLUCIONES 04/26 Y 69/26 DE LA AGENCIA NACIONAL DE PUERTOS Y NAVEGACION, POR LAS CUALES SE DISPONE LA INTERVENCION ADMINISTRATIVA DEL PUERTO DE USHUAIA, PROVINCIA DE TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR. MODIFICACION DE LA LEY 24093.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6355-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "TITA, PAULO AGUSTIN",
+    "autor_distrito": "TIERRA DEL FUEGO",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 13,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "INTERESES MARITIMOS, FLUVIALES, PESQUEROS Y PORTUARIOS",
+      "ASUNTOS CONSTITUCIONALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 180",
+    "texto_pdf": "6b05c6156467c.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296074",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:55+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296271",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DECLARAR DE INTERES ESTRATEGICO NACIONAL EL DESARROLLO Y LA CONCRECION DEL PROYECTO TUNEL INTERNACIONAL PASO LAS LEÑAS Y SUS ACCESOS, DESTINADO A VINCULAR EL SUR DE LA PROVINCIA DE MENDOZA CON LA REGION DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS, REPUBLICA DE CHILE.",
+  "fecha": "2026-12-01",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296271",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6521-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DECLARAR DE INTERES ESTRATEGICO NACIONAL EL DESARROLLO Y LA CONCRECION DEL PROYECTO TUNEL INTERNACIONAL PASO LAS LEÑAS Y SUS ACCESOS, DESTINADO A VINCULAR EL SUR DE LA PROVINCIA DE MENDOZA CON LA REGION DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS, REPUBLICA DE CHILE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6521-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "BRÜGGE, JUAN FERNANDO",
+    "autor_distrito": "CORDOBA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES",
+      "RELACIONES EXTERIORES Y CULTO",
+      "PRESUPUESTO Y HACIENDA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 185",
+    "texto_pdf": "6b0f4def32fc7.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296271",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:52+00:00",
+  "estado": "descargado"
+}

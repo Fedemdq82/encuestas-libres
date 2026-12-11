@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296266",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "RESTITUCION DE RELIQUIAS PERTENECIENTES AL TENIENTE GOBERNADOR, DOCTOR JOSE IGNACIO DE LA ROZA, \nAL GOBIERNO DE LA PROVINCIA DE SAN JUAN.",
+  "fecha": "2026-12-01",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296266",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6485-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "RESTITUCION DE RELIQUIAS PERTENECIENTES AL TENIENTE GOBERNADOR, DOCTOR JOSE IGNACIO DE LA ROZA, \nAL GOBIERNO DE LA PROVINCIA DE SAN JUAN.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6485-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ANDINO, CRISTIAN",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "CULTURA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 185",
+    "texto_pdf": "6b0f00fe7ba53.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296266",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:51+00:00",
+  "estado": "descargado"
+}

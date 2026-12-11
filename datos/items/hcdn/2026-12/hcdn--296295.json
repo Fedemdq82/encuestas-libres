@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296295",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "RENDIR HOMENAJE A LAS VICTIMAS DE LOS CRIMENES COMETIDOS POR EL EJERCITO REVOLUCIONARIO DEL PUEBLO (ERP), CONDUCIDO POR MARIO ROBERTO SANTUCHO.",
+  "fecha": "2026-12-02",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296295",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6523-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "RENDIR HOMENAJE A LAS VICTIMAS DE LOS CRIMENES COMETIDOS POR EL EJERCITO REVOLUCIONARIO DEL PUEBLO (ERP), CONDUCIDO POR MARIO ROBERTO SANTUCHO.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6523-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MAYORAZ, NICOLAS",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 36,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "LABOR PARLAMENTARIA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 186",
+    "texto_pdf": "6b1005498afd6.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296295",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:51+00:00",
+  "estado": "descargado"
+}

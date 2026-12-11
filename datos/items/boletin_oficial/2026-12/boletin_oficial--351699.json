@@ -1,0 +1,34 @@
+{
+  "fuente": "boletin_oficial",
+  "id_externo": "351699",
+  "tipo": "norma_vigente",
+  "titulo": "Resolución Sintetizada 1125/2026 - ENTE NACIONAL DE COMUNICACIONES",
+  "fecha": "2026-12-11",
+  "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351699/20261211",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Resolución Sintetizada 1125/2026",
+  "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+  "sumario_oficial": "",
+  "texto": "RESOL-2026-1125-APN-ENACOM#JGM FECHA 09/12/2026\nEX-2017-32140297-APN-SDYME#ENACOM\nEl Interventor del ENTE NACIONAL DE COMUNICACIONES ha resuelto: 1.- Rescindir el Convenio suscrito el 19 de julio de 2018 con FORTÍN MULITAS CANAL CIRCUITO CERRADO 3 TV S.A., registrado bajo IF-2018-34573037-APN-SUST#ENACOM, de conformidad con lo dispuesto en su CLAUSULA NOVENA. 2.- Aprobar el modelo de CONVENIO DE RESCISIÓN POR MUTUO ACUERDO (IF-2026-117201123-APN-DNLAYR#ENACOM), que deberá ser suscripto por las partes, dentro de los DIEZ (10) días de notificada la presente. 3.- Desafectar la suma PESOS DOS MILLONES CIENTO TREINTA CINCO MIL SESENTA Y NUEVE ($ 2.135.069), del Fondo del Servicio Universal previsto en la Ley N° 27.078, adjudicados a la licenciataria FORTÍN MULITAS CANAL CIRCUITO CERRADO 3 TV SOCIEDAD ANÓNIMA, mediante el Artículo 2°, de la Resolución ENACOM N° 4350/2018. 4.- Instruir a la DIRECCIÓN GENERAL DE ADMINISTRACIÓN, a instrumentar las acciones relativas a la verificación de la devolución de los fondos, oportunamente devengados en concepto de anticipo, a favor de FORTÍN MULITAS CANAL CIRCUITO CERRADO 3 TV SOCIEDAD ANÓNIMA, y a instrumentar la devolución de las garantías de anticipo y ejecución, identificadas como Pólizas de Seguro de Caución Nº 40.011.793 y N° 40.011.792, emitidas por la compañía LA SEGUNDA SEGUROS GENERALES, de conformidad al procedimiento establecido. 5.- Notifíquese, comuníquese a las áreas pertinentes, publíquese en extracto, dese a la DIRECCIÓN NACIONAL DEL REGISTRO OFICIAL. Firmado: Andrés MICHELAZZO, Interventor del Ente Nacional de Comunicaciones.\nNOTA: La versión completa de esta Resolución podrá obtenerse en la página WEB de ENACOM: www.enacom.gob.ar/normativas.\nMaria Florencia Torres Brizuela, Jefa de Área, Área Despacho.\ne. 11/12/2026 N° 93016/26 v. 11/12/2026",
+  "url_texto": null,
+  "extra": {
+    "clave_norma": "resolucion-sintetizada-1125-2026",
+    "rubro": "RESOLUCIONES SINTETIZADAS",
+    "es_dnu": false,
+    "listado_completo": true
+  },
+  "id": "boletin_oficial--351699",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:31+00:00",
+  "original": {
+    "ruta": "originales\\boletin_oficial\\2026-12\\boletin_oficial--351699.html.gz",
+    "sha256": "a12ea80a3c1a8c694094e0934efd11caf7f737004ae9d64b8a2d3559dd566cc5",
+    "bytes": 53930
+  },
+  "texto_sha256": "36ae51b182801f4c39dc82587595961efa23800933b5017c57a1216e0cb5922d",
+  "estado": "descargado"
+}

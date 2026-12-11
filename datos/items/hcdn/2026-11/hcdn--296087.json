@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296087",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "DESIGNAR CON EL NOMBRE \"PAPA FRANCISCO\" A LA ESTACION \"JUSTO VILLEGAS\" DE LA LINEA DE TREN BELGRANO SUR, UBICADA EN LA LOCALIDAD DE CIUDAD EVITA, PARTIDO DE LA MATANZA, PROVINCIA DE BUENOS AIRES.",
+  "fecha": "2026-11-25",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296087",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6407-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "DESIGNAR CON EL NOMBRE \"PAPA FRANCISCO\" A LA ESTACION \"JUSTO VILLEGAS\" DE LA LINEA DE TREN BELGRANO SUR, UBICADA EN LA LOCALIDAD DE CIUDAD EVITA, PARTIDO DE LA MATANZA, PROVINCIA DE BUENOS AIRES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6407-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "POTENZA, LUCIANA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 181",
+    "texto_pdf": "6b074ee6275d5.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296087",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:55+00:00",
+  "estado": "descargado"
+}

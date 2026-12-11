@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296281",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR REPUDIO A LA CONDENA IMPUESTA, EN LA REPUBLICA DE IRAN, A LA CANTANTE PARASTOO AHMADI, POR ACTUAR SIN HIYAB.",
+  "fecha": "2026-12-01",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296281",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de declaracion 6501-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR REPUDIO A LA CONDENA IMPUESTA, EN LA REPUBLICA DE IRAN, A LA CANTANTE PARASTOO AHMADI, POR ACTUAR SIN HIYAB.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6501-D-2026",
+    "tipo_proyecto": "DECLARACION",
+    "autor": "AJMECHET, SABRINA",
+    "autor_distrito": "CIUDAD DE BUENOS AIRES",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 15,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 185",
+    "texto_pdf": "6b0f103898ffe.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296281",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:51+00:00",
+  "estado": "descargado"
+}

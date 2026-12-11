@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296277",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "EXPRESAR BENEPLACITO POR EL 85° ANIVERSARIO DE LA ASOCIACION CIVIL SIN FINES DE LUCRO \"COLECTIVIDAD HELENICA DE CORDOBA\", FUNDADA EL 29 DE JUNIO DE 1941.",
+  "fecha": "2026-12-01",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296277",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6513-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "EXPRESAR BENEPLACITO POR EL 85° ANIVERSARIO DE LA ASOCIACION CIVIL SIN FINES DE LUCRO \"COLECTIVIDAD HELENICA DE CORDOBA\", FUNDADA EL 29 DE JUNIO DE 1941.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6513-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "IBAÑEZ, MARIA CECILIA",
+    "autor_distrito": "CORDOBA",
+    "autor_bloque": "LA LIBERTAD AVANZA",
+    "cantidad_firmantes": 28,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS COOPERATIVOS, MUTUALES Y ORGANIZACIONES NO GUBERNAMENTALES"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 185",
+    "texto_pdf": "6b0f2753aa61e.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296277",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:52+00:00",
+  "estado": "descargado"
+}

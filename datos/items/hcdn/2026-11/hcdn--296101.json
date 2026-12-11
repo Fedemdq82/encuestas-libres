@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296101",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PROMOVER JUICIO POLITICO AL MINISTRO DE ECONOMIA DE LA NACION, LUIS ANDRES CAPUTO, POR LA CAUSAL DE MAL DESEMPEÑO EN EL EJERCICIO DE SUS FUNCIONES.",
+  "fecha": "2026-11-26",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296101",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6426-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PROMOVER JUICIO POLITICO AL MINISTRO DE ECONOMIA DE LA NACION, LUIS ANDRES CAPUTO, POR LA CAUSAL DE MAL DESEMPEÑO EN EL EJERCICIO DE SUS FUNCIONES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6426-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "PAGANO, MARCELA MARINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "COHERENCIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "JUICIO POLITICO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 182",
+    "texto_pdf": "6b08aeb883d18.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296101",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:55+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,36 @@
+{
+  "fuente": "boletin_tucuman",
+  "id_externo": "646545",
+  "tipo": "norma_vigente",
+  "titulo": "RESOLUCIONES N° 4793 (DGC) del 04/12/2026",
+  "fecha": "2026-12-11",
+  "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646545/2",
+  "jurisdiccion": {
+    "nivel": "provincial",
+    "provincia": "Tucumán",
+    "municipio": null
+  },
+  "norma": "Resolución 4793",
+  "organismo": "DGC",
+  "sumario_oficial": "DGC",
+  "texto": "RESOLUCIONES N° 4793 (DGC) del 04/12/2026\nBoletin n°: 31.340 - Aviso n°: 276.375 - Fecha Boletín: 11/12/2026\nDGC",
+  "url_texto": "https://boletin.tucuman.gob.ar/Aviso/Detalle/646545/2",
+  "extra": {
+    "clave_norma": "tucuman/resolucion-4793-2026",
+    "rubro": "RESOLUCIONES",
+    "seccion": "normas",
+    "numero_boletin": 31340,
+    "numero_aviso": 276375,
+    "edicion": "Número 31.340 del viernes, 11 de diciembre de 2026"
+  },
+  "id": "boletin_tucuman--646545",
+  "jurisdiccion_clave": "provincial/tucuman",
+  "descargado": "2026-12-11T14:47:09+00:00",
+  "original": {
+    "ruta": "originales\\boletin_tucuman\\2026-12\\boletin_tucuman--646545.html.gz",
+    "sha256": "51f11f738197e6f0d3189877b726a198977987027a4207ae9fd681eeabb1dce4",
+    "bytes": 4657
+  },
+  "texto_sha256": "6a0c5682162ecf4e8e6ca04016518eb9d95619998994867fa8a03f95f0a05aad",
+  "estado": "descargado"
+}

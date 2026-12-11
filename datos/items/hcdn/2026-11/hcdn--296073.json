@@ -1,0 +1,40 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296073",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "REGIMEN INTEGRAL DE PROTECCION DE NIÑAS, NIÑOS Y ADOLESCENTES EN ENTORNOS DIGITALES Y REDES SOCIALES. CREACION.",
+  "fecha": "2026-11-24",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296073",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6351-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "REGIMEN INTEGRAL DE PROTECCION DE NIÑAS, NIÑOS Y ADOLESCENTES EN ENTORNOS DIGITALES Y REDES SOCIALES. CREACION.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6351-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "ANDINO, CRISTIAN",
+    "autor_distrito": "SAN JUAN",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 4,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "FAMILIAS, NIÑEZ Y JUVENTUDES",
+      "COMUNICACIONES E INFORMATICA",
+      "ACCION SOCIAL Y SALUD PUBLICA"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 180",
+    "texto_pdf": "6b05b811247fe.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296073",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:55+00:00",
+  "estado": "descargado"
+}

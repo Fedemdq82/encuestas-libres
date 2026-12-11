@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296078",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS MEDIDAS PARA MITIGAR EL IMPACTO DEL FENOMENO HIDROMETEOROLOGICO \"EL NIÑO\" EN LA PROVINCIA DE SANTA FE.",
+  "fecha": "2026-11-24",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296078",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6348-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LAS MEDIDAS PARA MITIGAR EL IMPACTO DEL FENOMENO HIDROMETEOROLOGICO \"EL NIÑO\" EN LA PROVINCIA DE SANTA FE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6348-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "CARIGNANO, FLORENCIA",
+    "autor_distrito": "SANTA FE",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 2,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 180",
+    "texto_pdf": "6b0595a8e93ab.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296078",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:55+00:00",
+  "estado": "descargado"
+}

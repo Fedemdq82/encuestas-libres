@@ -1,0 +1,38 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296278",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PROMOVER JUICIO POLITICO CONTRA EL MINISTRO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, PABLO QUIRNO, POR LA CAUSAL DE MAL DESEMPEÑO EN EL EJERCICIO DE SUS FUNCIONES.",
+  "fecha": "2026-12-01",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296278",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6516-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PROMOVER JUICIO POLITICO CONTRA EL MINISTRO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, PABLO QUIRNO, POR LA CAUSAL DE MAL DESEMPEÑO EN EL EJERCICIO DE SUS FUNCIONES.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6516-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "ARRIETA, LOURDES MICAELA",
+    "autor_distrito": "MENDOZA",
+    "autor_bloque": "PROVINCIAS UNIDAS",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "JUICIO POLITICO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 185",
+    "texto_pdf": "6b0f2a9561fb3.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296278",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:52+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296269",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "MODIFICACION DE LA LEY 24449, DE TRANSITO, ARTICULO 14, SOBRE EXAMENES PARA LICENCIAS NACIONALES DE CONDUCIR ADAPTADAS A PERSONAS CON TDAH Y DISLEXIA.",
+  "fecha": "2026-12-01",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296269",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de ley 6490-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "MODIFICACION DE LA LEY 24449, DE TRANSITO, ARTICULO 14, SOBRE EXAMENES PARA LICENCIAS NACIONALES DE CONDUCIR ADAPTADAS A PERSONAS CON TDAH Y DISLEXIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6490-D-2026",
+    "tipo_proyecto": "LEY",
+    "autor": "BANFI, KARINA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "ADELANTE BUENOS AIRES",
+    "cantidad_firmantes": 3,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "TRANSPORTES",
+      "LEGISLACION GENERAL"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 185",
+    "texto_pdf": "6b0f0506139a8.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296269",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:51+00:00",
+  "estado": "descargado"
+}

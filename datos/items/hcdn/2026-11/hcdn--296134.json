@@ -1,0 +1,39 @@
+{
+  "fuente": "hcdn",
+  "id_externo": "296134",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "PEDIDO DE INFORMES VERBALES AL MINISTRO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, PABLO QUIRNO, SOBRE EL CASO PRESENTADO ANTE EL TRIBUNAL INTERNACIONAL DEL DERECHO DEL MAR PARA FRENAR LAS ACTIVIDADES DE EXPLOTACION HIDROCARBURIFERA AUTORIZADAS UNILATERALMENTE POR EL REINO UNIDO EN LAS AREAS MARITIMAS CIRCUNDANTES A LAS ISLAS MALVINAS.",
+  "fecha": "2026-11-30",
+  "url": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-296134",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Proyecto de resolucion 6454-D-2026",
+  "organismo": "Honorable Cámara de Diputados de la Nación",
+  "sumario_oficial": "PEDIDO DE INFORMES VERBALES AL MINISTRO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO, PABLO QUIRNO, SOBRE EL CASO PRESENTADO ANTE EL TRIBUNAL INTERNACIONAL DEL DERECHO DEL MAR PARA FRENAR LAS ACTIVIDADES DE EXPLOTACION HIDROCARBURIFERA AUTORIZADAS UNILATERALMENTE POR EL REINO UNIDO EN LAS AREAS MARITIMAS CIRCUNDANTES A LAS ISLAS MALVINAS.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "6454-D-2026",
+    "tipo_proyecto": "RESOLUCION",
+    "autor": "MONZON, ROXANA",
+    "autor_distrito": "BUENOS AIRES",
+    "autor_bloque": "UNIÓN POR LA PATRIA",
+    "cantidad_firmantes": 1,
+    "camara_origen": "Diputados",
+    "comisiones": [
+      "ASUNTOS CONSTITUCIONALES",
+      "RELACIONES EXTERIORES Y CULTO"
+    ],
+    "estado": "en_tramite",
+    "publicacion": "TP 184",
+    "texto_pdf": "6b0d901c2f917.pdf",
+    "fuente_api": "buscador"
+  },
+  "id": "hcdn--296134",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-11T14:46:52+00:00",
+  "estado": "descargado"
+}
