@@ -4,6 +4,7 @@
  *   #/congreso[/s|/d][/proyectos|/presencia]  mapa de provincias con el índice elegido
  *   #/congreso/p/<provincia>                   senadores y diputados de una provincia
  *   #/congreso/l/<id>                          un legislador: proyectos que firmó y cómo votó
+ *   #/congreso/ranking/<s|d>/<ley|todos|presencia>  legisladores ordenados de más a menos
  *   #/congreso/votaciones[/s|/d][/todas]       votaciones de cada cámara
  *   #/congreso/v/<id>                          una votación: mapa y cómo votó cada uno
  *
@@ -163,6 +164,7 @@
         '<div class="leyenda-escala"><span>Menos</span>' + ESCALA.map(function (c) { return '<i style="background:' + c + '"></i>'; }).join('') + '<span>Más</span></div>' +
         '<p class="chico">' + explica + '</p>'
         : '<div class="tarjeta alerta"><p>Todavía no tenemos los datos de' + (cam === 'S' ? 'l Senado' : ' Diputados') + '. El robot los está bajando: volvé a mirar en un rato.</p></div>') +
+      u.botonGrande('#/congreso/ranking/' + cam.toLowerCase() + '/' + (metrica === 'presencia' ? 'presencia' : 'ley'), '🏆', 'Ranking: quién trabajó más', 'Todos los ' + (cam === 'S' ? 'senadores' : 'diputados') + ' ordenados por proyectos de ley o por presencia al votar') +
       u.botonGrande('#/congreso/votaciones/' + cam.toLowerCase(), '🗳️', 'Cómo votó cada uno en cada ley', 'Las votaciones de' + (cam === 'S' ? 'l Senado' : ' Diputados') + ', con el voto de cada legislador') +
       (lista.length ? '<details class="tarjeta"><summary class="resumen-lista">Ver las provincias en orden</summary><ol class="lista-simple">' +
         lista.map(function (c) { return '<li><a href="#/congreso/p/' + c + '">' + u.esc(provincia(c)) + '</a>: ' + tiles[c].valor + '</li>'; }).join('') +
@@ -258,6 +260,48 @@
     return m[k] || (t ? t.charAt(0).toUpperCase() + t.slice(1).toLowerCase() : 'Proyecto');
   }
   function app() { return document.getElementById('app'); }
+
+
+  // ---------- pantalla: ranking ----------
+  var CRITERIOS = {
+    ley: { t: 'Proyectos de ley', f: function (l) { return l.pl; }, u: function (n) { return plural(n, 'proyecto de ley', 'proyectos de ley'); } },
+    todos: { t: 'Todos los proyectos', f: function (l) { return l.p; }, u: function (n) { return plural(n, 'proyecto', 'proyectos'); } },
+    presencia: { t: 'Presencia al votar', f: function (l) { return presencia(l); }, u: function (n, l) { return n + '% (votó en ' + l.vp + ' de ' + l.vt + ')'; } }
+  };
+  function pantallaRanking(cam, crit) {
+    var u = L(), c = CRITERIOS[crit] || CRITERIOS.ley;
+    var ls = indice.legisladores.filter(function (l) { return l.c === cam && c.f(l) != null; })
+      .sort(function (a, b) { return c.f(b) - c.f(a) || b.p - a.p || (a.ap < b.ap ? -1 : 1); });
+    var base = '#/congreso/ranking/';
+    var puesto = 0, ant = null;
+    var filas = ls.map(function (l, i) {
+      var val = c.f(l);
+      if (val !== ant) { puesto = i + 1; ant = val; }
+      return '<li data-buscable' + (i >= 30 ? ' data-extra hidden' : '') + '><a class="norma-link fila-leg" href="#/congreso/l/' + u.esc(l.id) + '">' +
+        '<span class="puesto">' + puesto + '</span>' + foto(l, 48) +
+        '<span class="textos"><span class="t">' + u.esc(nombre(l)) + '</span><span class="meta">' + u.esc(provincia(l.prov)) + ' · ' + u.esc(l.bloque) + '</span>' +
+        '<span class="cifras-leg"><b>' + c.u(val, l) + '</b></span></span></a></li>';
+    }).join('');
+    u.pintar(u.barra({ volver: '#/congreso/' + cam.toLowerCase(), volverTexto: 'Mapa' }) +
+      '<main><h1>Ranking de legisladores</h1>' +
+      selector([{ v: 'S', t: 'Senado', href: base + 's/' + crit }, { v: 'D', t: 'Diputados', href: base + 'd/' + crit }], cam) +
+      '<div class="segmento tres" role="group">' + Object.keys(CRITERIOS).map(function (k) {
+        return '<a class="chip-boton" href="' + base + cam.toLowerCase() + '/' + k + '" aria-pressed="' + (k === crit) + '">' + CRITERIOS[k].t + '</a>';
+      }).join('') + '</div>' +
+      '<p class="chico">Ordenados de más a menos desde el ' + u.fecha(indice.desde) + '. ' +
+      (crit === 'presencia' ? 'Presencia: de cada 100 votaciones, en cuántas estuvo y votó.'
+        : 'Firmar muchos proyectos no siempre es trabajar más: muchos son declaraciones o pedidos de informe. Por eso, de entrada, contamos solo los <strong>proyectos de ley</strong>.') + '</p>' +
+      u.buscadorHTML() +
+      '<ol class="lista-normas">' + filas + '</ol>' +
+      (ls.length > 30 ? '<button class="boton secundario" data-sin-busqueda id="mas-ranking">Ver los ' + (ls.length - 30) + ' que siguen</button>' : '') +
+      pieFuente() + '</main>', 'Ranking');
+    u.activarBuscador();
+    var mas = document.getElementById('mas-ranking');
+    if (mas) mas.addEventListener('click', function () {
+      app().querySelectorAll('[data-extra]').forEach(function (x) { x.removeAttribute('data-extra'); x.hidden = false; });
+      mas.remove();
+    });
+  }
 
   // ---------- pantalla: votaciones ----------
   function pantallaVotaciones(cam, todas) {
@@ -363,6 +407,7 @@
       }
       if (p[0] === 'p' && p[1]) return pantallaProvincia(p[1]);
       if (p[0] === 'l' && p[1]) return pantallaLegislador(decodeURIComponent(p[1]));
+      if (p[0] === 'ranking') return pantallaRanking((p[1] || 's').toUpperCase() === 'D' ? 'D' : 'S', CRITERIOS[p[2]] ? p[2] : 'ley');
       if (p[0] === 'votaciones') return pantallaVotaciones((p[1] || 's').toUpperCase() === 'D' ? 'D' : 'S', p[2] === 'todas');
       if (p[0] === 'v' && p[1]) return pantallaVotacion(p[1], p[2] || '');
       u.noEncontrada();

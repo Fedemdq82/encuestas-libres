@@ -260,3 +260,7 @@ h1:focus { outline: none; }
 .v-a-t { color: var(--verde); font-weight: 700; }
 .v-n-t { color: var(--rojo); font-weight: 700; }
 .h1-votacion { font-size: 21px; }
+.segmento.tres { grid-template-columns: 1fr 1fr 1fr; }
+.segmento.tres .chip-boton { font-size: 14px; padding: 0 4px; line-height: 1.15; }
+.puesto { flex: none; width: 30px; text-align: center; font-size: 18px; font-weight: 800; color: var(--texto-3); }
+.lista-normas li:nth-child(-n+3) .puesto { color: var(--ocre); }
