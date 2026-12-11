@@ -161,8 +161,16 @@ def leer_proyectos(html: str, url_pagina: str) -> tuple[list[dict], str | None]:
 
 # ---------------------------------------------------------------- descarga
 
+def _utf8(r):
+    """Diputados no declara la codificación en la respuesta: sin esto se lee
+    "RaÃºl" en vez de "Raúl"."""
+    if "charset" not in r.headers.get("content-type", "").lower():
+        r.encoding = "utf-8"
+    return r
+
+
 def descargar_nomina(s) -> list[dict]:
-    r = http.get(s, NOMINA)
+    r = _utf8(http.get(s, NOMINA))
     out = leer_nomina(r.text)
     if len(out) < 200:
         raise ValueError(f"La nómina de Diputados trajo {len(out)} diputados (se esperan 257)")
@@ -175,7 +183,7 @@ def descargar_votaciones(s, desde: str) -> list[dict]:
 
 
 def descargar_votacion(s, vid: str) -> list[dict]:
-    r = http.get(s, VOTACION.format(id=vid.lstrip("d")))
+    r = _utf8(http.get(s, VOTACION.format(id=vid.lstrip("d"))))
     votos = leer_votacion(r.text)
     if not votos:
         raise ValueError(f"La votación {vid} de Diputados no trajo votos")
@@ -188,7 +196,7 @@ def descargar_proyectos(s, diputado: dict, desde: str, conocidos: set[str], max_
     for _ in range(max_paginas):
         if not url:
             break
-        r = http.get(s, url)
+        r = _utf8(http.get(s, url))
         filas, url = leer_proyectos(r.text, url)
         if not filas:
             break

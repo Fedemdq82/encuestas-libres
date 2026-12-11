@@ -160,9 +160,10 @@ def leer_proyectos(html: str, apellido: str) -> tuple[list[dict], int]:
         })
     ultima = 1
     for p in soup.select('a[href*="ProyectosSenador="]'):
-        n = re.search(r"ProyectosSenador=(\d+)", p["href"])
-        if n:
-            ultima = max(ultima, int(n.group(1)))
+        # Desde la página 2 los enlaces repiten el parámetro
+        # (?ProyectosSenador=2&ProyectosSenador=5): vale el número más alto.
+        for n in re.findall(r"ProyectosSenador=(\d+)", p["href"]):
+            ultima = max(ultima, int(n))
     return out, ultima
 
 

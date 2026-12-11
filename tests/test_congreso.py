@@ -133,3 +133,16 @@ def test_armar(tmp_path):
     l = json.loads((salida / "l" / "s546.json").read_text(encoding="utf-8"))
     assert l["votos"] == {"s2623": "A"}
     assert [p["exp"] for p in l["proyectos"]] == ["1859-S-2026", "1256-S-2026", "1090-S-2026"]
+
+
+def test_senado_paginas_con_parametro_repetido():
+    # Desde la página 2 el Senado repite el parámetro en los enlaces.
+    html = leer("senado_senador.html").replace("?ProyectosSenador=12", "?ProyectosSenador=2&amp;ProyectosSenador=12")
+    assert senado.leer_proyectos(html, "Abad")[1] == 12
+
+
+def test_diputados_codificacion():
+    class R:
+        headers = {"content-type": "text/html"}
+        encoding = "ISO-8859-1"
+    assert diputados._utf8(R()).encoding == "utf-8"
