@@ -245,7 +245,8 @@
         var vis = temaSel ? propios.filter(function (p) { return p.cotidiano === temaSel; }) : propios;
         var t = temas()[temaSel];
         return (propios.length > 3 ? filtroTemas(propios, temaSel, '¿De qué tratan sus proyectos?') : '') +
-          (t ? '<p class="chico">' + plural(vis.length, 'proyecto propio', 'proyectos propios') + ' sobre ' + t.icono + ' ' + u.esc(t.nombre.toLowerCase()) + '. ' + avisoTema() + '</p>' : '') +
+          (t ? '<p class="chico">' + plural(vis.length, 'proyecto propio', 'proyectos propios') + ' sobre ' + t.icono + ' ' + u.esc(t.nombre.toLowerCase()) + '. ' + avisoTema() + '</p>'
+            : propios.length > 3 ? '<p class="chico muted">' + avisoTema() + '</p>' : '') +
           lista(vis, filaProyecto);
       }
       var acompano = props.filter(function (p) { return p.autor === false; });
@@ -306,7 +307,11 @@
     var t = temas()[k];
     return t ? '<span class="chip tema">' + t.icono + ' ' + L().esc(t.nombre) + '</span>' : '';
   }
-  function avisoTema() { return 'El tema lo pone un programa leyendo el título: puede equivocarse.'; }
+  // Las reglas son públicas: cualquiera puede revisarlas y proponer cambios.
+  var REGLAS_TEMAS = 'https://github.com/Fedemdq82/lupa-ciudadana/blob/main/config/temas_cotidianos.yaml';
+  function avisoTema() {
+    return 'El tema lo pone un programa leyendo el título, sin IA: puede equivocarse. <a href="' + REGLAS_TEMAS + '" target="_blank" rel="noopener">Ver las reglas, abiertas para revisar ↗</a>';
+  }
   // Botones con los temas que aparecen en `lista` y cuántos hay de cada uno.
   function filtroTemas(lista, actual, rotulo) {
     var u = L(), cuenta = {};
