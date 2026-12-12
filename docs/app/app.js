@@ -167,7 +167,10 @@
     function filtrar() {
       var q = sinAcentos(campo.value.trim()), n = 0;
       app.querySelectorAll('[data-buscable]').forEach(function (el) {
-        var ok = q ? sinAcentos(el.textContent).indexOf(q) >= 0 : !el.hasAttribute('data-extra');
+        // El tema (chip) no cuenta: si no, buscar "club" traería todo el tema "Deporte, clubes y cultura".
+        var texto = el.textContent;
+        el.querySelectorAll('.chip.tema').forEach(function (c) { texto = texto.replace(c.textContent, ''); });
+        var ok = q ? sinAcentos(texto).indexOf(q) >= 0 : !el.hasAttribute('data-extra');
         el.hidden = !ok; if (ok && q) n++;
       });
       // Títulos y desplegables sin resultados se ocultan; con resultados se abren.
@@ -249,22 +252,65 @@
         return da - db || oa - ob || (b.ingreso || '').localeCompare(a.ingreso || '');
       });
   }
+  // Tema "de la vida diaria" (config/temas_cotidianos.yaml): lo asigna un
+  // programa por palabras del título, sin IA.
+  function infoCot(k) { return (agenda && agenda.cotidianos && agenda.cotidianos[k]) || null; }
+  function chipCot(p) {
+    var c = infoCot(p.cotidiano);
+    return c ? '<span class="chip tema">' + c.icono + ' ' + esc(c.nombre) + '</span>' : '';
+  }
+  // Botones "¿Qué te interesa?" con los temas que tienen proyectos en `lista`.
+  function filtroCotHTML(lista, actual) {
+    if (!agenda || !agenda.cotidianos) return '';
+    var cuenta = {};
+    lista.forEach(function (p) { cuenta[p.cotidiano] = (cuenta[p.cotidiano] || 0) + 1; });
+    var botones = Object.keys(agenda.cotidianos).filter(function (k) { return cuenta[k]; }).map(function (k) {
+      var c = agenda.cotidianos[k];
+      return '<button class="chip-boton" data-cot="' + esc(k) + '" aria-pressed="' + (k === actual) + '"><span aria-hidden="true">' + c.icono + '</span> ' + esc(c.nombre) + ' <span class="cuenta">' + cuenta[k] + '</span></button>';
+    }).join('');
+    return '<div class="filtro-cot" data-sin-busqueda><p class="rotulo-filtro">¿Qué te interesa?</p><div class="chips cot">' +
+      '<button class="chip-boton" data-cot="" aria-pressed="' + (!actual) + '">Todos <span class="cuenta">' + lista.length + '</span></button>' + botones + '</div></div>';
+  }
+  var temaVivo = '';
+  var MAX_VIVOS_TEMA = 20;
   function vivosHTML(e) {
     if (e.nivel === 'municipal') {
       return '<div class="tarjeta"><p>Todavía no traemos los proyectos del Concejo Deliberante' + (e.municipio ? ' de ' + esc(e.municipio) : '') +
         '. Los vamos a sumar: es donde más cerca estás de la decisión.</p></div>';
     }
     if (!agenda) return '<p class="cargando chico">Cargando proyectos…</p>';
-    var lista = proyectosVivos(e);
+    var todos = proyectosVivos(e);
+    if (temaVivo && !todos.some(function (p) { return p.cotidiano === temaVivo; })) temaVivo = '';
+    var lista = temaVivo ? todos.filter(function (p) { return p.cotidiano === temaVivo; }) : todos;
+    var tope = temaVivo ? MAX_VIVOS_TEMA : 3;
     var filas = lista.map(function (p, i) {
-      return '<li data-buscable' + (i >= 3 ? ' data-extra hidden' : '') + '><a class="norma-link" href="#/agenda/p/' + esc(p.id) + '"><div class="chips"><span class="chip vivo">Sin votar</span><span class="chip">' +
+      return '<li data-buscable' + (i >= tope ? ' data-extra hidden' : '') + '><a class="norma-link" href="#/agenda/p/' + esc(p.id) + '"><div class="chips">' + chipCot(p) + '<span class="chip vivo">Sin votar</span><span class="chip">' +
         esc(p.jurisdiccion === 'Nación' ? 'Nación · ' + (p.camara === 'Senado' ? 'Senado' : 'Diputados') : 'Legislatura de Tucumán') + '</span><span class="chip">' + esc(p.estado) + '</span></div>' +
         '<span class="t" style="font-size:16px">' + esc(corto(legible(p.titulo), 120)) + '</span>' +
         '<span class="meta">Expte. ' + esc(p.expediente) + ' · ingresó el ' + esc(fecha(p.ingreso)) + '</span></a></li>';
     }).join('');
-    return '<ul class="lista-normas" data-grupo>' + filas + '</ul>' +
-      '<a class="boton principal" data-sin-busqueda href="#/agenda">Ver los ' + lista.length + ' proyectos sin votar y elegir prioridades</a>' +
+    var c = infoCot(temaVivo);
+    return filtroCotHTML(todos, temaVivo) +
+      (c ? '<p class="chico" data-sin-busqueda>' + lista.length + ' proyectos sin votar sobre ' + c.icono + ' ' + esc(c.nombre.toLowerCase()) + '. El tema lo pone un programa leyendo el título: puede equivocarse.</p>' : '') +
+      '<ul class="lista-normas" data-grupo>' + filas + '</ul>' +
+      (temaVivo && lista.length > tope ? '<button class="boton secundario" id="ver-mas-vivos" data-sin-busqueda>Ver los ' + lista.length + '</button>' : '') +
+      '<a class="boton principal" data-sin-busqueda href="#/agenda">Ver los ' + todos.length + ' proyectos sin votar y elegir prioridades</a>' +
       '<a class="boton secundario" data-sin-busqueda href="#/agenda/ranking">Ver qué temas quiere la gente y cuántas firmas faltan</a>';
+  }
+  function activarVivos(el) {
+    el.addEventListener('click', function (ev) {
+      var b = ev.target.closest('[data-cot]');
+      if (b) {
+        temaVivo = b.getAttribute('data-cot');
+        el.innerHTML = vivosHTML(eleccion());
+        var c = document.getElementById('busca'); if (c && c.value) c.dispatchEvent(new Event('search'));
+        return;
+      }
+      if (ev.target.closest('#ver-mas-vivos')) {
+        el.querySelectorAll('[data-extra]').forEach(function (x) { x.removeAttribute('data-extra'); x.hidden = false; });
+        ev.target.closest('#ver-mas-vivos').remove();
+      }
+    });
   }
 
   // ---------- navegación para "Doña Rosa": 1) ¿de dónde? 2) ¿qué querés ver? ----------
@@ -380,6 +426,7 @@
       '<div id="vivos">' + vivosHTML(e) + '</div>' +
       '</main>', 'Se está por decidir');
     activarBuscador();
+    if (document.getElementById('vivos')) activarVivos(document.getElementById('vivos'));
     if (!agenda && e.nivel !== 'municipal') cargarAgenda().then(function () {
       var el = document.getElementById('vivos');
       if (el && /^#\/vivos/.test(location.hash)) {
@@ -971,7 +1018,7 @@
   var agenda = null;       // datos/agenda.json
   var agendaPorId = {};
   var agendaConteos = null; // {proyectos: {id: {quiero, pago}}} desde la planilla
-  var agendaFiltro = { jur: '', buscar: '', cuantos: 30 };
+  var agendaFiltro = { jur: '', buscar: '', cuantos: 30, cot: '' };
   (function () {   // la Agenda arranca con la jurisdicción elegida en el inicio
     var nv = eleccion().nivel;
     agendaFiltro.jur = nv === 'nacional' ? 'Nación' : nv === 'provincial' ? 'Tucumán' : '';
@@ -1031,7 +1078,7 @@
   }
   function chipsProyecto(p) {
     var d = apoyos(), a = d.apoyos[p.id];
-    return '<div class="chips"><span class="chip vivo">Sin votar</span><span class="chip">' + esc(p.jurisdiccion) + (p.camara === 'Senado' ? ' · Senado' : '') + '</span><span class="chip">' + esc(p.estado) + '</span>' +
+    return '<div class="chips">' + chipCot(p) + '<span class="chip vivo">Sin votar</span><span class="chip">' + esc(p.jurisdiccion) + (p.camara === 'Senado' ? ' · Senado' : '') + '</span><span class="chip">' + esc(p.estado) + '</span>' +
       (p.impacto_fiscal ? '<span class="chip aviso">Pasa por Presupuesto</span>' : '') +
       (a ? '<span class="chip ok">' + (a.tipo === 'pago' ? 'Tu prioridad, con propuesta de pago ✓' : 'Tu prioridad ✓') + '</span>' : '') + '</div>';
   }
@@ -1067,9 +1114,12 @@
     cargarAgenda().then(function () {
       var temas = misTemas();
       if (!temas.length) return agendaTemas();
-      var lista = agenda.proyectos.filter(function (p) {
-        if (temas.indexOf(p.tema) < 0) return false;
-        if (agendaFiltro.jur && p.jurisdiccion !== agendaFiltro.jur) return false;
+      var enMisTemas = agenda.proyectos.filter(function (p) {
+        return temas.indexOf(p.tema) >= 0 && (!agendaFiltro.jur || p.jurisdiccion === agendaFiltro.jur);
+      });
+      if (agendaFiltro.cot && !enMisTemas.some(function (p) { return p.cotidiano === agendaFiltro.cot; })) agendaFiltro.cot = '';
+      var lista = enMisTemas.filter(function (p) {
+        if (agendaFiltro.cot && p.cotidiano !== agendaFiltro.cot) return false;
         if (agendaFiltro.buscar) {
           var q = sinAcentos(agendaFiltro.buscar);
           if (sinAcentos(p.titulo + ' ' + p.expediente + ' ' + p.autor).indexOf(q) < 0) return false;
@@ -1088,6 +1138,7 @@
         '<p>Son proyectos de ley que ya presentaron ' + (agendaFiltro.jur === 'Nación' ? 'diputados y senadores nacionales' : 'legisladores de Tucumán') + ' y que todavía no se votaron. Elegí hasta ' + cupo + ' prioridades por tema. Tener pocas obliga a elegir, y eso hace que la lista diga algo.</p>' +
         '<div class="tarjeta"><h2>Tus prioridades</h2><ul class="lista-simple">' + resumen + '</ul>' +
           '<a href="#/agenda/temas">Cambiar mis temas</a> · <a href="#/agenda/ranking">Ver la lista de prioridades</a></div>' +
+        filtroCotHTML(enMisTemas, agendaFiltro.cot) +
         '<label class="chico" for="buscar">Buscar por palabra, expediente o autor</label>' +
         '<input id="buscar" class="campo" type="search" value="' + esc(agendaFiltro.buscar) + '" placeholder="Por ejemplo: jubilación">' +
         '<p class="chico">' + lista.length + ' proyectos en tus temas, del más nuevo al más viejo.</p>' +
@@ -1096,6 +1147,12 @@
         '<a class="norma-link" href="#/agenda/iniciativa"><span class="t" style="font-size:16px">¿Y si el proyecto que querés no existe?</span><span class="meta">Cómo funciona la iniciativa popular y dónde se firma</span></a>' +
         avisoProvisorio() + avisoModo() +
         '</main>', 'Agenda');
+      app.querySelectorAll('[data-cot]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          agendaFiltro.cot = b.getAttribute('data-cot'); agendaFiltro.cuantos = 30;
+          var y = window.scrollY; agendaInicio(function () { window.scrollTo(0, y); });
+        });
+      });
       var buscar = document.getElementById('buscar'), espera;
       buscar.addEventListener('input', function () {
         clearTimeout(espera);

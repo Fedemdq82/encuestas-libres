@@ -270,3 +270,9 @@ h1:focus { outline: none; }
 .segmento.cuatro { grid-template-columns: 1fr 1fr; }
 .segmento.cuatro .chip-boton { font-size: 15px; }
 .plata { margin: 0; padding: 10px 12px; border-radius: 10px; background: var(--ocre-claro); color: var(--texto); font-size: 15px; }
+.chip.tema { color: var(--azul); background: var(--azul-claro); }
+.filtro-cot { margin: 6px 0 14px; }
+.rotulo-filtro { font-weight: 700; margin: 0 0 6px; }
+.chips.cot { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.chips.cot .chip-boton { min-height: 48px; text-align: left; padding: 6px 10px; font-size: 15px; line-height: 1.2; }
+.chips.cot .cuenta { font-weight: 400; opacity: .75; font-size: 13px; }
