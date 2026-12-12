@@ -1,0 +1,102 @@
+name: Autoaprendizaje
+
+# Motor de autoaprendizaje (aprendizaje/, docs/APRENDIZAJE.md).
+#
+# - Todos los domingos, sin IA y gratis: repasa todo el histórico, mide cómo
+#   andan las reglas, aprende nombres de leyes y propone palabras nuevas. Las
+#   palabras "seguras" van en un PR para que las revises.
+# - A mano, con IA (modo "ia"): además, Claude revisa lo que las reglas no
+#   resuelven y propone mejoras a las reglas, al glosario y al decodificador,
+#   también en un PR. Necesita el secreto CLAUDE_CODE_OAUTH_TOKEN (sin él, el
+#   paso de IA se saltea y avisa).
+#
+# Corre en los servidores de GitHub: solo lee archivos del repositorio, no
+# necesita la PC ni estar en Argentina.
+on:
+  schedule:
+    - cron: "0 12 * * 0"   # domingos 9:00 de Argentina
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "reglas (gratis) o ia (usa tokens de Claude)"
+        type: choice
+        options: [reglas, ia]
+        default: reglas
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: aprendizaje
+  cancel-in-progress: false
+
+jobs:
+  aprender:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      MODO: ${{ inputs.modo || 'reglas' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+
+      - name: Repasar el histórico (sin IA)
+        run: python -m aprendizaje repasar
+
+      - name: Aplicar las palabras seguras
+        if: env.MODO == 'reglas'
+        run: python -m aprendizaje aplicar
+
+      - name: Revisar con IA
+        if: env.MODO == 'ia'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
+            echo "::warning::Falta el secreto CLAUDE_CODE_OAUTH_TOKEN. Se corre solo la parte sin IA."
+            python -m aprendizaje aplicar
+            exit 0
+          fi
+          npm install -g @anthropic-ai/claude-code
+          claude -p "$(cat prompts/aprendizaje_ia.md)" \
+            --model opus \
+            --permission-mode acceptEdits \
+            --allowedTools "Read,Edit,Write,Glob,Grep,Bash(python -m aprendizaje:*),Bash(python -m pytest:*)" \
+            --max-turns 80 \
+            --no-session-persistence
+          # Volver a medir con las reglas nuevas, para el informe del PR.
+          python -m aprendizaje repasar
+
+      - name: Pruebas
+        run: python -m pytest -q
+
+      - name: Abrir PR con lo aprendido
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "lupa-ciudadana-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Solo se proponen cambios de reglas; los informes van en el mismo PR.
+          git add config/temas_cotidianos.yaml config/glosario.yaml aprendizaje/ tests/test_aprendizaje.py datos/aprendizaje/
+          if git diff --cached --quiet; then echo "Nada nuevo para aprender"; exit 0; fi
+          RAMA="aprendizaje/$(date -u +%Y-%m-%d)-$MODO"
+          git checkout -b "$RAMA"
+          git commit -q -m "Autoaprendizaje $(date -u +%Y-%m-%d) ($MODO)"
+          git push -f origin "$RAMA"
+          {
+            echo "Lo que aprendió el motor repasando todo el histórico (modo: **$MODO**)."
+            echo
+            if [ -f datos/aprendizaje/cambios_ia.md ]; then cat datos/aprendizaje/cambios_ia.md; echo; fi
+            echo "Antes de aceptar, mirá en *Files changed* las palabras nuevas de \`config/temas_cotidianos.yaml\`."
+            echo "Informe completo: \`datos/aprendizaje/informe.md\`."
+          } > "$RUNNER_TEMP/cuerpo.md"
+          if ! gh pr create --base "${{ github.event.repository.default_branch }}" --head "$RAMA" \
+               --title "Autoaprendizaje $(date -u +%Y-%m-%d) ($MODO)" --body-file "$RUNNER_TEMP/cuerpo.md"; then
+            URL="${{ github.server_url }}/${{ github.repository }}/compare/$RAMA?expand=1"
+            echo "::warning::No se pudo abrir el PR solo. Abrilo desde: $URL (o habilitá Settings → Actions → General → Allow GitHub Actions to create pull requests)"
+          fi

@@ -1,0 +1,95 @@
+# Motor de autoaprendizaje (aprendizaje/). Repasa todo lo que ya pasó por el
+# Congreso y el Boletín (carpeta historico/) y saca reglas simples que después
+# corren gratis todos los días, sin IA. Ver docs/APRENDIZAJE.md.
+#
+# 1) Etiquetas para aprender. Diputados manda cada proyecto a una comisión:
+# eso dice de qué trata, escrito por gente de la Cámara. Acá se traduce cada
+# comisión a un tema "de la vida diaria" (config/temas_cotidianos.yaml). Las
+# comisiones que mezclan temas (por ejemplo "Educación y Cultura" o
+# "Relaciones Exteriores y Culto", que recibe muchas declaraciones de interés)
+# no se usan: enseñarían mal.
+comision_a_tema:
+  PREVISION Y SEGURIDAD SOCIAL: jubilaciones
+  DE LAS PERSONAS MAYORES: jubilaciones
+  DEPORTES: deporte_cultura
+  DEPORTE: deporte_cultura
+  CULTURA: deporte_cultura
+  COMUNICACIONES E INFORMATICA: tecnologia
+  SISTEMAS, MEDIOS DE COMUNICACION Y LIBERTAD DE EXPRESION: tecnologia
+  CIENCIA Y TECNOLOGIA: tecnologia
+  CIENCIA, TECNOLOGIA E INNOVACION PRODUCTIVA: tecnologia
+  SALUD: salud
+  ACCION SOCIAL Y SALUD PUBLICA: salud
+  ASISTENCIA SOCIAL Y SALUD PUBLICA: salud
+  PREVENCION DE ADICCIONES Y CONTROL DEL NARCOTRAFICO: salud
+  EDUCACION: estudio
+  TRANSPORTES: transporte
+  ENERGIA Y COMBUSTIBLES: servicios
+  FAMILIA, MUJER, NIÑEZ Y ADOLESCENCIA: familia
+  FAMILIAS, NIÑEZ Y JUVENTUDES: familia
+  FAMILIA, MUJER Y MINORIDAD: familia
+  MUJERES Y DIVERSIDAD: familia
+  BANCA DE LA MUJER: familia
+  DISCAPACIDAD: familia
+  LEGISLACION PENAL: seguridad
+  SEGURIDAD INTERIOR: seguridad
+  SEGURIDAD INTERIOR Y NARCOTRAFICO: seguridad
+  JUSTICIA: seguridad
+  JUSTICIA Y ASUNTOS PENALES: seguridad
+  ASUNTOS PENALES Y REGIMENES CARCELARIOS: seguridad
+  VIVIENDA Y ORDENAMIENTO URBANO: vivienda
+  LEGISLACION DEL TRABAJO: trabajo
+  TRABAJO Y PREVISION SOCIAL: trabajo
+  FINANZAS: bolsillo
+  DEFENSA DEL CONSUMIDOR: bolsillo
+  DEFENSA DEL CONSUMIDOR, DEL USUARIO Y DE LA COMPETENCIA: bolsillo
+  RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO: ambiente
+  AMBIENTE Y DESARROLLO SUSTENTABLE: ambiente
+  ECOLOGIA Y DESARROLLO HUMANO: ambiente
+  AGRICULTURA Y GANADERIA: produccion
+  AGRICULTURA, GANADERIA Y PESCA: produccion
+  INDUSTRIA: produccion
+  COMERCIO: produccion
+  INDUSTRIA Y COMERCIO: produccion
+  PEQUEÑAS Y MEDIANAS EMPRESAS: produccion
+  MINERIA: produccion
+  TURISMO: produccion
+  ASUNTOS COOPERATIVOS, MUTUALES Y ORGANIZACIONES NO GUBERNAMENTALES: produccion
+  INTERESES MARITIMOS, FLUVIALES, PESQUEROS Y PORTUARIOS: produccion
+  ASUNTOS CONSTITUCIONALES: estado
+  PETICIONES, PODERES Y REGLAMENTO: estado
+  ASUNTOS MUNICIPALES: estado
+  ASUNTOS ADMINISTRATIVOS Y MUNICIPALES: estado
+  JUICIO POLITICO: estado
+  DEFENSA NACIONAL: mundo
+  MERCOSUR: mundo
+
+# 2) Cuándo una palabra nueva se propone para un tema. Se prueba igual que la
+# usa la app: como comienzo de palabra ("jubila" encuentra "jubilados").
+palabras:
+  minimo_proyectos: 12        # tiene que aparecer en al menos tantos títulos con etiqueta
+  precision_minima: 0.80      # de esos, al menos este porcentaje es del tema
+  ganancia_minima: 6          # títulos que pasan a estar bien (descontando los que pasan a estar mal)
+  largo_minimo: 4             # letras
+  maximo_por_tema: 8          # por corrida, para que la revisión sea corta
+  # Para aplicar sola (en el PR semanal) una palabra tiene que ser todavía más segura.
+  aplicar_precision: 0.90
+  aplicar_ganancia: 10
+  # Palabras de trámite que nunca dicen de qué trata un proyecto.
+  nunca: [ley, leyes, proyecto, nacional, nacion, republica, argentina, provincia, provincial,
+          regimen, modificacion, modifica, articulo, articulos, incorpora, incorporacion,
+          sustitucion, derogacion, deroga, declarar, declara, interes, expresar, beneplacito,
+          reconocimiento, solicitar, pedido, informes, informe, poder, ejecutivo, creacion,
+          crease, establece, establecer, programa, sistema, nacionales, honorable, camara,
+          ciudad, departamento, municipio, realizar, realizara, llevara, cabo, edicion,
+          dias, anos, ano, fecha, conmemorar, homenaje, pesar, fallecimiento, repudio,
+          preocupacion, adhesion, adherir, beneplacito, promocion, proteccion, fomento,
+          integral, general, nueva, nuevo, sobre, entre, otras, otros, cuestiones, conexas]
+  # Una palabra que ya está en las reglas y acierta menos que esto se marca para revisar.
+  floja_precision: 0.35
+  floja_minimo: 25
+
+# 3) Leyes conocidas: cuántas veces tiene que aparecer el nombre de una ley
+# junto a su número para que se aprenda.
+leyes:
+  minimo_menciones: 2
