@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2097-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de ley que modifica su similar 24.660 - ejecucion de la pena privativa de la libertad- respecto de reinstalar el carácter excepcional, acotado y controlado de la modalidad de prision domiciliaria.",
+  "fecha": "2026-12-04",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2097.26/S/PL",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2097-S-2026 (ley)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "LOSADA: PROYECTO DE LEY QUE MODIFICA SU SIMILAR 24.660 - EJECUCION DE LA PENA PRIVATIVA DE LA LIBERTAD- RESPECTO DE REINSTALAR EL CARÁCTER EXCEPCIONAL, ACOTADO Y CONTROLADO DE LA MODALIDAD DE PRISION DOMICILIARIA.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2097-S-2026",
+    "tipo_proyecto": "PL",
+    "autor": "LOSADA",
+    "exp_hcd": null
+  },
+  "id": "senado--2097-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-12T04:19:34+00:00",
+  "estado": "descargado"
+}

@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2107-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de ley que transfiere a titulo gratuito a favor de la comuna de llambi campbell, el dominio de diversos inmuebles propiedad del estado nacional, sitos en la prov. de santa fe.",
+  "fecha": "2026-12-10",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2107.26/S/PL",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2107-S-2026 (ley)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "LOSADA: PROYECTO DE LEY QUE TRANSFIERE A TITULO GRATUITO A FAVOR DE LA COMUNA DE LLAMBI CAMPBELL, EL DOMINIO DE DIVERSOS INMUEBLES PROPIEDAD DEL ESTADO NACIONAL, SITOS EN LA PROV. DE SANTA FE.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2107-S-2026",
+    "tipo_proyecto": "PL",
+    "autor": "LOSADA",
+    "exp_hcd": null
+  },
+  "id": "senado--2107-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-12T04:19:33+00:00",
+  "estado": "descargado"
+}

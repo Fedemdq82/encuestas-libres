@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2101-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de declaración que expresa beneplacito por la obtención del primer premio en la categoría estudiantes universitarios a thomas joaquin acuña becerra, en la 18° edicion del premio anual de investigación económica \"dr. raul prebisch\", otorgado por el b.c.r.a.",
+  "fecha": "2026-12-09",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2101.26/S/PD",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2101-S-2026 (declaración)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLACITO POR LA OBTENCIÓN DEL PRIMER PREMIO EN LA CATEGORÍA ESTUDIANTES UNIVERSITARIOS A THOMAS JOAQUIN ACUÑA BECERRA, EN LA 18° EDICION DEL PREMIO ANUAL DE INVESTIGACIÓN ECONÓMICA \"DR. RAUL PREBISCH\", OTORGADO POR EL B.C.R.A.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2101-S-2026",
+    "tipo_proyecto": "PD",
+    "autor": null,
+    "exp_hcd": null
+  },
+  "id": "senado--2101-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-12T04:19:33+00:00",
+  "estado": "descargado"
+}

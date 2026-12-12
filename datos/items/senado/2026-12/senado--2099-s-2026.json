@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2099-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Remite copia de dictamen de mayoría sobre la empresa citelec s.a.",
+  "fecha": "2026-12-04",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2099.26/S/CC",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2099-S-2026 (CC)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "COMISIÓN BICAMERAL DE REFORMA DEL ESTADO -LEY 23696-: REMITE COPIA DE DICTAMEN DE MAYORÍA SOBRE LA EMPRESA CITELEC S.A.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2099-S-2026",
+    "tipo_proyecto": "CC",
+    "autor": "COMISIÓN BICAMERAL DE REFORMA DEL ESTADO -LEY 23696-",
+    "exp_hcd": null
+  },
+  "id": "senado--2099-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-12T04:19:33+00:00",
+  "estado": "descargado"
+}

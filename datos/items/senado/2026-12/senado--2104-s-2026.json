@@ -1,0 +1,28 @@
+{
+  "fuente": "senado",
+  "id_externo": "2104-S-2026",
+  "tipo": "proyecto_en_tramite",
+  "titulo": "Proyecto de declaración que expresa beneplacito por el 89° aniversario de la fundacion del club social, cultural, deportivo y recreativo hercules, en la loc. de charata, prov. del chaco, el 15 de diciembre de 2026.",
+  "fecha": "2026-12-10",
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2104.26/S/PD",
+  "jurisdiccion": {
+    "nivel": "nacional",
+    "provincia": null,
+    "municipio": null
+  },
+  "norma": "Expediente 2104-S-2026 (declaración)",
+  "organismo": "Honorable Senado de la Nación",
+  "sumario_oficial": "SCHNEIDER: PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLACITO POR EL 89° ANIVERSARIO DE LA FUNDACION DEL CLUB SOCIAL, CULTURAL, DEPORTIVO Y RECREATIVO HERCULES, EN LA LOC. DE CHARATA, PROV. DEL CHACO, EL 15 DE DICIEMBRE DE 2026.",
+  "texto": null,
+  "url_texto": null,
+  "extra": {
+    "expediente": "2104-S-2026",
+    "tipo_proyecto": "PD",
+    "autor": "SCHNEIDER",
+    "exp_hcd": null
+  },
+  "id": "senado--2104-s-2026",
+  "jurisdiccion_clave": "nacional",
+  "descargado": "2026-12-12T04:19:33+00:00",
+  "estado": "descargado"
+}
