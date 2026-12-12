@@ -42,6 +42,17 @@ Cada domingo deja en `datos/aprendizaje/`:
 - `historial.csv`: una línea por corrida, para ver si cada vez se entiende más.
 - `leyes.json`, `propuestas.json`, `dudosos.json`: lo mismo, para los programas.
 
+## También las compras
+
+El mismo motor aprende los rubros de las compras del Estado
+(`config/rubros_compras.yaml`). Los ejemplos son las compras del portal de
+Tucumán que traen rubro oficial: el Estado ya dice "MEDICAMENTOS" o
+"ALQUILER DE VEHICULOS", y eso se traduce a un rubro de la vida diaria. Con
+esos ejemplos se proponen palabras para reconocer el rubro de las compras que
+no lo traen (las del Boletín Oficial). El domingo, antes de aprender, un paso
+baja el listado del portal (`python -m compras listado`) en el runner en
+Argentina. Ver docs/COMPRAS.md.
+
 ## Revisión con IA (opcional)
 
 1. Cargá la llave una vez: en GitHub, Settings → Secrets and variables →

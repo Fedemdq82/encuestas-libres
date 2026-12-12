@@ -20,6 +20,8 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
+from compras.rubros import resumir
+
 RAIZ = Path(__file__).resolve().parent.parent
 ALMACEN = RAIZ / "datos" / "compras" / "nacion" / "adjudicaciones.json"
 SALIDA = RAIZ / "docs" / "app" / "datos" / "compras_nacion.json"
@@ -205,6 +207,11 @@ def armar(almacen: Path = ALMACEN, anio: int | None = None) -> dict | None:
         a["en_pareto"] = acum < PARETO * total
         acum += a["monto"]
         a["participacion"] = round(100 * a["monto"] / total, 1) if total else 0
+    def _texto(a):
+        o = a.get("objeto") or ""
+        return o if o and not o.startswith("Sin descripci") else (a.get("texto") or "")[:400]
+    por_rubro = resumir(pesos, _texto)
+    resumir([a for a in con_monto if a["moneda"] != "ARS"], _texto)
     for a in con_monto:
         a.pop("texto", None)
     sin_monto = sorted(({k: a[k] for k in ("id", "organismo", "procedimiento", "objeto", "url", "fecha_boletin")}
@@ -219,6 +226,7 @@ def armar(almacen: Path = ALMACEN, anio: int | None = None) -> dict | None:
         "buscado": fechas[-1] if fechas else None,
         "pareto": PARETO,
         "total_ars": round(total, 2),
+        "por_rubro": por_rubro,
         "adjudicaciones": pesos,
         "en_dolares": sorted((a for a in con_monto if a["moneda"] != "ARS"), key=lambda a: -a["monto"]),
         "organismos": [],

@@ -13,7 +13,7 @@
    "organismo": "Secretaría de Estado de Trabajo",
    "procedimiento": "Licitación Pública N° 01/2026 (segundo llamado)",
    "objeto": "Alquiler de inmueble para la Secretaría de Trabajo, 4 años",
-   "rubro": "servicios",
+   "rubro": "alquileres",
    "adjudicatarios": [
     "Fideicomiso Precar"
    ],
@@ -25,7 +25,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/621390/2",
    "cita": "la locación del inmueble de calle Crisóstomo Alvarez 158/162, San Miguel de Tucumán, por el término de 4 (cuatro) años, destinado al funcionamiento de la Secretaría de Estado de Trabajo, por la suma total de $480.995.016",
    "en_pareto": true,
-   "participacion": 32.3
+   "participacion": 32.3,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-1405-8-2026",
@@ -45,7 +46,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/618852/2",
    "cita": "adjudícase a la firma BP Ingeniería y Servicios S.A.S., la ejecución de la obra \"Iluminación de la Fachada de Casa de Gobierno por calle San Martín\" por la suma de $201.055.985,89",
    "en_pareto": true,
-   "participacion": 13.5
+   "participacion": 13.5,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-1179-3-2026",
@@ -53,7 +55,7 @@
    "organismo": "Ministerio de Economía y Producción",
    "procedimiento": "Licitación Pública N° 03/2026",
    "objeto": "Custodia y administración de archivos, 12 meses",
-   "rubro": "servicios",
+   "rubro": "oficina",
    "adjudicatarios": [
     "Custodia de Archivos Noroeste S.R.L."
    ],
@@ -73,7 +75,8 @@
     }
    ],
    "en_pareto": true,
-   "participacion": 11.3
+   "participacion": 11.3,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-2706-5-2026",
@@ -81,7 +84,7 @@
    "organismo": "Ministerio de Educación",
    "procedimiento": "Contratación directa a sobre cerrado",
    "objeto": "Mobiliario escolar para escuelas públicas",
-   "rubro": "bienes",
+   "rubro": "escuelas",
    "adjudicatarios": [
     "Raúl E. Mónaco S.A.",
     "Bader Eduardo José"
@@ -94,7 +97,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/635500/2",
    "cita": "Apruébese la adjudicación por el monto total de $161.825.052.-",
    "en_pareto": true,
-   "participacion": 10.9
+   "participacion": 10.9,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-1875-1-2026",
@@ -102,7 +106,7 @@
    "organismo": "Secretaría de Estado de Comunicación Pública",
    "procedimiento": "Licitación Pública N° 04/2026",
    "objeto": "Limpieza, mantenimiento y fumigación de dependencias, 12 meses",
-   "rubro": "servicios",
+   "rubro": "limpieza",
    "adjudicatarios": [
     "María Mercedes Abregú"
    ],
@@ -114,7 +118,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/621449/2",
    "cita": "por la suma total de PESOS NOVENTA Y NUEVE MILLONES OCHOCIENTOS NOVENTA Y OCHO MIL SETECIENTOS DIECISEIS ($99.898.716)",
    "en_pareto": true,
-   "participacion": 6.7
+   "participacion": 6.7,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-293-1-2026",
@@ -122,7 +127,7 @@
    "organismo": "Secretaría de Estado de Comunicación Pública",
    "procedimiento": "Licitación Pública N° 02/2025",
    "objeto": "Mantenimiento del sitio web www.tucuman.gob.ar, 24 meses",
-   "rubro": "servicios",
+   "rubro": "oficina",
    "adjudicatarios": [
     "HIT MEDIA S.R.L."
    ],
@@ -134,7 +139,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/600129/2",
    "cita": "por la suma total de PESOS SESENTA Y SEIS MILLONES ($66.000.000)",
    "en_pareto": true,
-   "participacion": 4.4
+   "participacion": 4.4,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-2518-3-2026",
@@ -142,7 +148,7 @@
    "organismo": "Dirección General de Rentas",
    "procedimiento": "Licitación Pública N° 04/2025 (segundo llamado)",
    "objeto": "8.000 resmas A4 75 g",
-   "rubro": "bienes",
+   "rubro": "oficina",
    "adjudicatarios": [
     "Sucesión de Rossini Atilio Bautista"
    ],
@@ -163,7 +169,8 @@
     }
    ],
    "en_pareto": true,
-   "participacion": 3.2
+   "participacion": 3.2,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-2660-5-2026",
@@ -171,7 +178,7 @@
    "organismo": "Ministerio de Educación",
    "procedimiento": "Licitación Pública N° 04/2026",
    "objeto": "Medallas y trofeos para los Juegos Estudiantiles 2026",
-   "rubro": "bienes",
+   "rubro": "escuelas",
    "adjudicatarios": [
     "Molipet S.R.L."
    ],
@@ -183,7 +190,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/635178/2",
    "cita": "por la suma total de $42.891.100.-",
    "en_pareto": false,
-   "participacion": 2.9
+   "participacion": 2.9,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-2909-3-2026",
@@ -203,7 +211,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/636272/2",
    "cita": "por la suma total de PESOS TREINTA Y CINCO MILLONES ONCE MIL CINCUENTA ($35.011.050)",
    "en_pareto": false,
-   "participacion": 2.4
+   "participacion": 2.4,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-675-8-2026",
@@ -223,7 +232,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/601860/2",
    "cita": "la ejecución de la obra \"Reparación de cubierta Edificio Laprida 55\" por la suma de $33.873.910,38",
    "en_pareto": false,
-   "participacion": 2.3
+   "participacion": 2.3,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-2011-8-2026",
@@ -246,7 +256,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/622156/2",
    "cita": "por la suma total de $28.608.803,96",
    "en_pareto": false,
-   "participacion": 1.9
+   "participacion": 1.9,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-658-3-2026",
@@ -254,7 +265,7 @@
    "organismo": "Ministerio de Economía y Producción (Contaduría General)",
    "procedimiento": "Licitación Pública N° 01/2026",
    "objeto": "Servicio integral de impresión, 12 meses",
-   "rubro": "servicios",
+   "rubro": "oficina",
    "adjudicatarios": [
     "Lexprint de Soluciones Informáticas Sigma S.R.L."
    ],
@@ -266,7 +277,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/602459/2",
    "cita": "por la suma total de PESOS VEINTISIETE MILLONES ($ 27.000.000)",
    "en_pareto": false,
-   "participacion": 1.8
+   "participacion": 1.8,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-804-8-2026",
@@ -274,7 +286,7 @@
    "organismo": "Dirección de Arquitectura y Urbanismo",
    "procedimiento": "Licitación Pública N° 01/2025",
    "objeto": "Ropa y calzado de trabajo",
-   "rubro": "bienes",
+   "rubro": "ropa",
    "adjudicatarios": [
     "Santex S.A.",
     "LS Ventas de Lautaro Dario Schedan",
@@ -288,7 +300,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/604459/2",
    "cita": "por la suma total de $22.811.624,00",
    "en_pareto": false,
-   "participacion": 1.5
+   "participacion": 1.5,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-1156-1-2026",
@@ -296,7 +309,7 @@
    "organismo": "Secretaría de Estado de Comunicación Pública",
    "procedimiento": "Licitación Pública N° 01/2026",
    "objeto": "Auditoría de medios (radio y TV), 24 meses",
-   "rubro": "servicios",
+   "rubro": "eventos",
    "adjudicatarios": [
     "EJES S.A."
    ],
@@ -308,7 +321,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/606894/2",
    "cita": "por la suma total de PESOS DIECINUEVE MILLONES SEISCIENTOS OCHENTA MIL ($19.680.000)",
    "en_pareto": false,
-   "participacion": 1.3
+   "participacion": 1.3,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-452-5-2026",
@@ -316,7 +330,7 @@
    "organismo": "Ministerio de Educación",
    "procedimiento": "Licitación Pública N° 02/2025",
    "objeto": "Artículos de librería para oficinas",
-   "rubro": "bienes",
+   "rubro": "oficina",
    "adjudicatarios": [
     "Saccomani Guillermo Rodolfo",
     "Romero Gonzalo Oscar",
@@ -332,7 +346,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/600892/2",
    "cita": "por la suma total de $18.837.004,72.-",
    "en_pareto": false,
-   "participacion": 1.3
+   "participacion": 1.3,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-1792-5-2026",
@@ -340,7 +355,7 @@
    "organismo": "Ministerio de Educación",
    "procedimiento": "Licitación Pública N° 08/2026",
    "objeto": "800 resmas legal y 1.400 resmas A4, 75 g",
-   "rubro": "bienes",
+   "rubro": "oficina",
    "adjudicatarios": [
     "Sucesión de Kotler Luis Jaime"
    ],
@@ -352,7 +367,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/620879/2",
    "cita": "por la suma total de $14.994.600.-",
    "en_pareto": false,
-   "participacion": 1.0
+   "participacion": 1.0,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-2280-8-2026",
@@ -375,7 +391,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/633401/2",
    "cita": "por la suma total de $14.749.211,19",
    "en_pareto": false,
-   "participacion": 1.0
+   "participacion": 1.0,
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-2430-1-2026",
@@ -383,7 +400,7 @@
    "organismo": "Secretaría de Estado de Comunicación Pública",
    "procedimiento": "Licitación Pública N° 02/2026",
    "objeto": "Internet por fibra óptica, 24 meses (USD 9.600 + $3.528.000)",
-   "rubro": "servicios",
+   "rubro": "oficina",
    "adjudicatarios": [
     "PROVIDERS S.A."
    ],
@@ -396,7 +413,8 @@
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/633941/2",
    "cita": "por la suma de PESOS TRES MILLONES QUINIENTOS VEINTIOCHO MIL ($3.528.000)",
    "en_pareto": false,
-   "participacion": 0.2
+   "participacion": 0.2,
+   "rubro_por": "palabras"
   }
  ],
  "en_dolares": [
@@ -406,7 +424,7 @@
    "organismo": "Ministerio de Educación",
    "procedimiento": "Licitación Pública N° 07/2025",
    "objeto": "Servicio de impresión con 83 impresoras en comodato, 12 meses",
-   "rubro": "servicios",
+   "rubro": "oficina",
    "adjudicatarios": [
     "Soluciones Informáticas Sigma S.R.L."
    ],
@@ -425,7 +443,8 @@
      "moneda": "USD",
      "cita": "U$D 0,028"
     }
-   ]
+   ],
+   "rubro_por": "palabras"
   },
   {
    "id": "tuc-dec-1844-3-2026",
@@ -433,7 +452,7 @@
    "organismo": "Dirección General de Rentas",
    "procedimiento": "Licitación Pública N° 07/2026",
    "objeto": "Tóners y unidades de imagen Lexmark",
-   "rubro": "bienes",
+   "rubro": "oficina",
    "adjudicatarios": [
     "Soluciones Informáticas Sigma S.R.L."
    ],
@@ -443,7 +462,8 @@
    "aviso": "274.511",
    "fecha_boletin": "27/08/2026",
    "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/621252/2",
-   "cita": "por la suma total de DOLARES ESTADOUNIDENSES DIECISEIS MIL DOSCIENTOS OCHENTA Y CUATRO CON CINCUENTA CENTAVOS ( U$s 16.284,50)"
+   "cita": "por la suma total de DOLARES ESTADOUNIDENSES DIECISEIS MIL DOSCIENTOS OCHENTA Y CUATRO CON CINCUENTA CENTAVOS ( U$s 16.284,50)",
+   "rubro_por": "palabras"
   }
  ],
  "organismos": [
@@ -496,6 +516,64 @@
    "nombre": "Dirección de Arquitectura y Urbanismo",
    "total": 22811624.0,
    "compras": 1
+  }
+ ],
+ "por_rubro": [
+  {
+   "clave": "alquileres",
+   "nombre": "Alquileres de oficinas y edificios",
+   "icono": "🏢",
+   "total": 480995016.0,
+   "compras": 1,
+   "participacion": 32.3
+  },
+  {
+   "clave": "oficina",
+   "nombre": "Oficina, papel y computadoras",
+   "icono": "🖨️",
+   "total": 346814404.72,
+   "compras": 7,
+   "participacion": 23.3
+  },
+  {
+   "clave": "obras",
+   "nombre": "Obras, materiales y arreglos de edificios",
+   "icono": "🏗️",
+   "total": 313298961.42,
+   "compras": 5,
+   "participacion": 21.1
+  },
+  {
+   "clave": "escuelas",
+   "nombre": "Escuelas, deporte y cultura",
+   "icono": "🎒",
+   "total": 204716152.0,
+   "compras": 2,
+   "participacion": 13.8
+  },
+  {
+   "clave": "limpieza",
+   "nombre": "Limpieza",
+   "icono": "🧹",
+   "total": 99898716.0,
+   "compras": 1,
+   "participacion": 6.7
+  },
+  {
+   "clave": "ropa",
+   "nombre": "Ropa y uniformes",
+   "icono": "👕",
+   "total": 22811624.0,
+   "compras": 1,
+   "participacion": 1.5
+  },
+  {
+   "clave": "eventos",
+   "nombre": "Actos, prensa y viajes",
+   "icono": "🎤",
+   "total": 19680000.0,
+   "compras": 1,
+   "participacion": 1.3
   }
  ],
  "sin_adjudicacion_publicada": [

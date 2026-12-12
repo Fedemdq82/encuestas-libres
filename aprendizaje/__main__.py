@@ -10,6 +10,10 @@ Lo que escribe `repasar` (en datos/aprendizaje/):
 - leyes.json: número de ley -> nombre común. Lo usa el decodificador todos los días.
 - dudosos.json: títulos que las reglas no entienden. Para la corrida con IA.
 - historial.csv: una línea por corrida, para ver si cada vez se entiende más.
+
+También repasa las compras del Estado (aprendizaje/compras.py): aprende
+palabras para los rubros de config/rubros_compras.yaml usando las compras del
+portal que traen rubro oficial. `aplicar` pasa también esas palabras seguras.
 """
 from __future__ import annotations
 
@@ -20,7 +24,7 @@ import re
 import sys
 from datetime import date
 
-from . import corpus, glosario, leyes, temas
+from . import compras, corpus, glosario, leyes, temas
 from .corpus import RAIZ
 
 SALIDA = RAIZ / "datos" / "aprendizaje"
@@ -50,7 +54,7 @@ def repasar(carpeta=corpus.HISTORICO, salida=SALIDA, hoy: str | None = None, age
     hoy = hoy or date.today().isoformat()
     propuestas = {"fecha": hoy, "titulos_repasados": len(titulos), "evaluacion": evaluacion,
                   "palabras_nuevas": palabras, "palabras_flojas": flojas, "glosario": glos,
-                  "leyes_aprendidas": len(leyes_ok)}
+                  "leyes_aprendidas": len(leyes_ok), "compras": compras.repasar(cfg)}
     salida.mkdir(parents=True, exist_ok=True)
     _json(salida / "propuestas.json", propuestas)
     _json(salida / "leyes.json", leyes_ok)
@@ -112,6 +116,7 @@ def informe(p: dict, leyes_ok: dict) -> str:
     conocidas = sorted(leyes_ok.items(), key=lambda kv: -kv[1]["menciones"])[:15]
     L += ["", f"## Leyes que reconoce por número: {len(leyes_ok)}", "", "Las más citadas:", ""]
     L += [f"- Ley {n[:-3]}.{n[-3:]}: {d['nombre']} ({d['menciones']} menciones)" for n, d in conocidas]
+    L += compras.informe(p["compras"]) if "compras" in p else []
     return "\n".join(L) + "\n"
 
 
@@ -120,11 +125,19 @@ def _corto(t: str, n: int = 90) -> str:
     return t if len(t) <= n else t[: n - 1] + "…"
 
 
-def aplicar(solo_seguras: bool = True, propuestas_ruta=SALIDA / "propuestas.json", reglas_ruta=temas.TEMAS_CONFIG) -> list[dict]:
-    """Agrega las palabras propuestas a config/temas_cotidianos.yaml, sin tocar
-    el resto del archivo (comentarios incluidos)."""
+def aplicar(solo_seguras: bool = True, propuestas_ruta=SALIDA / "propuestas.json", reglas_ruta=temas.TEMAS_CONFIG,
+            compras_ruta=compras.RUBROS_CONFIG) -> list[dict]:
+    """Agrega las palabras propuestas a config/temas_cotidianos.yaml (y las de
+    compras a config/rubros_compras.yaml), sin tocar el resto del archivo."""
     p = json.loads(propuestas_ruta.read_text(encoding="utf-8"))
-    nuevas = [m for m in p["palabras_nuevas"] if m["segura"] or not solo_seguras]
+    hechas = _agregar(p["palabras_nuevas"], solo_seguras, reglas_ruta)
+    if compras_ruta and "compras" in p:
+        hechas += [dict(m, rubro_compras=True) for m in _agregar(p["compras"]["palabras_nuevas"], solo_seguras, compras_ruta)]
+    return hechas
+
+
+def _agregar(propuestas: list[dict], solo_seguras: bool, reglas_ruta) -> list[dict]:
+    nuevas = [m for m in propuestas if m["segura"] or not solo_seguras]
     texto = reglas_ruta.read_text(encoding="utf-8")
     hechas = []
     for m in nuevas:
@@ -157,11 +170,15 @@ def main(argv=None) -> int:
         print(f"Repasados {p['titulos_repasados']} títulos. Acierto en Diputados: {_pct(dip.get('acierto'))}. "
               f"Palabras propuestas: {len(p['palabras_nuevas'])} "
               f"({sum(m['segura'] for m in p['palabras_nuevas'])} seguras). Leyes conocidas: {p['leyes_aprendidas']}.")
+        c = p["compras"]
+        print(f"Compras: {c['compras_repasadas']} repasadas, {c['con_rubro_oficial']} con rubro oficial; "
+              f"palabras propuestas: {len(c['palabras_nuevas'])} ({sum(m['segura'] for m in c['palabras_nuevas'])} seguras).")
     elif args.cmd == "aplicar":
         hechas = aplicar(solo_seguras=not args.todas)
         for m in hechas:
-            print(f"+ {m['palabra']} -> {m['tema']} (arregla {m['ganancia']} títulos)")
-        print(f"{len(hechas)} palabras agregadas a config/temas_cotidianos.yaml")
+            donde = "rubros_compras" if m.get("rubro_compras") else "temas_cotidianos"
+            print(f"+ {m['palabra']} -> {m['tema']} en {donde} (arregla {m['ganancia']})")
+        print(f"{len(hechas)} palabras agregadas")
     elif args.cmd == "probar":
         from piloto.cotidiano import clasificar
 

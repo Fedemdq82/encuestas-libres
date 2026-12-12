@@ -276,3 +276,10 @@ h1:focus { outline: none; }
 .chips.cot { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .chips.cot .chip-boton { min-height: 48px; text-align: left; padding: 6px 10px; font-size: 15px; line-height: 1.2; }
 .chips.cot .cuenta { font-weight: 400; opacity: .75; font-size: 13px; }
+.rubros-plata { display: flex; flex-direction: column; gap: 8px; margin: 8px 0; }
+.rubro-barra { display: grid; grid-template-columns: 1fr; gap: 3px; text-align: left; background: none; border: 1px solid transparent; border-radius: 10px; padding: 6px 8px; font: inherit; color: inherit; cursor: pointer; }
+.rubro-barra:hover, .rubro-barra.activo { border-color: #0068a8; background: rgba(0, 104, 168, .06); }
+.rubro-barra .r-nombre { font-weight: 600; }
+.rubro-barra .pista { display: block; height: 8px; background: #e7e5df; border-radius: 4px; overflow: hidden; }
+.rubro-barra .pista i { display: block; height: 100%; background: #0068a8; border-radius: 4px; }
+.rubro-barra .r-monto { font-size: .9rem; }

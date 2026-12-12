@@ -169,3 +169,86 @@ def cargar(carpeta: Path = CARPETA) -> dict[int, dict]:
         c["original"] = {"ruta": ruta.relative_to(RAIZ).as_posix(), "sha256": hashlib.sha256(html).hexdigest()}
         compras[id_] = c
     return compras
+
+
+# ---------- listado completo: rubro oficial de cada compra ----------
+# Cada compra del listado trae el rubro que le puso el propio Estado
+# ("MEDICAMENTOS", "ALQUILER DE VEHICULOS"...). Sirve de ejemplo para que el
+# motor de autoaprendizaje aprenda a reconocer el rubro de las compras que no
+# lo traen (las del Boletín Oficial). Ver compras/rubros.py.
+URL_LISTADO_ESTADO = BASE + "/ver_llamados_compras_avanzado.php?n=1&pagina_actual={pagina}&estado_compra={estado}"
+ESTADOS = {1: "convocatoria", 2: "en proceso", 3: "adjudicada"}
+LISTADO_PORTAL = CARPETA / "portal_listado.csv.gz"
+_INICIO_COMPRA = re.compile(r"<div class=['\"]column['\"] id=['\"]fondo_gris['\"]>\s*Repartici(?:&oacute;|ó)n:")
+_CAMPOS = {"Tipo de compra": "tipo", "Rubro(s)": "rubro", "Renglón Nº 1": "renglon"}
+
+
+def parsear_listado(html: bytes | str, estado: int) -> list[dict]:
+    """Compras de una página del listado: id, organismo, tipo, expediente, rubro oficial y primer renglón."""
+    if isinstance(html, bytes):
+        html = html.decode("windows-1252", errors="replace")
+    cortes = [m.start() for m in _INICIO_COMPRA.finditer(html)]
+    out = []
+    for a, b in zip(cortes, cortes[1:] + [len(html)]):
+        trozo = html[a:b]
+        sopa = BeautifulSoup(trozo, "lxml")
+        filas = []
+        for div in sopa.find_all("div", class_="column", id="fondo_gris"):
+            valor = div.find_next_sibling("div")
+            if valor is not None:
+                filas.append((_texto(div).rstrip(":").strip(), _texto(valor)))
+        if not filas:
+            continue
+        c = {"estado": ESTADOS.get(estado, str(estado)), "organismo": filas[0][1]}
+        for k, v in filas[1:]:
+            if k.startswith("Nº de expediente") or k.startswith("N° de expediente"):
+                c["expediente"] = v
+            elif k in _CAMPOS and _CAMPOS[k] not in c:
+                c[_CAMPOS[k]] = v
+        m = re.search(r"id_compra=(\d+)", trozo)
+        c["id_compra"] = int(m.group(1)) if m else None
+        out.append(c)
+    return out
+
+
+def bajar_listado(estados=(1, 2, 3), max_paginas: int = 2000) -> list[dict]:
+    """Recorre el listado de cada estado hasta que una página viene vacía o
+    repetida, y guarda todo en datos/compras/tucuman/portal_listado.csv.gz.
+    Se corre desde una máquina que llegue al portal (runner en Argentina)."""
+    import csv
+    import io
+
+    from ingesta import http
+
+    s = http.sesion()
+    todas: list[dict] = []
+    vistas: set[tuple] = set()
+    for estado in estados:
+        anterior = None
+        for p in range(1, max_paginas + 1):
+            r = http.get(s, URL_LISTADO_ESTADO.format(pagina=p, estado=estado))
+            pagina = parsear_listado(r.content, estado)
+            if not pagina or pagina == anterior:
+                break
+            anterior = pagina
+            for c in pagina:
+                clave = (c["estado"], c.get("id_compra"), c.get("expediente"), c.get("renglon"))
+                if clave not in vistas:
+                    vistas.add(clave)
+                    todas.append(c)
+    campos = ["id_compra", "estado", "organismo", "tipo", "expediente", "rubro", "renglon"]
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=campos, extrasaction="ignore")
+    w.writeheader()
+    w.writerows(todas)
+    LISTADO_PORTAL.write_bytes(gzip.compress(buf.getvalue().encode("utf-8"), mtime=0))
+    return todas
+
+
+def leer_listado(ruta: Path = LISTADO_PORTAL) -> list[dict]:
+    import csv
+    import io
+
+    if not ruta.exists():
+        return []
+    return list(csv.DictReader(io.StringIO(gzip.decompress(ruta.read_bytes()).decode("utf-8"))))

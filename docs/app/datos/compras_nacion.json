@@ -7,6 +7,88 @@
  "buscado": "2026-12-11",
  "pareto": 0.8,
  "total_ars": 3530743962.26,
+ "por_rubro": [
+  {
+   "clave": "obras",
+   "nombre": "Obras, materiales y arreglos de edificios",
+   "icono": "🏗️",
+   "total": 981539124.89,
+   "compras": 4,
+   "participacion": 27.8
+  },
+  {
+   "clave": "limpieza",
+   "nombre": "Limpieza",
+   "icono": "🧹",
+   "total": 854640039.21,
+   "compras": 5,
+   "participacion": 24.2
+  },
+  {
+   "clave": "alquileres",
+   "nombre": "Alquileres de oficinas y edificios",
+   "icono": "🏢",
+   "total": 579600000.0,
+   "compras": 1,
+   "participacion": 16.4
+  },
+  {
+   "clave": "oficina",
+   "nombre": "Oficina, papel y computadoras",
+   "icono": "🖨️",
+   "total": 346565140.0,
+   "compras": 3,
+   "participacion": 9.8
+  },
+  {
+   "clave": "comida",
+   "nombre": "Comida y agua",
+   "icono": "🍞",
+   "total": 327315000.0,
+   "compras": 3,
+   "participacion": 9.3
+  },
+  {
+   "clave": "otros",
+   "nombre": "Otras compras",
+   "icono": "📦",
+   "total": 164263545.5,
+   "compras": 4,
+   "participacion": 4.7
+  },
+  {
+   "clave": "vehiculos",
+   "nombre": "Autos, combustible y transporte",
+   "icono": "🚗",
+   "total": 132087300.01,
+   "compras": 2,
+   "participacion": 3.7
+  },
+  {
+   "clave": "ropa",
+   "nombre": "Ropa y uniformes",
+   "icono": "👕",
+   "total": 108185288.0,
+   "compras": 1,
+   "participacion": 3.1
+  },
+  {
+   "clave": "campo",
+   "nombre": "Campo y ambiente",
+   "icono": "🌱",
+   "total": 23858124.65,
+   "compras": 1,
+   "participacion": 0.7
+  },
+  {
+   "clave": "escuelas",
+   "nombre": "Escuelas, deporte y cultura",
+   "icono": "🎒",
+   "total": 12690400.0,
+   "compras": 1,
+   "participacion": 0.4
+  }
+ ],
  "adjudicaciones": [
   {
    "id": "bo3-2420696",
@@ -26,7 +108,9 @@
    "decreto": "Licitación Pública 1/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 16.9
+   "participacion": 16.9,
+   "rubro": "limpieza",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421726",
@@ -46,7 +130,9 @@
    "decreto": "Licitación Pública 11/26",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 16.4
+   "participacion": 16.4,
+   "rubro": "alquileres",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421366",
@@ -66,7 +152,9 @@
    "decreto": "Licitación Pública 693/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 9.9
+   "participacion": 9.9,
+   "rubro": "obras",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421729",
@@ -87,7 +175,9 @@
    "decreto": "Licitación Pública 33/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 9.8
+   "participacion": 9.8,
+   "rubro": "obras",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421949",
@@ -107,7 +197,9 @@
    "decreto": "Licitación Pública A0KJ000000-0021-LPU24",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 8.4
+   "participacion": 8.4,
+   "rubro": "comida",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2419963",
@@ -127,7 +219,9 @@
    "decreto": "Licitación Pública 20/26",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 7.9
+   "participacion": 7.9,
+   "rubro": "obras",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421711",
@@ -147,7 +241,9 @@
    "decreto": "Licitación Pública de Etapa Única Nacional 31-0043-LPU24",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 7.4
+   "participacion": 7.4,
+   "rubro": "oficina",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421947",
@@ -167,7 +263,9 @@
    "decreto": "Licitación Pública 0000013/2026",
    "boletin": "",
    "en_pareto": true,
-   "participacion": 5.9
+   "participacion": 5.9,
+   "rubro": "limpieza",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421019",
@@ -187,7 +285,9 @@
    "decreto": "Licitación Pública 181/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 3.7
+   "participacion": 3.7,
+   "rubro": "vehiculos",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421727",
@@ -210,7 +310,9 @@
    "decreto": "Licitación Pública 12/26",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 3.1
+   "participacion": 3.1,
+   "rubro": "ropa",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421853",
@@ -230,7 +332,9 @@
    "decreto": "Contratación Directa Por exclusividad 25/26",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 2.5
+   "participacion": 2.5,
+   "rubro": "otros",
+   "rubro_por": "otros"
   },
   {
    "id": "bo3-2421708",
@@ -250,7 +354,9 @@
    "decreto": "Licitación Pública 24/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 2.0
+   "participacion": 2.0,
+   "rubro": "oficina",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421304",
@@ -270,7 +376,9 @@
    "decreto": "Contratación Directa Interadministrativa 21/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 2.0
+   "participacion": 2.0,
+   "rubro": "otros",
+   "rubro_por": "otros"
   },
   {
    "id": "bo3-2421367",
@@ -290,7 +398,9 @@
    "decreto": "Licitación Pública A0PC000000-0017-LPU25",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 1.3
+   "participacion": 1.3,
+   "rubro": "limpieza",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2420709",
@@ -311,7 +421,9 @@
    "decreto": "Licitación Pública PROCESO COMPRAR 63-0021-LPU26",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.8
+   "participacion": 0.8,
+   "rubro": "comida",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2420841",
@@ -331,7 +443,9 @@
    "decreto": "Contrataciones Varias",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.7
+   "participacion": 0.7,
+   "rubro": "campo",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2419900",
@@ -351,7 +465,9 @@
    "decreto": "Contratación Directa por Monto 16/26",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.5
+   "participacion": 0.5,
+   "rubro": "oficina",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421712",
@@ -371,7 +487,9 @@
    "decreto": "Licitación Pública de Etapa Única Nacional 31-0088-LPU24",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.4
+   "participacion": 0.4,
+   "rubro": "escuelas",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421713",
@@ -391,7 +509,9 @@
    "decreto": "Contratación Directa por Trámite Simplificado 16/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.2
+   "participacion": 0.2,
+   "rubro": "obras",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2419898",
@@ -411,7 +531,9 @@
    "decreto": "Contratación Directa 7/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.1
+   "participacion": 0.1,
+   "rubro": "otros",
+   "rubro_por": "otros"
   },
   {
    "id": "bo3-2421049",
@@ -431,7 +553,9 @@
    "decreto": "Contratación Directa Modalidad Virtual 04/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.1
+   "participacion": 0.1,
+   "rubro": "comida",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421364",
@@ -451,7 +575,9 @@
    "decreto": "Contratación Directa 14/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.1
+   "participacion": 0.1,
+   "rubro": "otros",
+   "rubro_por": "otros"
   },
   {
    "id": "bo3-2421050",
@@ -471,7 +597,9 @@
    "decreto": "Contratación Directa Modalidad Virtual 05/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.1
+   "participacion": 0.1,
+   "rubro": "vehiculos",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421731",
@@ -492,7 +620,9 @@
    "decreto": "Contratación Directa 0000018/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.1
+   "participacion": 0.1,
+   "rubro": "limpieza",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421051",
@@ -512,7 +642,9 @@
    "decreto": "Contratación Directa Modalidad Virtual 06/2026",
    "boletin": "",
    "en_pareto": false,
-   "participacion": 0.1
+   "participacion": 0.1,
+   "rubro": "limpieza",
+   "rubro_por": "palabras"
   }
  ],
  "en_dolares": [
@@ -532,7 +664,9 @@
    "moneda": "USD",
    "cita": "MONTO TOTAL ADJUDICADO: U$D 374.931,56",
    "decreto": "Licitación Pública 506/2026",
-   "boletin": ""
+   "boletin": "",
+   "rubro": "vehiculos",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421644",
@@ -550,7 +684,9 @@
    "moneda": "USD",
    "cita": "TOTAL ADJUDICADO: U$D 374.376,62",
    "decreto": "Licitación Pública 508/2026",
-   "boletin": ""
+   "boletin": "",
+   "rubro": "vehiculos",
+   "rubro_por": "palabras"
   },
   {
    "id": "bo3-2421305",
@@ -569,7 +705,9 @@
    "cita": "por la suma de dólares estadounidenses nueve mil doscientos cincuenta con 52/100 (U$S 9.250,52); el Renglón N° 6 por la suma de dólares estadounidenses doscientos cuarenta y nueve con 32/100 (U$S 249,32) y el Renglón N° 8 por la suma de dólares estadounidenses ochocientos ocho con 52/100 (U$S 808,52), lo que suma un total de dólares estadounidenses diez mil trescientos ocho con 36/100 (U$S 10.308,36)",
    "nota": "Suma de los 4 renglones del aviso",
    "decreto": "Contratación Directa por Monto 18/2026",
-   "boletin": ""
+   "boletin": "",
+   "rubro": "otros",
+   "rubro_por": "otros"
   }
  ],
  "organismos": [],

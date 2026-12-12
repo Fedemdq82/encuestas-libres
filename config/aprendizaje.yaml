@@ -93,3 +93,20 @@ palabras:
 # junto a su número para que se aprenda.
 leyes:
   minimo_menciones: 2
+
+# 4) Compras del Estado (aprendizaje/compras.py). Los ejemplos son las compras
+# del portal de Tucumán con rubro oficial; el texto es corto (el primer
+# renglón), así que se pide menos repetición que con los proyectos. Lo que no
+# se pone acá se toma de "palabras".
+compras:
+  minimo_proyectos: 6
+  ganancia_minima: 4
+  aplicar_ganancia: 8
+  maximo_por_tema: 5
+  floja_minimo: 15
+  nunca: [adquisicion, contratacion, compra, provision, servicio, servicios, segun, archivo, adjunto,
+          adjunta, listado, solicitud, destinado, destinados, destinada, destinadas, direccion, general,
+          provincia, tucuman, ministerio, departamento, personal, detalle, pliego, pliegos, bases,
+          condiciones, particulares, especificaciones, cantidades, conjuntamente, elementos, materiales,
+          insumos, varios, tipo, para, dmce, capital, provinciales, articulos, productos, unidades,
+          termino, meses, obrante, necesidades, distintas, dependencias, reparticion, secretaria]

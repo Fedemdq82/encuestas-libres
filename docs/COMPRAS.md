@@ -48,6 +48,36 @@ El Boletín publica en todas las jurisdicciones, pero no publica todo: depende
 de qué norma adjudica (decreto, resolución, disposición) y de cada provincia o
 municipio.
 
+## En qué se va la plata: rubros de la vida diaria
+
+Cada compra cae en uno de 13 rubros que entiende cualquiera: comida y agua,
+remedios y salud, escuelas, policía, obras, autos y combustible, limpieza,
+oficina y computadoras, ropa, campo, alquileres, actos y prensa, equipos (o
+"otras"). La app suma la plata adjudicada por rubro y, si tocás uno, muestra
+solo esas compras.
+
+Todo lo hace un script sin IA, con reglas públicas en
+`config/rubros_compras.yaml` (código: `compras/rubros.py`):
+
+1. Si el portal de compras trae el **rubro oficial** (lo pone el propio
+   Estado: "MEDICAMENTOS", "ALQUILER DE VEHICULOS"…), se traduce y listo.
+2. Si no (avisos del Boletín Oficial), se buscan **palabras** del objeto. El
+   orden importa: primero lo que dice qué se compra y al final lo que dice
+   para quién, así "repuestos para móviles policiales" queda en autos.
+3. Si nada coincide, "otras compras".
+
+**Cómo se midió.** El 12/12/2026 se leyeron 4.210 compras del portal de
+Tucumán (2020-2026), y 3.820 de ellas traen un rubro oficial traducible.
+Contra ese rubro, las palabras encuentran rubro en el 76 % de los casos y,
+cuando lo ponen, aciertan el 93 %.
+
+**Autoaprendizaje.** El motor de los domingos (`python -m aprendizaje
+repasar`, docs/APRENDIZAJE.md) usa las compras con rubro oficial como
+ejemplos: mide cómo andan las palabras, propone palabras nuevas y aplica las
+seguras en un PR para revisar. El listado lo baja `python -m compras listado`
+desde el runner en Argentina. La IA es opcional y solo puede proponer
+cambios a las reglas, nunca poner el rubro de una compra a mano.
+
 ## Cómo se ordena para no abrumar
 
 La desagregación posible es casi infinita (cada renglón de cada compra de cada
