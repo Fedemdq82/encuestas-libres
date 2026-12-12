@@ -16,6 +16,8 @@ import shutil
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+from piloto import cotidiano
+
 from . import diputados as dip
 from .provincias import PROVINCIAS, plano
 
@@ -139,7 +141,13 @@ def armar(datos: Path, desde: str, salida: Path = SALIDA, hoy: date | None = Non
             proyectos = [p for p in d["proyectos"] if not p.get("fecha") or p["fecha"] >= inicio]
             votos = d["votos"]
             en_ventana = [x for vid, x in votos.items() if fecha_votacion.get(vid, "") >= inicio]
+            # Tema "de la vida diaria" de cada proyecto (por palabras del título, sin IA).
+            for p in proyectos:
+                p["cotidiano"] = cotidiano.clasificar(p.get("titulo") or "")
             autor = [p for p in proyectos if p.get("autor")]
+            temas_propios: dict[str, int] = {}
+            for p in autor:
+                temas_propios[p["cotidiano"]] = temas_propios.get(p["cotidiano"], 0) + 1
             legisladores.append({
                 "id": l["id"], "c": camara[0], "ap": l["apellido"], "no": l["nombre"],
                 "prov": l["provincia"], "bloque": l["bloque"], "foto": l["foto"], "url": l["url"],
@@ -156,12 +164,19 @@ def armar(datos: Path, desde: str, salida: Path = SALIDA, hoy: date | None = Non
                 # None si la cámara no publica los giros.
                 "pp": (sum(1 for p in autor if p.get("presupuesto")) if any(p.get("presupuesto") is not None for p in autor)
                        else None),
+                # Cuidado del presupuesto, solo con proyectos de LEY propios (las
+                # declaraciones y resoluciones no crean gasto): plk con giro conocido,
+                # ppl de esos los que van a Presupuesto. None si no hay dato.
+                "plk": sum(1 for p in autor if es_ley(p) and p.get("presupuesto") is not None) if camara == "Diputados" else None,
+                "ppl": sum(1 for p in autor if es_ley(p) and p.get("presupuesto")) if camara == "Diputados" else None,
+                # pt: proyectos propios por tema de la vida diaria.
+                "pt": temas_propios,
                 "vt": len(en_ventana),
                 "vp": sum(1 for x in en_ventana if x in PRESENTE),
             })
             _escribir(salida / "l" / f"{l['id']}.json", {
                 "id": l["id"],
-                "proyectos": [{k: p.get(k) for k in ("exp", "tipo", "fecha", "titulo", "autor", "url", "presupuesto")}
+                "proyectos": [{k: p.get(k) for k in ("exp", "tipo", "fecha", "titulo", "autor", "url", "presupuesto", "cotidiano")}
                               for p in proyectos],
                 "votos": votos,
             })
@@ -186,6 +201,8 @@ def armar(datos: Path, desde: str, salida: Path = SALIDA, hoy: date | None = Non
         # Hasta qué fecha llegan los datos abiertos de Diputados (autor principal).
         "diputados_abiertos_hasta": hasta_abiertos,
         "provincias": {c: list(v) for c, v in PROVINCIAS.items()},
+        # Temas "de la vida diaria" (config/temas_cotidianos.yaml), en orden.
+        "temas": cotidiano.catalogo(),
         "legisladores": legisladores,
         "votaciones": votaciones,
     })

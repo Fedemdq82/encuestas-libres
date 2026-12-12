@@ -24,3 +24,9 @@ def test_sin_palabras_usa_la_comision_y_si_no_otros():
     assert clasificar("Régimen de algo") == "otros"
     cat = catalogo()
     assert list(cat)[-1] == "otros" and cat["deporte_cultura"]["icono"] == "⚽"
+
+
+def test_saludos_y_homenajes_solo_si_no_hay_tema_concreto():
+    assert clasificar("Proyecto de declaración que expresa beneplácito por el 138° aniversario de Puerto Tirol") == "homenajes"
+    assert clasificar("Expresar beneplácito por la medalla de la Selección Argentina de hockey") == "deporte_cultura"
+    assert clasificar("Capacitación obligatoria en trastorno del espectro autista") == "familia"

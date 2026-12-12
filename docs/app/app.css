@@ -276,3 +276,9 @@ h1:focus { outline: none; }
 .chips.cot { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .chips.cot .chip-boton { min-height: 48px; text-align: left; padding: 6px 10px; font-size: 15px; line-height: 1.2; }
 .chips.cot .cuenta { font-weight: 400; opacity: .75; font-size: 13px; }
+.chips.cot a.chip-boton { display: inline-flex; align-items: center; gap: 4px; text-decoration: none; }
+.indicador.ancho { grid-column: 1 / -1; }
+.indicador.plata-ind { background: var(--ocre-claro); }
+.indicador.plata-ind b { font-size: 18px; }
+.segmento.cuatro .chip-boton:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.perfil .chips.cot { margin: 8px 0; }
