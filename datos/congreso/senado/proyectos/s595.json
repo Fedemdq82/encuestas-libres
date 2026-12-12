@@ -1,5 +1,37 @@
 [
  {
+  "exp": "2085-S-2026",
+  "tipo": "PC",
+  "fecha": "2026-12-01",
+  "titulo": "PROYECTO DE COMUNICACIÓN QUE SOLICITA SE GESTIONE CON LA REPÚBLICA DE CHILE, EL ESTABLECIMIENTO DE UN CORREDOR DE LIBRE TRANSITO ENTRE LOS PASOS FRONTERIZOS DE INTEGRACION AUSTRAL (MONTE AYMOND), Y SAN SEBASTIAN.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2085.26/S/PC"
+ },
+ {
+  "exp": "2084-S-2026",
+  "tipo": "PL",
+  "fecha": "2026-12-01",
+  "titulo": "PROYECTO DE LEY DE SINCERAMIENTO DE INTERESES.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2084.26/S/PL"
+ },
+ {
+  "exp": "2072-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-11-30",
+  "titulo": "PROYECTO DE DECLARACIÓN QUE DECLARA DE INTERÉS LA INICIATIVA \"PLATAFORMA ANTÁRTICA INTERNACIONAL USHUAIA\" (PAIX), IMPULSADA POR LA CÁMARA DE COMERCIO DE USHUAIA, PROV. DE TIERRA DEL FUEGO, A.I.A.S.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2072.26/S/PD"
+ },
+ {
+  "exp": "2071-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-11-30",
+  "titulo": "PROYECTO DE DECLARACIÓN QUE DECLARA DE INTERÉS EL CONGRESO LATINOAMERICANO DE SOCIEDADES DE ESTADISTICA (CLATSE), A REALIZARSE EN LA UNIVERSIDAD NACIONAL DE TIERRA DEL FUEGO, A.I.A.S, DEL 2 AL 5 DE NOVIEMBRE DE 2027.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2071.26/S/PD"
+ },
+ {
   "exp": "2059-S-2026",
   "tipo": "CO",
   "fecha": "2026-11-26",
