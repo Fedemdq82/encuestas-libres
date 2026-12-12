@@ -4,7 +4,8 @@
  *   #/congreso[/s|/d][/proyectos|/presencia]  mapa de provincias con el índice elegido
  *   #/congreso/p/<provincia>                   senadores y diputados de una provincia
  *   #/congreso/l/<id>                          un legislador: proyectos que firmó y cómo votó
- *   #/congreso/ranking/<s|d>/<ley|todos|presencia>  legisladores ordenados de más a menos
+ *   #/congreso/ranking/<s|d>/<ley|todos|presencia>[/<tema>]  legisladores ordenados de más a menos
+ *                                                   (con tema: proyectos propios de ese tema de la vida diaria)
  *   #/congreso/votaciones[/s|/d][/todas]       votaciones de cada cámara
  *   #/congreso/v/<id>                          una votación: mapa y cómo votó cada uno
  *
@@ -225,7 +226,7 @@
       }
       function filaProyecto(p, i) {
         return '<li' + (i >= 8 ? ' data-mas hidden' : '') + '><a class="fila-voto" href="' + u.esc(p.url) + '" target="_blank" rel="noopener">' +
-          '<span class="chips"><span class="chip">' + u.esc(tipoProyecto(p.tipo)) + '</span>' + (p.presupuesto ? '<span class="chip aviso">💰 Cuesta plata</span>' : '') + '</span>' +
+          '<span class="chips">' + chipTema(p.cotidiano) + '<span class="chip">' + u.esc(tipoProyecto(p.tipo)) + '</span>' + (p.presupuesto ? '<span class="chip aviso">💰 Cuesta plata</span>' : '') + '</span>' +
           '<span class="t">' + u.esc(u.corto(u.legible(p.titulo), 160)) + '</span><span class="meta">' + u.esc(p.exp) + ' · ' + u.fecha(p.fecha) + ' · ver en el sitio oficial ↗</span></a></li>';
       }
       function lista(items, fila, cuantos) {
@@ -238,6 +239,15 @@
       // Primero los proyectos de ley, que son los que cambian normas; después el resto.
       var esLey = function (p) { return /^(PL|LEY)$|DE LEY$/i.test(String(p.tipo || '').trim()); };
       propios.sort(function (a, b) { return (esLey(b) - esLey(a)) || (a.fecha < b.fecha ? 1 : a.fecha > b.fecha ? -1 : 0); });
+      // Filtro "¿De qué tratan?": botones con los temas de sus proyectos propios.
+      var temaSel = '';
+      function propiosHTML() {
+        var vis = temaSel ? propios.filter(function (p) { return p.cotidiano === temaSel; }) : propios;
+        var t = temas()[temaSel];
+        return (propios.length > 3 ? filtroTemas(propios, temaSel, '¿De qué tratan sus proyectos?') : '') +
+          (t ? '<p class="chico">' + plural(vis.length, 'proyecto propio', 'proyectos propios') + ' sobre ' + t.icono + ' ' + u.esc(t.nombre.toLowerCase()) + '. ' + avisoTema() + '</p>' : '') +
+          lista(vis, filaProyecto);
+      }
       var acompano = props.filter(function (p) { return p.autor === false; });
       var sinDato = props.filter(function (p) { return p.autor == null; });
       u.pintar(u.barra({ volver: '#/congreso/p/' + l.prov, volverTexto: provincia(l.prov) }) +
@@ -253,7 +263,7 @@
           '<p class="chico">Los que escribió y presentó, ' + enVentana() + '. Muestran su línea de trabajo. Primero los proyectos de ley.</p>' +
           (l.pp != null ? '<p class="plata"><strong>💰 ' + l.pp + ' de sus ' + l.pa + ' proyectos propios cuestan plata.</strong> La Cámara los mandó a la Comisión de Presupuesto: implican gasto o recursos del Estado. Proponer derechos es fácil; lo importante es quién los paga.</p>'
             : (l.c === 'S' ? '<p class="chico muted">En el Senado todavía no sabemos cuáles cuestan plata: no publica de forma abierta a qué comisión va cada proyecto.</p>' : '')) +
-          (propios.length ? lista(propios, filaProyecto) : '<p class="chico">No encontramos proyectos presentados como autor en ese período.</p>') +
+          (propios.length ? '<div id="propios">' + propiosHTML() + '</div>' : '<p class="chico">No encontramos proyectos presentados como autor en ese período.</p>') +
           (acompano.length ? '<details><summary class="resumen-lista">Ver ' + plural(acompano.length, 'proyecto', 'proyectos') + ' de otros que acompañó con su firma</summary>' +
             '<ul class="lista-votos">' + acompano.map(function (p) { return filaProyecto(p, 0); }).join('') + '</ul></details>' : '') +
           (sinDato.length ? '<details><summary class="resumen-lista">Ver ' + plural(sinDato.length, 'proyecto firmado', 'proyectos firmados') + ' sin dato del autor todavía</summary>' +
@@ -267,10 +277,17 @@
         '</section>' +
         '<a class="boton secundario" href="' + u.esc(l.url) + '" target="_blank" rel="noopener">Ver su ficha oficial en el sitio ' + (l.c === 'S' ? 'del Senado' : 'de Diputados') + ' ↗</a>' +
         pieFuente() + '</main>', nombre(l));
-      app().querySelectorAll('[data-ver-mas]').forEach(function (b) {
-        b.addEventListener('click', function () {
-          b.closest('[data-lista]').querySelectorAll('[data-mas]').forEach(function (x) { x.hidden = false; });
-          b.remove();
+      // "Ver más" de cada lista; la de proyectos propios se vuelve a dibujar al elegir un tema.
+      app().querySelectorAll('[data-lista]').forEach(function (sec) {
+        sec.addEventListener('click', function (ev) {
+          var b = ev.target.closest('[data-ver-mas]');
+          if (b) {
+            (b.closest('#propios') || sec).querySelectorAll('[data-mas]').forEach(function (x) { x.hidden = false; });
+            b.remove();
+            return;
+          }
+          var t = ev.target.closest('[data-tema]'), caja = document.getElementById('propios');
+          if (t && caja && caja.contains(t)) { temaSel = t.getAttribute('data-tema'); caja.innerHTML = propiosHTML(); }
         });
       });
     }).catch(function () { error('#/congreso/p/' + l.prov); });
@@ -282,6 +299,30 @@
   }
   function app() { return document.getElementById('app'); }
 
+  // ---------- temas "de la vida diaria" (config/temas_cotidianos.yaml) ----------
+  // Los pone un programa leyendo el título del proyecto, sin IA: puede equivocarse.
+  function temas() { return (indice && indice.temas) || {}; }
+  function chipTema(k) {
+    var t = temas()[k];
+    return t ? '<span class="chip tema">' + t.icono + ' ' + L().esc(t.nombre) + '</span>' : '';
+  }
+  function avisoTema() { return 'El tema lo pone un programa leyendo el título: puede equivocarse.'; }
+  // Botones con los temas que aparecen en `lista` y cuántos hay de cada uno.
+  function filtroTemas(lista, actual, rotulo) {
+    var u = L(), cuenta = {};
+    lista.forEach(function (p) { cuenta[p.cotidiano] = (cuenta[p.cotidiano] || 0) + 1; });
+    // De más a menos: primero los temas en los que más trabajó; "Otros temas" al final.
+    var claves = Object.keys(temas()).filter(function (k) { return cuenta[k]; })
+      .sort(function (a, b) { return (a === 'otros') - (b === 'otros') || cuenta[b] - cuenta[a]; });
+    if (claves.length < 2) return '';
+    return '<div class="filtro-cot"><p class="rotulo-filtro">' + rotulo + '</p><div class="chips cot">' +
+      '<button class="chip-boton" data-tema="" aria-pressed="' + (!actual) + '">Todos <span class="cuenta">' + lista.length + '</span></button>' +
+      claves.map(function (k) {
+        var t = temas()[k];
+        return '<button class="chip-boton" data-tema="' + u.esc(k) + '" aria-pressed="' + (k === actual) + '"><span aria-hidden="true">' + t.icono + '</span> ' + u.esc(t.nombre) + ' <span class="cuenta">' + cuenta[k] + '</span></button>';
+      }).join('') + '</div></div>';
+  }
+
 
   // ---------- pantalla: ranking ----------
   var CRITERIOS = {
@@ -290,8 +331,11 @@
     todos: { t: 'Todo lo que firmó', f: function (l) { return l.p; }, u: function (n) { return plural(n, 'proyecto firmado', 'proyectos firmados') + ' (propios y de otros)'; } },
     presencia: { t: 'Presencia al votar', f: function (l) { return presencia(l); }, u: function (n, l) { return n + '% (votó en ' + l.vp + ' de ' + l.vt + ')'; } }
   };
-  function pantallaRanking(cam, crit) {
-    var u = L(), c = CRITERIOS[crit] || CRITERIOS.ley;
+  function pantallaRanking(cam, crit, tema) {
+    var u = L(), c = CRITERIOS[crit] || CRITERIOS.ley, tt = temas()[tema];
+    if (!tt) tema = '';
+    // Con un tema elegido: quién presentó más proyectos propios sobre ese tema.
+    if (tt) c = { f: function (l) { return (l.pt || {})[tema] || null; }, u: function (n) { return plural(n, 'proyecto propio', 'proyectos propios') + ' sobre ' + tt.nombre.toLowerCase(); } };
     var ls = indice.legisladores.filter(function (l) { return l.c === cam && c.f(l) != null; })
       .sort(function (a, b) { return c.f(b) - c.f(a) || b.p - a.p || (a.ap < b.ap ? -1 : 1); });
     var base = '#/congreso/ranking/';
@@ -302,20 +346,22 @@
       return '<li data-buscable' + (i >= 30 ? ' data-extra hidden' : '') + '><a class="norma-link fila-leg" href="#/congreso/l/' + u.esc(l.id) + '">' +
         '<span class="puesto">' + puesto + '</span>' + foto(l, 48) +
         '<span class="textos"><span class="t">' + u.esc(nombre(l)) + '</span><span class="meta">' + u.esc(provincia(l.prov)) + ' · ' + u.esc(l.bloque) + '</span>' +
-        '<span class="cifras-leg"><b>' + c.u(val, l) + '</b>' + (crit !== 'presencia' && l.pp != null ? '<span>💰 ' + plural(l.pp, 'cuesta plata', 'cuestan plata') + '</span>' : '') + '</span></span></a></li>';
+        '<span class="cifras-leg"><b>' + c.u(val, l) + '</b>' + (!tema && crit !== 'presencia' && l.pp != null ? '<span>💰 ' + plural(l.pp, 'cuesta plata', 'cuestan plata') + '</span>' : '') + '</span></span></a></li>';
     }).join('');
     u.pintar(u.barra({ volver: '#/congreso/' + cam.toLowerCase(), volverTexto: 'Mapa' }) +
       '<main><h1>Ranking: ¿quién produce más?</h1>' +
       '<p>Los legisladores trabajan para nosotros. Acá podés evaluarlos por lo que producen: las leyes que proponen y si están cuando hay que votar.</p>' +
       selector([{ v: 'S', t: 'Senado', href: base + 's/' + crit }, { v: 'D', t: 'Diputados', href: base + 'd/' + crit }], cam) +
       '<div class="segmento cuatro" role="group">' + Object.keys(CRITERIOS).map(function (k) {
-        return '<a class="chip-boton" href="' + base + cam.toLowerCase() + '/' + k + '" aria-pressed="' + (k === crit) + '">' + CRITERIOS[k].t + '</a>';
+        return '<a class="chip-boton" href="' + base + cam.toLowerCase() + '/' + k + '" aria-pressed="' + (!tema && k === crit) + '">' + CRITERIOS[k].t + '</a>';
       }).join('') + '</div>' +
+      rankingTemas(cam, tema, base + cam.toLowerCase() + '/' + (crit === 'presencia' ? 'propios' : crit)) +
       '<p class="chico">Ordenados de más a menos, ' + enVentana() + ': el mismo período para todos, tenga uno o muchos años en el cargo. ' +
-      (crit === 'presencia' ? 'Presencia: de cada 100 votaciones, en cuántas estuvo y votó.'
+      (tt ? 'Contamos los proyectos <strong>propios</strong> sobre ' + tt.icono + ' ' + u.esc(tt.nombre.toLowerCase()) + ', de cualquier tipo. ' + avisoTema()
+        : crit === 'presencia' ? 'Presencia: de cada 100 votaciones, en cuántas estuvo y votó.'
         : crit === 'todos' ? 'Acá suman también los proyectos de otros que solo acompañó con su firma.'
         : 'Contamos solo los proyectos <strong>propios</strong>, los que presentó como autor principal, no los que acompañó.' + (crit === 'ley' ? ' Y solo proyectos de ley, no declaraciones ni pedidos de informe.' : '')) + '</p>' +
-      (cam === 'D' && crit !== 'presencia' ? notaDiputados() : '') +
+      (cam === 'D' && (tema || crit !== 'presencia') ? notaDiputados() : '') +
       u.buscadorHTML() +
       '<ol class="lista-normas">' + filas + '</ol>' +
       (ls.length > 30 ? '<button class="boton secundario" data-sin-busqueda id="mas-ranking">Ver los ' + (ls.length - 30) + ' que siguen</button>' : '') +
@@ -326,6 +372,22 @@
       app().querySelectorAll('[data-extra]').forEach(function (x) { x.removeAttribute('data-extra'); x.hidden = false; });
       mas.remove();
     });
+  }
+
+  // Botones "¿Quién trabaja en lo que te importa?": un ranking por cada tema de la vida diaria.
+  function rankingTemas(cam, actual, base) {
+    var u = L(), suma = {};
+    indice.legisladores.forEach(function (l) {
+      if (l.c !== cam) return;
+      Object.keys(l.pt || {}).forEach(function (k) { suma[k] = (suma[k] || 0) + l.pt[k]; });
+    });
+    var claves = Object.keys(temas()).filter(function (k) { return suma[k] && k !== 'otros'; });
+    if (!claves.length) return '';
+    return '<details class="filtro-cot"' + (actual ? ' open' : '') + '><summary class="resumen-lista">¿Quién trabaja en lo que te importa? Elegí un tema</summary><div class="chips cot">' +
+      claves.map(function (k) {
+        var t = temas()[k];
+        return '<a class="chip-boton" href="' + base + '/' + u.esc(k) + '" aria-pressed="' + (k === actual) + '"><span aria-hidden="true">' + t.icono + '</span> ' + u.esc(t.nombre) + '</a>';
+      }).join('') + '</div></details>';
   }
 
   // ---------- pantalla: votaciones ----------
@@ -432,7 +494,7 @@
       }
       if (p[0] === 'p' && p[1]) return pantallaProvincia(p[1]);
       if (p[0] === 'l' && p[1]) return pantallaLegislador(decodeURIComponent(p[1]));
-      if (p[0] === 'ranking') return pantallaRanking((p[1] || 's').toUpperCase() === 'D' ? 'D' : 'S', CRITERIOS[p[2]] ? p[2] : 'ley');
+      if (p[0] === 'ranking') return pantallaRanking((p[1] || 's').toUpperCase() === 'D' ? 'D' : 'S', CRITERIOS[p[2]] ? p[2] : 'ley', p[3] || '');
       if (p[0] === 'votaciones') return pantallaVotaciones((p[1] || 's').toUpperCase() === 'D' ? 'D' : 'S', p[2] === 'todas');
       if (p[0] === 'v' && p[1]) return pantallaVotacion(p[1], p[2] || '');
       u.noEncontrada();

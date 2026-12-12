@@ -12,7 +12,7 @@ temas:
   deporte_cultura:
     nombre: Deporte, clubes y cultura
     icono: "⚽"
-    palabras: [club, deport, futbol, atleta, olimp, cultura, cultural, musica, musico, artista, teatro, cine, cinematograf, audiovisual, biblioteca, libro, danza, festival, recital, espectaculo, videojuego, esports, mecenazgo]
+    palabras: [club, deport, futbol, atleta, olimp, cultura, cultural, musica, musico, artista, teatro, cine, cinematograf, audiovisual, biblioteca, libro, danza, festival, recital, espectaculo, videojuego, esports, mecenazgo, seleccion argentina, hockey, rugby, folklor, ballet, carnaval]
   tecnologia:
     nombre: Internet, celulares y tecnología
     icono: "📱"
@@ -36,7 +36,7 @@ temas:
   familia:
     nombre: Familia, chicos, mujeres y discapacidad
     icono: "👨‍👩‍👧"
-    palabras: [nino, nina, ninez, menores, adolescen, infancia, infantil, juventud, joven, jovenes, familia, mujer, genero, violencia, femicid, maternidad, paternidad, embaraz, cuidado, discapacidad, autismo, adopcion, alimentante, cuota alimentaria, diversidad]
+    palabras: [nino, nina, ninez, menores, adolescen, infancia, infantil, juventud, joven, jovenes, familia, mujer, genero, violencia, femicid, maternidad, paternidad, embaraz, cuidado, discapacidad, autis, adopcion, alimentante, cuota alimentaria, diversidad]
   seguridad:
     nombre: Seguridad y justicia
     icono: "🚓"
@@ -60,15 +60,21 @@ temas:
   produccion:
     nombre: Campo, industria y comercio
     icono: "🌾"
-    palabras: [agro, agricol, agrari, ganad, productor, produccion, industria, pyme, pequenas y medianas, comercio, comercial, exporta, importa, turismo, pesca, cooperativa, economias regionales, emprend, mineria, minero, litio, hidrocarburo, petrole, biocombustible, empresa]
+    palabras: [agro, agricol, agrari, ganad, productor, produccion, industria, pyme, pequenas y medianas, comercio, comercial, exporta, importa, turismo, pesca, cooperativa, economias regionales, emprend, mineria, minero, litio, hidrocarburo, petrole, biocombustible, empresa, apicult, miel, algodon, azucar, yerba, vitivinic, vino, forestal]
   estado:
     nombre: Política y gobierno
     icono: "🏛️"
-    palabras: [electoral, eleccion, elecciones, paso, voto, partido, constitucion, necesidad y urgencia, dnu, ministerio, jefatura de gabinete, administracion publica, empleo publico, organismo, municipio, presupuesto, coparticipacion, funcionario, etica publica, transparencia, acceso a la informacion, juicio politico, legislador, congreso, senado, diputados]
+    palabras: [electoral, eleccion, elecciones, paso, voto, partido, constitucion, necesidad y urgencia, dnu, ministerio, jefatura de gabinete, administracion publica, empleo publico, organismo, municipio, presupuesto, coparticipacion, funcionario, etica publica, transparencia, acceso a la informacion, juicio politico, legislador, congreso, senado, diputados, pedido de informes, informes al poder ejecutivo]
   mundo:
     nombre: Defensa y otros países
     icono: "🌎"
     palabras: [tratado, convenio con, acuerdo con, aprueba el acuerdo, aprueba el convenio, naciones unidas, mercosur, malvinas, soberania, fuerzas armadas, defensa nacional, militar, embajada, extranjer, migra]
+  # Va último: solo si el título no habla de ningún tema concreto. Sirve para
+  # ver cuánto del trabajo de un legislador son saludos y declaraciones.
+  homenajes:
+    nombre: Saludos, homenajes y repudios
+    icono: "🎉"
+    palabras: [aniversario, beneplacito, homenaje, conmemora, reconocimiento, pesar, fallecimiento, repudi, adhesion, adhiere, felicit, declara de interes, declarar de interes, delarar de interes, dia nacional, dia internacional, efemeride]
 
 # Si el título no dice nada claro, el tema de la comisión.
 por_tema_comision:

@@ -135,6 +135,10 @@ def test_armar(tmp_path):
     l = json.loads((salida / "l" / "s546.json").read_text(encoding="utf-8"))
     assert l["votos"] == {"s2623": "A"}
     assert [p["exp"] for p in l["proyectos"]] == ["1859-S-2026", "1256-S-2026", "1090-S-2026"]
+    # Cada proyecto lleva su tema de la vida diaria, y el índice el catálogo y la cuenta por tema.
+    assert all(p["cotidiano"] in ind["temas"] for p in l["proyectos"])
+    assert sum(abad["pt"].values()) == abad["pa"]
+    assert list(ind["temas"])[-1] == "otros"
 
 
 def test_senado_paginas_con_parametro_repetido():
