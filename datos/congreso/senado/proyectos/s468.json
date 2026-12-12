@@ -1,5 +1,21 @@
 [
  {
+  "exp": "2087-S-2026",
+  "tipo": "PL",
+  "fecha": "2026-12-02",
+  "titulo": "PROYECTO DE LEY DE SOBERANIA DIGITAL.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2087.26/S/PL"
+ },
+ {
+  "exp": "2081-S-2026",
+  "tipo": "PL",
+  "fecha": "2026-11-30",
+  "titulo": "PROYECTO DE LEY QUE CREA EL REGIMEN DE JORNADA LABORAL ESPECIAL PARA EL OBRERO DE VIÑA.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2081.26/S/PL"
+ },
+ {
   "exp": "1617-S-2026",
   "tipo": "CO",
   "fecha": "2026-09-16",

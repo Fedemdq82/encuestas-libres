@@ -1,0 +1,91 @@
+# Temas "de la vida diaria" para mostrar los proyectos y normas de una forma
+# que entienda cualquiera: Doña Rosa o el pibe de la esquina. Es una lectura
+# automática por palabras del título (sin IA). Gana el primer tema que
+# coincide, en este orden; si ninguno coincide, se usa el tema de la comisión
+# (ver "por_tema_comision"). Las palabras van sin acentos y en minúscula; se
+# buscan como comienzo de palabra ("jubila" encuentra jubilación y jubilados).
+temas:
+  jubilaciones:
+    nombre: Jubilaciones
+    icono: "👵"
+    palabras: [jubila, pension, prevision, haber minimo, adultos mayores, personas mayores, anses]
+  deporte_cultura:
+    nombre: Deporte, clubes y cultura
+    icono: "⚽"
+    palabras: [club, deport, futbol, atleta, olimp, cultura, cultural, musica, musico, artista, teatro, cine, cinematograf, audiovisual, biblioteca, libro, danza, festival, recital, espectaculo, videojuego, esports, mecenazgo]
+  tecnologia:
+    nombre: Internet, celulares y tecnología
+    icono: "📱"
+    palabras: [internet, digital, celular, telefon, redes sociales, inteligencia artificial, datos personales, ciberseg, ciberdelito, tecnolog, telecomunicacion, conectividad, software, criptoactiv, criptomoneda, apuestas en linea, apuestas online, juego online, juegos de azar en linea]
+  salud:
+    nombre: Salud
+    icono: "🏥"
+    palabras: [salud, hospital, medic, enfermedad, enfermer, paciente, obra social, obras sociales, prepaga, sanitari, vacuna, cancer, oncolog, diabetes, adiccion, consumo problematico, suicid, celiac, odontolog, farmac, terapeut, patologia, alimentari]
+  estudio:
+    nombre: Escuela, facultad y estudio
+    icono: "🎒"
+    palabras: [educa, escuela, escolar, docente, maestro, alumn, estudiant, universi, facultad, beca, boleto estudiantil, boleto educativo, jardin de infantes, secundari, alfabetiz, formacion profesional]
+  transporte:
+    nombre: Transporte y rutas
+    icono: "🚌"
+    palabras: [transporte, colectivo, omnibus, tren, ferrocarril, subte, boleto, ruta, autopista, vial, transito, licencia de conducir, moto, bicicleta, aeropuerto, aerolinea, aereo, aerocomercial, cabotaje, peaje]
+  servicios:
+    nombre: Luz, gas, agua y tarifas
+    icono: "💡"
+    palabras: [tarifa, electric, energia, energetic, gas natural, red de gas, gas envasado, agua potable, cloaca, saneamiento, servicio publico, servicios publicos, combustible, nafta, garrafa]
+  familia:
+    nombre: Familia, chicos, mujeres y discapacidad
+    icono: "👨‍👩‍👧"
+    palabras: [nino, nina, ninez, menores, adolescen, infancia, infantil, juventud, joven, jovenes, familia, mujer, genero, violencia, femicid, maternidad, paternidad, embaraz, cuidado, discapacidad, autismo, adopcion, alimentante, cuota alimentaria, diversidad]
+  seguridad:
+    nombre: Seguridad y justicia
+    icono: "🚓"
+    palabras: [penal, delito, pena, carcel, penitenciari, policia, seguridad, narco, droga, arma, homicid, robo, estafa, justicia, judicial, juez, jueces, juzgado, tribunal, magistratura, fiscalia, codigo civil, codigo procesal, corrupcion]
+  vivienda:
+    nombre: Vivienda y alquileres
+    icono: "🏠"
+    palabras: [vivienda, alquiler, inquilin, locacion, habitacional, hipoteca, credito hipotecario, barrio popular, barrios populares, urbaniza, terreno, lote, propiedad horizontal, consorcio]
+  trabajo:
+    nombre: Trabajo y sueldos
+    icono: "👷"
+    palabras: [trabaj, laboral, empleo, desemple, salari, sueldo, aguinaldo, sindica, gremi, convenio colectivo, convenciones colectivas, despido, indemniz, vacaciones, licencia, casas particulares, monotribut, primer empleo, pasantia, aprendiz]
+  bolsillo:
+    nombre: Bolsillo, precios e impuestos
+    icono: "💸"
+    palabras: [impuesto, tribut, gravamen, ganancias, iva, precio, inflacion, consumidor, usuario, tarjeta, credito, deuda, banco, ahorro, dolar, moneda, alimentos, canasta, subsidio, asignacion, contribuyente, exencion, retencion]
+  ambiente:
+    nombre: Ambiente y animales
+    icono: "🌳"
+    palabras: [ambient, bosque, glaciar, residuo, basura, reciclaj, plastico, clima, climatic, humedal, fauna, animal, mascota, incendio forestal, incendios forestales, contaminac, parque nacional, sequia, inundac, gases de efecto invernadero]
+  produccion:
+    nombre: Campo, industria y comercio
+    icono: "🌾"
+    palabras: [agro, agricol, agrari, ganad, productor, produccion, industria, pyme, pequenas y medianas, comercio, comercial, exporta, importa, turismo, pesca, cooperativa, economias regionales, emprend, mineria, minero, litio, hidrocarburo, petrole, biocombustible, empresa]
+  estado:
+    nombre: Política y gobierno
+    icono: "🏛️"
+    palabras: [electoral, eleccion, elecciones, paso, voto, partido, constitucion, necesidad y urgencia, dnu, ministerio, jefatura de gabinete, administracion publica, empleo publico, organismo, municipio, presupuesto, coparticipacion, funcionario, etica publica, transparencia, acceso a la informacion, juicio politico, legislador, congreso, senado, diputados]
+  mundo:
+    nombre: Defensa y otros países
+    icono: "🌎"
+    palabras: [tratado, convenio con, acuerdo con, aprueba el acuerdo, aprueba el convenio, naciones unidas, mercosur, malvinas, soberania, fuerzas armadas, defensa nacional, militar, embajada, extranjer, migra]
+
+# Si el título no dice nada claro, el tema de la comisión.
+por_tema_comision:
+  instituciones_estado: estado
+  economia_finanzas: bolsillo
+  trabajo_seguridad_social: trabajo
+  salud_desarrollo_social: salud
+  educacion_cultura_deporte: estudio
+  justicia_seguridad: seguridad
+  derechos_familia_consumidores: familia
+  relaciones_exteriores_defensa: mundo
+  produccion_comercio: produccion
+  energia_mineria: servicios
+  ambiente: ambiente
+  infraestructura_transporte_vivienda: transporte
+  ciencia_tecnologia_comunicaciones: tecnologia
+
+otros:
+  nombre: Otros temas
+  icono: "📌"

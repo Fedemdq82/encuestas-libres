@@ -32,6 +32,8 @@ from pathlib import Path
 
 import yaml
 
+from piloto import cotidiano
+
 RAIZ = Path(__file__).resolve().parent.parent
 HISTORICO = RAIZ / "historico"
 ITEMS_HCDN = RAIZ / "datos" / "items" / "hcdn"
@@ -280,6 +282,8 @@ def armar() -> dict:
     ya = {p.pop("_pid") for p in nacion}
     proyectos = proyectos_tucuman(r) + nacion + proyectos_nacion_diarios(r, ya) + proyectos_senado(r)
     proyectos.sort(key=lambda p: p["ingreso"], reverse=True)
+    for p in proyectos:  # tema "de la vida diaria", para mostrar y filtrar
+        p["cotidiano"] = cotidiano.clasificar(p["titulo"], p.get("tema"))
     usados = {p["tema"] for p in proyectos}
     temas = {k: v for k, v in r.categorias.items()
              if k in usados and k not in ("administrativo_rutinario", "ceremonial")}
@@ -293,6 +297,7 @@ def armar() -> dict:
         "fuentes_pago": r.cfg["fuentes_pago"],
         "sitios": SITIOS,
         "temas": temas,
+        "cotidianos": cotidiano.catalogo(),
         "proyectos": proyectos,
     }
 
