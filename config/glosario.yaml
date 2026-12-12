@@ -1,0 +1,110 @@
+# Glosario para pasar los títulos oficiales a palabras de todos los días.
+# Lo usa aprendizaje/decodificar.py, sin IA. Se puede corregir a mano; el motor
+# de aprendizaje propone entradas nuevas (abreviaturas y frases que se repiten)
+# y la corrida con IA las completa en un PR para revisar.
+#
+# Todo se compara sin acentos y en minúscula.
+
+# Qué significa cada tipo de proyecto, para saber si cambia algo o no.
+tipos:
+  ley: "Si se aprueba en las dos cámaras, es obligatoria para todos."
+  resolucion: "Pedido o decisión de una sola cámara. No cambia ninguna ley."
+  declaracion: "Opinión de la cámara. No obliga a nada."
+  mensaje: "Lo manda el Gobierno nacional al Congreso."
+  mensaje y proyecto de ley: "Proyecto de ley que manda el Gobierno nacional."
+
+# Abreviaturas que aparecen en los títulos. Clave: como aparece (sin acentos,
+# en minúscula, con el punto). Valor: la palabra completa.
+abreviaturas:
+  "art.": artículo
+  "arts.": artículos
+  "inc.": inciso
+  "cdad.": ciudad
+  "pcia.": provincia
+  "pcial.": provincial
+  "dpto.": departamento
+  "depto.": departamento
+  "gral.": general
+  "nac.": nacional
+  "p.e.n.": Gobierno nacional
+  "p.e.": Poder Ejecutivo
+  "h.": Honorable
+  "dr.": doctor
+  "dra.": doctora
+  "sr.": señor
+  "sra.": señora
+  "s/": sobre
+  "c/": con
+  "nro.": número
+  "n°": número
+  "km.": kilómetro
+
+# Siglas: se agrega la explicación entre paréntesis la primera vez.
+siglas:
+  pen: Gobierno nacional
+  dnu: decreto del Presidente con fuerza de ley
+  anses: organismo que paga jubilaciones y asignaciones
+  arca: el organismo que cobra los impuestos (ex AFIP)
+  afip: el organismo que cobraba los impuestos (hoy ARCA)
+  bcra: Banco Central
+  pami: obra social de los jubilados
+  auh: Asignación Universal por Hijo
+  iva: impuesto que se paga en cada compra
+  pyme: empresa chica o mediana
+  pymes: empresas chicas o medianas
+  conicet: organismo nacional de científicos
+  indec: organismo que mide los precios y la pobreza
+  enacom: organismo que controla internet, telefonía y medios
+  enre: organismo que controla la luz
+  enargas: organismo que controla el gas
+
+# Comienzos de título frecuentes y qué quieren decir. Se prueban en orden;
+# gana el primero que coincide con el comienzo del título.
+frases:
+  - empieza: "solicitar al poder ejecutivo"
+    simple: "Le piden al Gobierno nacional"
+  - empieza: "solicitar al p.e."
+    simple: "Le piden al Gobierno"
+  - empieza: "pedido de informes"
+    simple: "Piden explicaciones"
+  - empieza: "declarar de interes"
+    simple: "Reconocimiento (no cambia nada)"
+  - empieza: "expresar beneplacito"
+    simple: "Felicitación (no cambia nada)"
+  - empieza: "expresar reconocimiento"
+    simple: "Reconocimiento (no cambia nada)"
+  - empieza: "expresar pesar"
+    simple: "Condolencias (no cambia nada)"
+  - empieza: "expresar repudio"
+    simple: "Repudio (no cambia nada)"
+  - empieza: "expresar preocupacion"
+    simple: "Preocupación (no cambia nada)"
+  - empieza: "rendir homenaje"
+    simple: "Homenaje (no cambia nada)"
+  - empieza: "derogacion"
+    simple: "Eliminar"
+  - empieza: "modificacion"
+    simple: "Cambio"
+  - empieza: "creacion"
+    simple: "Crear"
+  - empieza: "proyecto de declaracion que declara de interes"
+    simple: "Reconocimiento (no cambia nada)"
+  - empieza: "proyecto de comunicacion que solicita"
+    simple: "Le piden al Gobierno"
+  - empieza: "proyecto de ley que"
+    simple: "Ley que"
+
+# Palabras de abogado dentro del título -> palabras comunes.
+palabras:
+  modificase: cambia
+  sustituyese: reemplaza
+  derogase: elimina
+  incorporase: agrega
+  prorrogase: extiende el plazo de
+  eximese: saca el impuesto a
+  apruebase: aprueba
+  establecese: establece
+  declarase: declara
+  facultase: autoriza
+  instituyese: crea
+  crease: crea
