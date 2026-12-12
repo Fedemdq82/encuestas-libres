@@ -10,6 +10,10 @@ todos juntos. Los horarios son de Argentina.
 | Compras del país | Baja las adjudicaciones de la tercera sección del Boletín Oficial de la Nación y arma "En qué gasta el Estado" para el país. | Servidores de GitHub | Lunes a viernes, 9:00 | `.github/workflows/compras-nacion.yml` |
 | Guardián | Revisa a los otros dos y a sí mismo: que hayan arrancado, que no hayan fallado y que cada fuente siga trayendo datos. Escribe el estado que muestra la app y abre un aviso (issue) que te llega por mail. | Servidores de GitHub | Cada 2 horas y apenas termina cada uno de los otros dos | `.github/workflows/guardian.yml` |
 
+| Autoaprendizaje | Repasa todo el histórico, mide cuánto aciertan las reglas de temas y de lenguaje simple y propone reglas nuevas. Sin IA. Lo que aprende llega como PR para revisar. Ver `docs/APRENDIZAJE.md`. | Servidores de GitHub | Domingos, 9:00 | `.github/workflows/aprendizaje.yml` |
+
+La revisión con IA del autoaprendizaje se corre a mano: Actions → Autoaprendizaje → Run workflow → modo `ia` (necesita el secreto `CLAUDE_CODE_OAUTH_TOKEN`).
+
 Además hay un robot que se corre a mano, una vez:
 
 | Robot | Qué hace | Dónde corre | Cómo |
