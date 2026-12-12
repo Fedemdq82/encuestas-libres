@@ -1,5 +1,69 @@
 [
  {
+  "exp": "2103-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-12-10",
+  "titulo": "PROYECTO DE DECLARACIÓN QUE REPUDIA EL ATAQUE INCENDIARIO PERPETRADO CONTRA LA SEDE DEPARTAMENTAL DEL PARTIDO JUSTICIALISTA DE LA CDAD. DE ROSARIO, PROV. DE SANTA FE, EL 8 DE DICIEMBRE.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2103.26/S/PD"
+ },
+ {
+  "exp": "2092-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-12-03",
+  "titulo": "PROYECTO DE DECLARACION QUE EXPRESA PREOCUPACION POR EL FALLECIMIENTO DE LA ADOLESCENTE DENISSE AGÜERO, VICTIMA DE BULLYING, EN LA PROV. DEL CHACO.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2092.26/S/PD"
+ },
+ {
+  "exp": "2091-S-2026",
+  "tipo": "PL",
+  "fecha": "2026-12-03",
+  "titulo": "PROYECTO DE LEY DE ESTATUTO MODERNIZADO DEL VIAJANTE DE COMERCIO DE LA REPÚBLICA ARGENTINA.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2091.26/S/PL"
+ },
+ {
+  "exp": "2074-S-2026",
+  "tipo": "PC",
+  "fecha": "2026-11-30",
+  "titulo": "PROYECTO DE COMUNICACIÓN QUE SOLICITA INFORME SOBRE EL ENDEUDAMIENTO PUBLICO, OPERACIONES DE ADMINISTRACION DE PASIVOS Y COMPROMISOS FINANCIEROS CONCERTADOS POR LA ADMINISTRACION CENTRAL Y EL B.C.R.A. DESDE EL 10 DE DICIEMBRE DE 2023.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2074.26/S/PC"
+ },
+ {
+  "exp": "2073-S-2026",
+  "tipo": "PL",
+  "fecha": "2026-11-30",
+  "titulo": "PROYECTO DE LEY QUE DECLARA MONUMENTO HISTORICO NACIONAL, EN LOS TERMINOS DE LA LEY 12.665 Y S/M., A LA ESCULTURA \"LA NUEVA ARGENTINA\", OBRA DEL ESCULTOR LEONE TOMMASI, EN LA CDAD. DE BARRANQUERAS, DPTO. SAN FERNANDO, PROV. DEL CHACO.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2073.26/S/PL"
+ },
+ {
+  "exp": "2055-S-2026",
+  "tipo": "CO",
+  "fecha": "2026-11-26",
+  "titulo": "SOLICITA EL RETIRO DEL PROYECTO DE LEY DE MODIFICACIÓN DE LA LEY DE IMPUESTOS INTERNOS - INCORPORACIÓN DE NUEVOS PRODUCTOS DE TABACO Y NICOTINA AL FONDO ESPECIAL DEL TABACO (REF. S.1986/26)",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2055.26/S/CO"
+ },
+ {
+  "exp": "2051-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-11-26",
+  "titulo": "PROYECTO DE DECLARACIÓN QUE ADHIERE A LA CONMEMORACIÓN DEL 50° ANIVERSARIO DE LA MASACRE DE MARGARITA BELÉN, EN LA PROV. DEL CHACO, EL 13 DE DICIEMBRE DE 2026.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2051.26/S/PD"
+ },
+ {
+  "exp": "2050-S-2026",
+  "tipo": "PL",
+  "fecha": "2026-11-26",
+  "titulo": "PROYECTO DE LEY SOBRE CONTROL DE LAS CUOTAS DE MEDICINA PREPAGA, REVISION EXTRAORDINARIAS DE AUMENTOS Y RESTITUCION DE IMPORTES.",
+  "autor": false,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2050.26/S/PL"
+ },
+ {
   "exp": "2028-S-2026",
   "tipo": "PD",
   "fecha": "2026-11-19",

@@ -1,5 +1,21 @@
 [
  {
+  "exp": "2066-S-2026",
+  "tipo": "PC",
+  "fecha": "2026-11-27",
+  "titulo": "PROYECTO DE COMUNICACIÓN QUE SOLICITA INFORME RESPECTO A LAS OBRAS CORRESPONDIENTES A LA ESCUELA INDUSTRIAL DE PROCESOS ENERGETICOS (EIPE) Y AL CENTRO DE INTERPRETACIÓN DE LOS ANTIGUOS, EN LA PROV. DE SANTA CRUZ.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2066.26/S/PC"
+ },
+ {
+  "exp": "2065-S-2026",
+  "tipo": "PL",
+  "fecha": "2026-11-27",
+  "titulo": "PROYECTO DE LEY SOBRE REGIMEN PARA LA REGULACION DE LA EUTANASIA.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2065.26/S/PL"
+ },
+ {
   "exp": "1993-S-2026",
   "tipo": "PD",
   "fecha": "2026-11-17",
