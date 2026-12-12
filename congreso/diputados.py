@@ -199,7 +199,9 @@ def leer_datos_abiertos(filas, desde: str, giros: dict[str, list[str]] | None = 
             "autor_ap": ap,
             "autor_no": no,
             "url": URL_PROYECTO.format(exp=exp),
-            "presupuesto": va_a_presupuesto(giros.get(f.get("proyecto_id") or "")) if giros is not None else None,
+            # None si todavía no tiene giro a comisiones (no se sabe si cuesta plata).
+            "presupuesto": (va_a_presupuesto(giros[f.get("proyecto_id") or ""])
+                            if giros is not None and (f.get("proyecto_id") or "") in giros else None),
         })
     return out
 

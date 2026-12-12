@@ -188,7 +188,10 @@
     return '<li data-buscable><a class="norma-link fila-leg" href="#/congreso/l/' + u.esc(l.id) + '">' + foto(l, 56) +
       '<span class="textos"><span class="t">' + u.esc(nombre(l)) + '</span><span class="meta">' + u.esc(l.bloque) + '</span>' +
       '<span class="cifras-leg"><span>📝 ' + plural(l.pa, 'proyecto propio', 'proyectos propios') + '</span>' +
-      (pr != null ? '<span>🗳️ votó en ' + l.vp + ' de ' + l.vt + '</span>' : '') + '</span></span></a></li>';
+      (pr != null ? '<span>🗳️ votó en ' + l.vp + ' de ' + l.vt + '</span>' : '') +
+      (partePlata(l) != null ? '<span>💰 ' + partePlata(l) + '% de sus leyes cuestan plata</span>' : '') +
+      (foco(l, 3).length ? '<span>Se enfoca en ' + foco(l, 3).map(function (k) { return temas()[k].icono; }).join(' ') + '</span>' : '') +
+      '</span></span></a></li>';
   }
   function pantallaProvincia(cod) {
     var u = L();
@@ -206,6 +209,40 @@
       seccion('S', 'Senadores') + seccion('D', 'Diputados') +
       pieFuente() + '</main>', provincia(cod));
     if (muchos) u.activarBuscador();
+  }
+
+  // Cuánto cuida el presupuesto: qué parte de sus proyectos propios implica gasto o recursos del Estado.
+  function indicadorPlata(l) {
+    var pc = partePlata(l);
+    if (l.c === 'S') return '<div class="indicador ancho"><span class="chico">💰 Cuidado del presupuesto</span><b>Sin dato</b><span class="chico">El Senado no publica a qué comisión va cada proyecto.</span></div>';
+    if (pc == null) return '<div class="indicador ancho"><span class="chico">💰 Cuidado del presupuesto</span><b>–</b><span class="chico">Necesitamos al menos ' + MIN_PRESUPUESTO + ' proyectos de ley propios para calcularlo.</span></div>';
+    var cmp = mediaPlata('D');
+    return '<div class="indicador ancho plata-ind"><span class="chico">💰 Cuidado del presupuesto</span><b>' + pc + '% de sus leyes cuestan plata</b>' +
+      '<span class="chico">' + l.ppl + ' de sus ' + l.plk + ' proyectos de ley propios van a la Comisión de Presupuesto: implican gasto o resignan recursos.' +
+      (cmp != null ? ' El promedio de Diputados es ' + cmp + '%.' : '') + ' <a href="#/congreso/ranking/d/presupuesto">Ver ranking</a></span></div>';
+  }
+  var _media = {};
+  function mediaPlata(cam) {
+    if (cam in _media) return _media[cam];
+    var pp = 0, pa = 0;
+    indice.legisladores.forEach(function (l) { if (l.c === cam && partePlata(l) != null) { pp += l.ppl; pa += l.plk; } });
+    return (_media[cam] = pa ? Math.round(100 * pp / pa) : null);
+  }
+  // "Se enfoca en": los temas donde presentó más proyectos propios, y cuánto es saludos y homenajes.
+  function perfilTemas(l) {
+    var u = L(), pt = l.pt || {}, ks = foco(l, 3);
+    if (!l.pa || !ks.length) return '';
+    var sustantivos = l.pa - (pt.otros || 0) - (pt.homenajes || 0);
+    var h = pt.homenajes || 0;
+    return '<section class="tarjeta perfil"><h2>¿En qué se enfoca?</h2>' +
+      '<p class="chico">Los temas donde presentó más proyectos propios, ' + enVentana() + '.</p>' +
+      '<div class="chips cot">' + ks.map(function (k) {
+        var t = temas()[k];
+        return '<button class="chip-boton" data-tema="' + u.esc(k) + '"><span aria-hidden="true">' + t.icono + '</span> ' + u.esc(t.nombre) +
+          ' <span class="cuenta">' + pt[k] + (sustantivos ? ' · ' + Math.round(100 * pt[k] / sustantivos) + '%' : '') + '</span></button>';
+      }).join('') + '</div>' +
+      (h ? '<p class="chico">🎉 Además, ' + h + ' de sus ' + l.pa + ' proyectos propios (' + Math.round(100 * h / l.pa) + '%) son saludos, homenajes o repudios.</p>' : '') +
+      '<p class="chico muted">' + avisoTema() + '</p></section>';
   }
 
   // ---------- pantalla: legislador ----------
@@ -259,7 +296,9 @@
           '<div class="indicador"><span class="chico">Proyectos propios</span><b>' + l.pa + '</b><span class="chico">' + l.pla + ' de ley' + (l.p - l.pa - (l.ps || 0) > 0 ? ' · además acompañó ' + (l.p - l.pa - (l.ps || 0)) : '') + '</span></div>' +
           '<div class="indicador"><span class="chico">Presencia al votar</span><b>' + (pr != null ? pr + '%' : '–') + '</b><span class="chico">' +
             (l.vt ? 'votó en ' + l.vp + ' de ' + l.vt : 'sin votaciones todavía') + '</span></div>' +
+          indicadorPlata(l) +
         '</div>' +
+        perfilTemas(l) +
         '<section class="tarjeta" data-lista><h2>Proyectos que presentó (autor principal)</h2>' +
           '<p class="chico">Los que escribió y presentó, ' + enVentana() + '. Muestran su línea de trabajo. Primero los proyectos de ley.</p>' +
           (l.pp != null ? '<p class="plata"><strong>💰 ' + l.pp + ' de sus ' + l.pa + ' proyectos propios cuestan plata.</strong> La Cámara los mandó a la Comisión de Presupuesto: implican gasto o recursos del Estado. Proponer derechos es fácil; lo importante es quién los paga.</p>'
@@ -279,6 +318,13 @@
         '<a class="boton secundario" href="' + u.esc(l.url) + '" target="_blank" rel="noopener">Ver su ficha oficial en el sitio ' + (l.c === 'S' ? 'del Senado' : 'de Diputados') + ' ↗</a>' +
         pieFuente() + '</main>', nombre(l));
       // "Ver más" de cada lista; la de proyectos propios se vuelve a dibujar al elegir un tema.
+      var perfil = app().querySelector('.perfil');
+      if (perfil) perfil.addEventListener('click', function (ev) {
+        var t = ev.target.closest('[data-tema]'), caja = document.getElementById('propios');
+        if (!t || !caja) return;
+        temaSel = t.getAttribute('data-tema'); caja.innerHTML = propiosHTML();
+        caja.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
       app().querySelectorAll('[data-lista]').forEach(function (sec) {
         sec.addEventListener('click', function (ev) {
           var b = ev.target.closest('[data-ver-mas]');
@@ -307,6 +353,18 @@
     var t = temas()[k];
     return t ? '<span class="chip tema">' + t.icono + ' ' + L().esc(t.nombre) + '</span>' : '';
   }
+  // Temas en los que más trabajó (proyectos propios), sin contar "otros" ni saludos y homenajes.
+  var NO_FOCO = { otros: 1, homenajes: 1 };
+  function foco(l, n) {
+    var pt = l.pt || {};
+    return Object.keys(pt).filter(function (k) { return !NO_FOCO[k] && temas()[k]; })
+      .sort(function (a, b) { return pt[b] - pt[a]; }).slice(0, n || 3);
+  }
+  // De cada 100 proyectos de LEY propios, cuántos cuestan plata (van a la Comisión de Presupuesto).
+  // Solo leyes: las declaraciones y homenajes no crean gasto y harían parecer "cuidadoso" a cualquiera.
+  var MIN_PRESUPUESTO = 5;
+  function partePlata(l) { return l.plk != null && l.plk >= MIN_PRESUPUESTO ? Math.round(100 * l.ppl / l.plk) : null; }
+
   // Las reglas son públicas: cualquiera puede revisarlas y proponer cambios.
   var REGLAS_TEMAS = 'https://github.com/Fedemdq82/lupa-ciudadana/blob/main/config/temas_cotidianos.yaml';
   function avisoTema() {
@@ -334,7 +392,9 @@
     ley: { t: 'Leyes propias', f: function (l) { return l.pla; }, u: function (n) { return plural(n, 'proyecto de ley propio', 'proyectos de ley propios'); } },
     propios: { t: 'Todos los propios', f: function (l) { return l.pa; }, u: function (n) { return plural(n, 'proyecto propio', 'proyectos propios'); } },
     todos: { t: 'Todo lo que firmó', f: function (l) { return l.p; }, u: function (n) { return plural(n, 'proyecto firmado', 'proyectos firmados') + ' (propios y de otros)'; } },
-    presencia: { t: 'Presencia al votar', f: function (l) { return presencia(l); }, u: function (n, l) { return n + '% (votó en ' + l.vp + ' de ' + l.vt + ')'; } }
+    presencia: { t: 'Presencia al votar', f: function (l) { return presencia(l); }, u: function (n, l) { return n + '% (votó en ' + l.vp + ' de ' + l.vt + ')'; } },
+    presupuesto: { t: '💰 Cuida el presupuesto', f: function (l) { var pc = partePlata(l); return pc == null ? null : 100 - pc; },
+      u: function (n, l) { return n + '% de sus leyes no cuestan plata (' + l.ppl + ' de ' + l.plk + ' sí)'; } }
   };
   function pantallaRanking(cam, crit, tema) {
     var u = L(), c = CRITERIOS[crit] || CRITERIOS.ley, tt = temas()[tema];
@@ -342,7 +402,7 @@
     // Con un tema elegido: quién presentó más proyectos propios sobre ese tema.
     if (tt) c = { f: function (l) { return (l.pt || {})[tema] || null; }, u: function (n) { return plural(n, 'proyecto propio', 'proyectos propios') + ' sobre ' + tt.nombre.toLowerCase(); } };
     var ls = indice.legisladores.filter(function (l) { return l.c === cam && c.f(l) != null; })
-      .sort(function (a, b) { return c.f(b) - c.f(a) || b.p - a.p || (a.ap < b.ap ? -1 : 1); });
+      .sort(function (a, b) { return c.f(b) - c.f(a) || (crit === 'presupuesto' && !tt ? b.plk - a.plk : 0) || b.p - a.p || (a.ap < b.ap ? -1 : 1); });
     var base = '#/congreso/ranking/';
     var puesto = 0, ant = null;
     var filas = ls.map(function (l, i) {
@@ -351,7 +411,7 @@
       return '<li data-buscable' + (i >= 30 ? ' data-extra hidden' : '') + '><a class="norma-link fila-leg" href="#/congreso/l/' + u.esc(l.id) + '">' +
         '<span class="puesto">' + puesto + '</span>' + foto(l, 48) +
         '<span class="textos"><span class="t">' + u.esc(nombre(l)) + '</span><span class="meta">' + u.esc(provincia(l.prov)) + ' · ' + u.esc(l.bloque) + '</span>' +
-        '<span class="cifras-leg"><b>' + c.u(val, l) + '</b>' + (!tema && crit !== 'presencia' && l.pp != null ? '<span>💰 ' + plural(l.pp, 'cuesta plata', 'cuestan plata') + '</span>' : '') + '</span></span></a></li>';
+        '<span class="cifras-leg"><b>' + c.u(val, l) + '</b>' + (!tema && crit !== 'presencia' && crit !== 'presupuesto' && l.pp != null ? '<span>💰 ' + plural(l.pp, 'cuesta plata', 'cuestan plata') + '</span>' : '') + '</span></span></a></li>';
     }).join('');
     u.pintar(u.barra({ volver: '#/congreso/' + cam.toLowerCase(), volverTexto: 'Mapa' }) +
       '<main><h1>Ranking: ¿quién produce más?</h1>' +
@@ -362,7 +422,10 @@
       }).join('') + '</div>' +
       rankingTemas(cam, tema, base + cam.toLowerCase() + '/' + (crit === 'presencia' ? 'propios' : crit)) +
       '<p class="chico">Ordenados de más a menos, ' + enVentana() + ': el mismo período para todos, tenga uno o muchos años en el cargo. ' +
-      (tt ? 'Contamos los proyectos <strong>propios</strong> sobre ' + tt.icono + ' ' + u.esc(tt.nombre.toLowerCase()) + ', de cualquier tipo. ' + avisoTema()
+      (!tt && crit === 'presupuesto' ? 'Primero los que menos gasto proponen: de cada 100 proyectos de <strong>ley</strong> propios, cuántos <strong>no</strong> van a la Comisión de Presupuesto. ' +
+        'Un proyecto va a Presupuesto cuando implica gasto o resigna recursos del Estado (por ejemplo, bajar un impuesto). Contamos solo leyes porque las declaraciones y homenajes no crean gasto. Entran quienes tienen al menos ' + MIN_PRESUPUESTO + ' proyectos de ley propios. ' +
+        (cam === 'S' ? '<strong>El Senado no publica a qué comisión va cada proyecto, así que todavía no podemos armar este ranking para senadores.</strong>' : '')
+      : tt ? 'Contamos los proyectos <strong>propios</strong> sobre ' + tt.icono + ' ' + u.esc(tt.nombre.toLowerCase()) + ', de cualquier tipo. ' + avisoTema()
         : crit === 'presencia' ? 'Presencia: de cada 100 votaciones, en cuántas estuvo y votó.'
         : crit === 'todos' ? 'Acá suman también los proyectos de otros que solo acompañó con su firma.'
         : 'Contamos solo los proyectos <strong>propios</strong>, los que presentó como autor principal, no los que acompañó.' + (crit === 'ley' ? ' Y solo proyectos de ley, no declaraciones ni pedidos de informe.' : '')) + '</p>' +

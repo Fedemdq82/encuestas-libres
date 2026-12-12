@@ -138,6 +138,8 @@ def test_armar(tmp_path):
     # Cada proyecto lleva su tema de la vida diaria, y el índice el catálogo y la cuenta por tema.
     assert all(p["cotidiano"] in ind["temas"] for p in l["proyectos"])
     assert sum(abad["pt"].values()) == abad["pa"]
+    assert abad["plk"] is None and abad["ppl"] is None  # el Senado no publica giros
+    assert aguero["plk"] == 0 and aguero["ppl"] == 0
     assert list(ind["temas"])[-1] == "otros"
 
 
@@ -194,6 +196,9 @@ def test_diputados_presupuesto():
     ab = diputados.leer_datos_abiertos(filas, "2025-12-10", giros)
     assert [p["presupuesto"] for p in ab] == [True, False]
     assert diputados.leer_datos_abiertos(filas, "2025-12-10")[0]["presupuesto"] is None
+    # Sin giro todavía: no se sabe si cuesta plata (no cuenta como "no cuesta").
+    sin_giro = dict(filas[0], proyecto_id="HCDN9", exp_diputados="13-D-2026")
+    assert diputados.leer_datos_abiertos([sin_giro], "2025-12-10", giros)[0]["presupuesto"] is None
     it = {"fecha": "2026-11-01", "titulo": "X", "url": "u",
           "extra": {"expediente": "12-D-2026", "autor": "AGUIRRE, HILDA", "tipo_proyecto": "LEY",
                     "comisiones": ["Presupuesto y Hacienda"]}}

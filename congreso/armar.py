@@ -164,6 +164,11 @@ def armar(datos: Path, desde: str, salida: Path = SALIDA, hoy: date | None = Non
                 # None si la cámara no publica los giros.
                 "pp": (sum(1 for p in autor if p.get("presupuesto")) if any(p.get("presupuesto") is not None for p in autor)
                        else None),
+                # Cuidado del presupuesto, solo con proyectos de LEY propios (las
+                # declaraciones y resoluciones no crean gasto): plk con giro conocido,
+                # ppl de esos los que van a Presupuesto. None si no hay dato.
+                "plk": sum(1 for p in autor if es_ley(p) and p.get("presupuesto") is not None) if camara == "Diputados" else None,
+                "ppl": sum(1 for p in autor if es_ley(p) and p.get("presupuesto")) if camara == "Diputados" else None,
                 # pt: proyectos propios por tema de la vida diaria.
                 "pt": temas_propios,
                 "vt": len(en_ventana),
