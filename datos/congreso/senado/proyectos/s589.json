@@ -1,5 +1,21 @@
 [
  {
+  "exp": "2090-S-2026",
+  "tipo": "PL",
+  "fecha": "2026-12-03",
+  "titulo": "PROYECTO DE LEY QUE DECLARA FIESTA NACIONAL A LA \"FIESTA DEL PETROLEO Y LA ENERGIA\" QUE SE CELEBRA ANUALMENTE ENTRE LOS MESES DE NOVIEMBRE Y DICIEMBRE, EN LA CDAD. DE CATRIEL, PROV. DE RIO NEGRO.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2090.26/S/PL"
+ },
+ {
+  "exp": "2064-S-2026",
+  "tipo": "PL",
+  "fecha": "2026-11-27",
+  "titulo": "PROYECTO DE LEY QUE MODIFICA EL CODIGO PENAL DE LA NACION, RESPECTO DE INCORPORAR EL DELITO DE MANIOBRAS PARA LA OBTENCION INDEBIDA DE DATOS Y ESTABLECE HERRAMIENTAS PARA EL BLOQUEO INMEDIATO DE CREDENCIALES BANCARIAS.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2064.26/S/PL"
+ },
+ {
   "exp": "2028-S-2026",
   "tipo": "PD",
   "fecha": "2026-11-19",

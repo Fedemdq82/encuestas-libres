@@ -1,5 +1,93 @@
 [
  {
+  "exp": "2057-S-2026",
+  "tipo": "PC",
+  "fecha": "2026-11-26",
+  "titulo": "PROYECTO DE COMUNICACIÓN QUE SOLICITA INFORME SOBRE DIVERSOS PUNTOS RELACIONADOS AL PROGRAMA 1000 DÍAS.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2057.26/S/PC"
+ },
+ {
+  "exp": "2056-S-2026",
+  "tipo": "PL",
+  "fecha": "2026-11-26",
+  "titulo": "PROYECTO DE LEY QUE MODIFICA SU SIMILAR 19.032 (INSTITUTO NACIONAL DE SERVICIOS SOCIALES PARA JUBILADOS Y PENSIONADOS Y S/M), RESPECTO A LA COBERTURA DE MEDICAMENTOS ESENCIALES.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2056.26/S/PL"
+ },
+ {
+  "exp": "2050-S-2026",
+  "tipo": "PL",
+  "fecha": "2026-11-26",
+  "titulo": "PROYECTO DE LEY SOBRE CONTROL DE LAS CUOTAS DE MEDICINA PREPAGA, REVISION EXTRAORDINARIAS DE AUMENTOS Y RESTITUCION DE IMPORTES.",
+  "autor": false,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2050.26/S/PL"
+ },
+ {
+  "exp": "2049-S-2026",
+  "tipo": "PC",
+  "fecha": "2026-11-25",
+  "titulo": "REPRODUCE PROYECTO DE COMUNICACIÓN QUE SOLICITA PONER EN FUNCIONAMIENTO EL CONSEJO NACIONAL DE ASUNTOS RELATIVOS A LAS ISLAS MALVINAS, GEORGIAS DEL SUR, SÁNDWICH DEL SUR Y ESPACIOS MARÍTIMOS E INSULARES CORRESPONDIENTES. (REF. S. 1083/24).",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2049.26/S/PC"
+ },
+ {
+  "exp": "2048-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-11-25",
+  "titulo": "PROYECTO DE DECLARACIÓN QUE ADHIERE AL ANIVERSARIO DE LA FUNDACIÓN DE LA COMISIÓN DE FOMENTO DE CAÑADON SECO, PROV. DE SANTA CRUZ, EL 26 DE JUNIO DE 2026.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2048.26/S/PD"
+ },
+ {
+  "exp": "2041-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-11-24",
+  "titulo": "PROYECTO DE DECLARACIÓN QUE ADHIERE A LA CONMEMORACIÓN DEL ANIVERSARIO DE LA CIUDAD DE EL CALAFATE, PROV. DE SANTA CRUZ, EL 7 DE DICIEMBRE DE CADA AÑO.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2041.26/S/PD"
+ },
+ {
+  "exp": "2040-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-11-24",
+  "titulo": "PROYECTO DE DECLARACIÓN QUE ADHIERE A LA CONMEMORACIÓN DEL ANIVERSARIO DE LA LOCALIDAD DE 28 DE NOVIEMBRE, PROV. DE SANTA CRUZ, EL 28 DE NOVIEMBRE DE CADA AÑO.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2040.26/S/PD"
+ },
+ {
+  "exp": "2039-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-11-24",
+  "titulo": "PROYECTO DE DECLARACIÓN QUE ADHIERE A LA CONMEMORACIÓN DEL ANIVERSARIO DE LA LOCALIDAD DE EL CHALTEN, PROV. DE SANTA CRUZ, EL 12 DE OCTUBRE DE CADA AÑO",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2039.26/S/PD"
+ },
+ {
+  "exp": "2038-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-11-24",
+  "titulo": "PROYECTO DE DECLARACIÓN QUE REPUDIA LA DECISIÓN DEL PODER EJECUTIVO DE ABSTENERSE DE VOTAR LA RESOLUCIÓN DE LA ONU, SOBRE LOS ESFUERZOS PARA PREVENIR Y ELIMINAR TODAS LAS FORMAS DE VIOLENCIA CONTRA LAS MUJERES Y LAS NIÑAS EN ENTORNOS DIGITALES, REALIZADA EL 11 DE NOVIEMBRE DE 2026.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2038.26/S/PD"
+ },
+ {
+  "exp": "2037-S-2026",
+  "tipo": "PD",
+  "fecha": "2026-11-24",
+  "titulo": "PROYECTO DE DECLARACIÓN QUE EXPRESA BENEPLÁCITO POR LA CONMEMORACIÓN DEL ANIVERSARIO DE LA INSTAURACIÓN DEL NOMBRE DE COMANDANTE LUIS PIEDRA BUENA A LA LOC. DE LA PROV. DE SANTA CRUZ, EL 24 DE AGOSTO DE CADA AÑO.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2037.26/S/PD"
+ },
+ {
+  "exp": "2036-S-2026",
+  "tipo": "PL",
+  "fecha": "2026-11-24",
+  "titulo": "PROYECTO DE LEY QUE MODIFICA SUS SIMILARES 27.098 -ASOCIACIONES CIVILES-, Y 20.655 -DEPORTE-, RESPECTO DE INSTITUIR UN SISTEMA SIMPLIFICADO PARA LOS CLUBES DE BARRIO Y DE PUEBLO.",
+  "autor": true,
+  "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2036.26/S/PL"
+ },
+ {
   "exp": "2028-S-2026",
   "tipo": "PD",
   "fecha": "2026-11-19",
