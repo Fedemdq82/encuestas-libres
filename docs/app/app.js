@@ -858,14 +858,50 @@
       var p = u.moneda === 'USD' ? dolares(u.precio) : pesos(u.precio);
       return '<p class="precio chico">' + esc(u.descripcion) + ': <strong>' + esc(p) + '</strong> por ' + esc(u.unidad) + '</p>';
     }).join('');
-    return '<li class="tarjeta" data-buscable>' +
-      '<p class="chico muted">' + esc(a.organismo) + ' · ' + esc(a.procedimiento) + '</p>' +
+    return '<li class="tarjeta" data-buscable data-rubro="' + esc(a.rubro || 'otros') + '">' +
+      '<p class="chico muted">' + (a.rubro && RUBRO_ICONO[a.rubro] ? RUBRO_ICONO[a.rubro] + ' ' : '') + esc(a.organismo) + ' · ' + esc(a.procedimiento) + '</p>' +
       '<h3>' + esc(a.objeto) + '</h3>' +
       '<p><strong>' + esc(monto) + '</strong>' + (a.participacion != null ? ' <span class="muted chico">(' + String(a.participacion).replace('.', ',') + ' % de lo publicado)</span>' : '') + '</p>' +
       '<p class="chico">Adjudicado a: ' + esc(a.adjudicatarios.join(', ')) + '</p>' + unit +
       (a.nota ? '<p class="chico muted">' + esc(a.nota) + '</p>' : '') +
       '<details class="cita"><summary>Ver de dónde sale</summary><blockquote>«' + esc(a.cita) + '»<footer><a href="' + esc(a.url) + '" target="_blank" rel="noopener">' + esc(a.decreto) + '</a>, ' + (a.boletin ? 'Boletín Oficial N° ' + esc(a.boletin) : 'Boletín Oficial de la Nación') + ' del ' + esc(a.fecha_boletin) + ', aviso N° ' + esc(a.aviso) + '</footer></blockquote></details>' +
       '</li>';
+  }
+  // En qué se va la plata: total adjudicado por rubro de la vida diaria.
+  var RUBRO_ICONO = {};
+  function rubrosHTML(d) {
+    var rs = d.por_rubro || [];
+    if (!rs.length) return '';
+    rs.forEach(function (r) { RUBRO_ICONO[r.clave] = r.icono; });
+    var max = rs[0].total;
+    return '<section class="tarjeta" data-sin-busqueda><h2>¿En qué se va la plata?</h2>' +
+      '<p class="chico">Lo adjudicado en pesos, sumado por rubro. Tocá un rubro para ver solo esas compras.</p>' +
+      '<div class="rubros-plata">' + rs.map(function (r) {
+        return '<button type="button" class="rubro-barra" data-filtro-rubro="' + esc(r.clave) + '">' +
+          '<span class="r-nombre">' + r.icono + ' ' + esc(r.nombre) + '</span>' +
+          '<span class="pista"><i style="width:' + Math.max(2, 100 * r.total / max) + '%"></i></span>' +
+          '<span class="r-monto">' + esc(pesosCortos(r.total)) + ' <span class="muted">· ' + String(r.participacion).replace('.', ',') + ' % · ' + r.compras + (r.compras === 1 ? ' compra' : ' compras') + '</span></span></button>';
+      }).join('') + '</div>' +
+      '<p class="chico muted">El rubro sale del objeto de cada compra con <a href="' + REPO + '/blob/main/config/rubros_compras.yaml" target="_blank" rel="noopener">reglas públicas</a>, sin IA. Cuando el portal trae el rubro oficial, se usa ese.</p></section>';
+  }
+  function pesosCortos(x) {
+    if (x >= 1e9) return '$ ' + (x / 1e9).toLocaleString('es-AR', { maximumFractionDigits: 1 }) + ' mil millones';
+    if (x >= 1e6) return '$ ' + (x / 1e6).toLocaleString('es-AR', { maximumFractionDigits: 1 }) + ' millones';
+    return pesos(x);
+  }
+  function activarRubros() {
+    var botones = document.querySelectorAll('[data-filtro-rubro]');
+    Array.prototype.forEach.call(botones, function (b) {
+      b.addEventListener('click', function () {
+        var k = b.getAttribute('data-filtro-rubro');
+        var activo = b.classList.contains('activo') ? null : k;
+        Array.prototype.forEach.call(botones, function (x) { x.classList.toggle('activo', x === b && !!activo); });
+        Array.prototype.forEach.call(document.querySelectorAll('li[data-rubro]'), function (li) {
+          li.style.display = !activo || li.getAttribute('data-rubro') === activo ? '' : 'none';
+        });
+        if (activo) Array.prototype.forEach.call(document.querySelectorAll('details[data-grupo]'), function (dd) { dd.open = true; });
+      });
+    });
   }
   function comprasInicio() {
     var nacion = eleccion().nivel === 'nacional';
@@ -891,7 +927,7 @@
         '<div class="chips"><span class="chip">Auditoría ciudadana</span><span class="chip">' + esc(nacion ? 'El país' : d.jurisdiccion) + '</span><span class="chip aviso">Prototipo</span></div>' +
         '<h1>¿Qué está comprando el Estado y a cuánto?</h1>' + intro + buscadorHTML() +
         '<div class="tarjeta nota"><p class="chico"><strong>' + d.adjudicaciones.length + ' adjudicaciones en pesos, ' + esc(pesos(d.total_ars)) + ' en total.</strong>' +
-          (grandes.length ? ' Las ' + grandes.length + ' más grandes suman el ' + Math.round(100 * d.pareto) + ' %.' : '') + (nacion ? '' : ' Buscado el ' + esc(fecha(d.buscado)) + '.') + '</p>' + nota + '</div>' +
+          (grandes.length ? ' Las ' + grandes.length + ' más grandes suman el ' + Math.round(100 * d.pareto) + ' %.' : '') + (nacion ? '' : ' Buscado el ' + esc(fecha(d.buscado)) + '.') + '</p>' + nota + '</div>' + rubrosHTML(d) +
         (grandes.length ? '<h2 data-titulo>Las más grandes</h2><ul class="lista-adj" data-grupo>' + grandes.map(function (a) { return filaAdjudicacion(a, 'ARS'); }).join('') + '</ul>' : '') +
         (resto.length ? '<details class="tarjeta" data-grupo><summary>Ver las otras ' + resto.length + '</summary><ul class="lista-adj">' + resto.map(function (a) { return filaAdjudicacion(a, 'ARS'); }).join('') + '</ul></details>' : '') +
         (d.en_dolares.length ? '<h2 data-sin-busqueda>Adjudicadas en dólares</h2><p class="chico" data-sin-busqueda>No se suman a los pesos.</p><ul class="lista-adj" data-grupo>' + d.en_dolares.map(function (a) { return filaAdjudicacion(a, 'USD'); }).join('') + '</ul>' : '') +
@@ -900,6 +936,7 @@
         (nacion ? '' : '<a class="boton secundario" href="#/compras/anteriores">Prototipo: precios por unidad en compras anteriores</a>') +
         '</main>', 'Compras');
       activarBuscador();
+      activarRubros();
     }).catch(function () {
       if (nacion) return sinDatosNivel('¿En qué gasta el Estado?', 'Todavía no tenemos las compras del Estado nacional. El robot diario las empieza a bajar del Boletín Oficial de la Nación; en cuanto haya datos aparecen acá, cada monto con su cita.');
       pintar(barra({ volver: '#/menu', volverTexto: 'Volver' }) + '<main><p class="cargando">No se pudieron cargar las compras.</p></main>');

@@ -38,7 +38,15 @@ El motor ya repasó todo el histórico y dejó, en `datos/aprendizaje/`:
      declaración, un beneplácito), que lo diga.
    - Agregá siglas que aparezcan seguido, con una explicación de cinco
      palabras como máximo.
-3. **Código del decodificador** (`aprendizaje/decodificar.py`), solo si ves un
+3. **Rubros de las compras** (`config/rubros_compras.yaml`).
+   - Mismo trabajo que con los temas, con lo que está en `propuestas.json`
+     bajo `"compras"` y en la sección "Compras del Estado" de `informe.md`.
+     Los ejemplos son compras del portal de Tucumán con rubro oficial.
+   - El orden importa: primero lo que dice QUÉ se compra, al final lo que
+     dice PARA QUIÉN ("repuestos para móviles policiales" es autos, no
+     policía). Si agregás un rubro oficial nuevo del portal, sumalo a
+     `por_rubro_portal`.
+4. **Código del decodificador** (`aprendizaje/decodificar.py`), solo si ves un
    error claro al probar títulos con `python -m aprendizaje probar "TÍTULO"`.
    Cambios chicos y con una prueba nueva en `tests/test_aprendizaje.py`.
 
@@ -60,8 +68,8 @@ Las pruebas tienen que pasar. Si algo empeora, deshacé ese cambio.
   sueltos con su tema puesto a mano: si una regla no alcanza, se mejora la regla.
 
 - No uses internet. Todo lo que necesitás está en el repositorio.
-- No toques nada fuera de `config/temas_cotidianos.yaml`, `config/glosario.yaml`,
-  `aprendizaje/` y `tests/test_aprendizaje.py`.
+- No toques nada fuera de `config/temas_cotidianos.yaml`, `config/rubros_compras.yaml`,
+  `config/glosario.yaml`, `aprendizaje/` y `tests/test_aprendizaje.py`.
 - Neutral: nada de opinar sobre si una ley es buena o mala. Solo traducir.
 - Al terminar escribí en `datos/aprendizaje/cambios_ia.md`, en español simple
   y en no más de 25 renglones, qué cambiaste y por qué, con el acierto antes

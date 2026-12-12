@@ -1,0 +1,166 @@
+# Rubros "de la vida diaria" para las compras del Estado: en qué se va la
+# plata, dicho como lo diría cualquiera (Doña Rosa o el pibe de la esquina).
+#
+# Cómo se decide el rubro de una compra (compras/rubros.py), sin IA:
+# 1) Si el portal de compras ya trae el rubro oficial (lo pone el propio
+#    Estado), se traduce con "por_rubro_portal".
+# 2) Si no (avisos del Boletín Oficial, rubro "BIEN O SERVICIO SIN
+#    ESPECIFICAR"), se buscan las palabras del objeto, en este orden: gana el
+#    primer rubro que coincide. Las palabras van sin acentos y en minúscula y
+#    se buscan como comienzo de palabra ("medicament" encuentra medicamentos).
+# 3) Si nada coincide: "otros".
+#
+# El motor de autoaprendizaje (python -m aprendizaje repasar) usa las compras
+# del portal que tienen rubro oficial como ejemplos, propone palabras nuevas
+# y las aplica por PR. La IA, si se usa, solo propone cambios a este archivo.
+# El orden importa: primero lo que dice QUÉ se compra (limpieza, autos,
+# comida); al final lo que suele decir PARA QUIÉN (escuelas, policía), así
+# "repuestos para móviles policiales" queda en autos.
+# Medido el 12/12/2026 contra 3.820 compras del portal con rubro oficial
+# (2020-2026): cuando las palabras deciden, aciertan el 93 %; deciden en el
+# 76 % de los casos.
+rubros:
+  alquileres:
+    nombre: Alquileres de oficinas y edificios
+    icono: "🏢"
+    palabras: [alquiler de inmueble, locacion de inmueble, locacion del inmueble, alquiler de un inmueble, alquiler de oficina, inmueble destinado, concesion de inmueble, cochera, locacion de un inmueble, locacion de inmuebles]
+  limpieza:
+    nombre: Limpieza
+    icono: "🧹"
+    palabras: [limpieza, limpiar, lavandina, detergente, desinfect, papel higienico, toalla de papel, recoleccion de residuos, retiro de residuos, basura, plaga, fumigacion, desinsect, desratiz, bano quimico, banos quimicos, lavanderia, trapo, sanitiz, piso de goma]
+  vehiculos:
+    nombre: Autos, combustible y transporte
+    icono: "🚗"
+    palabras: [vehicul, camioneta, camion, automovil, motocicleta, moto, omnibus, colectivo, neumatic, cubierta para, repuesto, lubricante, combustible, nafta, gasoil, gas oil, taller mecanico, service de, alquiler de autos, alquiler de camionetas, traslado de, transporte de, flete, acarreo, grua, autoelevador, aeronave, helicoptero, movil, moviles, cubiertas, "autos ", pick up, "4x4", "4x2", bateria, filtros, trafic]
+  ropa:
+    nombre: Ropa y uniformes
+    icono: "👕"
+    palabras: [ropa, uniforme, indumentaria, calzado, botin, zapatilla, campera, pantalon, camisa, remera, buzo, textil, frazada, colchon, sabana, toalla, vestuario, botas, prendas]
+  campo:
+    nombre: Campo y ambiente
+    icono: "🌱"
+    palabras: [forraje, semilla, fertiliz, agroquim, plantin, arbol, forestal, ganad, veterinari, vivero, invernaculo, riego, cesped, poda, desmalezado, maquinaria agricola, tractor, alimento para, equino, canino, canes, caballo, balanceado, desmaleza]
+  comida:
+    nombre: Comida y agua
+    icono: "🍞"
+    palabras: [aliment, leche, carne, vacuna y porcina, pollo, mercaderia, viveres, harina, azucar, fideo, arroz, aceite comestible, verdura, fruta, panificad, refrigerio, vianda, comida, racion, catering, gastronom, agua potable, agua mineral, agua tratada, bidon, botellon, dispenser de agua, modulos alimentarios, bolsones, yerba mate, fiambre, lacteo, panaderia]
+  salud:
+    nombre: Remedios y salud
+    icono: "💊"
+    palabras: [medicament, farmac, droga, insumos medicos, insumos hospitalario, descartables, quirurg, hospital, laboratorio, reactivo, protesis, ortesis, oxigeno, vacuna, jeringa, guantes de latex, gasa, ambulancia, odontolog, oftalm, radiolog, dialisis, marcapaso, implante, ortopedi, silla de ruedas, prestaciones medicas, forense, genetic, cromatograf, guantes]
+  escuelas:
+    nombre: Escuelas, deporte y cultura
+    icono: "🎒"
+    palabras: [escolar, utiles escolares, guardapolvo, mochila, didactic, pupitre, deport, pelota, medalla, trofeo, juegos estudiantiles, juguete, instrumentos musicales]
+  oficina:
+    nombre: Oficina, papel y computadoras
+    icono: "🖨️"
+    palabras: [libreria, papel, resma, util de oficina, utiles de oficina, articulos de oficina, toner, cartucho, tinta, impresora, impresion, fotocopi, imprenta, formulario, computadora, notebook, informatic, computacion, software, licencia, servidor, monitor, mobiliario de oficina, escritorio, silla, armario, internet, telefonia, celular, conectividad, enlace, fibra optica, correo postal, sitio web, archivo, custodia de documentacion, mobiliario, disco rigido, discos rigidos, pendrive, proyector]
+  obras:
+    nombre: Obras, materiales y arreglos de edificios
+    icono: "🏗️"
+    palabras: [construccion, adecuacion, materiales para, material de construccion, cemento, arena, ripio, ladrillo, hierro, chapa, pintura, ferreteria, herramienta, cano, caneria, tuberia, sanitarios para, griferia, techo, impermeabiliz, pavimento, asfalto, vereda, cordon cuneta, refaccion, remodelacion, reparacion de edificio, mantenimiento edilicio, ascensor, cerramiento, alambrado, perforacion, tanque, madera, electricidad, instalacion electrica, cable, luminaria, "obra ", obras, "obra:", reparacion de cubierta, cambio de cubierta, material electrico, materiales electricos, sanitarios, cielorraso, cielo raso]
+  equipos:
+    nombre: Equipos y mantenimiento
+    icono: "🔧"
+    palabras: [aire acondicionado, refrigeracion, heladera, freezer, electrodomestic, grupo electrogeno, generador, mantenimiento de equipos, maquinaria, electronic, equipos de, herramientas electricas, aires acondicion, acondicionador]
+  eventos:
+    nombre: Actos, prensa y viajes
+    icono: "🎤"
+    palabras: [evento, acto, ceremonial, protocolo, sonido, escenario, carpa, decoracion, publicidad, pauta, medios, periodistic, auditoria de medios, pasaje, hoteleria, alojamiento, turismo, viaje]
+  seguridad:
+    nombre: Policía y seguridad
+    icono: "🚓"
+    palabras: [policia, policial, armamento, municion, chaleco, antibala, esposas, patrullero, vigilancia, seguridad privada, camaras de seguridad, videovigilancia, monitoreo, alarma, penitenciari, carcel]
+
+otros:
+  nombre: Otras compras
+  icono: "📦"
+
+# Rubro oficial del portal de compras de Tucumán -> rubro de la vida diaria.
+# "BIEN O SERVICIO SIN ESPECIFICAR" no está a propósito: esas compras se
+# clasifican por palabras.
+por_rubro_portal:
+  PRODUCTOS ALIMENTICIOS: comida
+  SERVICIOS GASTRONOMICOS: comida
+  AGUA POTABLE: comida
+  UTENSILLOS DE COCINA Y COMEDOR: comida
+  MEDICAMENTOS: salud
+  MATERIALES PARA PROTESIS Y ORTESIS: salud
+  EQUPOS SANITARIOS Y DE LABORATORIOS: salud
+  UTILES MEDICOS QUIRURGICOS Y DE LABORATORIO: salud
+  EQUIPOS EDUCACIONALES Y RECREATIVOS: escuelas
+  ELEMENTOS DEPORTIVOS: escuelas
+  EQUIPOS DE SEGURIDAD: seguridad
+  SERVICIO DE VIGILANCIA: seguridad
+  MATERIALES PARA LA CONSTRUCCION: obras
+  MANTENIMIENTO Y REPARACION DE EDIFICIOS: obras
+  OBRA PUBLICA: obras
+  HERRAMIENTAS DE FERRETERIA: obras
+  MADERAS: obras
+  TUBERIAS Y CAÑERIAS: obras
+  TANQUES: obras
+  PRODUCTOS MINERALES: obras
+  PRODUCTOS METALICOS: obras
+  CERRAJERIA: obras
+  MANTENIMIENTO DE ASCENSOR: obras
+  SERVICIOS DE PERFORACION: obras
+  ARTICULOS DE ILUMINACION: obras
+  INSTALACION ELECTRICA, TELEFONIA Y DATOS: obras
+  VEHICULOS: vehiculos
+  NEUMATICOS: vehiculos
+  REPUESTOS Y ACCESORIOS: vehiculos
+  COMBUSTIBLES Y LUBRICANTES: vehiculos
+  MANTENIMIENTO Y REPARACION DE VEHICULOS: vehiculos
+  ALQUILER DE VEHICULOS: vehiculos
+  SERVICIOS SOBRE VEHICULOS: vehiculos
+  SERVICIO GUARDERIAS DE AUTO: vehiculos
+  EQUIPOS DE TRANSPORTE, TRACCION Y ELEVACION: vehiculos
+  SERVICIO DE TRANSPORTE: vehiculos
+  ELEMENTOS DE LIMPIEZA: limpieza
+  LIMPIEZA ASEO Y FUMIGACION: limpieza
+  MANTENIMIENTO Y SERVICIO DE LIMPIEZA: limpieza
+  ALQUILER DE BAÑOS QUIMICOS: limpieza
+  LIBRERIA: oficina
+  UTILES DE OFICINA: oficina
+  UTILES DE ESCRITORIO, OFICINA Y ENSENANZA: oficina
+  PRODUCTOS DE PAPEL, CARTON E IMPRESOS: oficina
+  IMPRENTA PUBLICACIONES Y REPRODUCCIONES: oficina
+  INFORMATICA Y COMPUTACION: oficina
+  INSUMOS INFORMATICOS: oficina
+  MANTENIMIENTO DE SISTEMAS INFORMATICOS: oficina
+  ALQUILER DE EQUIPOS DE COMPUTACION: oficina
+  ALQUILER DE FOTOCOPIADORAS: oficina
+  MOBILIARIO Y EQUIPAMIENTO DE OFICINA: oficina
+  SERVICIOS DE INTERNET: oficina
+  SERVICIOS DE TELEFONIA: oficina
+  SERVICIO DE SISTEMA DE COMUNICACIONES: oficina
+  MANTENIMIENTO Y REPARACION EN COMUNICACIONES: oficina
+  EQUIPOS DE COMUNICACION Y SEÑALAMIENTO: oficina
+  SERVICIOS DE CORREO: oficina
+  CUSTODIA DE ARCHIVOS: oficina
+  ROPA E INDUMENTARIA: ropa
+  PRODUCTOS TEXTILES Y VESTUARIOS: ropa
+  PRODUCTOS DE CUERO Y CAUCHO: ropa
+  PRODUCTOS AGROFORESTALES Y PECUARIOS: campo
+  PRODUCTOS VETERINARIOS: campo
+  FORRAJE, CESPED Y AFINES: campo
+  INVERNACULOS-SOMBRACULOS Y EQUIPO DE RIEGO: campo
+  MAQUINARIAS AGRICOLAS O INDUSTRIALES: campo
+  ALQUILERES DE INMUEBLES: alquileres
+  CONCESION DE INMUEBLE: alquileres
+  VENTA DE INMUEBLES: alquileres
+  SERVICIO TRASLADO, DEPOSITO Y ALMACENAMIENTO: alquileres
+  SERVICIO DE MONITOREO DE MEDIOS: eventos
+  SERVICIO PERIODISTICO: eventos
+  ALQUILER DE CARPAS: eventos
+  DECORACION: eventos
+  EQUIPAMIENTO DE SONIDO Y DE PERCUSION: eventos
+  SERVICIOS DE SONIDO, ILUMINACION Y ENERGIA: eventos
+  SERVICIOS DE TURISMO: eventos
+  EQUIPOS DE REFRIGERACION: equipos
+  EQUIPOS DE ENERGIA: equipos
+  ARTICULOS DEL HOGAR: equipos
+  ARTICULOS ELECTRICOS Y ELECTRONICOS: equipos
+  REPARACION Y MANTENIMIENTO DE EQUIPOS: equipos
+  ALQUILER DE MAQUINARIA Y EQUIPOS: equipos

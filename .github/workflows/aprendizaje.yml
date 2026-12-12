@@ -32,13 +32,45 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Baja el listado del portal de compras de Tucumán (rubro oficial de cada
+  # compra): son los ejemplos para aprender los rubros de las compras. Corre en
+  # el runner en Argentina si está configurado, porque el portal puede no
+  # responder desde los servidores de GitHub. Si falla, se aprende con lo que
+  # ya estaba guardado.
+  portal:
+    runs-on: ${{ vars.RUNNER_INGESTA || 'ubuntu-latest' }}
+    timeout-minutes: 90
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Bajar el listado del portal
+        run: python -m compras listado
+      - name: Guardar
+        run: |
+          git config user.name "lupa-ciudadana-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos/compras/tucuman/portal_listado.csv.gz
+          if git diff --cached --quiet; then echo "Sin novedades"; exit 0; fi
+          git commit -m "Listado del portal de compras $(date -u +%Y-%m-%d)"
+          git pull --rebase origin ${{ github.event.repository.default_branch }}
+          git push
+
   aprender:
+    needs: portal
+    if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
       MODO: ${{ inputs.modo || 'reglas' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}   # con el listado recién bajado
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -82,7 +114,7 @@ jobs:
           git config user.name "lupa-ciudadana-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Solo se proponen cambios de reglas; los informes van en el mismo PR.
-          git add config/temas_cotidianos.yaml config/glosario.yaml aprendizaje/ tests/test_aprendizaje.py datos/aprendizaje/
+          git add config/temas_cotidianos.yaml config/rubros_compras.yaml config/glosario.yaml aprendizaje/ tests/test_aprendizaje.py datos/aprendizaje/
           if git diff --cached --quiet; then echo "Nada nuevo para aprender"; exit 0; fi
           RAMA="aprendizaje/$(date -u +%Y-%m-%d)-$MODO"
           git checkout -b "$RAMA"
@@ -92,7 +124,7 @@ jobs:
             echo "Lo que aprendió el motor repasando todo el histórico (modo: **$MODO**)."
             echo
             if [ -f datos/aprendizaje/cambios_ia.md ]; then cat datos/aprendizaje/cambios_ia.md; echo; fi
-            echo "Antes de aceptar, mirá en *Files changed* las palabras nuevas de \`config/temas_cotidianos.yaml\`."
+            echo "Antes de aceptar, mirá en *Files changed* las palabras nuevas de \`config/temas_cotidianos.yaml\` y \`config/rubros_compras.yaml\`."
             echo "Informe completo: \`datos/aprendizaje/informe.md\`."
           } > "$RUNNER_TEMP/cuerpo.md"
           if ! gh pr create --base "${{ github.event.repository.default_branch }}" --head "$RAMA" \

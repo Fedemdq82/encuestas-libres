@@ -15,6 +15,8 @@ from pathlib import Path
 
 import yaml
 
+from compras.rubros import resumir
+
 RAIZ = Path(__file__).resolve().parent.parent
 FUENTE = RAIZ / "datos" / "compras" / "tucuman" / "boletin_adjudicaciones.yaml"
 SALIDA = RAIZ / "docs" / "app" / "datos" / "compras_actuales.json"
@@ -35,6 +37,8 @@ def armar(fuente: Path = FUENTE) -> dict:
         acum += a["monto"]
         a["participacion"] = round(100 * a["monto"] / total, 1)
     dolares = sorted((a for a in adj if a["moneda"] != "ARS"), key=lambda a: -a["monto"])
+    por_rubro = resumir(pesos)
+    resumir(dolares)
     orgs: dict[str, dict] = {}
     for a in pesos:
         o = orgs.setdefault(a["organismo"], {"nombre": a["organismo"], "total": 0.0, "compras": 0})
@@ -51,6 +55,7 @@ def armar(fuente: Path = FUENTE) -> dict:
         "adjudicaciones": pesos,
         "en_dolares": dolares,
         "organismos": sorted(orgs.values(), key=lambda o: -o["total"]),
+        "por_rubro": por_rubro,
         "sin_adjudicacion_publicada": d.get("sin_adjudicacion_publicada", []),
     }
 
