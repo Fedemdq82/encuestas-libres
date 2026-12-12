@@ -295,10 +295,10 @@
     "bytes": 430450
   },
   "senado_proyectos": {
-    "filas": 3258,
+    "filas": 3326,
     "sin_fecha": 0,
     "desde": "2025-12-11",
-    "hasta": "2026-12-09",
+    "hasta": "2026-12-10",
     "columnas": [
       "expediente",
       "tipo_proyecto",
@@ -309,6 +309,6 @@
       "fecha",
       "url"
     ],
-    "bytes": 370761
+    "bytes": 379442
   }
 }
