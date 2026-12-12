@@ -115,6 +115,8 @@ jobs:
           python -m piloto.agenda || echo "Agenda de la app sin actualizar: ver el error de arriba"
           # "Ya decidido": las normas del Boletín que todavía no tienen ficha.
           python -m piloto.boletin || echo "Lista del Boletín sin actualizar: ver el error de arriba"
+          # Fichas revisadas por una persona, como ejemplos para un modelo abierto (docs/MODELO-LOCAL.md).
+          python -m piloto.ejemplos || echo "Ejemplos de entrenamiento sin actualizar: ver el error de arriba"
           git add datos/ docs/app/datos/
           if git diff --cached --quiet; then
             echo "Sin novedades"
